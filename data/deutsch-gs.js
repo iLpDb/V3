@@ -386,37 +386,57 @@
             {
               "id": "deutsch-gs-1-2-lb1-lz1-uz1",
               "titel": "Erzählen",
-              "text": "eigene und gemeinsame Erlebnisse, erfundene Geschichten, Nacherzählungen; Austausch von Meinungen über Erzähltes",
+              "empfehlungen": [
+                "eigene und gemeinsame Erlebnisse, erfundene Geschichten, Nacherzählungen",
+                "Austausch von Meinungen über Erzähltes"
+              ],
+              "verweise": [
+                "SU, Kl. 1/2, LB 3"
+              ],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb1-lz1-uz2",
               "titel": "Informieren",
-              "text": "Alltagssituationen durch korrekte Beschreibungen klären",
+              "empfehlungen": [
+                "Alltagssituationen durch korrekte Beschreibungen klären"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb1-lz1-uz3",
               "titel": "Erklären",
-              "text": "Fragen stellen und beantworten; einfache Erklärungen verstehen und geben",
+              "empfehlungen": [
+                "Fragen stellen und beantworten",
+                "einfache Erklärungen verstehen und geben"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb1-lz1-uz4",
               "titel": "Erfassen des Übergangs von Alltagssprache zur Bildungssprache",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb1-lz1-uz5",
               "titel": "Verwenden des Wortschatzes",
-              "text": "situationsangemessen kommunizieren",
+              "empfehlungen": [
+                "situationsangemessen kommunizieren"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb1-lz1-uz6",
               "titel": "Erproben digitaler Werkzeuge",
-              "text": "eigene Stimme aufzeichnen",
+              "empfehlungen": [
+                "eigene Stimme aufzeichnen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -434,19 +454,30 @@
             {
               "id": "deutsch-gs-1-2-lb1-lz2-uz1",
               "titel": "Körperhaltung",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb1-lz2-uz2",
               "titel": "Stimmeinsatz: Tempo, Lautstärke, Betonung",
-              "text": "Gedichtvortrag; szenisches Spiel: Kostüme",
+              "empfehlungen": [
+                "Gedichtvortrag",
+                "szenisches Spiel: Kostüme"
+              ],
+              "verweise": [
+                "KU, Kl. 1/2, LB 3",
+                "MU, Kl. 1/2, LB 1"
+              ],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb1-lz2-uz3",
               "titel": "Sprachvarietäten",
-              "text": "Dialekt, Erst- und Zweitsprache, Alltagssprache, Bildungssprache",
+              "empfehlungen": [
+                "Dialekt, Erst- und Zweitsprache, Alltagssprache, Bildungssprache"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -468,19 +499,35 @@
             {
               "id": "deutsch-gs-1-2-lb1-lz3-uz1",
               "titel": "Entwickeln einer Gesprächskultur",
-              "text": "respektvolles Gesprächsverhalten zeigen; Kommunikation als Konfliktlösung",
+              "empfehlungen": [
+                "respektvolles Gesprächsverhalten zeigen",
+                "Kommunikation als Konfliktlösung"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb1-lz3-uz2",
               "titel": "Achten einer wertschätzenden Gesprächsatmosphäre",
-              "text": "grüßen, bitten, entschuldigen, danken, gratulieren, einladen, loben, Rückmeldungen geben; andere Meinungen akzeptieren",
+              "empfehlungen": [
+                "grüßen, bitten, entschuldigen, danken, gratulieren, einladen, loben, Rückmeldungen geben",
+                "andere Meinungen akzeptieren"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb1-lz3-uz3",
               "titel": "Entwickeln gemeinsamer Gesprächsregeln",
-              "text": "aufmerksam zuhören; sich zu Wort melden; deutlich sprechen; Blickkontakt halten; ausreden lassen; Zeitbegrenzung akzeptieren",
+              "empfehlungen": [
+                "aufmerksam zuhören",
+                "sich zu Wort melden",
+                "deutlich sprechen",
+                "Blickkontakt halten",
+                "ausreden lassen",
+                "Zeitbegrenzung akzeptieren"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -500,13 +547,22 @@
             {
               "id": "deutsch-gs-1-2-lb1-lz4-uz1",
               "titel": "Vortragen von Texten",
-              "text": "auswendig und vorlesend: Reime, Gedichte, Märchen, Witze",
+              "empfehlungen": [
+                "auswendig und vorlesend: Reime, Gedichte, Märchen, Witze"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb1-lz4-uz2",
               "titel": "Erproben von Techniken des Auswendiglernens",
-              "text": "Zeitplan erstellen; Wiederholungslernen; Gedächtnisstützen nutzen: Bilder, Plakate; verschiedene Sinne einsetzen",
+              "empfehlungen": [
+                "Zeitplan erstellen",
+                "Wiederholungslernen",
+                "Gedächtnisstützen nutzen: Bilder, Plakate",
+                "verschiedene Sinne einsetzen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -524,61 +580,96 @@
             {
               "id": "deutsch-gs-1-2-lb1-lz5-uz1",
               "titel": "Vorbereiten des Zuhörens",
-              "text": "Hörerwartung angeleitet aufbauen; Vorwissen aktivieren",
+              "empfehlungen": [
+                "Hörerwartung angeleitet aufbauen",
+                "Vorwissen aktivieren"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb1-lz5-uz1-uuz1",
                   "titel": "Erproben guter Hörbedingungen",
-                  "text": "Lausch- und Hörübungen; zugewandte Körperhaltung; Blickkontakt herstellen oder Augen schließen"
+                  "empfehlungen": [
+                    "Lausch- und Hörübungen",
+                    "zugewandte Körperhaltung",
+                    "Blickkontakt herstellen oder Augen schließen"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb1-lz5-uz1-uuz2",
                   "titel": "Aufbauen von Hörverstehen",
-                  "text": "Unterrichts-, Partner- und Gruppengespräche; authentische Höranlässe und Hörtexte: Lautsprecheransagen, Radioberichte, Hörspiele"
+                  "empfehlungen": [
+                    "Unterrichts-, Partner- und Gruppengespräche",
+                    "authentische Höranlässe und Hörtexte: Lautsprecheransagen, Radioberichte, Hörspiele"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-1-2-lb1-lz5-uz2",
               "titel": "aufmerksames Zuhören",
-              "text": "Medium mehrmals hören; Pausen aushalten",
+              "empfehlungen": [
+                "Medium mehrmals hören",
+                "Pausen aushalten"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb1-lz5-uz2-uuz1",
                   "titel": "Erproben erster Zuhörstrategien",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb1-lz5-uz2-uuz2",
                   "titel": "Verstehen und Umsetzen von Höraufträgen",
-                  "text": "Kernaussage; Hördetails"
+                  "empfehlungen": [
+                    "Kernaussage",
+                    "Hördetails"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb1-lz5-uz2-uuz3",
                   "titel": "Wahrnehmen paraverbaler Äußerungen",
-                  "text": "Tonfall, Lautstärke"
+                  "empfehlungen": [
+                    "Tonfall, Lautstärke"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb1-lz5-uz2-uuz4",
                   "titel": "Beobachten nonverbaler Äußerungen",
-                  "text": "Gestik, Körperhaltung"
+                  "empfehlungen": [
+                    "Gestik, Körperhaltung"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-1-2-lb1-lz5-uz3",
               "titel": "Nachbereiten des Zuhörens",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb1-lz5-uz3-uuz1",
                   "titel": "Verstehen und Nicht-Verstehen zum Ausdruck bringen",
-                  "text": "einfache Schlussfolgerungen ziehen"
+                  "empfehlungen": [
+                    "einfache Schlussfolgerungen ziehen"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb1-lz5-uz3-uuz2",
                   "titel": "angeleitetes Sichern von Informationen",
-                  "text": "einfache Fragen beantworten, Illustrationen ergänzen, Bilder ausmalen, Zuordnungen"
+                  "empfehlungen": [
+                    "einfache Fragen beantworten, Illustrationen ergänzen, Bilder ausmalen, Zuordnungen"
+                  ],
+                  "verweise": []
                 }
               ]
             }
@@ -606,69 +697,117 @@
             {
               "id": "deutsch-gs-1-2-lb2-lz1-uz1",
               "titel": "Entwickeln einer differenzierten Wahrnehmungsfähigkeit",
-              "text": "Vorläuferfähigkeiten; Schriftspracherwerb in enger Verbindung von Lesen und Schreiben",
+              "empfehlungen": [
+                "Vorläuferfähigkeiten",
+                "Schriftspracherwerb in enger Verbindung von Lesen und Schreiben"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb2-lz1-uz1-uuz1",
                   "titel": "optisch-graphomotorisch",
-                  "text": "Auge-Hand-Koordination; Kombination von visuellen und motorischen Übungen"
+                  "empfehlungen": [
+                    "Auge-Hand-Koordination",
+                    "Kombination von visuellen und motorischen Übungen"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb2-lz1-uz1-uuz2",
                   "titel": "visuell",
-                  "text": "Figur-Grund-Wahrnehmung; Raum-Lage-Beziehung"
+                  "empfehlungen": [
+                    "Figur-Grund-Wahrnehmung",
+                    "Raum-Lage-Beziehung"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb2-lz1-uz1-uuz3",
                   "titel": "auditiv",
-                  "text": "Phonologische Bewusstheit; Laute erkennen und unterscheiden"
+                  "empfehlungen": [
+                    "Phonologische Bewusstheit",
+                    "Laute erkennen und unterscheiden"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb2-lz1-uz1-uuz4",
                   "titel": "kinästhetisch",
-                  "text": "Druckanpassung der Hand- und Fingerkraft; rhythmische Hand- und Armbewegungen; Wechsel von Bewegung und Stillstand; Gleichgewicht"
+                  "empfehlungen": [
+                    "Druckanpassung der Hand- und Fingerkraft",
+                    "rhythmische Hand- und Armbewegungen",
+                    "Wechsel von Bewegung und Stillstand",
+                    "Gleichgewicht"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb2-lz1-uz1-uuz5",
                   "titel": "taktil",
-                  "text": "Gegenstände und Formen ertasten"
+                  "empfehlungen": [
+                    "Gegenstände und Formen ertasten"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz1-uz2",
               "titel": "Erproben einer förderlichen Sitz- und Schreibhaltung",
-              "text": "Linkshändigkeit beachten",
+              "empfehlungen": [
+                "Linkshändigkeit beachten"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz1-uz3",
-              "titel": "Erproben unterschiedlicher Schreibgeräte in Abhängigkeit von Schreibfläche und Schreibzweck",
-              "text": null,
+              "titel": "Erproben unterschiedlicher Schreibgeräte",
+              "empfehlungen": [
+                "in Abhängigkeit von Schreibfläche und Schreibzweck"
+              ],
+              "verweise": [
+                "KU, Kl. 1/2, LB 1"
+              ],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz1-uz4",
               "titel": "Schreiben von Druckschrift als unverbundene Erstschrift",
-              "text": "Verbindung von Lesen- und Schreibenlernen; Schreibtabelle",
+              "empfehlungen": [
+                "Verbindung von Lesen- und Schreibenlernen",
+                "Schreibtabelle"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz1-uz5",
               "titel": "Beherrschen der Schulausgangsschrift",
-              "text": "Schulausgangsschrift siehe Anhang",
+              "empfehlungen": [
+                "Schulausgangsschrift siehe Anhang"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz1-uz6",
               "titel": "zunehmend flüssiges Schreiben",
-              "text": "Schreibtempo; regelmäßige, ziel- und zweckgebundene, differenzierte Übungen",
+              "empfehlungen": [
+                "Schreibtempo",
+                "regelmäßige, ziel- und zweckgebundene, differenzierte Übungen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz1-uz7",
               "titel": "Reflektieren über das Schreiben",
-              "text": "Schreibschwierigkeiten erkennen und beheben; Kriterien: Druckstärke, Stifthaltung, Schriftgröße, Wortabstände, Formklarheit",
+              "empfehlungen": [
+                "Schreibschwierigkeiten erkennen und beheben",
+                "Kriterien: Druckstärke, Stifthaltung, Schriftgröße, Wortabstände, Formklarheit"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -688,71 +827,109 @@
             {
               "id": "deutsch-gs-1-2-lb2-lz2-uz1",
               "titel": "Laut-Buchstaben-Zuordnungen",
-              "text": "Laute und Lautkomplexe deutlich artikulieren; Lautieren; Lautpositionen bestimmen",
+              "empfehlungen": [
+                "Laute und Lautkomplexe deutlich artikulieren",
+                "Lautieren",
+                "Lautpositionen bestimmen"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb2-lz2-uz1-uuz1",
-                  "titel": "Selbstlaute einschließlich Zwielaute und Umlaute",
-                  "text": null
+                  "titel": "Selbstlaute",
+                  "empfehlungen": [
+                    "einschließlich Zwielaute und Umlaute"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb2-lz2-uz1-uuz2",
                   "titel": "Mitlaute",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz2-uz2",
               "titel": "Wortebene",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb2-lz2-uz2-uuz1",
                   "titel": "Zweisilber ohne besondere Markierung",
-                  "text": "offene und geschlossene/betonte und unbetonte Silbe; <ie> - Schreibung"
+                  "empfehlungen": [
+                    "offene und geschlossene/betonte und unbetonte Silbe",
+                    "<ie> - Schreibung"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb2-lz2-uz2-uuz2",
                   "titel": "Zweisilber mit Doppelkonsonanten",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb2-lz2-uz2-uuz3",
                   "titel": "Konstanthaltung von Wortstämmen",
-                  "text": "Ball, weil Bäll-e kommt, weil komm-en; Auslauslautverhärtung: Berg, weil Berg-e"
+                  "empfehlungen": [
+                    "Ball, weil Bäll-e kommt, weil komm-en",
+                    "Auslauslautverhärtung: Berg, weil Berg-e"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb2-lz2-uz2-uuz4",
                   "titel": "Formen der Wortbildung",
-                  "text": "zusammengesetzte Nomen; vorangestellte Wortbausteine"
+                  "empfehlungen": [
+                    "zusammengesetzte Nomen",
+                    "vorangestellte Wortbausteine"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb2-lz2-uz2-uuz5",
                   "titel": "Großschreibung als wortbezogene Markierung",
-                  "text": "Nomen, Eigennamen"
+                  "empfehlungen": [
+                    "Nomen, Eigennamen"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz2-uz3",
               "titel": "Satzebene",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb2-lz2-uz3-uuz1",
                   "titel": "Großschreibung als satzbezogene Markierung",
-                  "text": "Überschriften, Satzanfänge; erweiterbare Kerne von Nominalgruppen: der (schiefe) Stuhl, die (bunte) Kiste"
+                  "empfehlungen": [
+                    "Überschriften, Satzanfänge",
+                    "erweiterbare Kerne von Nominalgruppen: der (schiefe) Stuhl, die (bunte) Kiste"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb2-lz2-uz3-uuz2",
                   "titel": "grammatische Gliederungszeichen",
-                  "text": "Punkt als neutrales Satzschlusszeichen; Interpunktionsgespräche"
+                  "empfehlungen": [
+                    "Punkt als neutrales Satzschlusszeichen",
+                    "Interpunktionsgespräche"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb2-lz2-uz3-uuz3",
                   "titel": "kommunikative Zeichen",
-                  "text": "Fragezeichen, Ausrufezeichen"
+                  "empfehlungen": [
+                    "Fragezeichen, Ausrufezeichen"
+                  ],
+                  "verweise": []
                 }
               ]
             }
@@ -799,13 +976,20 @@
             {
               "id": "deutsch-gs-1-2-lb2-lz5-uz1",
               "titel": "klassenbezogene Wörter",
-              "text": "Klassenwortschatzkartei",
+              "empfehlungen": [
+                "Klassenwortschatzkartei"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz5-uz2",
               "titel": "individuelle Wörter",
-              "text": "persönlich bedeutsame Wörter; individuelle Fehlerschwerpunkte",
+              "empfehlungen": [
+                "persönlich bedeutsame Wörter",
+                "individuelle Fehlerschwerpunkte"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -864,25 +1048,34 @@
             {
               "id": "deutsch-gs-1-2-lb2-lz9-uz1",
               "titel": "Aufbau",
-              "text": "mit Verwendungsmöglichkeiten und Hinweisen im Wörterbuch bekannt machen; elektronische Wörterbücher",
+              "empfehlungen": [
+                "mit Verwendungsmöglichkeiten und Hinweisen im Wörterbuch bekannt machen",
+                "elektronische Wörterbücher"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz9-uz2",
               "titel": "Suchhilfen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz9-uz3",
               "titel": "Aufsuchen von Wörtern nach dem Anfangsbuchstaben",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz9-uz4",
               "titel": "Fehleraufmerksamkeit",
-              "text": "Gespür entwickeln",
+              "empfehlungen": [
+                "Gespür entwickeln"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -900,33 +1093,50 @@
             {
               "id": "deutsch-gs-1-2-lb2-lz10-uz1",
               "titel": "Entwickeln von Schreibfreude und -motivation",
-              "text": "Schreiben als Möglichkeit der Kommunikation; Schriftspracherwerb in enger Verbindung von Lesen und Schreiben",
+              "empfehlungen": [
+                "Schreiben als Möglichkeit der Kommunikation",
+                "Schriftspracherwerb in enger Verbindung von Lesen und Schreiben"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz10-uz2",
               "titel": "Schaffen authentischer Schreibanlässe",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb2-lz10-uz2-uuz1",
                   "titel": "kreatives Schreiben",
-                  "text": "Schreibimpulse"
+                  "empfehlungen": [
+                    "Schreibimpulse"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb2-lz10-uz2-uuz2",
                   "titel": "adressatengerechtes Schreiben",
-                  "text": "Brief, Glückwunsch, Einladung"
+                  "empfehlungen": [
+                    "Brief, Glückwunsch, Einladung"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb2-lz10-uz2-uuz3",
                   "titel": "persönliches Schreiben",
-                  "text": "Lerntagebuch, Schreibbuch"
+                  "empfehlungen": [
+                    "Lerntagebuch, Schreibbuch"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb2-lz10-uz2-uuz4",
                   "titel": "Notieren von Sachverhalten",
-                  "text": "Einkaufszettel, Wunschzettel"
+                  "empfehlungen": [
+                    "Einkaufszettel, Wunschzettel"
+                  ],
+                  "verweise": []
                 }
               ]
             }
@@ -945,19 +1155,29 @@
             {
               "id": "deutsch-gs-1-2-lb2-lz11-uz1",
               "titel": "Erkennen von Schreibanlässen",
-              "text": "über geplante Verwendung des Textes sprechen; vielfältige Textpräsentationen",
+              "empfehlungen": [
+                "über geplante Verwendung des Textes sprechen",
+                "vielfältige Textpräsentationen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz11-uz2",
               "titel": "Entwickeln von Textideen",
-              "text": "Stichwörter finden, Mindmap",
+              "empfehlungen": [
+                "Stichwörter finden, Mindmap"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz11-uz3",
               "titel": "Sammeln von Wortmaterial",
-              "text": "Wörter und Wortfelder",
+              "empfehlungen": [
+                "Wörter und Wortfelder"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -979,19 +1199,29 @@
             {
               "id": "deutsch-gs-1-2-lb2-lz12-uz1",
               "titel": "Ausdrücken von Erlebtem, Erdachtem",
-              "text": "Erlebniserzählung, Fantasieerzählung, Gedichtformen",
+              "empfehlungen": [
+                "Erlebniserzählung, Fantasieerzählung, Gedichtformen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz12-uz2",
               "titel": "Beschreiben",
-              "text": "gebundenes Schreiben: Gegenstands-, Personen-, Tierbeschreibung",
+              "empfehlungen": [
+                "gebundenes Schreiben: Gegenstands-, Personen-, Tierbeschreibung"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz12-uz3",
               "titel": "Erproben von Mitteln zur formalen Gestaltung schriftlicher Arbeiten",
-              "text": "Lineaturen und Schriftarten, Schreibraum einteilen, Textanordnung, Hervorhebung, Beschriftung; digitale Textgestaltung",
+              "empfehlungen": [
+                "Lineaturen und Schriftarten, Schreibraum einteilen, Textanordnung, Hervorhebung, Beschriftung",
+                "digitale Textgestaltung"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1009,13 +1239,22 @@
             {
               "id": "deutsch-gs-1-2-lb2-lz13-uz1",
               "titel": "Überarbeiten nach ausgewählten Kriterien",
-              "text": "Aufbau, Inhalt; Formulierungen, Verständlichkeit; Rechtschreibung; Gestaltung",
+              "empfehlungen": [
+                "Aufbau, Inhalt",
+                "Formulierungen, Verständlichkeit",
+                "Rechtschreibung",
+                "Gestaltung"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb2-lz13-uz2",
               "titel": "Nutzen von Rückmeldungen zur Überprüfung von Texten",
-              "text": "Checklisten",
+              "empfehlungen": [
+                "Checklisten"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1053,13 +1292,20 @@
             {
               "id": "deutsch-gs-1-2-lb3-lz1-uz1",
               "titel": "Erkennen von Schrift als Kommunikationsmittel",
-              "text": "Vorkenntnisse einbeziehen; vielfältige Schreibprodukte untersuchen",
+              "empfehlungen": [
+                "Vorkenntnisse einbeziehen",
+                "vielfältige Schreibprodukte untersuchen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb3-lz1-uz2",
               "titel": "Erkennen von Schrift als ein System visueller Zeichen",
-              "text": "Zeichen, Symbole, Buchstaben, Wörter suchen, sammeln, verwenden und erfinden",
+              "empfehlungen": [
+                "Zeichen, Symbole, Buchstaben, Wörter suchen, sammeln, verwenden und erfinden"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1077,83 +1323,135 @@
             {
               "id": "deutsch-gs-1-2-lb3-lz2-uz1",
               "titel": "Entwickeln einer differenzierten Wahrnehmungsfähigkeit",
-              "text": "phonetische Übungen",
+              "empfehlungen": [
+                "phonetische Übungen"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb3-lz2-uz1-uuz1",
                   "titel": "auditiv",
-                  "text": "Laute unterscheiden"
+                  "empfehlungen": [
+                    "Laute unterscheiden"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb3-lz2-uz1-uuz2",
                   "titel": "visuell",
-                  "text": "Buchstaben und Zeichen erkennen und unterscheiden; Formmerkmale erfassen und differenzieren"
+                  "empfehlungen": [
+                    "Buchstaben und Zeichen erkennen und unterscheiden",
+                    "Formmerkmale erfassen und differenzieren"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb3-lz2-uz1-uuz3",
                   "titel": "rhythmisch und melodisch",
-                  "text": "Silben zusammenziehen; Rhythmen nachahmen"
+                  "empfehlungen": [
+                    "Silben zusammenziehen",
+                    "Rhythmen nachahmen"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb3-lz2-uz1-uuz4",
                   "titel": "kinästhetisch",
-                  "text": "Mund- und Sprechmotorik"
+                  "empfehlungen": [
+                    "Mund- und Sprechmotorik"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb3-lz2-uz1-uuz5",
                   "titel": "taktil",
-                  "text": "Formen ertasten"
+                  "empfehlungen": [
+                    "Formen ertasten"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-1-2-lb3-lz2-uz2",
               "titel": "Untersuchen der Buchstaben-Laut-Zuordnungen",
-              "text": "Rechtschreibrahmen: Arbeit an Strukturen der Schrift; Analyse und Synthese; Schreibtabelle; Lautpositionen im Wort und in der Silbe bestimmen; Aufbau von Wörtern",
+              "empfehlungen": [
+                "Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
+                "Analyse und Synthese",
+                "Schreibtabelle",
+                "Lautpositionen im Wort und in der Silbe bestimmen",
+                "Aufbau von Wörtern"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb3-lz2-uz3",
               "titel": "Lesen von Wörtern",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb3-lz2-uz3-uuz1",
                   "titel": "Silben",
-                  "text": "geeignete visuelle Silbenmarkierungen beim Gliedern nutzen"
+                  "empfehlungen": [
+                    "geeignete visuelle Silbenmarkierungen beim Gliedern nutzen"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb3-lz2-uz3-uuz2",
                   "titel": "Wortbausteine",
-                  "text": "zum Lesen unbekannter Wörter nutzen"
+                  "empfehlungen": [
+                    "zum Lesen unbekannter Wörter nutzen"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-1-2-lb3-lz2-uz4",
               "titel": "automatisiertes Lesen von Funktionswörtern",
-              "text": "Rechtschreibrahmen: Arbeit am Wortschatz; Blitzlesen; Wortgestalt als Ganzes erfassen",
+              "empfehlungen": [
+                "Rechtschreibrahmen: Arbeit am Wortschatz",
+                "Blitzlesen",
+                "Wortgestalt als Ganzes erfassen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb3-lz2-uz5",
               "titel": "Lesen von Wortgruppen, Sätzen und Texten",
-              "text": "differenzierte Textangebote für erstes Lesen nutzen; Strukturierungshilfen; Schriftgröße und Schriftart; Umfang",
+              "empfehlungen": [
+                "differenzierte Textangebote für erstes Lesen nutzen",
+                "Strukturierungshilfen",
+                "Schriftgröße und Schriftart",
+                "Umfang"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb3-lz2-uz5-uuz1",
                   "titel": "Wortgrenzen",
-                  "text": "Großschreibung und grammatische Gliederungszeichen als Lesehilfe beachten"
+                  "empfehlungen": [
+                    "Großschreibung und grammatische Gliederungszeichen als Lesehilfe beachten"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb3-lz2-uz5-uuz2",
                   "titel": "Satzgrenzen",
-                  "text": "über Wortgruppen und Zeilen hinweg"
+                  "empfehlungen": [
+                    "über Wortgruppen und Zeilen hinweg"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb3-lz2-uz5-uuz3",
                   "titel": "Satzmelodie",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             }
@@ -1174,29 +1472,38 @@
             {
               "id": "deutsch-gs-1-2-lb3-lz3-uz1",
               "titel": "Erwerben von Leseflüssigkeit",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb3-lz3-uz1-uuz1",
                   "titel": "still, leise und laut",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb3-lz3-uz1-uuz2",
                   "titel": "genau",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb3-lz3-uz1-uuz3",
                   "titel": "im angemessenen Tempo",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-1-2-lb3-lz3-uz2",
               "titel": "Nutzen von Lautleseverfahren",
-              "text": "wiederholende, begleitende und wiederholend-begleitende Verfahren; chorisches Lesen; Tandemlesen",
+              "empfehlungen": [
+                "wiederholende, begleitende und wiederholend-begleitende Verfahren",
+                "chorisches Lesen",
+                "Tandemlesen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1214,61 +1521,93 @@
             {
               "id": "deutsch-gs-1-2-lb3-lz4-uz1",
               "titel": "Vorbereiten des Lesens",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb3-lz4-uz1-uuz1",
                   "titel": "Aufbauen von Leseerwartungen",
-                  "text": "Vermutungen anstellen; Illustrationen betrachten; Vorwissen aktivieren"
+                  "empfehlungen": [
+                    "Vermutungen anstellen",
+                    "Illustrationen betrachten",
+                    "Vorwissen aktivieren"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb3-lz4-uz1-uuz2",
                   "titel": "Erproben guter Lesebedingungen",
-                  "text": "Lernumgebung; Körperhaltung"
+                  "empfehlungen": [
+                    "Lernumgebung",
+                    "Körperhaltung"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-1-2-lb3-lz4-uz2",
               "titel": "sinnverstehendes Lesen",
-              "text": "überfliegendes Lesen",
+              "empfehlungen": [
+                "überfliegendes Lesen"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb3-lz4-uz2-uuz1",
                   "titel": "Aufsuchen, Entnehmen, Wiedergeben und Verknüpfen von Informationen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb3-lz4-uz2-uuz2",
                   "titel": "Unterscheiden von Wichtigem und Unwichtigem",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb3-lz4-uz2-uuz3",
                   "titel": "strukturiertes Lesen von Texten",
-                  "text": "unbekannte Wörter unterstreichen; wichtige Aussagen markieren"
+                  "empfehlungen": [
+                    "unbekannte Wörter unterstreichen",
+                    "wichtige Aussagen markieren"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-1-2-lb3-lz4-uz3",
               "titel": "Nachbereiten des Lesens",
-              "text": "Überschriften finden; Reflexionsgespräch",
+              "empfehlungen": [
+                "Überschriften finden",
+                "Reflexionsgespräch"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb3-lz4-uz3-uuz1",
                   "titel": "Thematisieren von Verstehensschwierigkeiten",
-                  "text": "Verbindungen zum Vorwissen herstellen"
+                  "empfehlungen": [
+                    "Verbindungen zum Vorwissen herstellen"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb3-lz4-uz3-uuz2",
                   "titel": "Wiedergeben des Textinhaltes mit eigenen Worten",
-                  "text": "Fragen beantworten"
+                  "empfehlungen": [
+                    "Fragen beantworten"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb3-lz4-uz3-uuz3",
                   "titel": "Ziehen einfacher Schlussfolgerungen",
-                  "text": "über Gelesenes austauschen"
+                  "empfehlungen": [
+                    "über Gelesenes austauschen"
+                  ],
+                  "verweise": []
                 }
               ]
             }
@@ -1296,19 +1635,28 @@
             {
               "id": "deutsch-gs-1-2-lb4-lz1-uz1",
               "titel": "literarische Texte: Gedichte, Bilderbücher, Erstlesebücher, Märchen",
-              "text": "erzählende, lyrische und szenische Texte",
+              "empfehlungen": [
+                "erzählende, lyrische und szenische Texte"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb4-lz1-uz2",
               "titel": "Sach- und Gebrauchstexte",
-              "text": "informierende, instruierende, regulierende Texte",
+              "empfehlungen": [
+                "informierende, instruierende, regulierende Texte"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb4-lz1-uz3",
               "titel": "auditive, audiovisuelle und andere digitale Texte in unterschiedlicher medialer Form",
-              "text": "Hörspiele, Lesungen, Hörbücher, Podcasts, Wissenssendungen, Erklärvideos",
+              "empfehlungen": [
+                "Hörspiele, Lesungen, Hörbücher, Podcasts, Wissenssendungen, Erklärvideos"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1326,13 +1674,21 @@
             {
               "id": "deutsch-gs-1-2-lb4-lz2-uz1",
               "titel": "Auswählen von Medien",
-              "text": "Interessen und Vorlieben berücksichtigen; Austausch über Lieblingsbücher; Auswahl begründen",
+              "empfehlungen": [
+                "Interessen und Vorlieben berücksichtigen",
+                "Austausch über Lieblingsbücher",
+                "Auswahl begründen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb4-lz2-uz2",
               "titel": "Nutzen von unterschiedlichen Informationsangeboten",
-              "text": "Bezugsquelle: Bibliothek",
+              "empfehlungen": [
+                "Bezugsquelle: Bibliothek"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1350,36 +1706,53 @@
             {
               "id": "deutsch-gs-1-2-lb4-lz3-uz1",
               "titel": "Entwickeln von Lesemotivation und Leseinteresse",
-              "text": "durch dialogisches Vorlesen durch Lesevorbilder, literarische Gespräche",
+              "empfehlungen": [
+                "durch dialogisches Vorlesen durch Lesevorbilder, literarische Gespräche"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb4-lz3-uz1-uuz1",
                   "titel": "Vorlesen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb4-lz3-uz1-uuz2",
                   "titel": "informierendes, handlungsanleitendes, unterhaltendes und genießendes Lesen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-1-2-lb4-lz3-uz2",
               "titel": "Formulieren von eigenen Gedanken zu Texten und Lösen erster Aufgaben",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb4-lz3-uz3",
               "titel": "Entwickeln des Verständnisses für literarische Texte",
-              "text": "Vorlesegespräche; Anschlusskommunikation; Figurenperspektiven",
+              "empfehlungen": [
+                "Vorlesegespräche",
+                "Anschlusskommunikation",
+                "Figurenperspektiven"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb4-lz3-uz4",
               "titel": "Entwickeln des Verständnisses für Sach- und Gebrauchstexte",
-              "text": "Bezüge zwischen Text, Bildern und grafischen Darstellungen herstellen; Texte aus anderen Fächern",
+              "empfehlungen": [
+                "Bezüge zwischen Text, Bildern und grafischen Darstellungen herstellen",
+                "Texte aus anderen Fächern"
+              ],
+              "verweise": [
+                "SU, Kl. 1/2, LB 3"
+              ],
               "unterunterziele": []
             }
           ]
@@ -1412,13 +1785,25 @@
             {
               "id": "deutsch-gs-1-2-lb4-lz5-uz1",
               "titel": "Kennenlernen elementarer Bedienhandlungen eines Computers oder mobilen digitalen Endgerätes",
-              "text": "Erscheinungsformen eines Computers; Starten und Herunterfahren; Starten und Beenden des Programms; Ausdrucken; Umgehen mit der Maus und Bildschirmeingabe; Verwenden der Tastatur: Eingabetaste, Umschalttaste, Leertaste",
+              "empfehlungen": [
+                "Erscheinungsformen eines Computers",
+                "Starten und Herunterfahren",
+                "Starten und Beenden des Programms",
+                "Ausdrucken",
+                "Umgehen mit der Maus und Bildschirmeingabe",
+                "Verwenden der Tastatur: Eingabetaste, Umschalttaste, Leertaste"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb4-lz5-uz2",
               "titel": "Erproben von digitalen Formaten",
-              "text": "Wikis, Videoclips, lernbezogene Computerspiele, Podcasts, Suchmaschinen; Chancen und Risiken",
+              "empfehlungen": [
+                "Wikis, Videoclips, lernbezogene Computerspiele, Podcasts, Suchmaschinen",
+                "Chancen und Risiken"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1436,25 +1821,39 @@
             {
               "id": "deutsch-gs-1-2-lb4-lz6-uz1",
               "titel": "Vortragen von Gedichten",
-              "text": "differenzierte Textangebote, individuelle Auswahl ermöglichen; Techniken des Auswendiglernens",
+              "empfehlungen": [
+                "differenzierte Textangebote, individuelle Auswahl ermöglichen",
+                "Techniken des Auswendiglernens"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb4-lz6-uz2",
               "titel": "sinngestaltendes Vorlesen",
-              "text": "nach Vorbereitung",
+              "empfehlungen": [
+                "nach Vorbereitung"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb4-lz6-uz3",
               "titel": "Erproben des szenischen Gestaltens",
-              "text": "angeleitet; in unterschiedlicher medialer Form",
+              "empfehlungen": [
+                "angeleitet",
+                "in unterschiedlicher medialer Form"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb4-lz6-uz4",
               "titel": "Erproben verschiedener Präsentationsformen",
-              "text": "eigene Produkte in Text und Bild: Leporello, Faltbuch, Lapbook",
+              "empfehlungen": [
+                "eigene Produkte in Text und Bild: Leporello, Faltbuch, Lapbook"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1490,23 +1889,30 @@
             {
               "id": "deutsch-gs-1-2-lb5-lz1-uz1",
               "titel": "Zusammenhang zwischen Äußerungsabsicht, sprachlichen Mitteln und Wirkung",
-              "text": "erste sprachliche Mittel auf ihre Absicht und Wirkung untersuchen; in Bitten, Aufforderungen",
+              "empfehlungen": [
+                "erste sprachliche Mittel auf ihre Absicht und Wirkung untersuchen",
+                "in Bitten, Aufforderungen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb5-lz1-uz2",
               "titel": "Sprechen über Verstehens- und Verständigungsprobleme",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb5-lz1-uz2-uuz1",
                   "titel": "Klären von Wortbedeutungen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb5-lz1-uz2-uuz2",
                   "titel": "Entdecken von Mehrdeutigkeit",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             }
@@ -1525,13 +1931,20 @@
             {
               "id": "deutsch-gs-1-2-lb5-lz2-uz1",
               "titel": "Erkennen grundlegender Unterschiede",
-              "text": "Nähe – Distanz; Mimik/Gestik – kommunikative Zeichen",
+              "empfehlungen": [
+                "Nähe – Distanz",
+                "Mimik/Gestik – kommunikative Zeichen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb5-lz2-uz2",
               "titel": "Erproben unterschiedlicher Kommunikationssituationen",
-              "text": "Unterhaltung – Brief",
+              "empfehlungen": [
+                "Unterhaltung – Brief"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1549,13 +1962,19 @@
             {
               "id": "deutsch-gs-1-2-lb5-lz3-uz1",
               "titel": "Beschreiben eigener Erfahrungen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb5-lz3-uz2",
               "titel": "Erkennen erster Unterschiede und Gemeinsamkeiten",
-              "text": "Dialekt, Regionalsprache; Standardsprache – Alltagssprache; Mehrsprachigkeit",
+              "empfehlungen": [
+                "Dialekt, Regionalsprache",
+                "Standardsprache – Alltagssprache",
+                "Mehrsprachigkeit"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1573,78 +1992,102 @@
             {
               "id": "deutsch-gs-1-2-lb5-lz4-uz1",
               "titel": "Verb",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb5-lz4-uz1-uuz1",
                   "titel": "Bezeichnen von Tätigkeiten, Vorgängen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb5-lz4-uz1-uuz2",
                   "titel": "Grundform, Personalform",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb5-lz4-uz1-uuz3",
                   "titel": "Zentrum des Satzes",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-1-2-lb5-lz4-uz2",
               "titel": "Nomen",
-              "text": "Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
+              "empfehlungen": [
+                "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb5-lz4-uz2-uuz1",
                   "titel": "Konkreta",
-                  "text": "Namen von Menschen, Tieren, Pflanzen, Gegenständen"
+                  "empfehlungen": [
+                    "Namen von Menschen, Tieren, Pflanzen, Gegenständen"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb5-lz4-uz2-uuz2",
                   "titel": "Artikelfähigkeit, Einzahl-, Mehrzahlbildung",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb5-lz4-uz2-uuz3",
                   "titel": "Kern der Nominalgruppe",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-1-2-lb5-lz4-uz3",
               "titel": "Artikel",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb5-lz4-uz3-uuz1",
                   "titel": "bestimmter und unbestimmter Artikel",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb5-lz4-uz3-uuz2",
                   "titel": "Begleiter des Nomens",
-                  "text": "Teil der Nominalgruppe; Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+                  "empfehlungen": [
+                    "Teil der Nominalgruppe",
+                    "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-1-2-lb5-lz4-uz4",
               "titel": "Adjektiv",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb5-lz4-uz4-uuz1",
                   "titel": "Kennzeichnung von Eigenschaften oder Merkmalen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb5-lz4-uz4-uuz2",
                   "titel": "Stellung zwischen Artikel und Nomen",
-                  "text": "Ausbau der Nominalgruppe; Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+                  "empfehlungen": [
+                    "Ausbau der Nominalgruppe",
+                    "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+                  ],
+                  "verweise": []
                 }
               ]
             }
@@ -1665,13 +2108,19 @@
             {
               "id": "deutsch-gs-1-2-lb5-lz5-uz1",
               "titel": "Zusammensetzung von Nomen",
-              "text": "Wortbausteine identifizieren",
+              "empfehlungen": [
+                "Wortbausteine identifizieren"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb5-lz5-uz2",
               "titel": "Ableitung mit vorangestellten Wortbausteinen",
-              "text": "Unterscheidung Wortstamm und Wortbaustein",
+              "empfehlungen": [
+                "Unterscheidung Wortstamm und Wortbaustein"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1689,13 +2138,15 @@
             {
               "id": "deutsch-gs-1-2-lb5-lz6-uz1",
               "titel": "Bilden von Wortfamilien",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb5-lz6-uz2",
               "titel": "Zusammenstellen von Wortfeldern",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1713,35 +2164,52 @@
             {
               "id": "deutsch-gs-1-2-lb5-lz7-uz1",
               "titel": "Sätze und ihre Verwendung",
-              "text": "Satzarten untersuchen und vergleichen",
+              "empfehlungen": [
+                "Satzarten untersuchen und vergleichen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb5-lz7-uz2",
               "titel": "Satzarten mit ihren prototypischen Markierungen",
-              "text": "Rechtschreibrahmen: Arbeit an Strukturen der Schrift; Aussage-, Frage- und Aufforderungssatz",
+              "empfehlungen": [
+                "Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
+                "Aussage-, Frage- und Aufforderungssatz"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb5-lz7-uz3",
               "titel": "Wortgruppe als zentrale Struktureinheit des Satzes",
-              "text": "Nominalgruppe, prototypisch bestehend aus Begleiter, Adjektiv, Nomen",
+              "empfehlungen": [
+                "Nominalgruppe, prototypisch bestehend aus Begleiter, Adjektiv, Nomen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-1-2-lb5-lz7-uz4",
               "titel": "Verfahren zum Untersuchen von Sätzen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-1-2-lb5-lz7-uz4-uuz1",
                   "titel": "Klangprobe",
-                  "text": "Intonation bei Fragen und Ausrufen"
+                  "empfehlungen": [
+                    "Intonation bei Fragen und Ausrufen"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-1-2-lb5-lz7-uz4-uuz2",
                   "titel": "Erweiterungsprobe",
-                  "text": "Treppensätze"
+                  "empfehlungen": [
+                    "Treppensätze"
+                  ],
+                  "verweise": []
                 }
               ]
             }
@@ -1778,37 +2246,51 @@
             {
               "id": "deutsch-gs-3-lb1-lz1-uz1",
               "titel": "Erzählen",
-              "text": "zusammenhängendes Wiedergeben des Geschehensverlaufs",
+              "empfehlungen": [
+                "zusammenhängendes Wiedergeben des Geschehensverlaufs"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb1-lz1-uz2",
               "titel": "Informieren",
-              "text": "Berichten über Alltagssituationen",
+              "empfehlungen": [
+                "Berichten über Alltagssituationen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb1-lz1-uz3",
               "titel": "Erwerben von Bildungs- und Fachsprache",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb1-lz1-uz4",
               "titel": "Verwenden eines angemessenen Wortschatzes",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb1-lz1-uz5",
               "titel": "Erproben erster Rückmeldungen zu Redebeiträgen",
-              "text": "Lerninhalte und -abläufe reflektieren, Kriterien vereinbaren",
+              "empfehlungen": [
+                "Lerninhalte und -abläufe reflektieren, Kriterien vereinbaren"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb1-lz1-uz6",
               "titel": "Nutzen digitaler Werkzeuge",
-              "text": "Diktierfunktion",
+              "empfehlungen": [
+                "Diktierfunktion"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1829,19 +2311,26 @@
             {
               "id": "deutsch-gs-3-lb1-lz2-uz1",
               "titel": "Körperhaltung und Körpersprache",
-              "text": "Mimik, Gestik, Blickkontakt",
+              "empfehlungen": [
+                "Mimik, Gestik, Blickkontakt"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb1-lz2-uz2",
               "titel": "Stimmeinsatz: Pausen, Sprachmelodie",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb1-lz2-uz3",
               "titel": "Sprachvarietäten",
-              "text": "Dialekt, Erst- und Zweitsprache, Alltags-, Bildungs- und Fachsprache",
+              "empfehlungen": [
+                "Dialekt, Erst- und Zweitsprache, Alltags-, Bildungs- und Fachsprache"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1859,35 +2348,58 @@
             {
               "id": "deutsch-gs-3-lb1-lz3-uz1",
               "titel": "Entwickeln einer Gesprächskultur",
-              "text": "Mitbestimmung; Pro-und Kontra-Debatte; Nachdenk- und Reflexionsgespräche; Sachgespräche; Textüberarbeitungsgespräche; Schreibgespräche",
+              "empfehlungen": [
+                "Mitbestimmung",
+                "Pro-und Kontra-Debatte",
+                "Nachdenk- und Reflexionsgespräche",
+                "Sachgespräche",
+                "Textüberarbeitungsgespräche",
+                "Schreibgespräche"
+              ],
+              "verweise": [
+                "SU, Kl. 3, LB 2"
+              ],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb1-lz3-uz2",
               "titel": "Schaffen einer wertschätzenden Gesprächsatmosphäre",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb1-lz3-uz2-uuz1",
                   "titel": "Finden, Äußern und Begründen der eigenen Meinung",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb1-lz3-uz2-uuz2",
                   "titel": "Verstehen anderer Meinungen",
-                  "text": "aktives Zuhören"
+                  "empfehlungen": [
+                    "aktives Zuhören"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb1-lz3-uz2-uuz3",
                   "titel": "Aufeinander Bezug nehmen",
-                  "text": "Mehrheiten akzeptieren"
+                  "empfehlungen": [
+                    "Mehrheiten akzeptieren"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-3-lb1-lz3-uz3",
               "titel": "Beachten gemeinsamer Gesprächsregeln",
-              "text": "an vorher Gesagtes anknüpfen; eigene Meinungen begründen und vertreten; Vereinbarungen in digitalen Gesprächen/Videokonferenzen einhalten",
+              "empfehlungen": [
+                "an vorher Gesagtes anknüpfen",
+                "eigene Meinungen begründen und vertreten",
+                "Vereinbarungen in digitalen Gesprächen/Videokonferenzen einhalten"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1907,33 +2419,54 @@
             {
               "id": "deutsch-gs-3-lb1-lz4-uz1",
               "titel": "Erproben des Vortragens",
-              "text": "Vortrag; Gedicht; Buchvorstellung; eigene Gedanken: Beobachtungen, Reflexionen; einzelne Rollen in Aufführungen und szenischem Spiel",
+              "empfehlungen": [
+                "Vortrag",
+                "Gedicht",
+                "Buchvorstellung",
+                "eigene Gedanken: Beobachtungen, Reflexionen",
+                "einzelne Rollen in Aufführungen und szenischem Spiel"
+              ],
+              "verweise": [
+                "KU, Kl. 3, LB 3"
+              ],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb1-lz4-uz2",
               "titel": "Entwickeln von Strategien für das Präsentieren",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb1-lz4-uz2-uuz1",
                   "titel": "Auswahl von Inhalten",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb1-lz4-uz2-uuz2",
                   "titel": "Erstellen einer Sprechvorlage",
-                  "text": "Gliederung; Stichwortzettel; Notizen"
+                  "empfehlungen": [
+                    "Gliederung",
+                    "Stichwortzettel",
+                    "Notizen"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb1-lz4-uz2-uuz3",
                   "titel": "Einüben des Redebeitrags",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb1-lz4-uz2-uuz4",
                   "titel": "Anwenden von Techniken des Auswendiglernens",
-                  "text": "Visualisierung, Zusammenfassung; unterschiedliche Lerntypen beachten"
+                  "empfehlungen": [
+                    "Visualisierung, Zusammenfassung",
+                    "unterschiedliche Lerntypen beachten"
+                  ],
+                  "verweise": []
                 }
               ]
             }
@@ -1952,61 +2485,78 @@
             {
               "id": "deutsch-gs-3-lb1-lz5-uz1",
               "titel": "Vorbereiten des zielgerichteten Zuhörens",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb1-lz5-uz1-uuz1",
                   "titel": "Aufbauen von Hörerwartung",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb1-lz5-uz1-uuz2",
                   "titel": "Weiterentwickeln von Hörverstehen",
-                  "text": "in vertrauten und überschaubaren Situationen"
+                  "empfehlungen": [
+                    "in vertrauten und überschaubaren Situationen"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-3-lb1-lz5-uz2",
               "titel": "aufmerksames Zuhören",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb1-lz5-uz2-uuz1",
                   "titel": "Erfassen von Gehörtem in Aussage und Absicht",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb1-lz5-uz2-uuz2",
                   "titel": "Nutzen von Zuhörstrategien",
-                  "text": "Bedingungen des eigenen Zuhörens mitgestalten"
+                  "empfehlungen": [
+                    "Bedingungen des eigenen Zuhörens mitgestalten"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb1-lz5-uz2-uuz3",
                   "titel": "Beachten von Zusatzinformationen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-3-lb1-lz5-uz3",
               "titel": "Nachbereiten des zielgerichteten Zuhörens",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb1-lz5-uz3-uuz1",
                   "titel": "bewusstes Nachfragen bei Nichtverstehen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb1-lz5-uz3-uuz2",
                   "titel": "Wiedergeben von Informationen und Ziehen einfacher Schlussfolgerungen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb1-lz5-uz3-uuz3",
                   "titel": "Sichern von Informationen",
-                  "text": "Fragen nach konkreten oder versteckten Informationen beantworten, Rätsel lösen, Lösungen finden"
+                  "empfehlungen": [
+                    "Fragen nach konkreten oder versteckten Informationen beantworten, Rätsel lösen, Lösungen finden"
+                  ],
+                  "verweise": []
                 }
               ]
             }
@@ -2034,25 +2584,36 @@
             {
               "id": "deutsch-gs-3-lb2-lz1-uz1",
               "titel": "Entwickeln einer individuellen Handschrift",
-              "text": "automatisiert, leserlich, flüssig",
+              "empfehlungen": [
+                "automatisiert, leserlich, flüssig"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb2-lz1-uz2",
               "titel": "Anordnen von Texten",
-              "text": "Seitengestaltung; Schriftgröße, Blattaufteilung, Seitenränder, Absätze",
+              "empfehlungen": [
+                "Seitengestaltung",
+                "Schriftgröße, Blattaufteilung, Seitenränder, Absätze"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb2-lz1-uz3",
               "titel": "Reflektieren über das Schreiben",
-              "text": "Schriftgespräche über eigene Schrift und Schreibprozess",
+              "empfehlungen": [
+                "Schriftgespräche über eigene Schrift und Schreibprozess"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb2-lz1-uz4",
               "titel": "Erproben digitaler Schreibwerkzeuge",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2072,59 +2633,91 @@
             {
               "id": "deutsch-gs-3-lb2-lz2-uz1",
               "titel": "Wortebene",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb2-lz2-uz1-uuz1",
                   "titel": "Zweisilber mit Doppelkonsonanten",
-                  "text": "auch besondere Silbengelenke <ck> und <tz>"
+                  "empfehlungen": [
+                    "auch besondere Silbengelenke <ck> und <tz>"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb2-lz2-uz1-uuz2",
                   "titel": "Zweisilber mit silbentrennendem <h>",
-                  "text": "leseerleichternde Funktion entdecken"
+                  "empfehlungen": [
+                    "leseerleichternde Funktion entdecken"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb2-lz2-uz1-uuz3",
                   "titel": "Konstanthaltung von Wortstämmen",
-                  "text": "er packt, weil pack-en; Reh, weil Reh-e; Auslautverhärtung: stündlich, weil Stund-e"
+                  "empfehlungen": [
+                    "er packt, weil pack-en",
+                    "Reh, weil Reh-e",
+                    "Auslautverhärtung: stündlich, weil Stund-e"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb2-lz2-uz1-uuz4",
                   "titel": "Formen der Wortbildung",
-                  "text": "Zusammensetzungen: Vertretungsplan, hellblau, Betttuch; Ableitungen: Vertretung, Gesundheit, verschiebbar"
+                  "empfehlungen": [
+                    "Zusammensetzungen: Vertretungsplan, hellblau, Betttuch",
+                    "Ableitungen: Vertretung, Gesundheit, verschiebbar"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb2-lz2-uz1-uuz5",
                   "titel": "Großschreibung als wortbezogene Markierung",
-                  "text": "Anredepronomina"
+                  "empfehlungen": [
+                    "Anredepronomina"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-3-lb2-lz2-uz2",
               "titel": "Satzebene",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb2-lz2-uz2-uuz1",
                   "titel": "Großschreibung als satzbezogene Markierung",
-                  "text": "erweiterbare Kerne von Nominalgruppen mit allen Wortarten: das (schöne) Haus, das (laute) Bellen, das (leuchtende) Rot"
+                  "empfehlungen": [
+                    "erweiterbare Kerne von Nominalgruppen mit allen Wortarten: das (schöne) Haus, das (laute) Bellen, das (leuchtende) Rot"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb2-lz2-uz2-uuz2",
                   "titel": "grammatische Gliederungszeichen",
-                  "text": "Komma, Doppelpunkt"
+                  "empfehlungen": [
+                    "Komma, Doppelpunkt"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb2-lz2-uz2-uuz3",
                   "titel": "Worttrennung am Zeilenende",
-                  "text": "Trennstrich"
+                  "empfehlungen": [
+                    "Trennstrich"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb2-lz2-uz2-uuz4",
                   "titel": "kommunikative Zeichen",
-                  "text": "Anführungszeichen der wörtlichen Rede"
+                  "empfehlungen": [
+                    "Anführungszeichen der wörtlichen Rede"
+                  ],
+                  "verweise": []
                 }
               ]
             }
@@ -2169,13 +2762,15 @@
             {
               "id": "deutsch-gs-3-lb2-lz5-uz1",
               "titel": "klassenbezogene Wörter",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb2-lz5-uz2",
               "titel": "individuelle Wörter",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2223,19 +2818,25 @@
             {
               "id": "deutsch-gs-3-lb2-lz8-uz1",
               "titel": "Aufsuchen von Wörtern nach Zweit- und Drittbuchstabe",
-              "text": "je nach Wortlänge fortführend; Fehleraufmerksamkeit",
+              "empfehlungen": [
+                "je nach Wortlänge fortführend",
+                "Fehleraufmerksamkeit"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb2-lz8-uz2",
               "titel": "Bilden von Grundformen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb2-lz8-uz3",
               "titel": "Nachschlagen gesonderter Wortteile",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2266,23 +2867,33 @@
             {
               "id": "deutsch-gs-3-lb2-lz10-uz1",
               "titel": "Klären des Schreibziels",
-              "text": "Schreibabsicht, vielfältige Präsentationsformen",
+              "empfehlungen": [
+                "Schreibabsicht, vielfältige Präsentationsformen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb2-lz10-uz2",
               "titel": "Entwickeln von Textideen",
-              "text": "Cluster, Gliederung",
+              "empfehlungen": [
+                "Cluster, Gliederung"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb2-lz10-uz2-uuz1",
                   "titel": "Ordnen der gesammelten Informationen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb2-lz10-uz2-uuz2",
                   "titel": "Verwenden einfacher sprachlicher Mittel",
-                  "text": "Satzanfänge, passende Adjektive/Verben"
+                  "empfehlungen": [
+                    "Satzanfänge, passende Adjektive/Verben"
+                  ],
+                  "verweise": []
                 }
               ]
             }
@@ -2303,46 +2914,69 @@
             {
               "id": "deutsch-gs-3-lb2-lz11-uz1",
               "titel": "Ausdrücken von Gedanken und Gefühlen sowie von Beobachtetem",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb2-lz11-uz2",
               "titel": "Beschreiben, Erklären, Informieren, Instruieren",
-              "text": "Orts- und Bildbeschreibung; Bastel- oder Spielanleitung, Back- oder Kochrezept, Lexikoneintrag, Gebrauchsanweisung",
+              "empfehlungen": [
+                "Orts- und Bildbeschreibung",
+                "Bastel- oder Spielanleitung, Back- oder Kochrezept, Lexikoneintrag, Gebrauchsanweisung"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb2-lz11-uz3",
               "titel": "Appellieren: Bitten, Wünschen",
-              "text": "Einladung, Glückwunsch, Bitte, Dank",
+              "empfehlungen": [
+                "Einladung, Glückwunsch, Bitte, Dank"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb2-lz11-uz4",
               "titel": "Gestalten digitaler Texte",
-              "text": "Mittel zur formalen Gestaltung; Formatierung; Schriftart, Schriftgröße; Hervorheben; Ausrichten, Absatz",
+              "empfehlungen": [
+                "Mittel zur formalen Gestaltung",
+                "Formatierung",
+                "Schriftart, Schriftgröße",
+                "Hervorheben",
+                "Ausrichten, Absatz"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb2-lz11-uz5",
               "titel": "Verwenden verschiedener Schreibformen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb2-lz11-uz5-uuz1",
                   "titel": "kreatives Schreiben",
-                  "text": "Schreiben nach Bildern, Musik, Fantasie"
+                  "empfehlungen": [
+                    "Schreiben nach Bildern, Musik, Fantasie"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb2-lz11-uz5-uuz2",
                   "titel": "produktives Schreiben",
-                  "text": "Texte weiterschreiben/umschreiben"
+                  "empfehlungen": [
+                    "Texte weiterschreiben/umschreiben"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb2-lz11-uz5-uuz3",
                   "titel": "kooperatives Schreiben",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             }
@@ -2361,52 +2995,72 @@
             {
               "id": "deutsch-gs-3-lb2-lz12-uz1",
               "titel": "Überarbeiten nach ausgewählten Kriterien",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb2-lz12-uz1-uuz1",
                   "titel": "stilistisch",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb2-lz12-uz1-uuz2",
                   "titel": "grammatisch",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb2-lz12-uz1-uuz3",
                   "titel": "orthografisch",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-3-lb2-lz12-uz2",
               "titel": "Verwenden von Rückmeldungen zur Überprüfung von Texten",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb2-lz12-uz2-uuz1",
                   "titel": "Selbstkontrolle",
-                  "text": "Textlupe"
+                  "empfehlungen": [
+                    "Textlupe"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb2-lz12-uz2-uuz2",
                   "titel": "kooperative Formen",
-                  "text": "Schreibkonferenz; Hinweise anderer einarbeiten"
+                  "empfehlungen": [
+                    "Schreibkonferenz",
+                    "Hinweise anderer einarbeiten"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-3-lb2-lz12-uz3",
               "titel": "Untersuchen von Überarbeitungsstrategien",
-              "text": "Text als Entwurf begreifen; Textentwurf laut vorlesen; Planungsnotizen zur Überprüfung des Textes nutzen",
+              "empfehlungen": [
+                "Text als Entwurf begreifen",
+                "Textentwurf laut vorlesen",
+                "Planungsnotizen zur Überprüfung des Textes nutzen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb2-lz12-uz4",
               "titel": "Einsatz digitaler Schreibwerkzeuge zur Textüberarbeitung",
-              "text": "Textverarbeitungsprogramme, Rechtschreibprogramme",
+              "empfehlungen": [
+                "Textverarbeitungsprogramme, Rechtschreibprogramme"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2442,13 +3096,20 @@
             {
               "id": "deutsch-gs-3-lb3-lz1-uz1",
               "titel": "automatisiert, zügig, sinngestaltend",
-              "text": "eigenes Lesen reflektieren",
+              "empfehlungen": [
+                "eigenes Lesen reflektieren"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb3-lz1-uz2",
               "titel": "Vertiefen von Lautleseverfahren",
-              "text": "Hörbuchlesen; Lesetheater",
+              "empfehlungen": [
+                "Hörbuchlesen",
+                "Lesetheater"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2477,61 +3138,88 @@
             {
               "id": "deutsch-gs-3-lb3-lz3-uz1",
               "titel": "Vorbereiten des Lesens",
-              "text": "Grafiken betrachten; Vermutungen zum Thema anstellen",
+              "empfehlungen": [
+                "Grafiken betrachten",
+                "Vermutungen zum Thema anstellen"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb3-lz3-uz1-uuz1",
                   "titel": "Formulieren des Leseziels",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb3-lz3-uz1-uuz2",
                   "titel": "Aktivieren von Vorwissen",
-                  "text": "Textsorte erkennen"
+                  "empfehlungen": [
+                    "Textsorte erkennen"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb3-lz3-uz1-uuz3",
                   "titel": "Äußern von Vermutungen über die mit dem Text verfolgten Absichten",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-3-lb3-lz3-uz2",
               "titel": "sinnverstehendes Lesen",
-              "text": "Notizen machen; Schlüsselwörter oder wichtige Textstellen markieren; Schaubilder, Grafiken mit dem passenden Absatz verbinden; Unverstandenes nochmals lesen",
+              "empfehlungen": [
+                "Notizen machen",
+                "Schlüsselwörter oder wichtige Textstellen markieren",
+                "Schaubilder, Grafiken mit dem passenden Absatz verbinden",
+                "Unverstandenes nochmals lesen"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb3-lz3-uz2-uuz1",
                   "titel": "Heranziehen von Hintergrundwissen zum Textverständnis",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb3-lz3-uz2-uuz2",
                   "titel": "Aufbauen und Überprüfen von Sinnerwartungen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-3-lb3-lz3-uz3",
               "titel": "Nachbereiten des Lesens",
-              "text": "Visualisierungen erstellen; unbekannte Wörter kennzeichnen, nachschlagen; Text in Abschnitte gliedern",
+              "empfehlungen": [
+                "Visualisierungen erstellen",
+                "unbekannte Wörter kennzeichnen, nachschlagen",
+                "Text in Abschnitte gliedern"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb3-lz3-uz3-uuz1",
                   "titel": "Finden von Informationen, deren Auswahl durch ähnliche oder entgegenwirkende Aussagen erschwert wird",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb3-lz3-uz3-uuz2",
                   "titel": "Interpretieren von Textinhalten",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb3-lz3-uz3-uuz3",
                   "titel": "Ziehen und Begründen von Schlussfolgerungen",
-                  "text": "Gedanken und Gefühle zum Text ausdrücken"
+                  "empfehlungen": [
+                    "Gedanken und Gefühle zum Text ausdrücken"
+                  ],
+                  "verweise": []
                 }
               ]
             }
@@ -2559,19 +3247,31 @@
             {
               "id": "deutsch-gs-3-lb4-lz1-uz1",
               "titel": "literarische Texte: Witze, Erzählungen, Kinderromane, Fabeln",
-              "text": "literarische Texte der Erstsprache der Lernenden einbeziehen; fantastische Literatur, Kriminalromane",
+              "empfehlungen": [
+                "literarische Texte der Erstsprache der Lernenden einbeziehen",
+                "fantastische Literatur, Kriminalromane"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb4-lz1-uz2",
               "titel": "Sach- und Gebrauchstexte",
-              "text": "Lexikonartikel, Spieleanleitungen, Klassenregeln",
+              "empfehlungen": [
+                "Lexikonartikel, Spieleanleitungen, Klassenregeln"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb4-lz1-uz3",
               "titel": "auditive, audiovisuelle und andere digitale Texte in unterschiedlicher medialer Form",
-              "text": "Gestaltungsmittel in Bild und Ton",
+              "empfehlungen": [
+                "Gestaltungsmittel in Bild und Ton"
+              ],
+              "verweise": [
+                "MU, Kl. 3, LBW 4"
+              ],
               "unterunterziele": []
             }
           ]
@@ -2589,30 +3289,44 @@
             {
               "id": "deutsch-gs-3-lb4-lz2-uz1",
               "titel": "Auswählen von Medien",
-              "text": "Begründen der Auswahlentscheidung",
+              "empfehlungen": [
+                "Begründen der Auswahlentscheidung"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb4-lz2-uz2",
               "titel": "Nutzen von unterschiedlichen Informationsangeboten und Recherchemöglichkeiten",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb4-lz2-uz2-uuz1",
                   "titel": "Bezugsquellen",
-                  "text": "Buchhandlung, Verlag, Internet"
+                  "empfehlungen": [
+                    "Buchhandlung, Verlag, Internet"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb4-lz2-uz2-uuz2",
                   "titel": "Ordnungskriterien",
-                  "text": "nach Themen, Autoren, Textsorte"
+                  "empfehlungen": [
+                    "nach Themen, Autoren, Textsorte"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-3-lb4-lz2-uz3",
               "titel": "Vorstellen von Lieblingsbüchern",
-              "text": "situations- und adressatengerecht; Auswahl begründen",
+              "empfehlungen": [
+                "situations- und adressatengerecht",
+                "Auswahl begründen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2630,29 +3344,43 @@
             {
               "id": "deutsch-gs-3-lb4-lz3-uz1",
               "titel": "Vertiefen von Lesemotivation, Leseinteresse und Leseerfahrungen",
-              "text": "dialogisches Vorlesen durch Lesevorbilder, literarische Gespräche, Anschlusskommunikation",
+              "empfehlungen": [
+                "dialogisches Vorlesen durch Lesevorbilder, literarische Gespräche, Anschlusskommunikation"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb4-lz3-uz2",
               "titel": "Stellung nehmen zu Texten",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb4-lz3-uz3",
               "titel": "Vertiefen des Verständnisses für Texte",
-              "text": "literarisches Gespräch; Fachgespräch zu Sach- und Gebrauchstexten",
+              "empfehlungen": [
+                "literarisches Gespräch",
+                "Fachgespräch zu Sach- und Gebrauchstexten"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb4-lz3-uz3-uuz1",
                   "titel": "Entwickeln von Vorstellungen, Sprachsensibilität, Verstehen von Figuren",
-                  "text": "Wortschatzerweiterung"
+                  "empfehlungen": [
+                    "Wortschatzerweiterung"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb4-lz3-uz3-uuz2",
                   "titel": "Nachvollziehen der Handlungslogik und der Figurenperspektiven",
-                  "text": "Deutungsaussagen mit Textstellen untersuchen"
+                  "empfehlungen": [
+                    "Deutungsaussagen mit Textstellen untersuchen"
+                  ],
+                  "verweise": []
                 }
               ]
             }
@@ -2684,13 +3412,22 @@
             {
               "id": "deutsch-gs-3-lb4-lz5-uz1",
               "titel": "Einholen und Vergleichen von Informationen zu einem Sachverhalt aus verschiedenen Medien",
-              "text": "wesentliche Informationen zielgerichtet kennzeichnen, ordnen und bewerten; Stichwortzettel, Protokoll",
+              "empfehlungen": [
+                "wesentliche Informationen zielgerichtet kennzeichnen, ordnen und bewerten",
+                "Stichwortzettel, Protokoll"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb4-lz5-uz2",
               "titel": "Erproben altersgerechter Suchmaschinen",
-              "text": "unter Zuhilfenahme von Suchstrategien recherchieren; Informationen sicher und auffindbar speichern; Chancen und Risiken erkennen",
+              "empfehlungen": [
+                "unter Zuhilfenahme von Suchstrategien recherchieren",
+                "Informationen sicher und auffindbar speichern",
+                "Chancen und Risiken erkennen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2710,19 +3447,27 @@
             {
               "id": "deutsch-gs-3-lb4-lz6-uz1",
               "titel": "kritisches Auseinandersetzen mit digitalen Formaten und Umgebungen",
-              "text": "Websites, Lernsoftware, Apps; Glaubwürdigkeit prüfen",
+              "empfehlungen": [
+                "Websites, Lernsoftware, Apps",
+                "Glaubwürdigkeit prüfen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb4-lz6-uz2",
               "titel": "Reflektieren des eigenen Nutzungsverhaltens",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb4-lz6-uz3",
               "titel": "Verwenden digitaler Werkzeuge zur Gestaltung medialer Produkte",
-              "text": "GrundschulFächer digital, LaSuB 2021 https://publikationen.sachsen.de/bdb/artikel/38051",
+              "empfehlungen": [
+                "GrundschulFächer digital, LaSuB 2021 https://publikationen.sachsen.de/bdb/artikel/38051"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2740,13 +3485,22 @@
             {
               "id": "deutsch-gs-3-lb4-lz7-uz1",
               "titel": "Vertiefen szenischen Gestaltens von Texten",
-              "text": "unterschiedlicher medialer Form; Lesetheater; Theateraufführungen; szenisches Interpretieren",
+              "empfehlungen": [
+                "unterschiedlicher medialer Form",
+                "Lesetheater",
+                "Theateraufführungen",
+                "szenisches Interpretieren"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb4-lz7-uz2",
               "titel": "angeleitetes Verwenden verschiedener Möglichkeiten der Textpräsentation",
-              "text": "digitale Textgestaltung, Portfolio",
+              "empfehlungen": [
+                "digitale Textgestaltung, Portfolio"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2782,40 +3536,61 @@
             {
               "id": "deutsch-gs-3-lb5-lz1-uz1",
               "titel": "Erkennen des Zusammenhangs zwischen Äußerungsabsicht, sprachlichen Mitteln und Wirkung",
-              "text": "Beziehung von Gesagtem und Gemeintem; Lügen; Witze mit sprachlicher Pointe",
+              "empfehlungen": [
+                "Beziehung von Gesagtem und Gemeintem",
+                "Lügen",
+                "Witze mit sprachlicher Pointe"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb5-lz1-uz2",
               "titel": "Unterscheiden besonderer Sprachformen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb5-lz1-uz2-uuz1",
                   "titel": "Sprichwörter",
-                  "text": "Sinn und Bedeutung"
+                  "empfehlungen": [
+                    "Sinn und Bedeutung"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb5-lz1-uz2-uuz2",
                   "titel": "Redensarten",
-                  "text": "Herkunft"
+                  "empfehlungen": [
+                    "Herkunft"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb5-lz1-uz2-uuz3",
                   "titel": "Namen",
-                  "text": "Erkunden der Bedeutung von Vor- und Familiennamen, Straßennamen"
+                  "empfehlungen": [
+                    "Erkunden der Bedeutung von Vor- und Familiennamen, Straßennamen"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb5-lz1-uz2-uuz4",
                   "titel": "Wortphänomene",
-                  "text": "Bedeutung/Schreibung erforschen: naseweis, Schwibbogen"
+                  "empfehlungen": [
+                    "Bedeutung/Schreibung erforschen: naseweis, Schwibbogen"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-3-lb5-lz1-uz3",
               "titel": "Adressatenorientierung im sprachlichen Handeln",
-              "text": "angemessene Kommunikation",
+              "empfehlungen": [
+                "angemessene Kommunikation"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2833,13 +3608,21 @@
             {
               "id": "deutsch-gs-3-lb5-lz2-uz1",
               "titel": "Beachten weiterer Unterschiede in mehrdeutigen Kommunikationssituationen",
-              "text": "Telefonat; digitale Kommunikation: Kurznachricht, Sprachnachricht, Chat, Emojis; kritischer Umgang",
+              "empfehlungen": [
+                "Telefonat",
+                "digitale Kommunikation: Kurznachricht, Sprachnachricht, Chat, Emojis",
+                "kritischer Umgang"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb5-lz2-uz2",
               "titel": "Erproben der Rollen Sprecher/Schreiber – Hörer/Leser",
-              "text": "nonverbale Aspekte",
+              "empfehlungen": [
+                "nonverbale Aspekte"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2857,24 +3640,35 @@
             {
               "id": "deutsch-gs-3-lb5-lz3-uz1",
               "titel": "Beschreiben eigener Erfahrungen",
-              "text": "Sprache in der digitalen Kommunikation; Gebärdensprache",
+              "empfehlungen": [
+                "Sprache in der digitalen Kommunikation",
+                "Gebärdensprache"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb5-lz3-uz1-uuz1",
                   "titel": "Dialekt als regionale Sprache",
-                  "text": "regionale Wörter"
+                  "empfehlungen": [
+                    "regionale Wörter"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb5-lz3-uz1-uuz2",
                   "titel": "Standardsprache – Alltagssprache/Umgangssprache",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-3-lb5-lz3-uz2",
               "titel": "Erkennen von Gemeinsamkeiten und Unterschieden verschiedener Sprachen",
-              "text": "Herkunftssprachen, Fremdsprachen",
+              "empfehlungen": [
+                "Herkunftssprachen, Fremdsprachen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2903,81 +3697,109 @@
             {
               "id": "deutsch-gs-3-lb5-lz5-uz1",
               "titel": "Verb",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb5-lz5-uz1-uuz1",
                   "titel": "Präsens und Präteritum",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb5-lz5-uz1-uuz2",
                   "titel": "Funktion im Satz: Prädikat",
-                  "text": "ein- und zweiteilige Prädikate"
+                  "empfehlungen": [
+                    "ein- und zweiteilige Prädikate"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-3-lb5-lz5-uz2",
               "titel": "Nomen",
-              "text": "Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
+              "empfehlungen": [
+                "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb5-lz5-uz2-uuz1",
                   "titel": "Abstrakta",
-                  "text": "Gefühle und Nichtgegenständliches"
+                  "empfehlungen": [
+                    "Gefühle und Nichtgegenständliches"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-3-lb5-lz5-uz3",
               "titel": "weitere Artikelwörter",
-              "text": "Rechtschreibrahmen: Arbeit an Strukturen der Schrift; Teil der Nominalgruppe; mein Haus, dieses Auto",
+              "empfehlungen": [
+                "Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
+                "Teil der Nominalgruppe",
+                "mein Haus, dieses Auto"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb5-lz5-uz4",
               "titel": "Adjektiv",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb5-lz5-uz4-uuz1",
                   "titel": "Grundstufe, Mehrstufe, Meiststufe",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb5-lz5-uz4-uuz2",
                   "titel": "richtiger Gebrauch der Vergleichswörter: als, wie",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-3-lb5-lz5-uz5",
               "titel": "Pronomen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb5-lz5-uz5-uuz1",
                   "titel": "Ersatz für Nomen",
-                  "text": "Personalpronomen: ich, du, wir"
+                  "empfehlungen": [
+                    "Personalpronomen: ich, du, wir"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb5-lz5-uz5-uuz2",
                   "titel": "Einzahl/Mehrzahl",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb5-lz5-uz5-uuz3",
                   "titel": "Teil der Nominalgruppe, Subjekt",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-3-lb5-lz5-uz6",
               "titel": "weitere Wörter und Wendungen zur Markierung der Zeitstufen Vergangenheit und Gegenwart",
-              "text": "heute, gestern, damals, gerade, in diesem Moment",
+              "empfehlungen": [
+                "heute, gestern, damals, gerade, in diesem Moment"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2997,13 +3819,15 @@
             {
               "id": "deutsch-gs-3-lb5-lz6-uz1",
               "titel": "Zusammensetzungen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb5-lz6-uz2",
               "titel": "Ableitungen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3021,25 +3845,33 @@
             {
               "id": "deutsch-gs-3-lb5-lz7-uz1",
               "titel": "Erkennen von Wortstämmen",
-              "text": "Prinzip der Stammschreibung erkennen",
+              "empfehlungen": [
+                "Prinzip der Stammschreibung erkennen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb5-lz7-uz2",
               "titel": "Sammeln von Assoziationen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb5-lz7-uz3",
               "titel": "Bilden von Oberbegriffen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb5-lz7-uz4",
               "titel": "Entschlüsseln mehrdeutiger Wörter",
-              "text": "Teekesselwörter: Schloss, Maus",
+              "empfehlungen": [
+                "Teekesselwörter: Schloss, Maus"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3057,51 +3889,67 @@
             {
               "id": "deutsch-gs-3-lb5-lz8-uz1",
               "titel": "Satzteile",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb5-lz8-uz1-uuz1",
                   "titel": "Subjekt als Satzglied",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb5-lz8-uz1-uuz2",
                   "titel": "Prädikat als Teil im Satz, der Satzglieder fordert",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-3-lb5-lz8-uz2",
               "titel": "wörtliche Rede mit vorangestelltem Begleitsatz",
-              "text": "Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
+              "empfehlungen": [
+                "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb5-lz8-uz3",
               "titel": "Wortgruppe als zentrale Struktureinheit des Satzes",
-              "text": "Treppengedichte; satzinterne Großschreibung; Funktion von Adjektiven in der Nominalgruppe; Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
+              "empfehlungen": [
+                "Treppengedichte",
+                "satzinterne Großschreibung",
+                "Funktion von Adjektiven in der Nominalgruppe",
+                "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-3-lb5-lz8-uz4",
               "titel": "Verfahren zum Untersuchen von Sätzen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb5-lz8-uz4-uuz1",
                   "titel": "Ersatzprobe",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb5-lz8-uz4-uuz2",
                   "titel": "Umstellprobe",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-3-lb5-lz8-uz4-uuz3",
                   "titel": "Weglassprobe",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             }
@@ -3140,25 +3988,33 @@
             {
               "id": "deutsch-gs-4-lb1-lz1-uz1",
               "titel": "Appellieren und Argumentieren",
-              "text": "verständlich und nachvollziehbar",
+              "empfehlungen": [
+                "verständlich und nachvollziehbar"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb1-lz1-uz2",
               "titel": "Verwenden von Bildungs- und Fachsprache",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb1-lz1-uz3",
               "titel": "Verwenden eines umfangreichen Wortschatzes",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb1-lz1-uz4",
               "titel": "Geben von Rückmeldungen zu Redebeiträgen",
-              "text": "Reflexionsgespräch",
+              "empfehlungen": [
+                "Reflexionsgespräch"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3192,13 +4048,20 @@
             {
               "id": "deutsch-gs-4-lb1-lz3-uz1",
               "titel": "Verfolgen und Einhalten kommunikativer Ziele in ausgewählten Gesprächs- und Lernformen",
-              "text": "bei Gesprächen im integrativen Deutschunterricht: Rechtschreibgespräche, Handschriftgespräche, literarische Gespräche, Diskussionen, videogestützte Gespräche, Interviews; Streitschlichter",
+              "empfehlungen": [
+                "bei Gesprächen im integrativen Deutschunterricht: Rechtschreibgespräche, Handschriftgespräche, literarische Gespräche, Diskussionen, videogestützte Gespräche, Interviews",
+                "Streitschlichter"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb1-lz3-uz2",
               "titel": "Verwenden",
-              "text": "Alltags-, Bildungs- und Fachsprache",
+              "empfehlungen": [
+                "Alltags-, Bildungs- und Fachsprache"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3218,13 +4081,18 @@
             {
               "id": "deutsch-gs-4-lb1-lz4-uz1",
               "titel": "Reflektieren",
-              "text": "diskriminierende Sprache thematisieren; digitale Gesprächsregeln einhalten",
+              "empfehlungen": [
+                "diskriminierende Sprache thematisieren",
+                "digitale Gesprächsregeln einhalten"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb1-lz4-uz2",
               "titel": "Akzeptieren anderer Meinungen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3244,29 +4112,42 @@
             {
               "id": "deutsch-gs-4-lb1-lz5-uz1",
               "titel": "Nutzen von Hilfsmitteln zur Visualisierung für das Präsentieren",
-              "text": "Tafel, Plakat, Moderationskarten, Whiteboard, digitale Möglichkeiten",
+              "empfehlungen": [
+                "Tafel, Plakat, Moderationskarten, Whiteboard, digitale Möglichkeiten"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb1-lz5-uz2",
               "titel": "gestaltendes Vortragen",
-              "text": "szenische Lesung; Improvisation; Hörspiel, Videoclip",
+              "empfehlungen": [
+                "szenische Lesung",
+                "Improvisation",
+                "Hörspiel, Videoclip"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb1-lz5-uz3",
               "titel": "Nutzen von Strategien für das Präsentieren",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-4-lb1-lz5-uz3-uuz1",
                   "titel": "Auswählen und Strukturieren von Inhalten",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-4-lb1-lz5-uz3-uuz2",
                   "titel": "Nutzen von Techniken des Auswendiglernens",
-                  "text": "selbstständig"
+                  "empfehlungen": [
+                    "selbstständig"
+                  ],
+                  "verweise": []
                 }
               ]
             }
@@ -3285,29 +4166,45 @@
             {
               "id": "deutsch-gs-4-lb1-lz6-uz1",
               "titel": "Vorbereiten des zielgerichteten Zuhörens",
-              "text": "Aufmerksamkeit fokussieren; Erwartungshaltung klären, Vorwissen aktivieren",
+              "empfehlungen": [
+                "Aufmerksamkeit fokussieren",
+                "Erwartungshaltung klären, Vorwissen aktivieren"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb1-lz6-uz2",
               "titel": "aufmerksames Zuhören",
-              "text": "Erfassen von Gehörtem in Aussage, Absicht und Struktur; Gesprächsprozessen durchgängig konzentriert folgen",
+              "empfehlungen": [
+                "Erfassen von Gehörtem in Aussage, Absicht und Struktur",
+                "Gesprächsprozessen durchgängig konzentriert folgen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb1-lz6-uz3",
               "titel": "Nachbereiten des zielgerichteten Zuhörens",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-4-lb1-lz6-uz3-uuz1",
                   "titel": "Wiedergeben von Inhalt und Ziehen von Schlussfolgerungen",
-                  "text": "Aussagen zum Gehörten beurteilen und begründen; Rückmeldungen geben"
+                  "empfehlungen": [
+                    "Aussagen zum Gehörten beurteilen und begründen",
+                    "Rückmeldungen geben"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-4-lb1-lz6-uz3-uuz2",
                   "titel": "Sichern und Weiterverwenden von Informationen",
-                  "text": "eigene Fragen stellen"
+                  "empfehlungen": [
+                    "eigene Fragen stellen"
+                  ],
+                  "verweise": []
                 }
               ]
             }
@@ -3335,19 +4232,27 @@
             {
               "id": "deutsch-gs-4-lb2-lz1-uz1",
               "titel": "Entwickeln einer individuellen, flüssigen und leserlichen Handschrift",
-              "text": "im angemessenen Tempo; nicht zwingend als verbundene Schreibspur auf dem Papier",
+              "empfehlungen": [
+                "im angemessenen Tempo",
+                "nicht zwingend als verbundene Schreibspur auf dem Papier"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb2-lz1-uz2",
               "titel": "Reflektieren über das Schreiben",
-              "text": "Kriterien: Lesbarkeit und Flüssigkeit",
+              "empfehlungen": [
+                "Kriterien: Lesbarkeit und Flüssigkeit"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb2-lz1-uz3",
               "titel": "Nutzen digitaler Schreibwerkzeuge",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3367,13 +4272,17 @@
             {
               "id": "deutsch-gs-4-lb2-lz2-uz1",
               "titel": "Wortebene",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb2-lz2-uz2",
               "titel": "Satzebene",
-              "text": "Bindestrich als weiteres Gliederungszeichen in Zusammensetzungen und Eigennamen",
+              "empfehlungen": [
+                "Bindestrich als weiteres Gliederungszeichen in Zusammensetzungen und Eigennamen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3417,13 +4326,15 @@
             {
               "id": "deutsch-gs-4-lb2-lz5-uz1",
               "titel": "klassenbezogene Wörter",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb2-lz5-uz2",
               "titel": "individuelle Wörter",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3482,13 +4393,21 @@
             {
               "id": "deutsch-gs-4-lb2-lz9-uz1",
               "titel": "Berücksichtigen von Textfunktion, Adressatenbezug und Textsorte",
-              "text": "passende Präsentationsformen auswählen",
+              "empfehlungen": [
+                "passende Präsentationsformen auswählen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb2-lz9-uz2",
               "titel": "Durchführen von Planungsschritten",
-              "text": "einzeln oder kooperativ; Gliederung; Einsatz sprachlicher Mittel",
+              "empfehlungen": [
+                "einzeln oder kooperativ",
+                "Gliederung",
+                "Einsatz sprachlicher Mittel"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3506,28 +4425,37 @@
             {
               "id": "deutsch-gs-4-lb2-lz10-uz1",
               "titel": "Appellieren: eine Meinung begründen",
-              "text": "Buch-, Spiel- oder Filmtipp",
+              "empfehlungen": [
+                "Buch-, Spiel- oder Filmtipp"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb2-lz10-uz2",
               "titel": "Verwenden verschiedener Schreibformen",
-              "text": "analog und digital",
+              "empfehlungen": [
+                "analog und digital"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-4-lb2-lz10-uz2-uuz1",
                   "titel": "kreatives Schreiben",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-4-lb2-lz10-uz2-uuz2",
                   "titel": "produktives Schreiben",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-4-lb2-lz10-uz2-uuz3",
                   "titel": "kooperatives Schreiben",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             }
@@ -3577,13 +4505,18 @@
             {
               "id": "deutsch-gs-4-lb3-lz1-uz1",
               "titel": "selbstbestimmtes Lesen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb3-lz1-uz2",
               "titel": "Nutzen passender Leseförderverfahren",
-              "text": "Lautleseverfahren; Vielleseverfahren",
+              "empfehlungen": [
+                "Lautleseverfahren",
+                "Vielleseverfahren"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3612,51 +4545,72 @@
             {
               "id": "deutsch-gs-4-lb3-lz3-uz1",
               "titel": "Vorbereiten des Lesens",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-4-lb3-lz3-uz1-uuz1",
                   "titel": "Formulieren von Erwartungen an den Text",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-4-lb3-lz3-uz1-uuz2",
                   "titel": "Klären der Textsorte",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-4-lb3-lz3-uz2",
               "titel": "sinnverstehendes Lesen",
-              "text": "für das Leseziel wichtige Aussagen markieren",
+              "empfehlungen": [
+                "für das Leseziel wichtige Aussagen markieren"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-4-lb3-lz3-uz2-uuz1",
                   "titel": "Herstellen von Bezügen zwischen Text, Bild und Ton bei digitalen Texten",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-4-lb3-lz3-uz2-uuz2",
                   "titel": "Nutzen von Navigationsstrukturen zur Gewinnung von Textinformationen",
-                  "text": "Hyperlinks"
+                  "empfehlungen": [
+                    "Hyperlinks"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-4-lb3-lz3-uz2-uuz3",
                   "titel": "Prüfen von Textverstehen",
-                  "text": "inhaltliche Bezüge herstellen; Verstehensschwierigkeiten erkennen und beheben"
+                  "empfehlungen": [
+                    "inhaltliche Bezüge herstellen",
+                    "Verstehensschwierigkeiten erkennen und beheben"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-4-lb3-lz3-uz2-uuz4",
                   "titel": "Erfassen von Sinnabschnitten",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-4-lb3-lz3-uz3",
               "titel": "Nachbereiten des Lesens",
-              "text": "zentrale Textaussagen wiedergeben; kurze Zusammenfassung schreiben; eigene Fragen an den Text formulieren; Lesekonferenz",
+              "empfehlungen": [
+                "zentrale Textaussagen wiedergeben",
+                "kurze Zusammenfassung schreiben",
+                "eigene Fragen an den Text formulieren",
+                "Lesekonferenz"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3674,13 +4628,15 @@
             {
               "id": "deutsch-gs-4-lb3-lz4-uz1",
               "titel": "Bewerten sprachlicher Mittel",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb3-lz4-uz2",
               "titel": "Abgeben wertender Einschätzungen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3717,20 +4673,29 @@
           "unterziele": [
             {
               "id": "deutsch-gs-4-lb4-lz2-uz1",
-              "titel": "literarische Texte: Comic, Sage Schwank",
-              "text": null,
+              "titel": "literarische Texte: Comic, Sage",
+              "empfehlungen": [
+                "Schwank"
+              ],
+              "verweise": [
+                "SU, Kl. 4, LB 5"
+              ],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb4-lz2-uz2",
               "titel": "Sach- und Gebrauchstexte",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [
+                "SU, Kl. 4"
+              ],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb4-lz2-uz3",
               "titel": "auditive, audiovisuelle und andere digitale Texte in unterschiedlicher medialer Form",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3750,24 +4715,34 @@
             {
               "id": "deutsch-gs-4-lb4-lz3-uz1",
               "titel": "Beschreiben von eigenen Lese- und Medienerfahrungen",
-              "text": "Medientagebuch",
+              "empfehlungen": [
+                "Medientagebuch"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-4-lb4-lz3-uz1-uuz1",
                   "titel": "analoge Medien",
-                  "text": "Bücher, Zeitschriften"
+                  "empfehlungen": [
+                    "Bücher, Zeitschriften"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-4-lb4-lz3-uz1-uuz2",
                   "titel": "digitale Medien",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-4-lb4-lz3-uz2",
               "titel": "Einschätzen ausgewählter Informationen in Hinblick auf Aussagekraft",
-              "text": "Glaubwürdigkeit prüfen",
+              "empfehlungen": [
+                "Glaubwürdigkeit prüfen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3785,19 +4760,28 @@
             {
               "id": "deutsch-gs-4-lb4-lz4-uz1",
               "titel": "Vertiefen des Verständnisses für Texte",
-              "text": "dialogisches Vorlesen durch Lesevorbilder, literarische Gespräche, Sachgespräche; Anschlusskommunikation",
+              "empfehlungen": [
+                "dialogisches Vorlesen durch Lesevorbilder, literarische Gespräche, Sachgespräche",
+                "Anschlusskommunikation"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb4-lz4-uz2",
               "titel": "Belegen von Deutungsaussagen mit Textstellen",
-              "text": "auch intermedial; Vergleich von Fassungen, thematische Vergleiche",
+              "empfehlungen": [
+                "auch intermedial",
+                "Vergleich von Fassungen, thematische Vergleiche"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb4-lz4-uz3",
               "titel": "Herstellen von Bezügen zwischen unterschiedlichen Texten",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3839,13 +4823,20 @@
             {
               "id": "deutsch-gs-4-lb4-lz7-uz1",
               "titel": "Nutzen von digitalen Werkzeugen zur Gestaltung medialer Produkte",
-              "text": "Präsentationen, Podcasts, Wikis",
+              "empfehlungen": [
+                "Präsentationen, Podcasts, Wikis"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb4-lz7-uz2",
               "titel": "kritischer Umgang mit Informationen",
-              "text": "Datenschutz, Schutz der eigenen Identität sowie Persönlichkeits- und Urheberrechte beachten; Fake News",
+              "empfehlungen": [
+                "Datenschutz, Schutz der eigenen Identität sowie Persönlichkeits- und Urheberrechte beachten",
+                "Fake News"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3863,19 +4854,30 @@
             {
               "id": "deutsch-gs-4-lb4-lz8-uz1",
               "titel": "Vortragen selbstgewählter Texte",
-              "text": "sinngestaltend nach Vorbereitung",
+              "empfehlungen": [
+                "sinngestaltend nach Vorbereitung"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb4-lz8-uz2",
               "titel": "Darstellen von Texten in unterschiedlicher Form",
-              "text": "auch kooperativ; szenisch; kurze Texte auch auswendig",
+              "empfehlungen": [
+                "auch kooperativ",
+                "szenisch",
+                "kurze Texte auch auswendig"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb4-lz8-uz3",
               "titel": "Verwenden verschiedener Möglichkeiten von Textpräsentationen",
-              "text": "digitale Textgestaltung, Plakat, Fotogalerie",
+              "empfehlungen": [
+                "digitale Textgestaltung, Plakat, Fotogalerie"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3911,13 +4913,22 @@
             {
               "id": "deutsch-gs-4-lb5-lz1-uz1",
               "titel": "Verwenden ausgewählter sprachlicher Mittel entsprechend der Äußerungsabsicht",
-              "text": "Überzeugen; Sprache in Werbung und Politik; bildhafte Vergleiche; Übertreibungen",
+              "empfehlungen": [
+                "Überzeugen",
+                "Sprache in Werbung und Politik",
+                "bildhafte Vergleiche",
+                "Übertreibungen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb5-lz1-uz2",
               "titel": "Untersuchen der adressatenorientierten Wirkung",
-              "text": "Höflichkeitsformen, Beziehungsebene beachten",
+              "empfehlungen": [
+                "Höflichkeitsformen, Beziehungsebene beachten"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3935,13 +4946,17 @@
             {
               "id": "deutsch-gs-4-lb5-lz2-uz1",
               "titel": "Untersuchen verschiedener Perspektiven",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb5-lz2-uz2",
               "titel": "Agieren in den Rollen",
-              "text": "Sprecher/Schreiber – Hörer/Leser",
+              "empfehlungen": [
+                "Sprecher/Schreiber – Hörer/Leser"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3983,30 +4998,43 @@
             {
               "id": "deutsch-gs-4-lb5-lz5-uz1",
               "titel": "Verb",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-4-lb5-lz5-uz1-uuz1",
                   "titel": "Perfekt und Futur I",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "deutsch-gs-4-lb5-lz5-uz1-uuz2",
                   "titel": "zweiteilige Verben",
-                  "text": "Hilfsverben"
+                  "empfehlungen": [
+                    "Hilfsverben"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "deutsch-gs-4-lb5-lz5-uz2",
               "titel": "Nomen",
-              "text": "Rechtschreibrahmen: Arbeit an Strukturen der Schrift; Formveränderung im Satz; Gespür für die richtige Verwendung",
+              "empfehlungen": [
+                "Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
+                "Formveränderung im Satz",
+                "Gespür für die richtige Verwendung"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb5-lz5-uz3",
               "titel": "weitere Wörter und Wendungen zur Markierung der Zeitstufen Vergangenheit, Gegenwart und Zukunft",
-              "text": "bald, morgen, nächstes Jahr",
+              "empfehlungen": [
+                "bald, morgen, nächstes Jahr"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -4048,13 +5076,20 @@
             {
               "id": "deutsch-gs-4-lb5-lz8-uz1",
               "titel": "Erproben und Untersuchen von Ergänzungen",
-              "text": "Unterscheidung zu Subjekt/Prädikat; Subjekt/Prädikat durch inhaltliche Aussagen erweitern",
+              "empfehlungen": [
+                "Unterscheidung zu Subjekt/Prädikat",
+                "Subjekt/Prädikat durch inhaltliche Aussagen erweitern"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "deutsch-gs-4-lb5-lz8-uz2",
               "titel": "Gestaltungsmöglichkeiten durch experimentellen und kreativen Umgang mit Sprache",
-              "text": "Sprachspiele, Würfelsätze",
+              "empfehlungen": [
+                "Sprachspiele, Würfelsätze"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
