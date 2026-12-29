@@ -466,8 +466,10 @@
                 },
                 {
                   "operatoren": [],
-                  "text": "Erproben unterschiedlicher Schreibgeräte in Abhängigkeit von Schreibfläche und Schreibzweck",
-                  "empfehlungen": [],
+                  "text": "Erproben unterschiedlicher Schreibgeräte",
+                  "empfehlungen": [
+                    "in Abhängigkeit von Schreibfläche und Schreibzweck"
+                  ],
                   "verweise": [
                     "KU, Kl. 1/2, LB 1"
                   ],
@@ -538,8 +540,10 @@
                   "unterziele": [
                     {
                       "operatoren": [],
-                      "text": "Selbstlaute einschließlich Zwielaute und Umlaute",
-                      "empfehlungen": [],
+                      "text": "Selbstlaute",
+                      "empfehlungen": [
+                        "einschließlich Zwielaute und Umlaute"
+                      ],
                       "verweise": [],
                       "unterziele": []
                     },
@@ -4453,8 +4457,10 @@
               "unterziele": [
                 {
                   "operatoren": [],
-                  "text": "literarische Texte: Comic, Sage Schwank",
-                  "empfehlungen": [],
+                  "text": "literarische Texte: Comic, Sage",
+                  "empfehlungen": [
+                    "Schwank"
+                  ],
                   "verweise": [
                     "SU, Kl. 4, LB 5"
                   ],
