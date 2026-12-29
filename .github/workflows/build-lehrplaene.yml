@@ -1,0 +1,62 @@
+name: Lehrplandaten generieren
+
+# Quelle -> App-Modell: erzeugt data/<fachId>.js und data/index.js neu, sobald
+# sich Quellen oder Pipeline aendern. Ersetzt den manuellen Aufruf von
+# pipeline/build_lehrplaene.py. Ein Push auf main loest anschliessend
+# deploy-pages.yml aus, damit wird der Lehrplan im Frontend sichtbar.
+#
+# Die generierten Dateien werden nicht von Hand gepflegt (siehe README).
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "data/quellen/**"
+      - "pipeline/build_lehrplaene.py"
+  workflow_dispatch:
+
+# Der Job committet die neu erzeugten Dateien zurueck nach main.
+permissions:
+  contents: write
+
+# Nur ein Lauf gleichzeitig; laufende Laeufe nicht abbrechen.
+concurrency:
+  group: lehrplaene
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    name: Generieren
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pipeline ausfuehren
+        run: python3 pipeline/build_lehrplaene.py
+
+      - name: JS-Syntax der generierten Dateien pruefen
+        run: |
+          for datei in data/*.js; do
+            node --check "$datei"
+          done
+
+      # Der Commit aendert nur data/*.js und trifft damit nicht auf die
+      # paths-Filter oben, also keine Endlosschleife.
+      - name: Ergebnis committen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "Keine Aenderungen: generierte Dateien sind synchron zur Quelle."
+          else
+            git commit -m "Lehrplandaten neu generiert (pipeline/build_lehrplaene.py)"
+            git push
+          fi
