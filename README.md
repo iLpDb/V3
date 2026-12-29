@@ -38,11 +38,20 @@ Das Skript erzeugt `data/<fachId>.js` und `data/index.js` neu. Diese Dateien nic
 
 ## Aktueller Stand
 
-- **Deutsch, Grundschule (Klassen 1/2, 3, 4):** Quelle `lp_gs_deutsch_2025_final.json`, Lehrplan-ID **908**
-  (Landesliste 2026, Lehrplanjahr 2025/2026*). Enthält 15 Kompetenzen und 116 Lernziele mit Unterzielen.
-  - Die Lernbereiche sind in der Quelle nicht nummeriert. Die Nummerierung entspricht der Reihenfolge im Dokument.
-  - Die Einleitungstexte (Hinweise, Ziele und Aufgaben des Faches) fehlen in der Quelle und sind daher nicht enthalten.
-  - Lernziele zeigen Operatoren, Empfehlungen und Verweise. Die Verweise (z. B. „ETH, Kl. 1/2, LB 2“) sind Kürzel der Quelle und nicht verlinkt.
+Alle Fächer gelten für die Grundschule, Klassenstufen 1/2, 3 und 4. Quelle jeweils Landesliste der Lehrpläne 2026.
+
+| Fach | Fach-ID | Lehrplan-ID | Lernbereiche | Kompetenzen | Lernziele |
+| --- | --- | --- | --- | --- | --- |
+| Deutsch | `deutsch-gs` | 908 | 5 je Stufe | 15 | 116 |
+| Mathematik | `mathematik-gs` | 912 | 4 je Stufe | 18 | 73 |
+
+Hinweise zu den Quelldaten:
+
+- **Deutsch:** Die Lernbereiche sind in der Quelle nicht nummeriert. Die Nummer entspricht der Reihenfolge im Dokument.
+- **Mathematik:** Die Lernbereiche sind nummeriert, die Nummern werden übernommen. Die Leitidee „Muster, Strukturen und funktionaler Zusammenhang“ ist laut Quelle kein eigener Lernbereich. Sie wird als Hinweis je Klassenstufe angezeigt.
+- Einleitungstexte (Hinweise, Ziele und Aufgaben des Faches) fehlen in beiden Quellen und sind daher nicht enthalten.
+- Lernziele zeigen Operatoren, Empfehlungen und Verweise. Verweise (z. B. „ETH, Kl. 1/2, LB 2“) sind Kürzel der Quelle und nicht verlinkt.
+- Mathematik-Empfehlungen enthalten LaTeX-Ausdrücke (z. B. `$g \\parallel h$`), die unverändert angezeigt werden.
 
 ## Lernmaterial und Selbsttests (geplant)
 

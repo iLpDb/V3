@@ -24,10 +24,22 @@ FACHQUELLEN = [
     {
         "datei": "lp_gs_deutsch_2025_final.json",
         "fachId": "deutsch-gs",
+        "titel": "Deutsch",
         "lehrplanId": "908",
         "lehrplanjahr": "2025/2026*",
     },
+    {
+        "datei": "lp_gs_mathematik_2025.json",
+        "fachId": "mathematik-gs",
+        "titel": "Mathematik",
+        "lehrplanId": "912",
+        "lehrplanjahr": "2025/2026*",
+    },
 ]
+
+# Lernbereiche, die in der Quelle als Hinweis (kein Lernbereich) stehen, z. B. die
+# Leitidee in Mathematik. Ihr Text wird als Hinweis je Klassenstufe übernommen.
+HINWEIS_TITEL_PREFIX = "Leitidee"
 
 # Klassenstufen der Quelle auf App-Stufen abbilden (id muss URL-tauglich sein, ohne "/").
 STUFEN_MAP = {
@@ -43,6 +55,7 @@ def slug(text):
 
 def umwandeln(quelle, fach):
     fach_id = fach["fachId"]
+    fach_titel = fach["titel"]
     url = "https://www.schulportal.sachsen.de/lplandb/lehrplan/" + fach["lehrplanId"]
     ids = []  # alle vergebenen IDs, für den ID-Index
     stufen = []
@@ -55,7 +68,13 @@ def umwandeln(quelle, fach):
             raise ValueError("Unbekannte Klassenstufe in Quelle: " + stufe_quelle)
         stufe = STUFEN_MAP[stufe_quelle]
         sid = stufe["id"]
-        stufen.append({"id": sid, "titel": stufe["titel"], "klassen": stufe["klassen"]})
+        hinweise = []
+        for bereich in abschnitt["lernbereiche"]:
+            if bereich["nummer"] is None and bereich["titel"].startswith(HINWEIS_TITEL_PREFIX):
+                for ziel in bereich["lernziele"]:
+                    hinweise.append(ziel["text"])
+        stufen.append({"id": sid, "titel": stufe["titel"], "klassen": stufe["klassen"],
+                       "hinweise": hinweise})
 
         # Kompetenzen: Beschreibung[0] ist die Einleitung, die übrigen Einträge sind Stichpunkte.
         for pos, komp in enumerate(abschnitt["kompetenzen"], start=1):
@@ -73,9 +92,12 @@ def umwandeln(quelle, fach):
             })
             ids.append(kid)
 
-        # Lernbereiche: die Quelle liefert keine verlässliche Nummer (nummer = null),
-        # daher wird die Reihenfolge im Dokument als Nummer übernommen.
-        for nr, bereich in enumerate(abschnitt["lernbereiche"], start=1):
+        # Lernbereiche: Nummer aus der Quelle übernehmen. Ist sie leer (Deutsch GS),
+        # wird die Reihenfolge im Dokument verwendet.
+        bereiche = [b for b in abschnitt["lernbereiche"]
+                    if not (b["nummer"] is None and b["titel"].startswith(HINWEIS_TITEL_PREFIX))]
+        for position, bereich in enumerate(bereiche, start=1):
+            nr = bereich["nummer"] if bereich["nummer"] is not None else position
             bid = "%s-%s-lb%d" % (fach_id, sid, nr)
             lernziele = []
             for zi, ziel in enumerate(bereich["lernziele"], start=1):
@@ -123,7 +145,7 @@ def umwandeln(quelle, fach):
 
     return {
         "id": fach_id,
-        "titel": "Deutsch",
+        "titel": fach_titel,
         "schulart": "Grundschule",
         "lehrplanjahr": fach["lehrplanjahr"],
         "quelle": {
