@@ -1,0 +1,46 @@
+name: Deploy Frontend to GitHub Pages
+
+# Statisches Frontend: die App ist eine einzige, selbststaendige index.html
+# mit Hash-Routing (#/...). Es ist kein Build-Schritt und keine 404-Fallbackseite noetig.
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+# Rechte, die GitHub Pages fuer den OIDC-basierten Deploy benoetigt.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Nur ein Deployment gleichzeitig; laufende Deploys nicht abbrechen.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: Deploy
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          # Wurzelverzeichnis veroeffentlichen (index.html liegt dort).
+          # .git und .github werden von der Action automatisch ausgeschlossen.
+          path: "."
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
