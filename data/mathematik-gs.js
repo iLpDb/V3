@@ -440,46 +440,68 @@
             {
               "id": "mathematik-gs-1-2-lb1-lz1-uz1",
               "titel": "Beschreiben von Lagebeziehungen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [
+                "SU, Kl. 1/2, LB 5"
+              ],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb1-lz1-uz1-uuz1",
                   "titel": "am eigenen Körper",
-                  "text": "Übungen zur Wahrnehmung der rechten und linken Körperhälfte"
+                  "empfehlungen": [
+                    "Übungen zur Wahrnehmung der rechten und linken Körperhälfte"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz1-uz1-uuz2",
                   "titel": "zwischen dem eigenen Körper und Objekten",
-                  "text": "Objekte in der Realität"
+                  "empfehlungen": [
+                    "Objekte in der Realität"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz1-uz1-uuz3",
                   "titel": "zwischen Objekten bei Darstellungen in der Ebene oder im Raum",
-                  "text": "visuelle Wahrnehmung und räumliche Vorstellung"
+                  "empfehlungen": [
+                    "visuelle Wahrnehmung und räumliche Vorstellung"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb1-lz1-uz2",
               "titel": "Beschreiben und Herstellen von Würfelgebäuden",
-              "text": "nach verbaler Vorschrift bauen oder umbauen; eigene Baupläne finden; Kopfgeometrie",
+              "empfehlungen": [
+                "nach verbaler Vorschrift bauen oder umbauen",
+                "eigene Baupläne finden",
+                "Kopfgeometrie"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb1-lz1-uz2-uuz1",
                   "titel": "freies Bauen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz1-uz2-uuz2",
                   "titel": "nach Plänen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB Zahl und Operation"
+                  ]
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb1-lz1-uz3",
               "titel": "Verwenden der Fachbegriffe: oben, unten, über, unter, auf, hinten, vorn, hinter, vor, links von, rechts von, zwischen, neben",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -497,19 +519,22 @@
             {
               "id": "mathematik-gs-1-2-lb1-lz2-uz1",
               "titel": "Gehen von Wegen nach Beschreibung",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb1-lz2-uz2",
               "titel": "Beschreiben von sichtbaren Wegen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb1-lz2-uz3",
               "titel": "Beschreiben von Wegen aus der Vorstellung",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -527,66 +552,101 @@
             {
               "id": "mathematik-gs-1-2-lb1-lz3-uz1",
               "titel": "Zeichnen linearer Figuren ohne und mit Hilfsmitteln",
-              "text": "Bleistift, Lineal, Geometrieschablone, Geometriedreieck",
+              "empfehlungen": [
+                "Bleistift, Lineal, Geometrieschablone, Geometriedreieck"
+              ],
+              "verweise": [
+                "WE, Kl. 1/2, LB 1, 2, 3"
+              ],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb1-lz3-uz1-uuz1",
                   "titel": "Linie",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz3-uz1-uuz2",
                   "titel": "Punkt",
-                  "text": "Schnittpunkt zweier oder mehrerer Geraden; Bezeichnung mit Großbuchstaben"
+                  "empfehlungen": [
+                    "Schnittpunkt zweier oder mehrerer Geraden",
+                    "Bezeichnung mit Großbuchstaben"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz3-uz1-uuz3",
                   "titel": "Gerade",
-                  "text": "unbegrenzte gerade Linie; Bezeichnung mit Kleinbuchstaben"
+                  "empfehlungen": [
+                    "unbegrenzte gerade Linie",
+                    "Bezeichnung mit Kleinbuchstaben"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz3-uz1-uuz4",
                   "titel": "Strahl",
-                  "text": "Teil einer Geraden mit Anfangspunkt"
+                  "empfehlungen": [
+                    "Teil einer Geraden mit Anfangspunkt"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz3-uz1-uuz5",
                   "titel": "Strecke",
-                  "text": "kürzeste Verbindung zwischen zwei Begrenzungspunkten; Angabe der Strecke durch AB"
+                  "empfehlungen": [
+                    "kürzeste Verbindung zwischen zwei Begrenzungspunkten",
+                    "Angabe der Strecke durch AB"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb1-lz3-uz2",
               "titel": "Benennen, Beschreiben und Darstellen von Lagebeziehungen zwischen linearen Figuren",
-              "text": "Repräsentanten suchen, Falten, Zeichnen, Geometriedreieck, Lineal, Geometrieschablone",
+              "empfehlungen": [
+                "Repräsentanten suchen, Falten, Zeichnen, Geometriedreieck, Lineal, Geometrieschablone"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb1-lz3-uz2-uuz1",
                   "titel": "Punkte und deren Lage in Bezug zu anderen linearen Figuren",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz3-uz2-uuz2",
                   "titel": "zueinander parallele Geraden und Strecken",
-                  "text": "$g \\parallel h$"
+                  "empfehlungen": [
+                    "$g \\parallel h$"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz3-uz2-uuz3",
                   "titel": "zueinander senkrechte Geraden und Strecken",
-                  "text": "$g \\perp h$"
+                  "empfehlungen": [
+                    "$g \\perp h$"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz3-uz2-uuz4",
                   "titel": "rechter Winkel",
-                  "text": "Faltwinkel"
+                  "empfehlungen": [
+                    "Faltwinkel"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb1-lz3-uz3",
               "titel": "Verwenden der Fachbegriffe: Linie, Gerade, Punkt, Strahl, Strecke, zueinander parallel, zueinander senkrecht, schneiden einander, rechter Winkel",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -604,56 +664,75 @@
             {
               "id": "mathematik-gs-1-2-lb1-lz4-uz1",
               "titel": "Erkennen, Benennen, Beschreiben, Vergleichen und Darstellen von ebenen Figuren",
-              "text": "in der Umwelt, Freihandzeichnen; Legen, Falten, Spannen auf dem Geometriebrett",
+              "empfehlungen": [
+                "in der Umwelt, Freihandzeichnen",
+                "Legen, Falten, Spannen auf dem Geometriebrett"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb1-lz4-uz1-uuz1",
                   "titel": "Dreieck",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz4-uz1-uuz2",
                   "titel": "allgemeines Viereck",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz4-uz1-uuz3",
                   "titel": "Rechteck",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz4-uz1-uuz4",
                   "titel": "Quadrat",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz4-uz1-uuz5",
                   "titel": "Vieleck",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz4-uz1-uuz6",
                   "titel": "Kreis",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb1-lz4-uz2",
               "titel": "Zeichnen von ebenen Figuren",
-              "text": "Geometriedreieck, Lineal, Geometrieschablone, Umgang mit dem Zirkel",
+              "empfehlungen": [
+                "Geometriedreieck, Lineal, Geometrieschablone, Umgang mit dem Zirkel"
+              ],
+              "verweise": [
+                "WE, Kl. 1/2, LB 2"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb1-lz4-uz3",
               "titel": "Beziehung Durchmesser und Radius",
-              "text": "Verdoppeln, Halbieren",
+              "empfehlungen": [
+                "Verdoppeln, Halbieren"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb1-lz4-uz4",
               "titel": "Verwenden der Fachbegriffe: Figur, Dreieck, Viereck, Rechteck, Quadrat, Vieleck, Seite, Fläche, Ecke, Kreis, Mittelpunkt (M), Radius (r), Durchmesser (d)",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -671,24 +750,34 @@
             {
               "id": "mathematik-gs-1-2-lb1-lz5-uz1",
               "titel": "Erkennen, Beschreiben und Fortsetzen von einfachen geometrischen Mustern",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [
+                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang",
+                "KU, Kl. 1/2, LB 1"
+              ],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb1-lz5-uz1-uuz1",
                   "titel": "fortgesetztes Verschieben der Grundfigur",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz5-uz1-uuz2",
                   "titel": "Herstellen von Beziehungen zu arithmetischen Mustern",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb1-lz5-uz2",
               "titel": "Auslegen und Nachlegen von ebenen Figuren",
-              "text": "Figuren mit und ohne Hilfslinien auslegen; Tangram",
+              "empfehlungen": [
+                "Figuren mit und ohne Hilfslinien auslegen",
+                "Tangram"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -706,35 +795,47 @@
             {
               "id": "mathematik-gs-1-2-lb1-lz6-uz1",
               "titel": "Erkennen, Benennen, Beschreiben, Darstellen und Herstellen von Körpern",
-              "text": "in der Umwelt entdecken; Vollmodelle, Flächenmodelle, Kantenmodelle",
+              "empfehlungen": [
+                "in der Umwelt entdecken",
+                "Vollmodelle, Flächenmodelle, Kantenmodelle"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb1-lz6-uz1-uuz1",
                   "titel": "Würfel",
-                  "text": "Würfelgebäude und Baupläne; Würfel als besonderer Quader"
+                  "empfehlungen": [
+                    "Würfelgebäude und Baupläne",
+                    "Würfel als besonderer Quader"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz6-uz1-uuz2",
                   "titel": "Quader",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz6-uz1-uuz3",
                   "titel": "Kugel",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb1-lz6-uz2",
               "titel": "Vergleichen von Eigenschaften",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb1-lz6-uz3",
               "titel": "Verwenden der Fachbegriffe: Körper, Würfel, Quader, Kugel, Ecke, Kante, Fläche, rund, eckig, Höhe, Breite, Tiefe",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -752,25 +853,34 @@
             {
               "id": "mathematik-gs-1-2-lb1-lz7-uz1",
               "titel": "Entdecken von Spiegelungen und Symmetrien in der Umwelt",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb1-lz7-uz2",
               "titel": "Erkennen und Einzeichnen von Symmetrieachsen innerhalb ebener Figuren",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb1-lz7-uz3",
               "titel": "Herstellen von symmetrischen Figuren durch spiegelbildliches Ergänzen an der Spiegelachse",
-              "text": "Zeichnen, Klecksen, Faltschnitte; Verbindung zum Halbieren und Verdoppeln",
+              "empfehlungen": [
+                "Zeichnen, Klecksen, Faltschnitte",
+                "Verbindung zum Halbieren und Verdoppeln"
+              ],
+              "verweise": [
+                "LB Zahl und Operation"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb1-lz7-uz4",
               "titel": "Verwenden der Fachbegriffe: spiegeln, Spiegelbild, Symmetrie, symmetrisch, Symmetrieachse, Spiegelachse",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -800,73 +910,115 @@
             {
               "id": "mathematik-gs-1-2-lb2-lz1-uz1",
               "titel": "Wahrnehmen und Erkennen von Zahlen in der Umwelt in ihrer Bedeutungsvielfalt",
-              "text": "ganzheitlicher Zugang, Lebensweltbezug, alle Zahlaspekte",
+              "empfehlungen": [
+                "ganzheitlicher Zugang, Lebensweltbezug, alle Zahlaspekte"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb2-lz1-uz1-uuz1",
                   "titel": "Lesen und Sprechen von Zahlen und Zahlwörtern",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz1-uz1-uuz2",
                   "titel": "Schreiben von Ziffern, Zahlen und Zahlwörtern",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz1-uz2",
               "titel": "Erfassen und Nutzen von grundlegenden Zahlaspekten",
-              "text": "Zahl- und Größenbegriff parallel entwickeln",
+              "empfehlungen": [
+                "Zahl- und Größenbegriff parallel entwickeln"
+              ],
+              "verweise": [
+                "LB Größen und Messen"
+              ],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb2-lz1-uz2-uuz1",
                   "titel": "Kardinalzahl",
-                  "text": "Mächtigkeit von Mengen, Anzahlbestimmung, strukturierte Punktedarstellung, flächige Darstellung"
+                  "empfehlungen": [
+                    "Mächtigkeit von Mengen, Anzahlbestimmung, strukturierte Punktedarstellung, flächige Darstellung"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz1-uz2-uuz2",
                   "titel": "Ordinalzahl",
-                  "text": "Position von Zahlen in einer Zahlwortreihe, schrittweises Vorwärts- und Rückwärtszählen, Zahlenstrahl, Zahlenstrich, lineare Darstellung"
+                  "empfehlungen": [
+                    "Position von Zahlen in einer Zahlwortreihe, schrittweises Vorwärts- und Rückwärtszählen, Zahlenstrahl, Zahlenstrich, lineare Darstellung"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz1-uz3",
               "titel": "Erfassen, Darstellen und Zerlegen von Mengen in verschiedenen Sachzusammenhängen",
-              "text": "5 - er und 10-er Strukturen zum schnellen Erfassen, Mehrsystemmaterial",
+              "empfehlungen": [
+                "5 - er und 10-er Strukturen zum schnellen Erfassen, Mehrsystemmaterial"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb2-lz1-uz3-uuz1",
                   "titel": "simultanes Erfassen von strukturierten und unstrukturierten Mengen",
-                  "text": "Blitzblick, ungeordnete Mengenbilder, Strichlisten"
+                  "empfehlungen": [
+                    "Blitzblick, ungeordnete Mengenbilder, Strichlisten"
+                  ],
+                  "verweise": [
+                    "LB Daten & Zufall"
+                  ]
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz1-uz3-uuz2",
                   "titel": "quasi-simultanes Erfassen",
-                  "text": "12 Plättchen im Zwanzigerfeld sind 1 Zehner und 2 Einer"
+                  "empfehlungen": [
+                    "12 Plättchen im Zwanzigerfeld sind 1 Zehner und 2 Einer"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz1-uz3-uuz3",
                   "titel": "Strukturieren, Ordnen und Vergleichen von Mengen",
-                  "text": "strukturiertes Legen von Anzahlen am Zwanziger- und Hunderterfeld; 5 Punkte sind zwei mehr als 3 Punkte"
+                  "empfehlungen": [
+                    "strukturiertes Legen von Anzahlen am Zwanziger- und Hunderterfeld",
+                    "5 Punkte sind zwei mehr als 3 Punkte"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz1-uz3-uuz4",
                   "titel": "Verdoppeln und Halbieren von Mengen",
-                  "text": "Verdoppeln am Zwanziger- bzw. Hunderterfeld"
+                  "empfehlungen": [
+                    "Verdoppeln am Zwanziger- bzw. Hunderterfeld"
+                  ],
+                  "verweise": [
+                    "LB Raum und Form"
+                  ]
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz1-uz3-uuz5",
                   "titel": "Teil-Ganzes-Beziehung",
-                  "text": "Möglichkeiten der Zerlegung einer festgelegten Anzahl finden"
+                  "empfehlungen": [
+                    "Möglichkeiten der Zerlegung einer festgelegten Anzahl finden"
+                  ],
+                  "verweise": [
+                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+                  ]
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz1-uz4",
               "titel": "Verwenden der Fachbegriffe: „… sind mehr als …“, „… sind weniger als …“, „… sind gleich viel …“, „… sind das Doppelte …“, „… sind die Hälfte …“",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -886,66 +1038,89 @@
             {
               "id": "mathematik-gs-1-2-lb2-lz2-uz1",
               "titel": "Nutzen von Strukturen in arithmetischen Zahldarstellungen und Anschauungsmitteln in unterschiedlichen Sachzusammenhängen",
-              "text": "lineare und flächige Darstellungen; Zahlen am leeren Zahlenstrahl und in der Stellenwerttafel zuordnen",
+              "empfehlungen": [
+                "lineare und flächige Darstellungen",
+                "Zahlen am leeren Zahlenstrahl und in der Stellenwerttafel zuordnen"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb2-lz2-uz1-uuz1",
                   "titel": "Vorwärts-, Rückwärtszählen, Zählen in Schritten",
-                  "text": "Zählvorgänge unterbrechen oder fortsetzen"
+                  "empfehlungen": [
+                    "Zählvorgänge unterbrechen oder fortsetzen"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz2-uz1-uuz2",
                   "titel": "Vergleichen und Ordnen von Zahlen",
-                  "text": "Zeichen „>“, „<“, „=“"
+                  "empfehlungen": [
+                    "Zeichen „>“, „<“, „=“"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz2-uz1-uuz3",
                   "titel": "Vorgänger, Nachfolger, Nachbarzehner",
-                  "text": "Zahlen zueinander in Beziehung setzen"
+                  "empfehlungen": [
+                    "Zahlen zueinander in Beziehung setzen"
+                  ],
+                  "verweise": [
+                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+                  ]
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz2-uz1-uuz4",
                   "titel": "das Doppelte, die Hälfte",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz2-uz1-uuz5",
                   "titel": "gerade und ungerade Zahlen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz2-uz1-uuz6",
                   "titel": "Nutzen von Analogien der Stellenwerte",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz2-uz1-uuz7",
                   "titel": "Zerlegen von Zahlen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz2-uz2",
               "titel": "Vernetzen von Darstellungen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb2-lz2-uz2-uuz1",
                   "titel": "flexibles Wechseln zwischen Handlung, Bild, Sprache, Symbol, Sachsituation",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz2-uz2-uuz2",
                   "titel": "Begründen von zueinander passenden Darstellungen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz2-uz3",
               "titel": "Verwenden der Fachbegriffe: Zahlwort, Ziffer, Zahl, Vorgänger, Nachfolger, Nachbarzehner, gerade/ungerade Zahl, „… ist größer als …“, „… ist kleiner als …“, „…ist gleich …“, „… liegt zwischen … und …“",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -965,46 +1140,69 @@
             {
               "id": "mathematik-gs-1-2-lb2-lz3-uz1",
               "titel": "Darstellen von Zahlen im dekadischen Positionssystem",
-              "text": "Nutzen von Mehrsystemmaterial; Hunderter, Zehner, Einer",
+              "empfehlungen": [
+                "Nutzen von Mehrsystemmaterial",
+                "Hunderter, Zehner, Einer"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb2-lz3-uz1-uuz1",
                   "titel": "Bündelungsprinzip durch Bündeln und Entbündeln strukturieren",
-                  "text": "Bündelungsergebnisse notieren"
+                  "empfehlungen": [
+                    "Bündelungsergebnisse notieren"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz3-uz1-uuz2",
                   "titel": "Stellenwertprinzip",
-                  "text": "Wert der Ziffer abhängig von ihrer Position in der Stellenwerttafel; Veränderungen beim Hinzugeben, Wegnehmen, Verschieben von Plättchen beschreiben"
+                  "empfehlungen": [
+                    "Wert der Ziffer abhängig von ihrer Position in der Stellenwerttafel",
+                    "Veränderungen beim Hinzugeben, Wegnehmen, Verschieben von Plättchen beschreiben"
+                  ],
+                  "verweise": [
+                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+                  ]
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz3-uz1-uuz3",
                   "titel": "Bedeutung der Null",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz3-uz2",
               "titel": "Vernetzen von Darstellungen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb2-lz3-uz2-uuz1",
                   "titel": "Erkennen von Strukturen im Hunderterfeld",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz3-uz2-uuz2",
                   "titel": "flexibles Wechseln zwischen Handlung, Bild, Sprache, Symbol, Sachsituation",
-                  "text": "Stellenschreibweise; Stufenschrift $38 \\rightarrow 3\\ Z + 8\\ E$, Zahlwort, Mehrsystemmaterial; Schreib- und Sprechrichtung beachten; Identifikation des Zehners „-zig“"
+                  "empfehlungen": [
+                    "Stellenschreibweise",
+                    "Stufenschrift $38 \\rightarrow 3\\ Z + 8\\ E$, Zahlwort, Mehrsystemmaterial",
+                    "Schreib- und Sprechrichtung beachten",
+                    "Identifikation des Zehners „-zig“"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz3-uz3",
               "titel": "Verwenden der Fachbegriffe: Einer, Zehner, Hunderter, Stellenwert, Stellenwerttafel",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1024,121 +1222,187 @@
             {
               "id": "mathematik-gs-1-2-lb2-lz4-uz1",
               "titel": "Entwickeln von Grundvorstellungen der Rechenoperationen",
-              "text": "Bezug zur Alltags- und Umwelterfahrung der Schülerinnen und Schüler",
+              "empfehlungen": [
+                "Bezug zur Alltags- und Umwelterfahrung der Schülerinnen und Schüler"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb2-lz4-uz1-uuz1",
                   "titel": "Addition als Vereinigen und Hinzufügen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz4-uz1-uuz2",
                   "titel": "Subtraktion als Wegnehmen, Ergänzen oder Bestimmen der Differenz, Restmenge",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz4-uz1-uuz3",
                   "titel": "Vernetzen von Darstellungen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz4-uz2",
               "titel": "Aufstellen von Lösungsansätzen unter Nutzung von Tabellen, Schaubildern, Termen, Gleichungen, Ungleichungen",
-              "text": "Variable als Platzhalter",
+              "empfehlungen": [
+                "Variable als Platzhalter"
+              ],
+              "verweise": [
+                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz4-uz3",
               "titel": "Lösen von Additions- und Subtraktionsaufgaben im Zahlenraum bis 100 durch Nutzen von Strategien",
-              "text": "gestütztes Kopfrechnen bzw. halbschriftliches Rechnen",
+              "empfehlungen": [
+                "gestütztes Kopfrechnen bzw. halbschriftliches Rechnen"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb2-lz4-uz3-uuz1",
                   "titel": "Zurückführen auf bekannte Aufgaben, insbesondere der Grundaufgaben",
-                  "text": "$79 - 4 = 75$; $9 - 4 = 5$; $90 - 40 = 50$; $9 - 4 = 5$"
+                  "empfehlungen": [
+                    "$79 - 4 = 75$",
+                    "$9 - 4 = 5$",
+                    "$90 - 40 = 50$",
+                    "$9 - 4 = 5$"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz4-uz3-uuz2",
                   "titel": "Verdoppeln",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz4-uz3-uuz3",
                   "titel": "schrittweises Rechnen",
-                  "text": "differente Wege unter Nutzung von Material erarbeiten; Eignung eines Rechenweges erkennen; $7 + 9 = 7 + 3 + 6$; Lösungswege am Rechenstrich protokollieren"
+                  "empfehlungen": [
+                    "differente Wege unter Nutzung von Material erarbeiten",
+                    "Eignung eines Rechenweges erkennen",
+                    "$7 + 9 = 7 + 3 + 6$",
+                    "Lösungswege am Rechenstrich protokollieren"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz4-uz3-uuz4",
                   "titel": "Tauschaufgaben",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz4-uz3-uuz5",
                   "titel": "Umkehraufgaben",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz4-uz3-uuz6",
                   "titel": "Nachbaraufgaben und andere Hilfsaufgaben",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz4-uz3-uuz7",
                   "titel": "Aufgabenfamilien",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz4-uz3-uuz8",
                   "titel": "Ergänzungen",
-                  "text": "$11 - 7 = \\_\\_\\_$; $7 + \\_\\_\\_ = 11$"
+                  "empfehlungen": [
+                    "$11 - 7 = \\_\\_\\_$",
+                    "$7 + \\_\\_\\_ = 11$"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz4-uz3-uuz9",
                   "titel": "gegensinniges und gleichsinniges Verändern",
-                  "text": "$76 - 28 = 78 - 30 = 48$"
+                  "empfehlungen": [
+                    "$76 - 28 = 78 - 30 = 48$"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz4-uz4",
               "titel": "Probieren, Begründen und Bewerten von unterschiedlichen Lösungswegen",
-              "text": "Lösungswege anderer kritisch bewerten lernen; Rechenkonferenzen",
+              "empfehlungen": [
+                "Lösungswege anderer kritisch bewerten lernen",
+                "Rechenkonferenzen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz4-uz5",
               "titel": "Kontrolle von Lösungen durch Umkehroperation und Vergleich mit Erfahrungen",
-              "text": "Gewohnheit zur Selbstkontrolle; Summe von zwei geraden Zahlen ist gerade; Plausibilität am Punktefeld beschreiben",
+              "empfehlungen": [
+                "Gewohnheit zur Selbstkontrolle",
+                "Summe von zwei geraden Zahlen ist gerade",
+                "Plausibilität am Punktefeld beschreiben"
+              ],
+              "verweise": [
+                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz4-uz6",
               "titel": "Erkennen, Beschreiben und Fortsetzen von arithmetischen Mustern",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb2-lz4-uz6-uuz1",
                   "titel": "Zahlenfolgen",
-                  "text": "bildlich, sprachlich und symbolisch; Bildungsregeln"
+                  "empfehlungen": [
+                    "bildlich, sprachlich und symbolisch",
+                    "Bildungsregeln"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz4-uz6-uuz2",
                   "titel": "strukturierte Aufgabenformate",
-                  "text": "Zahlenmauern, Zauberquadrate, Zahlenketten, Rechentreppen, Rechendreiecke; Gesetzmäßigkeiten erkennen"
+                  "empfehlungen": [
+                    "Zahlenmauern, Zauberquadrate, Zahlenketten, Rechentreppen, Rechendreiecke",
+                    "Gesetzmäßigkeiten erkennen"
+                  ],
+                  "verweise": [
+                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+                  ]
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz4-uz6-uuz3",
                   "titel": "Muster und Strukturen in operativen Aufgabenserien",
-                  "text": "Entdeckerpäckchen, Mittel zum Forschen und Fachbegriffe verwenden"
+                  "empfehlungen": [
+                    "Entdeckerpäckchen, Mittel zum Forschen und Fachbegriffe verwenden"
+                  ],
+                  "verweise": [
+                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+                  ]
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz4-uz7",
               "titel": "Verwenden der Fachbegriffe: Addition, plus, addieren, Summe, Summand, Subtraktion, minus, subtrahieren, Differenz, Minuend, Subtrahend, Tauschaufgabe, Umkehraufgabe, Zahlenfolge, Aufgabenfamilie",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1158,13 +1422,15 @@
             {
               "id": "mathematik-gs-1-2-lb2-lz5-uz1",
               "titel": "Lösen von Additions- und Subtraktionsaufgaben",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz5-uz2",
               "titel": "Nutzen von Strategien zur Vernetzung",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1184,82 +1450,124 @@
             {
               "id": "mathematik-gs-1-2-lb2-lz6-uz1",
               "titel": "Entwickeln von Grundvorstellungen der Rechenoperationen",
-              "text": "Bezug zur Alltags- und Umwelterfahrung der Schülerinnen und Schüler",
+              "empfehlungen": [
+                "Bezug zur Alltags- und Umwelterfahrung der Schülerinnen und Schüler"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb2-lz6-uz1-uuz1",
                   "titel": "Verdoppeln, Halbieren, Vervielfachen, Verteilen und Aufteilen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz6-uz1-uuz2",
                   "titel": "Nutzen geeigneter Darstellungsformen",
-                  "text": "Punktefelder"
+                  "empfehlungen": [
+                    "Punktefelder"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz6-uz1-uuz3",
                   "titel": "Vernetzen von Darstellungen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz6-uz2",
               "titel": "Lösen aller Multiplikations- und Divisionsaufgaben im Zahlenraum bis 100 durch Nutzen von Strategien",
-              "text": "sinntragendes und flexibles Rechnen; Lösungswege aufgabenbezogen begründet auswählen, ausprobieren und reflektieren; Gewohnheit zur Selbstkontrolle",
+              "empfehlungen": [
+                "sinntragendes und flexibles Rechnen",
+                "Lösungswege aufgabenbezogen begründet auswählen, ausprobieren und reflektieren",
+                "Gewohnheit zur Selbstkontrolle"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb2-lz6-uz2-uuz1",
                   "titel": "Kernaufgaben der 2, 5 und 10",
-                  "text": "$7 \\cdot 8 = 5 \\cdot 8 + 2 \\cdot 8$; $8 \\cdot 9 = 10 \\cdot 9 - 2 \\cdot 9$"
+                  "empfehlungen": [
+                    "$7 \\cdot 8 = 5 \\cdot 8 + 2 \\cdot 8$",
+                    "$8 \\cdot 9 = 10 \\cdot 9 - 2 \\cdot 9$"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz6-uz2-uuz2",
                   "titel": "Quadratzahlen",
-                  "text": "$8 \\cdot 7 = 7 \\cdot 7 + 1 \\cdot 7$"
+                  "empfehlungen": [
+                    "$8 \\cdot 7 = 7 \\cdot 7 + 1 \\cdot 7$"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz6-uz2-uuz3",
                   "titel": "Tauschaufgaben",
-                  "text": "$7 \\cdot 8 = 56$; $8 \\cdot 7 = 56$"
+                  "empfehlungen": [
+                    "$7 \\cdot 8 = 56$",
+                    "$8 \\cdot 7 = 56$"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz6-uz2-uuz4",
                   "titel": "Umkehraufgaben",
-                  "text": "$7 \\cdot 8 = 56$; $56 : 8 = 7$"
+                  "empfehlungen": [
+                    "$7 \\cdot 8 = 56$",
+                    "$56 : 8 = 7$"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz6-uz2-uuz5",
                   "titel": "Nachbaraufgaben",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz6-uz2-uuz6",
                   "titel": "Aufgabenfamilien",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz6-uz2-uuz7",
                   "titel": "Verdoppeln und Halbieren",
-                  "text": "$4 \\cdot 9 = 2 \\cdot 9 + 2 \\cdot 9$"
+                  "empfehlungen": [
+                    "$4 \\cdot 9 = 2 \\cdot 9 + 2 \\cdot 9$"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz6-uz2-uuz8",
                   "titel": "gegensinniges und gleichsinniges Verändern",
-                  "text": "$6 \\cdot 5 = 3 \\cdot 10$"
+                  "empfehlungen": [
+                    "$6 \\cdot 5 = 3 \\cdot 10$"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz6-uz3",
               "titel": "Probieren, Begründen und Bewerten von unterschiedlichen Lösungswegen",
-              "text": "mathematische Aussagen hinterfragen; auf Korrektheit prüfen; Begründungen formulieren und nachvollziehen",
+              "empfehlungen": [
+                "mathematische Aussagen hinterfragen",
+                "auf Korrektheit prüfen",
+                "Begründungen formulieren und nachvollziehen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz6-uz4",
               "titel": "Verwenden der Fachbegriffe: Multiplikation, mal, multiplizieren, Vielfaches, vervielfachen, Produkt, Faktor, Quadratzahl, Division, geteilt durch, dividieren, Teiler, teilen, Dividend, Divisor, Quotient, verdoppeln, halbieren, Tauschaufgabe, Umkehraufgabe, Aufgabenfamilie, Nachbaraufgabe, Kernaufgabe",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1279,13 +1587,17 @@
             {
               "id": "mathematik-gs-1-2-lb2-lz7-uz1",
               "titel": "Lösen von Multiplikations- und Divisionsaufgaben mit 2, 5 und 10",
-              "text": "Lern- und Übungssoftware",
+              "empfehlungen": [
+                "Lern- und Übungssoftware"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz7-uz2",
               "titel": "Nutzen von Strategien zur Vernetzung",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1303,25 +1615,45 @@
             {
               "id": "mathematik-gs-1-2-lb2-lz8-uz1",
               "titel": "Stellen von Fragen, die mit mathematischen Mitteln bearbeitet werden können",
-              "text": "lebensweltlichen Bezug herstellen; Wetter, Verkehr, Schule, Gesundheit; überbestimmte, unterbestimmte und unrealistische Aufgaben",
+              "empfehlungen": [
+                "lebensweltlichen Bezug herstellen",
+                "Wetter, Verkehr, Schule, Gesundheit",
+                "überbestimmte, unterbestimmte und unrealistische Aufgaben"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz8-uz2",
               "titel": "Modellieren unter Nutzung von Skizzen, Tabellen, Termen, Gleichungen",
-              "text": "Lösen von Gleichungen durch Probieren; einfache, alltagsnahe funktionale Beziehungen in Sachsituationen beschreiben; Menge-Preis; Halbieren-Verdoppeln",
+              "empfehlungen": [
+                "Lösen von Gleichungen durch Probieren",
+                "einfache, alltagsnahe funktionale Beziehungen in Sachsituationen beschreiben",
+                "Menge-Preis; Halbieren-Verdoppeln"
+              ],
+              "verweise": [
+                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang",
+                "LB Größen und Messen"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz8-uz3",
               "titel": "Erfinden von Sachaufgaben zu vorgegebenen Rechenaufgaben",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz8-uz4",
               "titel": "Beschreiben von Mustern und Strategien in Spielen",
-              "text": "Nim-Spiel, Würfelspiele",
+              "empfehlungen": [
+                "Nim-Spiel, Würfelspiele"
+              ],
+              "verweise": [
+                "LB Daten und Zufall",
+                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              ],
               "unterunterziele": []
             }
           ]
@@ -1348,58 +1680,83 @@
             {
               "id": "mathematik-gs-1-2-lb3-lz1-uz1",
               "titel": "Erfassen, Vergleichen, Ordnen und Darstellen von Geldbeträgen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb3-lz1-uz1-uuz1",
                   "titel": "Euro und Cent",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb3-lz1-uz1-uuz2",
                   "titel": "mit zwei Einheiten",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb3-lz1-uz1-uuz3",
                   "titel": "Stellenwerttafel",
-                  "text": "Analogie zur Bündelung; 100 Einer sind 1 Hunderter"
+                  "empfehlungen": [
+                    "Analogie zur Bündelung",
+                    "100 Einer sind 1 Hunderter"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb3-lz1-uz1-uuz4",
                   "titel": "in Kommaschreibweise",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz1-uz2",
               "titel": "Aufbauen von Stützpunktvorstellungen und Stützpunktwissen zu Geldbeträgen",
-              "text": "typische Repräsentanten: Münzen und Scheine, Preise von Waren; Beziehungen zwischen Preisen verschiedener Waren; Intervalle zu Repräsentanten: Ein Buch kostet 10 Euro bis 20 Euro.",
+              "empfehlungen": [
+                "typische Repräsentanten: Münzen und Scheine, Preise von Waren",
+                "Beziehungen zwischen Preisen verschiedener Waren",
+                "Intervalle zu Repräsentanten: Ein Buch kostet 10 Euro bis 20 Euro."
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz1-uz3",
               "titel": "Wechseln von Geld als grundlegendes Prinzip",
-              "text": "Analogie zum Kardinalzahlbegriff",
+              "empfehlungen": [
+                "Analogie zum Kardinalzahlbegriff"
+              ],
+              "verweise": [
+                "LB Zahl und Operation"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz1-uz4",
               "titel": "Wählen von passenden Einheiten und Umrechnen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz1-uz5",
               "titel": "Lösen von Sachaufgaben mit einfacher Struktur und Rechnen mit Geldwerten in Sachsituationen",
-              "text": "Menge-Preis-Beziehung",
+              "empfehlungen": [
+                "Menge-Preis-Beziehung"
+              ],
+              "verweise": [
+                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz1-uz6",
               "titel": "Verwenden der Fachbegriffe: Euro (€), Cent (ct), „… ist teurer als …“, „… ist billiger als …“, „… kostet mehr als …“, „… kostet weniger als …“",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1417,64 +1774,88 @@
             {
               "id": "mathematik-gs-1-2-lb3-lz2-uz1",
               "titel": "Erfassen, Vergleichen, Ordnen und Darstellen von Längen",
-              "text": "direktes und indirektes Vergleichen",
+              "empfehlungen": [
+                "direktes und indirektes Vergleichen"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb3-lz2-uz1-uuz1",
                   "titel": "Millimeter, Zentimeter, Dezimeter, Meter",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb3-lz2-uz1-uuz2",
                   "titel": "mit einer Einheit",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb3-lz2-uz1-uuz3",
                   "titel": "mit zwei Einheiten",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb3-lz2-uz1-uuz4",
                   "titel": "in Kommaschreibweise",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz2-uz2",
               "titel": "sachadäquates Messen von Längen mit den Messinstrumenten Lineal und Maßband",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [
+                "WE, Kl. 1/2, LB 2"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz2-uz3",
               "titel": "Aufbauen von Stützpunktvorstellungen und Stützpunktwissen zu Längen",
-              "text": "typische Repräsentanten: Daumenbreite, Schrittlänge, Türbreite",
+              "empfehlungen": [
+                "typische Repräsentanten: Daumenbreite, Schrittlänge, Türbreite"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz2-uz4",
               "titel": "Schätzen von Längen",
-              "text": "Stützpunktvorstellungen nutzen",
+              "empfehlungen": [
+                "Stützpunktvorstellungen nutzen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz2-uz5",
               "titel": "Wählen von passenden Einheiten und Umrechnen in benachbarte Maßeinheiten",
-              "text": "entscheiden können, welche die größere Einheit ist; veränderte Zahlenwerte bei gleich bleibenden Strecken erkennen",
+              "empfehlungen": [
+                "entscheiden können, welche die größere Einheit ist",
+                "veränderte Zahlenwerte bei gleich bleibenden Strecken erkennen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz2-uz6",
               "titel": "Lösen von Sachaufgaben mit einfacher Struktur und Rechnen mit Längen in Sachsituationen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [
+                "LB Zahl und Operation"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz2-uz7",
               "titel": "Verwenden der Fachbegriffe: Länge, Millimeter (mm), Zentimeter (cm), Dezimeter (dm), Meter (m), „… ist länger als …“, „… ist kürzer als …“",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1492,88 +1873,121 @@
             {
               "id": "mathematik-gs-1-2-lb3-lz3-uz1",
               "titel": "Erkunden von Uhren und Kalendern als Zeitmesser",
-              "text": "Zeitdauerbegriff durch das Beobachten und Vergleichen von Vorgängen erfassen; analoge und digitale Uhren, Kalender, Jahreskreis",
+              "empfehlungen": [
+                "Zeitdauerbegriff durch das Beobachten und Vergleichen von Vorgängen erfassen",
+                "analoge und digitale Uhren, Kalender, Jahreskreis"
+              ],
+              "verweise": [
+                "WE, Kl. 1/2, LB 2"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz3-uz2",
               "titel": "Erfassen, Vergleichen, Ordnen und Darstellen von Zeitspannen",
-              "text": "direktes und indirektes Vergleichen",
+              "empfehlungen": [
+                "direktes und indirektes Vergleichen"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb3-lz3-uz2-uuz1",
                   "titel": "Minuten und Stunden",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb3-lz3-uz2-uuz2",
                   "titel": "Tag, Woche, Monat, Jahr",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz3-uz3",
               "titel": "Erfassen und Darstellen von Zeitpunkten",
-              "text": "Schreibung der Uhrzeit nach DIN 5008; 12:00 Uhr; 07:30 Uhr; 9 Uhr",
+              "empfehlungen": [
+                "Schreibung der Uhrzeit nach DIN 5008",
+                "12:00 Uhr; 07:30 Uhr; 9 Uhr"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb3-lz3-uz3-uuz1",
                   "titel": "5 - Minuten-Genauigkeit",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb3-lz3-uz3-uuz2",
                   "titel": "Ablesen und Angeben des Datums am Kalender",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": [
+                    "SU, Kl. 1/2, LB 5, 6"
+                  ]
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz3-uz4",
               "titel": "sachadäquates Messen von Zeitspannen mit den Messinstrumenten Uhr und Kalender",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz3-uz5",
               "titel": "Aufbauen von Stützpunktvorstellungen und Stützpunktwissen zu Zeitspannen",
-              "text": "typische Repräsentanten: Stunden an einem Unterrichtstag, Dauer von Tätigkeiten, 5 - Minuten-Pause",
+              "empfehlungen": [
+                "typische Repräsentanten: Stunden an einem Unterrichtstag, Dauer von Tätigkeiten, 5 - Minuten-Pause"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz3-uz6",
               "titel": "Schätzen von Zeitspannen",
-              "text": "Stützpunktvorstellungen nutzen",
+              "empfehlungen": [
+                "Stützpunktvorstellungen nutzen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz3-uz7",
               "titel": "Wählen von passenden Einheiten und Umrechnen in benachbarte Einheiten",
-              "text": "entscheiden können, welche die größere Einheit ist",
+              "empfehlungen": [
+                "entscheiden können, welche die größere Einheit ist"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz3-uz8",
               "titel": "Lösen von Sachaufgaben mit einfacher Struktur und Rechnen mit Zeitspannen in Sachsituationen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb3-lz3-uz8-uuz1",
                   "titel": "Anfangs- und Endzeitpunkte sind volle Stunden",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb3-lz3-uz8-uuz2",
                   "titel": "Anfangs- und Endzeitpunkte liegen innerhalb derselben Stunde",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb3-lz3-uz9",
               "titel": "Verwenden der Fachbegriffe: Stunde (h), Minute (min), Tag, Woche, Monat, Jahr, Uhr, Kalender, „… dauert kürzer als …“, „… dauert länger als …“",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1600,25 +2014,32 @@
             {
               "id": "mathematik-gs-1-2-lb4-lz1-uz1",
               "titel": "Sammeln und Ordnen von Daten",
-              "text": "einfache Umfragen durchführen; Strichlisten und Schaubilder erstellen",
+              "empfehlungen": [
+                "einfache Umfragen durchführen",
+                "Strichlisten und Schaubilder erstellen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb4-lz1-uz2",
               "titel": "Erstellen und Ausfüllen von Tabellen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb4-lz1-uz3",
               "titel": "Erstellen von Säulendiagramm und Balkendiagramm",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb4-lz1-uz4",
               "titel": "Verwenden der Fachbegriffe: Tabelle, Spalte, Zeile, Zelle, Kopfspalte, Kopfzeile, Säulen-, Balkendiagramm, Achse",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1636,13 +2057,15 @@
             {
               "id": "mathematik-gs-1-2-lb4-lz2-uz1",
               "titel": "Entnehmen von konkreten Werten aus einer Tabelle oder einem Schaubild",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb4-lz2-uz2",
               "titel": "Vergleichen von Werten innerhalb einer Tabelle oder eines Diagramms",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1660,19 +2083,25 @@
             {
               "id": "mathematik-gs-1-2-lb4-lz3-uz1",
               "titel": "Finden und Darstellen von Kombinationen",
-              "text": "alle Kombinationen gemeinsam finden; geordnete Listen und Tabellen",
+              "empfehlungen": [
+                "alle Kombinationen gemeinsam finden",
+                "geordnete Listen und Tabellen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb4-lz3-uz2",
               "titel": "Beschreiben von eigenen Lösungswegen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb4-lz3-uz3",
               "titel": "Verwenden des Fachbegriffs: Kombination",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1690,19 +2119,28 @@
             {
               "id": "mathematik-gs-1-2-lb4-lz4-uz1",
               "titel": "Durchführen von einfachen Zufallsexperimenten",
-              "text": "frequentistischer und geometrischer Zugang; asymmetrische Zufallsgeneratoren wie Glücksschweine; spielerische erste Erfahrungen mit dem Zufall",
+              "empfehlungen": [
+                "frequentistischer und geometrischer Zugang",
+                "asymmetrische Zufallsgeneratoren wie Glücksschweine",
+                "spielerische erste Erfahrungen mit dem Zufall"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb4-lz4-uz2",
               "titel": "Ziehen von eindeutigen Schlüssen zu Ereignissen",
-              "text": "mögliche Ziehungen begründen",
+              "empfehlungen": [
+                "mögliche Ziehungen begründen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-1-2-lb4-lz4-uz3",
               "titel": "Verwenden der Fachbegriffe: sicher, möglich, unmöglich, Zufall",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1729,44 +2167,70 @@
             {
               "id": "mathematik-gs-3-lb1-lz1-uz1",
               "titel": "Beschreiben von Lagebeziehungen und Wegen aus unterschiedlichen Perspektiven",
-              "text": "gedanklich und in realen räumlichen Situationen",
+              "empfehlungen": [
+                "gedanklich und in realen räumlichen Situationen"
+              ],
+              "verweise": [
+                "SU, Kl. 3, LB 5",
+                "SPO"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb1-lz1-uz2",
               "titel": "Nutzen von ebenen Darstellungen",
-              "text": "Wege, Pläne, Ansichten",
+              "empfehlungen": [
+                "Wege, Pläne, Ansichten"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb1-lz1-uz3",
               "titel": "Herstellen von Würfelgebäuden nach Bauplänen und umgekehrt",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb1-lz1-uz3-uuz1",
                   "titel": "Zueinander-in-Beziehung-Setzen von Würfelgebäude und Bauplan",
-                  "text": "Baupläne lesen, eigene Pläne entwerfen"
+                  "empfehlungen": [
+                    "Baupläne lesen, eigene Pläne entwerfen"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb1-lz1-uz3-uuz2",
                   "titel": "Verändern",
-                  "text": "Zerlegen, Zusammensetzen, Umbauen"
+                  "empfehlungen": [
+                    "Zerlegen, Zusammensetzen, Umbauen"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb1-lz1-uz3-uuz3",
                   "titel": "Ergänzen zum vollständigen Quader",
-                  "text": "Anzahl fehlender Würfel ermitteln"
+                  "empfehlungen": [
+                    "Anzahl fehlender Würfel ermitteln"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb1-lz1-uz3-uuz4",
                   "titel": "Erkennen von Mustern und Strukturen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb1-lz1-uz3-uuz5",
                   "titel": "Bestimmen von Anzahlen",
-                  "text": "Zuordnen von Rechenoperationen und Termen"
+                  "empfehlungen": [
+                    "Zuordnen von Rechenoperationen und Termen"
+                  ],
+                  "verweise": [
+                    "LB Zahl und Operation",
+                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+                  ]
                 }
               ]
             }
@@ -1785,22 +2249,31 @@
             {
               "id": "mathematik-gs-3-lb1-lz2-uz1",
               "titel": "Zeichnen von Geraden und Strecken",
-              "text": "Genauigkeit, Sorgfalt, Millimetergenauigkeit; Zeichengeräte Lineal, Geometriedreieck",
+              "empfehlungen": [
+                "Genauigkeit, Sorgfalt, Millimetergenauigkeit",
+                "Zeichengeräte Lineal, Geometriedreieck"
+              ],
+              "verweise": [
+                "WE, Kl. 3, LB 2"
+              ],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb1-lz2-uz1-uuz1",
                   "titel": "parallel zueinander",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb1-lz2-uz1-uuz2",
                   "titel": "senkrecht zueinander",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb1-lz2-uz1-uuz3",
                   "titel": "schneiden einander",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             }
@@ -1819,34 +2292,47 @@
             {
               "id": "mathematik-gs-3-lb1-lz3-uz1",
               "titel": "Erkennen, Benennen, Beschreiben, Vergleichen und Darstellen",
-              "text": "in der Umwelt, Geometriebrett",
+              "empfehlungen": [
+                "in der Umwelt, Geometriebrett"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb1-lz3-uz1-uuz1",
                   "titel": "Parallelogramm",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb1-lz3-uz1-uuz2",
                   "titel": "Eigenschaften",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb1-lz3-uz1-uuz3",
                   "titel": "Zeichnen verschiedener Vierecke und Dreiecke",
-                  "text": "Freihandzeichnung, Lineal, Geometriedreieck; Dreiecke mit rechtem Winkel"
+                  "empfehlungen": [
+                    "Freihandzeichnung, Lineal, Geometriedreieck",
+                    "Dreiecke mit rechtem Winkel"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb1-lz3-uz1-uuz4",
                   "titel": "Ergänzen",
-                  "text": "unvollständige Vierecke, Dreiecke"
+                  "empfehlungen": [
+                    "unvollständige Vierecke, Dreiecke"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-3-lb1-lz3-uz2",
               "titel": "Verwenden des Fachbegriffs: Parallelogramm",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1864,44 +2350,58 @@
             {
               "id": "mathematik-gs-3-lb1-lz4-uz1",
               "titel": "Erfassen von Flächeninhalt und Umfang",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb1-lz4-uz1-uuz1",
                   "titel": "Vergleichen von Flächeninhalten",
-                  "text": "direktes Vergleichen durch Übereinanderlegen"
+                  "empfehlungen": [
+                    "direktes Vergleichen durch Übereinanderlegen"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb1-lz4-uz1-uuz2",
                   "titel": "Zerlegen von Flächen in vergleichbare Teilfiguren",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb1-lz4-uz1-uuz3",
                   "titel": "Ergänzen, Zusammensetzen von Flächen",
-                  "text": "flächengleiche Figuren"
+                  "empfehlungen": [
+                    "flächengleiche Figuren"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb1-lz4-uz1-uuz4",
                   "titel": "Auszählen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb1-lz4-uz1-uuz5",
                   "titel": "Schätzen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb1-lz4-uz1-uuz6",
                   "titel": "Bestimmen und Vergleichen von Umfängen",
-                  "text": "mit einem Faden"
+                  "empfehlungen": [
+                    "mit einem Faden"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-3-lb1-lz4-uz2",
               "titel": "Verwenden der Fachbegriffe: Flächeninhalt, Umfang",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1919,41 +2419,53 @@
             {
               "id": "mathematik-gs-3-lb1-lz5-uz1",
               "titel": "Erkennen, Benennen, Beschreiben, Darstellen und Herstellen weiterer Körper",
-              "text": "in der Umwelt entdecken; Vollmodelle, Flächenmodelle, Kantenmodelle",
+              "empfehlungen": [
+                "in der Umwelt entdecken",
+                "Vollmodelle, Flächenmodelle, Kantenmodelle"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb1-lz5-uz1-uuz1",
                   "titel": "Pyramide",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb1-lz5-uz1-uuz2",
                   "titel": "Kegel",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb1-lz5-uz1-uuz3",
                   "titel": "Zylinder",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-3-lb1-lz5-uz2",
               "titel": "Vergleichen von Eigenschaften",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb1-lz5-uz3",
               "titel": "Erkennen von Körpern aus unterschiedlichen Blickwinkeln",
-              "text": "Vorstellungsvermögen durch gedankliches Operieren ausbilden",
+              "empfehlungen": [
+                "Vorstellungsvermögen durch gedankliches Operieren ausbilden"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb1-lz5-uz4",
               "titel": "Verwenden der Fachbegriffe: Pyramide, Kegel, Zylinder, Spitze",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -1971,19 +2483,25 @@
             {
               "id": "mathematik-gs-3-lb1-lz6-uz1",
               "titel": "Herstellen, Zeichnen und Prüfen von Würfel- und Quadernetzen",
-              "text": "handelnd und in der Vorstellung; Falten, Kippen",
+              "empfehlungen": [
+                "handelnd und in der Vorstellung",
+                "Falten, Kippen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb1-lz6-uz2",
               "titel": "Beschreiben von Eigenschaften von Würfel- und Quadernetzen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb1-lz6-uz3",
               "titel": "Verwenden der Fachbegriffe: Würfelnetz, Quadernetz",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2001,19 +2519,24 @@
             {
               "id": "mathematik-gs-3-lb1-lz7-uz1",
               "titel": "Entwickeln, Beschreiben und Fortsetzen von Bandornamenten",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [
+                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb1-lz7-uz2",
               "titel": "Nutzen von Achsen-, Schiebe- und Drehsymmetrie",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb1-lz7-uz3",
               "titel": "Verwenden der Fachbegriffe: gespiegelt, gedreht, verschoben",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2043,24 +2566,32 @@
             {
               "id": "mathematik-gs-3-lb2-lz1-uz1",
               "titel": "Erkennen von Zahlen in der Umwelt in ihrer Bedeutungsvielfalt",
-              "text": "Lebensweltbezug",
+              "empfehlungen": [
+                "Lebensweltbezug"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb2-lz1-uz1-uuz1",
                   "titel": "Lesen und Sprechen von Zahlen und Zahlwörtern",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz1-uz1-uuz2",
                   "titel": "Schreiben von Zahlen und Zahlwörtern",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-3-lb2-lz1-uz2",
               "titel": "Vernetzen von Darstellungen",
-              "text": "flexibles Wechseln zwischen Handlung, Bild, Sprache, Symbol und Sachsituation",
+              "empfehlungen": [
+                "flexibles Wechseln zwischen Handlung, Bild, Sprache, Symbol und Sachsituation"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2080,49 +2611,69 @@
             {
               "id": "mathematik-gs-3-lb2-lz2-uz1",
               "titel": "Nutzen von Strukturen in arithmetischen Zahldarstellungen und Anschauungsmitteln",
-              "text": "Rechenstrich, Zahlenstrahl, Mehrsystemmaterial",
+              "empfehlungen": [
+                "Rechenstrich, Zahlenstrahl, Mehrsystemmaterial"
+              ],
+              "verweise": [
+                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              ],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb2-lz2-uz1-uuz1",
                   "titel": "Bilden, Zerlegen und Darstellen von Zahlen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz2-uz1-uuz2",
                   "titel": "Vorwärts- und Rückwärtszählen in Schritten",
-                  "text": "auch mit beliebiger Startzahl"
+                  "empfehlungen": [
+                    "auch mit beliebiger Startzahl"
+                  ],
+                  "verweise": [
+                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+                  ]
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz2-uz1-uuz3",
                   "titel": "Vergleichen und Ordnen von Zahlen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz2-uz1-uuz4",
                   "titel": "Vorgänger und Nachfolger",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz2-uz1-uuz5",
                   "titel": "Nachbarzehner und -hunderter",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz2-uz1-uuz6",
                   "titel": "das Doppelte, die Hälfte",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz2-uz1-uuz7",
                   "titel": "Runden",
-                  "text": "Rundungsregel; ist angenähert, Zeichen $\\approx$"
+                  "empfehlungen": [
+                    "Rundungsregel",
+                    "ist angenähert, Zeichen $\\approx$"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-3-lb2-lz2-uz2",
               "titel": "Vernetzen von Darstellungen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2142,35 +2693,52 @@
             {
               "id": "mathematik-gs-3-lb2-lz3-uz1",
               "titel": "Darstellen von Zahlen im dekadischen Positionssystem",
-              "text": "Nutzen von Mehrsystemmaterial",
+              "empfehlungen": [
+                "Nutzen von Mehrsystemmaterial"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb2-lz3-uz1-uuz1",
                   "titel": "Bündelungsprinzip",
-                  "text": "Schätzen; dekadisches Bündeln und Entbündeln; geschickte Anzahlermittlung"
+                  "empfehlungen": [
+                    "Schätzen",
+                    "dekadisches Bündeln und Entbündeln",
+                    "geschickte Anzahlermittlung"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz3-uz1-uuz2",
                   "titel": "Stellenwertprinzip",
-                  "text": "Erweitern der Stellenwerttafel (T, H, Z, E); $348 \\rightarrow 3\\ H\\ 4\\ Z\\ 8\\ E$; Zahlen als Summe von Vielfachen; Zahlwort, Stellenwertkarten"
+                  "empfehlungen": [
+                    "Erweitern der Stellenwerttafel (T, H, Z, E)",
+                    "$348 \\rightarrow 3\\ H\\ 4\\ Z\\ 8\\ E$",
+                    "Zahlen als Summe von Vielfachen",
+                    "Zahlwort, Stellenwertkarten"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz3-uz1-uuz3",
                   "titel": "Bedeutung der Null",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-3-lb2-lz3-uz2",
               "titel": "Vernetzen von Darstellungen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb2-lz3-uz3",
               "titel": "Verwenden der Fachbegriffe: Tausender, Runden",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2190,35 +2758,54 @@
             {
               "id": "mathematik-gs-3-lb2-lz4-uz1",
               "titel": "Lösen von Additions- und Subtraktionsaufgaben im Zahlenraum bis 1 000 durch Nutzen von Strategien",
-              "text": "Nutzen von Lern- und Übungssoftware",
+              "empfehlungen": [
+                "Nutzen von Lern- und Übungssoftware"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb2-lz4-uz2",
               "titel": "Beschreiben, Vergleichen und Bewerten von verschiedenen Rechenwegen und Notationsformen",
-              "text": "Rechenwege finden, erklären und berichtigen; Vermeiden jeder zu schnellen Normierung von Lösungswegen und Notationen",
+              "empfehlungen": [
+                "Rechenwege finden, erklären und berichtigen",
+                "Vermeiden jeder zu schnellen Normierung von Lösungswegen und Notationen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb2-lz4-uz3",
               "titel": "Kontrolle von Lösungen durch Umkehroperation",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb2-lz4-uz4",
               "titel": "Erkennen, Beschreiben und Fortsetzen von arithmetischen Mustern",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb2-lz4-uz4-uuz1",
                   "titel": "Untersuchen von Zahlenfolgen",
-                  "text": "anspruchsvolle Bildungsregeln; Startzahlen nach Regeln verändern; Fibonacci-Folge"
+                  "empfehlungen": [
+                    "anspruchsvolle Bildungsregeln",
+                    "Startzahlen nach Regeln verändern",
+                    "Fibonacci-Folge"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz4-uz4-uuz2",
                   "titel": "strukturierte Aufgabenformate",
-                  "text": "Zahlenmauern mit vorgegebener Zielzahl, Zahlenketten, Mal-Plus-Häuser"
+                  "empfehlungen": [
+                    "Zahlenmauern mit vorgegebener Zielzahl, Zahlenketten, Mal-Plus-Häuser"
+                  ],
+                  "verweise": [
+                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+                  ]
                 }
               ]
             }
@@ -2241,13 +2828,15 @@
             {
               "id": "mathematik-gs-3-lb2-lz5-uz1",
               "titel": "Veranschaulichen des Bündelns beim Übertrag",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb2-lz5-uz2",
               "titel": "Beschreiben des Additionsalgorithmus’",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2269,13 +2858,17 @@
             {
               "id": "mathematik-gs-3-lb2-lz6-uz1",
               "titel": "Veranschaulichen des Entbündelns im Minuenden",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb2-lz6-uz2",
               "titel": "Beschreiben des Subtraktionsalgorithmus’",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [
+                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              ],
               "unterunterziele": []
             }
           ]
@@ -2295,82 +2888,124 @@
             {
               "id": "mathematik-gs-3-lb2-lz7-uz1",
               "titel": "Lösen von Multiplikations- und Divisionsaufgaben",
-              "text": "Lösen durch Zurückführen auf Kernaufgaben und bekannter Strategien",
+              "empfehlungen": [
+                "Lösen durch Zurückführen auf Kernaufgaben und bekannter Strategien"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb2-lz7-uz1-uuz1",
                   "titel": "Multiplikation mit Vielfachen von 10",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz7-uz1-uuz2",
                   "titel": "Beziehung zwischen Multiplikation und Division",
-                  "text": "Aufgabenfamilien"
+                  "empfehlungen": [
+                    "Aufgabenfamilien"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz7-uz1-uuz3",
                   "titel": "Nachbaraufgaben",
-                  "text": "$10 \\cdot 8 = 80$; $11 \\cdot 8 = 88$"
+                  "empfehlungen": [
+                    "$10 \\cdot 8 = 80$",
+                    "$11 \\cdot 8 = 88$"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz7-uz1-uuz4",
                   "titel": "gleichsinniges und gegensinniges Verändern",
-                  "text": "$135 : 5 = 270 : 10$; $24 \\cdot 25 = 6 \\cdot 100$"
+                  "empfehlungen": [
+                    "$135 : 5 = 270 : 10$",
+                    "$24 \\cdot 25 = 6 \\cdot 100$"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz7-uz1-uuz5",
                   "titel": "Zerlegen des Faktors bzw. Dividenden",
-                  "text": "gestütztes Kopfrechnen bzw. halbschriftliches Rechnen"
+                  "empfehlungen": [
+                    "gestütztes Kopfrechnen bzw. halbschriftliches Rechnen"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz7-uz1-uuz6",
                   "titel": "Teilbarkeit einer Zahl",
-                  "text": "Klärung des Restes am konkreten Sachverhalt"
+                  "empfehlungen": [
+                    "Klärung des Restes am konkreten Sachverhalt"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz7-uz1-uuz7",
                   "titel": "Teilbarkeitsregeln",
-                  "text": "2, 3, 5, 9, 10 und 100"
+                  "empfehlungen": [
+                    "2, 3, 5, 9, 10 und 100"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz7-uz1-uuz8",
                   "titel": "Quersumme zur Teilbarkeit 9 herleiten",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz7-uz1-uuz9",
                   "titel": "Bilden von Bruchteilen",
-                  "text": "die Hälfte, ein Viertel, drei Viertel von ..., handlungsorientiert, flächige Darstellung"
+                  "empfehlungen": [
+                    "die Hälfte, ein Viertel, drei Viertel von ..., handlungsorientiert, flächige Darstellung"
+                  ],
+                  "verweise": [
+                    "LB Raum und Form"
+                  ]
                 }
               ]
             },
             {
               "id": "mathematik-gs-3-lb2-lz7-uz2",
               "titel": "Kontrolle von Lösungen durch Umkehroperation",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb2-lz7-uz3",
               "titel": "Erkennen, Beschreiben und Fortsetzen von arithmetischen Mustern",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb2-lz7-uz3-uuz1",
                   "titel": "strukturierte Aufgabenformate",
-                  "text": "gegensinniges Verändern; $25 \\cdot 16 \\rightarrow 50 \\cdot 8 \\rightarrow 100 \\cdot 4$"
+                  "empfehlungen": [
+                    "gegensinniges Verändern",
+                    "$25 \\cdot 16 \\rightarrow 50 \\cdot 8 \\rightarrow 100 \\cdot 4$"
+                  ],
+                  "verweise": [
+                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+                  ]
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz7-uz3-uuz2",
                   "titel": "Nutzen von Entdeckerpäckchen zum Lösen multiplikativer Aufgaben",
-                  "text": "Mittel zum Forschen verwenden"
+                  "empfehlungen": [
+                    "Mittel zum Forschen verwenden"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-3-lb2-lz7-uz4",
               "titel": "Verwenden der Fachbegriffe: Quersumme, teilbar, Teilbarkeitsregel",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2405,13 +3040,17 @@
             {
               "id": "mathematik-gs-3-lb2-lz9-uz1",
               "titel": "Finden und Erklären von Rechenvorteilen und Rechenfehlern",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb2-lz9-uz2",
               "titel": "Nutzen der Vorrangregel beim Rechnen mit zwei unterschiedlichen Rechenoperationen",
-              "text": "Punkt- vor Strichrechnung",
+              "empfehlungen": [
+                "Punkt- vor Strichrechnung"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2432,13 +3071,17 @@
             {
               "id": "mathematik-gs-3-lb2-lz10-uz1",
               "titel": "Veranschaulichen des stellenweisen Multiplizierens",
-              "text": "Stellenwerttafel",
+              "empfehlungen": [
+                "Stellenwerttafel"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb2-lz10-uz2",
               "titel": "Beschreiben des Multiplikationsalgorithmus’",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2456,13 +3099,17 @@
             {
               "id": "mathematik-gs-3-lb2-lz11-uz1",
               "titel": "Eingrenzen von Ergebnissen durch Überschlagsbildung",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb2-lz11-uz2",
               "titel": "Kontrollieren von Lösungen durch Umkehroperation",
-              "text": "Gewohnheit zur Selbstkontrolle",
+              "empfehlungen": [
+                "Gewohnheit zur Selbstkontrolle"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2480,53 +3127,73 @@
             {
               "id": "mathematik-gs-3-lb2-lz12-uz1",
               "titel": "Erstellen von Lösungsansätzen",
-              "text": "Sachaufgaben; einfache funktionale Beziehungen in Tabellen darstellen",
+              "empfehlungen": [
+                "Sachaufgaben",
+                "einfache funktionale Beziehungen in Tabellen darstellen"
+              ],
+              "verweise": [
+                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              ],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb2-lz12-uz1-uuz1",
                   "titel": "Anstellen von Vermutungen zur Lösbarkeit und zur Lösung",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz12-uz1-uuz2",
                   "titel": "Skizzieren von Sachverhalten",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-3-lb2-lz12-uz2",
               "titel": "Realisieren von Lösungsplänen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb2-lz12-uz3",
               "titel": "Interpretieren und Reflektieren von Ergebnissen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb2-lz12-uz3-uuz1",
                   "titel": "Einordnen und Werten von Lösung und Lösungsweg",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz12-uz3-uuz2",
                   "titel": "Diskutieren von Lösungswegen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-3-lb2-lz12-uz4",
               "titel": "Erkennen und Beschreiben von Zahlenspielen und Rechenstrategien",
-              "text": "Internetrecherche; Lern- und Übungssoftware, interaktive Knobelaufgaben",
+              "empfehlungen": [
+                "Internetrecherche",
+                "Lern- und Übungssoftware, interaktive Knobelaufgaben"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb2-lz12-uz5",
               "titel": "Beschreiben und Demonstrieren von Lösungsstrategien für Denk-, Scherz- und Legespiele",
-              "text": "Lösungswege ausprobieren; Spielanweisungen formulieren",
+              "empfehlungen": [
+                "Lösungswege ausprobieren",
+                "Spielanweisungen formulieren"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2553,13 +3220,17 @@
             {
               "id": "mathematik-gs-3-lb3-lz1-uz1",
               "titel": "Lösen von Sachaufgaben und Rechnen mit Geldbeträgen in Sachsituationen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [
+                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb3-lz1-uz2",
               "titel": "Nutzen von Tabellen und Diagrammen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2577,63 +3248,84 @@
             {
               "id": "mathematik-gs-3-lb3-lz2-uz1",
               "titel": "Erfassen, Vergleichen, Ordnen und Darstellen von Längen",
-              "text": "direktes und indirektes Vergleichen",
+              "empfehlungen": [
+                "direktes und indirektes Vergleichen"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb3-lz2-uz1-uuz1",
                   "titel": "Kilometer",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb3-lz2-uz1-uuz2",
                   "titel": "mit zwei Einheiten",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb3-lz2-uz1-uuz3",
                   "titel": "Stellenwerttafel",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb3-lz2-uz1-uuz4",
                   "titel": "in Kommaschreibweise",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb3-lz2-uz1-uuz5",
                   "titel": "Bruchteile",
-                  "text": "½ cm, ½ m, ½ km"
+                  "empfehlungen": [
+                    "½ cm, ½ m, ½ km"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-3-lb3-lz2-uz2",
               "titel": "sachadäquates Messen von Längen",
-              "text": "Messrad",
+              "empfehlungen": [
+                "Messrad"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb3-lz2-uz3",
               "titel": "Aufbauen von Stützpunktvorstellungen und Stützpunktwissen zur Länge Kilometer",
-              "text": "typischer Repräsentant: 1 km-Punkt von der eigenen Schule entfernt",
+              "empfehlungen": [
+                "typischer Repräsentant: 1 km-Punkt von der eigenen Schule entfernt"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb3-lz2-uz4",
               "titel": "Wählen von passenden Einheiten und Umrechnen in benachbarte Maßeinheiten",
-              "text": "entscheiden können, was die größere Einheit ist",
+              "empfehlungen": [
+                "entscheiden können, was die größere Einheit ist"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb3-lz2-uz5",
               "titel": "Lösen von Sachaufgaben und Rechnen mit Längen in Sachsituationen unter Nutzung von Skizzen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb3-lz2-uz6",
               "titel": "Verwenden des Fachbegriffes: Kilometer (km)",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2651,53 +3343,68 @@
             {
               "id": "mathematik-gs-3-lb3-lz3-uz1",
               "titel": "Erfassen, Vergleichen, Ordnen, Darstellen und Schätzen von Zeitspannen",
-              "text": "direktes und indirektes Vergleichen",
+              "empfehlungen": [
+                "direktes und indirektes Vergleichen"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb3-lz3-uz1-uuz1",
                   "titel": "Sekunde",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb3-lz3-uz1-uuz2",
                   "titel": "Sekunden- und Minutengenauigkeit",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb3-lz3-uz1-uuz3",
                   "titel": "Bruchteile",
-                  "text": "¼ h, ½ h, ¾ h"
+                  "empfehlungen": [
+                    "¼ h, ½ h, ¾ h"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-3-lb3-lz3-uz2",
               "titel": "Erfassen, Ordnen und Darstellen von Zeitpunkten in Minutengenauigkeit",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb3-lz3-uz3",
               "titel": "sachadäquates Messen von Zeitspannen und Ablesen von Zeitpunkten",
-              "text": "unterschiedliche Uhren",
+              "empfehlungen": [
+                "unterschiedliche Uhren"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb3-lz3-uz4",
               "titel": "Wählen von passenden Einheiten und Umrechnen über die jeweils benachbarte Einheit hinaus",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb3-lz3-uz5",
               "titel": "Lösen von Sachaufgaben und Rechnen mit Zeitspannen in Sachsituationen unter Nutzung von Tabellen, Skizzen und Diagrammen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb3-lz3-uz6",
               "titel": "Verwenden der Fachbegriffe: Sekunde (s), Zeitpunkt, Zeitspanne, „… ist früher als …“, „… ist später als …“",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2715,59 +3422,81 @@
             {
               "id": "mathematik-gs-3-lb3-lz4-uz1",
               "titel": "Erfassen, Vergleichen, Ordnen und Darstellen von Massen",
-              "text": "direktes und indirektes Vergleichen",
+              "empfehlungen": [
+                "direktes und indirektes Vergleichen"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb3-lz4-uz1-uuz1",
                   "titel": "Gramm und Kilogramm",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb3-lz4-uz1-uuz2",
                   "titel": "mit zwei Einheiten",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb3-lz4-uz1-uuz3",
                   "titel": "Bruchteil",
-                  "text": "½ kg"
+                  "empfehlungen": [
+                    "½ kg"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-3-lb3-lz4-uz2",
               "titel": "sachadäquates Wiegen von Massen",
-              "text": "analoge und digitale Waagen",
+              "empfehlungen": [
+                "analoge und digitale Waagen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb3-lz4-uz3",
               "titel": "Aufbauen von Stützpunktvorstellungen und Stützpunktwissen zu Massen",
-              "text": "typischer Repräsentant: Packung Mehl",
+              "empfehlungen": [
+                "typischer Repräsentant: Packung Mehl"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb3-lz4-uz4",
               "titel": "Schätzen von Massen",
-              "text": "Stützpunktvorstellungen nutzen",
+              "empfehlungen": [
+                "Stützpunktvorstellungen nutzen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb3-lz4-uz5",
               "titel": "Wählen von passenden Einheiten und Umrechnen in benachbarte Maßeinheiten",
-              "text": "entscheiden können, welche die größere Einheit ist",
+              "empfehlungen": [
+                "entscheiden können, welche die größere Einheit ist"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb3-lz4-uz6",
               "titel": "Lösen von einfachen Sachaufgaben und Rechnen mit der Größe Masse in Sachsituationen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb3-lz4-uz7",
               "titel": "Verwenden der Fachbegriffe: Masse, Gramm (g), Kilogramm (kg), „… ist schwerer als …“, „… ist leichter als …“",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2794,13 +3523,17 @@
             {
               "id": "mathematik-gs-3-lb4-lz1-uz1",
               "titel": "Anfertigen von Säulendiagrammen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [
+                "WK, SU"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb4-lz1-uz2",
               "titel": "Anfertigen von Balkendiagrammen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2818,13 +3551,17 @@
             {
               "id": "mathematik-gs-3-lb4-lz2-uz1",
               "titel": "Formulieren von Fragen und Heranziehen von Daten zur Beantwortung",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [
+                "LB Größen und Messen"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb4-lz2-uz2",
               "titel": "Entnehmen von konkreten Werten aus einem Fahrplan",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2842,25 +3579,37 @@
             {
               "id": "mathematik-gs-3-lb4-lz3-uz1",
               "titel": "Beschreiben und Vergleichen von Lösungsstrategien",
-              "text": "Strategien und Darstellungen anhand von eigenen Lösungen erarbeiten",
+              "empfehlungen": [
+                "Strategien und Darstellungen anhand von eigenen Lösungen erarbeiten"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb4-lz3-uz2",
               "titel": "Nutzen der Strategien Gegenpaarbildung und Tachometerprinzip",
-              "text": "binäre Darstellungen",
+              "empfehlungen": [
+                "binäre Darstellungen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb4-lz3-uz3",
               "titel": "Nutzen von Netzdarstellungen, Tabellen und geordneten Listen",
-              "text": "Lösungsstrategien vergleichen und beschreiben",
+              "empfehlungen": [
+                "Lösungsstrategien vergleichen und beschreiben"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb4-lz3-uz4",
               "titel": "Bestimmen von allen Kombinationen",
-              "text": "systematisches Probieren",
+              "empfehlungen": [
+                "systematisches Probieren"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2878,25 +3627,37 @@
             {
               "id": "mathematik-gs-3-lb4-lz4-uz1",
               "titel": "Anstellen von Vermutungen über den Ausgang von Zufallsexperimenten",
-              "text": "klassischer Zugang; symmetrische Zufallsgeneratoren: Urne, Glücksrad, Würfel; eigene Glücksspiele erfinden",
+              "empfehlungen": [
+                "klassischer Zugang",
+                "symmetrische Zufallsgeneratoren: Urne, Glücksrad, Würfel",
+                "eigene Glücksspiele erfinden"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb4-lz4-uz2",
               "titel": "handelndes Überprüfen von Vermutungen",
-              "text": "Wahrscheinlichkeit auf sicher, möglich und unmöglich prüfen",
+              "empfehlungen": [
+                "Wahrscheinlichkeit auf sicher, möglich und unmöglich prüfen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb4-lz4-uz3",
               "titel": "Ordnen von Ereignissen nach ihrer Wahrscheinlichkeit",
-              "text": "Wahrscheinlichkeiten auf einem Wahrscheinlichkeitsstreifen anordnen",
+              "empfehlungen": [
+                "Wahrscheinlichkeiten auf einem Wahrscheinlichkeitsstreifen anordnen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-3-lb4-lz4-uz4",
               "titel": "Verwenden der Fachbegriffe: wahrscheinlich, unwahrscheinlich",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2923,13 +3684,23 @@
             {
               "id": "mathematik-gs-4-lb1-lz1-uz1",
               "titel": "Erstellen von Wegeskizzen",
-              "text": "Schätzen von Entfernungen",
+              "empfehlungen": [
+                "Schätzen von Entfernungen"
+              ],
+              "verweise": [
+                "LB Größen und Messen",
+                "SU, Kl. 4"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb1-lz1-uz2",
               "titel": "Analysieren von Schrägbilddarstellungen aus verschiedenen Blickwinkeln",
-              "text": "Abbildungen überprüfen; verdeckte Teile der Grundfläche, Seitenansichten erkennen",
+              "empfehlungen": [
+                "Abbildungen überprüfen",
+                "verdeckte Teile der Grundfläche, Seitenansichten erkennen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2947,29 +3718,40 @@
             {
               "id": "mathematik-gs-4-lb1-lz2-uz1",
               "titel": "Erkennen, Benennen, Beschreiben, Vergleichen und Darstellen weiterer Vierecksarten: Trapez",
-              "text": "in der Umwelt, Geometriebrett",
+              "empfehlungen": [
+                "in der Umwelt, Geometriebrett"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-4-lb1-lz2-uz1-uuz1",
                   "titel": "Eigenschaften",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb1-lz2-uz1-uuz2",
                   "titel": "Zeichnen",
-                  "text": "Freihandzeichnung, Lineal, Geometriedreieck"
+                  "empfehlungen": [
+                    "Freihandzeichnung, Lineal, Geometriedreieck"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb1-lz2-uz1-uuz3",
                   "titel": "Ergänzen",
-                  "text": "unvollständige Trapeze"
+                  "empfehlungen": [
+                    "unvollständige Trapeze"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-4-lb1-lz2-uz2",
               "titel": "Verwenden des Fachbegriffs: Trapez",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -2987,13 +3769,18 @@
             {
               "id": "mathematik-gs-4-lb1-lz3-uz1",
               "titel": "Systematisieren von Vierecken",
-              "text": "Haus der Vierecke; auch Drachenviereck und Raute",
+              "empfehlungen": [
+                "Haus der Vierecke",
+                "auch Drachenviereck und Raute"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb1-lz3-uz2",
               "titel": "Klassifizieren von Vierecken",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3011,19 +3798,30 @@
             {
               "id": "mathematik-gs-4-lb1-lz4-uz1",
               "titel": "Zeichnen von Kreisen, Dreiecken, Vierecken in entsprechenden Mustern",
-              "text": "Genauigkeit, Sorgfalt; Muster erkennen, fortsetzen, systematisch verändern; Spiegelung von Kreismustern",
+              "empfehlungen": [
+                "Genauigkeit, Sorgfalt",
+                "Muster erkennen, fortsetzen, systematisch verändern",
+                "Spiegelung von Kreismustern"
+              ],
+              "verweise": [
+                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb1-lz4-uz2",
               "titel": "Unterscheiden von Dreiecken mit und ohne rechten Winkel",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb1-lz4-uz3",
               "titel": "Abbilden von ebenen Figuren durch Vergrößern und Verkleinern",
-              "text": "Gitterpapier",
+              "empfehlungen": [
+                "Gitterpapier"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3041,41 +3839,58 @@
             {
               "id": "mathematik-gs-4-lb1-lz5-uz1",
               "titel": "Erfassen, Vergleichen, Ordnen und Darstellen von Flächeninhalten und Umfängen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-4-lb1-lz5-uz1-uuz1",
                   "titel": "Zerlegen und Vergleichen von Figuren hinsichtlich des Flächeninhalts",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb1-lz5-uz1-uuz2",
                   "titel": "Ermitteln von Flächeninhalten durch Auslegen und Auszählen von Einheitsquadraten",
-                  "text": "geeignete Einheiten und Formen auswählen; Quadratmeter (m²), Quadratzentimeter (cm²)"
+                  "empfehlungen": [
+                    "geeignete Einheiten und Formen auswählen",
+                    "Quadratmeter (m²), Quadratzentimeter (cm²)"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb1-lz5-uz1-uuz3",
                   "titel": "Vergleichen, Messen und Berechnen des Umfangs",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB Größen und Messen",
+                    "LB Zahl und Operation"
+                  ]
                 }
               ]
             },
             {
               "id": "mathematik-gs-4-lb1-lz5-uz2",
               "titel": "Aufbauen von Stützpunktvorstellungen zum Flächeninhalt und Umfang",
-              "text": "typische Repräsentanten: DIN A4 Blatt, Fußballfeld, Stadionrunde",
+              "empfehlungen": [
+                "typische Repräsentanten: DIN A4 Blatt, Fußballfeld, Stadionrunde"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb1-lz5-uz3",
               "titel": "Schätzen von Flächeninhalten und Umfängen",
-              "text": "Stützpunktvorstellungen nutzen",
+              "empfehlungen": [
+                "Stützpunktvorstellungen nutzen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb1-lz5-uz4",
               "titel": "Verwenden des Fachbegriffs: Einheitsquadrat",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3093,19 +3908,30 @@
             {
               "id": "mathematik-gs-4-lb1-lz6-uz1",
               "titel": "Skizzieren von Körpern in Schrägbilddarstellungen",
-              "text": "Rasterpapier, Kästchenpapier mit Verkürzungsfaktor; Dreitafelprojektion mit der Schattenbox",
+              "empfehlungen": [
+                "Rasterpapier, Kästchenpapier mit Verkürzungsfaktor",
+                "Dreitafelprojektion mit der Schattenbox"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb1-lz6-uz2",
               "titel": "Bestimmen von Volumina durch Ermitteln der Anzahl von Einheitswürfeln in Quadern",
-              "text": "auch bei Würfeln als spezielle Quader",
+              "empfehlungen": [
+                "auch bei Würfeln als spezielle Quader"
+              ],
+              "verweise": [
+                "LB Zahl und Operation",
+                "LB Größen und Messen"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb1-lz6-uz3",
               "titel": "Zuordnen und Vergleichen von verschiedenen Körpernetzen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3123,13 +3949,20 @@
             {
               "id": "mathematik-gs-4-lb1-lz7-uz1",
               "titel": "Erkennen und Beschreiben von Eigenschaften der Achsen-, Schiebe- und Drehsymmetrie",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb1-lz7-uz2",
               "titel": "Entwickeln, Beschreiben, Fortsetzen und Verändern von Parkettierungen",
-              "text": "symmetrische Figuren herstellen; auch Fehlersuche",
+              "empfehlungen": [
+                "symmetrische Figuren herstellen",
+                "auch Fehlersuche"
+              ],
+              "verweise": [
+                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              ],
               "unterunterziele": []
             }
           ]
@@ -3158,24 +3991,35 @@
             {
               "id": "mathematik-gs-4-lb2-lz1-uz1",
               "titel": "Erkennen von Zahlen in der Umwelt in ihrer Bedeutungsvielfalt",
-              "text": "Lebensweltbezug, ganzheitliche Zugänge; Recherche, Präsentation und Auswertung von Informationen mit mathematischen Inhalten",
+              "empfehlungen": [
+                "Lebensweltbezug, ganzheitliche Zugänge",
+                "Recherche, Präsentation und Auswertung von Informationen mit mathematischen Inhalten"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-4-lb2-lz1-uz1-uuz1",
                   "titel": "Lesen und Sprechen von Zahlen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb2-lz1-uz1-uuz2",
                   "titel": "Schreiben von Zahlen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-4-lb2-lz1-uz2",
               "titel": "Erfassen und Darstellen des erweiterten Zahlenraums",
-              "text": "Technik des Annäherns durch schrittweise Vergrößerung ausgehend von einer vertrauten Zehnerpotenz, Proportionalität",
+              "empfehlungen": [
+                "Technik des Annäherns durch schrittweise Vergrößerung ausgehend von einer vertrauten Zehnerpotenz, Proportionalität"
+              ],
+              "verweise": [
+                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              ],
               "unterunterziele": []
             }
           ]
@@ -3195,37 +4039,51 @@
             {
               "id": "mathematik-gs-4-lb2-lz2-uz1",
               "titel": "Nutzen von Strukturen in arithmetischen Zahldarstellungen und Anschauungsmitteln",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-4-lb2-lz2-uz1-uuz1",
                   "titel": "Bilden, Zerlegen und Darstellen von Zahlen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb2-lz2-uz1-uuz2",
                   "titel": "Vorwärts- und Rückwärtszählen in Schritten",
-                  "text": "Überschreiten des nächsthöheren Stellenwertes; 1000, 10 000, ..."
+                  "empfehlungen": [
+                    "Überschreiten des nächsthöheren Stellenwertes",
+                    "1000, 10 000, ..."
+                  ],
+                  "verweise": [
+                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+                  ]
                 },
                 {
                   "id": "mathematik-gs-4-lb2-lz2-uz1-uuz3",
                   "titel": "Vergleichen und Ordnen von Zahlen",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb2-lz2-uz1-uuz4",
                   "titel": "Vorgänger und Nachfolger, Nachbarzehner, -hunderter, -tausender, - zehntausender, - hunderttausender",
-                  "text": "fortschreitende Verfeinerung: Zahlenstrahl unter der Lupe"
+                  "empfehlungen": [
+                    "fortschreitende Verfeinerung: Zahlenstrahl unter der Lupe"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb2-lz2-uz1-uuz5",
                   "titel": "das Doppelte, die Hälfte",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb2-lz2-uz1-uuz6",
                   "titel": "Runden in Abhängigkeit vom Sachverhalt",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             }
@@ -3246,24 +4104,34 @@
             {
               "id": "mathematik-gs-4-lb2-lz3-uz1",
               "titel": "Darstellen von Zahlen im dekadischen Positionssystem",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-4-lb2-lz3-uz1-uuz1",
                   "titel": "Bündelungsprinzip",
-                  "text": "mentales, dekadisches Bündeln"
+                  "empfehlungen": [
+                    "mentales, dekadisches Bündeln"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb2-lz3-uz1-uuz2",
                   "titel": "Stellenwertprinzip",
-                  "text": "Erweitern der Stellenwerttafel; Stellen verändern und die Folgen für den Wert der Zahl beschreiben; Bedeutung der Null"
+                  "empfehlungen": [
+                    "Erweitern der Stellenwerttafel",
+                    "Stellen verändern und die Folgen für den Wert der Zahl beschreiben",
+                    "Bedeutung der Null"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-4-lb2-lz3-uz2",
               "titel": "Verwenden der Fachbegriffe: Zehntausender, Hunderttausender, eine Million",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3281,13 +4149,20 @@
             {
               "id": "mathematik-gs-4-lb2-lz4-uz1",
               "titel": "Übersetzen von römischen Zahlzeichen",
-              "text": "Bedeutung als Rechenmeister und der Rechenschule für den Freistaat Sachsen; Lebenszeit auf dem Zeitstrahl einordnen",
+              "empfehlungen": [
+                "Bedeutung als Rechenmeister und der Rechenschule für den Freistaat Sachsen",
+                "Lebenszeit auf dem Zeitstrahl einordnen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb2-lz4-uz2",
               "titel": "Darstellen von Zahlen auf dem römischen Abakus",
-              "text": "Vergleich des additiven und des dekadischen Positionssystems",
+              "empfehlungen": [
+                "Vergleich des additiven und des dekadischen Positionssystems"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3307,36 +4182,49 @@
             {
               "id": "mathematik-gs-4-lb2-lz5-uz1",
               "titel": "Nutzen von Analogieaufgaben, Grundaufgaben",
-              "text": "in den erweiterten Zahlenraum übertragen",
+              "empfehlungen": [
+                "in den erweiterten Zahlenraum übertragen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb2-lz5-uz2",
               "titel": "Nutzen von Rechengesetzen",
-              "text": "Kommutativ-, Distributiv-, Assoziativgesetz; Klammerregel",
+              "empfehlungen": [
+                "Kommutativ-, Distributiv-, Assoziativgesetz",
+                "Klammerregel"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb2-lz5-uz3",
               "titel": "Beschreiben, Vergleichen, Bewerten unterschiedlicher Rechenwege und Rechenvorteile",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-4-lb2-lz5-uz3-uuz1",
                   "titel": "Finden und Erklären von Rechenfehlern",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb2-lz5-uz3-uuz2",
                   "titel": "Korrigieren von Rechenfehlern",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-4-lb2-lz5-uz4",
               "titel": "Nutzen von Mustern und Strukturen in operativen Aufgabenserien",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [
+                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              ],
               "unterunterziele": []
             }
           ]
@@ -3356,25 +4244,31 @@
             {
               "id": "mathematik-gs-4-lb2-lz6-uz1",
               "titel": "Addieren von bis zu drei Summanden",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb2-lz6-uz2",
               "titel": "Subtrahieren von bis zu zwei Subtrahenden",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb2-lz6-uz3",
               "titel": "Erklären des Bündelns und Entbündelns",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb2-lz6-uz4",
               "titel": "Entscheiden zwischen halbschriftlichem und schriftlichem Lösungsweg",
-              "text": "effiziente Lösungswege entdecken und begründen",
+              "empfehlungen": [
+                "effiziente Lösungswege entdecken und begründen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3394,13 +4288,17 @@
             {
               "id": "mathematik-gs-4-lb2-lz7-uz1",
               "titel": "Multiplizieren von mehrstelligem ersten Faktor mit bis zu dreistelligem zweitem Faktor",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb2-lz7-uz2",
               "titel": "Entscheiden zwischen halbschriftlichem und schriftlichem Lösungsweg",
-              "text": "effiziente Lösungswege entdecken und begründen",
+              "empfehlungen": [
+                "effiziente Lösungswege entdecken und begründen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3420,29 +4318,40 @@
             {
               "id": "mathematik-gs-4-lb2-lz8-uz1",
               "titel": "Schriftliches Dividieren mit einstelligem Divisor",
-              "text": "Bedeutung der Null",
+              "empfehlungen": [
+                "Bedeutung der Null"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-4-lb2-lz8-uz1-uuz1",
                   "titel": "Beschreiben des Algorithmus’ mit Stellenwerttafel",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb2-lz8-uz1-uuz2",
                   "titel": "Untersuchen der Teilbarkeit",
-                  "text": "Primzahlen"
+                  "empfehlungen": [
+                    "Primzahlen"
+                  ],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb2-lz8-uz1-uuz3",
                   "titel": "Teilbarkeitsregeln",
-                  "text": "4, 6"
+                  "empfehlungen": [
+                    "4, 6"
+                  ],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-4-lb2-lz8-uz2",
               "titel": "Eingrenzen von Ergebnissen durch Überschlagsrechnung",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3460,19 +4369,33 @@
             {
               "id": "mathematik-gs-4-lb2-lz9-uz1",
               "titel": "Herauslösen von arithmetischen Strukturen aus geometrischen Mustern",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb2-lz9-uz2",
               "titel": "Untersuchen und Darstellen von funktionalen Beziehungen",
-              "text": "Tabellen, Diagramme, Skizzen als Bearbeitungshilfen nutzen",
+              "empfehlungen": [
+                "Tabellen, Diagramme, Skizzen als Bearbeitungshilfen nutzen"
+              ],
+              "verweise": [
+                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang",
+                "LB Größen und Messen"
+              ],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb2-lz9-uz3",
               "titel": "Lösen von Sachaufgaben zu funktionalen Zusammenhängen",
-              "text": "figurierte Zahlen; Wie viele Punkte sind im x-ten Bild?; Menge-Peis, Zeit-Herzschlag",
+              "empfehlungen": [
+                "figurierte Zahlen",
+                "Wie viele Punkte sind im x-ten Bild?",
+                "Menge-Peis, Zeit-Herzschlag"
+              ],
+              "verweise": [
+                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              ],
               "unterunterziele": []
             }
           ]
@@ -3499,13 +4422,17 @@
             {
               "id": "mathematik-gs-4-lb3-lz1-uz1",
               "titel": "Lösen von und Rechnen in komplexen Sachsituationen",
-              "text": "Reiseplanungen, Preistafeln, Fahrpläne und Wanderkarten",
+              "empfehlungen": [
+                "Reiseplanungen, Preistafeln, Fahrpläne und Wanderkarten"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb3-lz1-uz2",
               "titel": "Verwenden der Bruchteile ¼, ½, ¾",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3523,64 +4450,83 @@
             {
               "id": "mathematik-gs-4-lb3-lz2-uz1",
               "titel": "Erfassen, Vergleichen, Ordnen und Darstellen von Massen",
-              "text": "direktes und indirektes Vergleichen",
+              "empfehlungen": [
+                "direktes und indirektes Vergleichen"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-4-lb3-lz2-uz1-uuz1",
                   "titel": "Tonne",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb3-lz2-uz1-uuz2",
                   "titel": "mit zwei Einheiten",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb3-lz2-uz1-uuz3",
                   "titel": "Stellenwerttafel",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb3-lz2-uz1-uuz4",
                   "titel": "in Kommaschreibweise",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-4-lb3-lz2-uz2",
               "titel": "Verwenden der Bruchteile ¼, ½, ¾",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb3-lz2-uz3",
               "titel": "Aufbauen von Stützpunktvorstellungen und Stützpunktwissen zu Massen",
-              "text": "typische Repräsentanten: Pferd, Kuh, Fahrzeug",
+              "empfehlungen": [
+                "typische Repräsentanten: Pferd, Kuh, Fahrzeug"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb3-lz2-uz4",
               "titel": "Schätzen von Massen",
-              "text": "Stützpunktvorstellungen nutzen",
+              "empfehlungen": [
+                "Stützpunktvorstellungen nutzen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb3-lz2-uz5",
               "titel": "Wählen von passenden Einheiten und Umrechnen in benachbarte Einheiten",
-              "text": "entscheiden können, welche die größere Einheit ist",
+              "empfehlungen": [
+                "entscheiden können, welche die größere Einheit ist"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb3-lz2-uz6",
               "titel": "Lösen von Sachaufgaben und Rechnen mit der Größe Masse in komplexen Sachsituationen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb3-lz2-uz7",
               "titel": "Verwenden des Fachbegriffs: Tonne (t)",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3598,76 +4544,101 @@
             {
               "id": "mathematik-gs-4-lb3-lz3-uz1",
               "titel": "Erfassen, Vergleichen, Ordnen und Darstellen von Volumen",
-              "text": "direktes und indirektes Vergleichen",
+              "empfehlungen": [
+                "direktes und indirektes Vergleichen"
+              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-4-lb3-lz3-uz1-uuz1",
                   "titel": "Liter und Milliliter",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb3-lz3-uz1-uuz2",
                   "titel": "mit zwei Einheiten",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb3-lz3-uz1-uuz3",
                   "titel": "Stellenwerttafel",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb3-lz3-uz1-uuz4",
                   "titel": "in Kommaschreibweise",
-                  "text": null
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-4-lb3-lz3-uz2",
               "titel": "Verwenden der Bruchteile ¼, ½, ¾",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb3-lz3-uz3",
               "titel": "sachadäquates Messen von Volumen mit Hohlmaßen",
-              "text": "Pipette, Messbecher",
+              "empfehlungen": [
+                "Pipette, Messbecher"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb3-lz3-uz4",
               "titel": "Aufbauen von Stützpunktvorstellungen und Stützpunktwissen Volumen",
-              "text": "typische Repräsentanten: Packung Milch, Pipette",
+              "empfehlungen": [
+                "typische Repräsentanten: Packung Milch, Pipette"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb3-lz3-uz5",
               "titel": "Schätzen von Volumen",
-              "text": "Stützpunktvorstellungen nutzen",
+              "empfehlungen": [
+                "Stützpunktvorstellungen nutzen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb3-lz3-uz6",
               "titel": "Berechnen von Volumen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb3-lz3-uz7",
               "titel": "Wählen von passenden Einheiten und Umrechnen in benachbarte Einheit",
-              "text": "entscheiden können, welche die größere Einheit ist",
+              "empfehlungen": [
+                "entscheiden können, welche die größere Einheit ist"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb3-lz3-uz8",
               "titel": "Lösen von einfachen Sachaufgaben und Rechnen mit Volumen in Sachsituationen",
-              "text": "Zusammenhang von Gewicht und Volumen mit Verweis auf Dichte",
+              "empfehlungen": [
+                "Zusammenhang von Gewicht und Volumen mit Verweis auf Dichte"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb3-lz3-uz9",
               "titel": "Verwenden der Fachbegriffe: Volumen, Milliliter (ml), Liter (l),",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3694,19 +4665,24 @@
             {
               "id": "mathematik-gs-4-lb4-lz1-uz1",
               "titel": "Einholen, Auswerten und Dokumentieren von Daten",
-              "text": "Umfragen",
+              "empfehlungen": [
+                "Umfragen"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb4-lz1-uz2",
               "titel": "Lesen und Erstellen von Balkendiagrammen und gestapelten Säulendiagrammen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb4-lz1-uz3",
               "titel": "Verwenden der Fachbegriffe: horizontale Achse, vertikale Achse",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3724,13 +4700,15 @@
             {
               "id": "mathematik-gs-4-lb4-lz2-uz1",
               "titel": "Formulieren von Fragen über den Datensatz hinaus",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb4-lz2-uz2",
               "titel": "Stellen von Fragen zur Datenerhebung und fehlenden Informationen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3750,13 +4728,18 @@
             {
               "id": "mathematik-gs-4-lb4-lz3-uz1",
               "titel": "Kennen von Wirkungen verschiedener Achsenskalierungen und -ausschnitte",
-              "text": "gleiche Inhalte in veränderten Darstellungen; gestreckt, gestaucht",
+              "empfehlungen": [
+                "gleiche Inhalte in veränderten Darstellungen",
+                "gestreckt, gestaucht"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb4-lz3-uz2",
               "titel": "Benennen der Vor- und Nachteile von Säulen- und Kreisdiagrammen",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3774,13 +4757,18 @@
             {
               "id": "mathematik-gs-4-lb4-lz4-uz1",
               "titel": "verkürztes Auszählen aller Möglichkeiten mithilfe der Multiplikation",
-              "text": "mit zwei Würfeln werfen und alle Kombinationen bestimmen; kartesisches Produkt als Grundvorstellung der Multiplikation",
+              "empfehlungen": [
+                "mit zwei Würfeln werfen und alle Kombinationen bestimmen",
+                "kartesisches Produkt als Grundvorstellung der Multiplikation"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb4-lz4-uz2",
               "titel": "Verwenden von Netzdarstellungen, Baumdiagrammen und Tabellen zum Finden aller Möglichkeiten",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3798,19 +4786,25 @@
             {
               "id": "mathematik-gs-4-lb4-lz5-uz1",
               "titel": "Vergleichen von Wahrscheinlichkeiten in einfachen Zufallsexperimenten",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb4-lz5-uz2",
               "titel": "Ordnen von Ereignissen nach ihrer Wahrscheinlichkeit",
-              "text": "Angabe von günstigen zu allen möglichen Ereignissen in Worten; Bezug zur Kombinatorik",
+              "empfehlungen": [
+                "Angabe von günstigen zu allen möglichen Ereignissen in Worten",
+                "Bezug zur Kombinatorik"
+              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
               "id": "mathematik-gs-4-lb4-lz5-uz3",
               "titel": "Verwenden des Fachbegriffs: gleich wahrscheinlich",
-              "text": null,
+              "empfehlungen": [],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
