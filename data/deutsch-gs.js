@@ -19,21 +19,24 @@
       "klassen": [
         1,
         2
-      ]
+      ],
+      "hinweise": []
     },
     {
       "id": "3",
       "titel": "Klasse 3",
       "klassen": [
         3
-      ]
+      ],
+      "hinweise": []
     },
     {
       "id": "4",
       "titel": "Klasse 4",
       "klassen": [
         4
-      ]
+      ],
+      "hinweise": []
     }
   ],
   "kompetenzen": [
