@@ -92,12 +92,14 @@ def umwandeln(quelle, fach):
                         unter.append({
                             "id": uuid_,
                             "titel": uuz["text"],
-                            "text": "; ".join(uuz.get("empfehlungen", [])) or None,
+                            "empfehlungen": uuz.get("empfehlungen", []),
+                            "verweise": uuz.get("verweise", []),
                         })
                     unterziele.append({
                         "id": uid,
                         "titel": uz["text"],
-                        "text": "; ".join(uz.get("empfehlungen", [])) or None,
+                        "empfehlungen": uz.get("empfehlungen", []),
+                        "verweise": uz.get("verweise", []),
                         "unterunterziele": unter,
                     })
                 lernziele.append({
