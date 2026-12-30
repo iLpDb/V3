@@ -60,8 +60,11 @@ jobs:
       # weiter, wo der vorige aufgehört hat, statt alles neu abzurufen.
       # Der Schlüssel enthält die Lauf-ID, damit ein neuer Stand entsteht;
       # restore-keys zieht den jüngsten vorhandenen Stand heran.
-      - name: Zwischenspeicher für geladene Seiten
-        uses: actions/cache@v4
+      # Getrenntes Wiederherstellen und Sichern: actions/cache sichert sonst nur
+      # bei erfolgreichem Lauf. So bleibt auch der Stand eines abgebrochenen
+      # Laufs erhalten und der nächste Lauf macht dort weiter.
+      - name: Zwischenspeicher wiederherstellen
+        uses: actions/cache/restore@v4
         with:
           path: ${{ runner.temp }}/html
           key: lehrplan-html-${{ hashFiles('quellen/lehrplaene.json') }}-${{ github.run_id }}
@@ -87,6 +90,13 @@ jobs:
             --pause-paket "${PAUSE_PAKET:-60}" \
             ${SCHULART:+--schulart "$SCHULART"} \
             ${IDS:+--nur $IDS}
+
+      - name: Zwischenspeicher sichern
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/html
+          key: lehrplan-html-${{ hashFiles('quellen/lehrplaene.json') }}-${{ github.run_id }}
 
       - name: Importieren und in das Quellschema wandeln
         continue-on-error: true
@@ -139,7 +149,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: lehrplan-berichte
-          path: berichte/
+          path: |
+            berichte/
+            data/quellen/
           if-no-files-found: warn
 
       - name: Neue Quelldateien committen
@@ -167,8 +179,9 @@ jobs:
               sys.exit(1)
           daten = json.loads(index.read_text(encoding="utf-8"))
           fehler = {k: v for k, v in daten.items() if v.get("status") == "fehler"}
-          print(f"Geladen: {sum(1 for v in daten.values() if v.get('status') == 'geladen')}")
-          print(f"Fehler:  {len(fehler)}")
+          print(f"Geladen:      {sum(1 for v in daten.values() if v.get('status') == 'geladen')}")
+          print(f"Übersprungen: {sum(1 for v in daten.values() if v.get('status') == 'vorhanden')}")
+          print(f"Fehler:       {len(fehler)}")
           for k, v in fehler.items():
               print(f"  - {k}: {v.get('meldung')}")
           if fehler:
