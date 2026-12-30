@@ -1,4 +1,4 @@
-/* Generiert durch pipeline/build_lehrplaene.py aus data/quellen/lp_gs_deutsch_2025_final.json - nicht manuell bearbeiten. */
+/* Generiert durch pipeline/build_lehrplaene.py aus data/quellen/deutsch-gs.json - nicht manuell bearbeiten. */
 (function () {
   window.CURRI_DATA = window.CURRI_DATA || {};
   window.CURRI_DATA["deutsch-gs"] = {
@@ -10,7 +10,7 @@
     "landesliste": "Landesliste der Lehrpläne 2026",
     "lehrplanId": "908",
     "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/908",
-    "datei": "lp_gs_deutsch_2025_final.pdf"
+    "datei": "908.html"
   },
   "stufen": [
     {
@@ -342,7 +342,7 @@
             "setzen sich handlungs- und produktionsorientiert mit literarischen Texten auseinander.",
             "machen sich Wirkungen von Medien sowie ihre eigene Mediennutzung bewusst und setzen sich kritisch damit auseinander.",
             "nutzen unterschiedliche Informations- und Recherchemöglichkeiten und wählen diese begründet aus.",
-            "planen Präsentationen vor einem Publikum, tragen sie vor und berücksichtigen Rückmeldungen."
+            "planen Präsentationen vor einem Publikum, tragen sie gestaltend vor und berücksichtigen Rückmeldungen."
           ]
         }
       ]
@@ -380,9 +380,7 @@
           "id": "deutsch-gs-1-2-lb1-lz1",
           "titel": "Einblick gewinnen in Formen des situations- und adressatengerechten Kommunizierens",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -448,9 +446,7 @@
           "id": "deutsch-gs-1-2-lb1-lz2",
           "titel": "Kennen von Ausdrucks- und Gestaltungsmitteln beim Sprechen",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -489,9 +485,7 @@
           "id": "deutsch-gs-1-2-lb1-lz3",
           "titel": "Kennen von Formen und Regeln des Miteinandersprechens",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [
             "ETH, Kl. 1/2, LB 2",
@@ -539,9 +533,7 @@
           "id": "deutsch-gs-1-2-lb1-lz4",
           "titel": "Kennen von Grundlagen des solistischen Sprechens",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Präsentieren vor anderen"
           ],
@@ -551,7 +543,8 @@
               "id": "deutsch-gs-1-2-lb1-lz4-uz1",
               "titel": "Vortragen von Texten",
               "empfehlungen": [
-                "auswendig und vorlesend: Reime, Gedichte, Märchen, Witze"
+                "auswendig oder vorlesend:",
+                "Reime, Gedichte, Märchen, Witze"
               ],
               "verweise": [],
               "unterunterziele": []
@@ -574,9 +567,7 @@
           "id": "deutsch-gs-1-2-lb1-lz5",
           "titel": "Kennen von Grundlagen des verstehenden Zuhörens",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -604,7 +595,8 @@
                   "titel": "Aufbauen von Hörverstehen",
                   "empfehlungen": [
                     "Unterrichts-, Partner- und Gruppengespräche",
-                    "authentische Höranlässe und Hörtexte: Lautsprecheransagen, Radioberichte, Hörspiele"
+                    "authentische Höranlässe und Hörtexte:",
+                    "Lautsprecheransagen, Radioberichte, Hörspiele"
                   ],
                   "verweise": []
                 }
@@ -691,9 +683,7 @@
           "id": "deutsch-gs-1-2-lb2-lz1",
           "titel": "Kennen von Schreibfertigkeiten",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -783,18 +773,21 @@
               ],
               "verweise": [],
               "unterunterziele": []
-            },
+            }
+          ]
+        },
+        {
+          "id": "deutsch-gs-1-2-lb2-lz2",
+          "titel": "Beherrschen der Schulausgangsschrift",
+          "text": null,
+          "operatoren": [],
+          "empfehlungen": [
+            "→ Schulausgangsschrift siehe Anhang"
+          ],
+          "verweise": [],
+          "unterziele": [
             {
-              "id": "deutsch-gs-1-2-lb2-lz1-uz5",
-              "titel": "Beherrschen der Schulausgangsschrift",
-              "empfehlungen": [
-                "Schulausgangsschrift siehe Anhang"
-              ],
-              "verweise": [],
-              "unterunterziele": []
-            },
-            {
-              "id": "deutsch-gs-1-2-lb2-lz1-uz6",
+              "id": "deutsch-gs-1-2-lb2-lz2-uz1",
               "titel": "zunehmend flüssiges Schreiben",
               "empfehlungen": [
                 "Schreibtempo",
@@ -804,7 +797,7 @@
               "unterunterziele": []
             },
             {
-              "id": "deutsch-gs-1-2-lb2-lz1-uz7",
+              "id": "deutsch-gs-1-2-lb2-lz2-uz2",
               "titel": "Reflektieren über das Schreiben",
               "empfehlungen": [
                 "Schreibschwierigkeiten erkennen und beheben",
@@ -816,19 +809,17 @@
           ]
         },
         {
-          "id": "deutsch-gs-1-2-lb2-lz2",
+          "id": "deutsch-gs-1-2-lb2-lz3",
           "titel": "Kennen rechtschriftlicher Regelmäßigkeiten",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+            "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
           ],
           "verweise": [],
           "unterziele": [
             {
-              "id": "deutsch-gs-1-2-lb2-lz2-uz1",
+              "id": "deutsch-gs-1-2-lb2-lz3-uz1",
               "titel": "Laut-Buchstaben-Zuordnungen",
               "empfehlungen": [
                 "Laute und Lautkomplexe deutlich artikulieren",
@@ -838,7 +829,7 @@
               "verweise": [],
               "unterunterziele": [
                 {
-                  "id": "deutsch-gs-1-2-lb2-lz2-uz1-uuz1",
+                  "id": "deutsch-gs-1-2-lb2-lz3-uz1-uuz1",
                   "titel": "Selbstlaute",
                   "empfehlungen": [
                     "einschließlich Zwielaute und Umlaute"
@@ -846,7 +837,7 @@
                   "verweise": []
                 },
                 {
-                  "id": "deutsch-gs-1-2-lb2-lz2-uz1-uuz2",
+                  "id": "deutsch-gs-1-2-lb2-lz3-uz1-uuz2",
                   "titel": "Mitlaute",
                   "empfehlungen": [],
                   "verweise": []
@@ -854,13 +845,13 @@
               ]
             },
             {
-              "id": "deutsch-gs-1-2-lb2-lz2-uz2",
+              "id": "deutsch-gs-1-2-lb2-lz3-uz2",
               "titel": "Wortebene",
               "empfehlungen": [],
               "verweise": [],
               "unterunterziele": [
                 {
-                  "id": "deutsch-gs-1-2-lb2-lz2-uz2-uuz1",
+                  "id": "deutsch-gs-1-2-lb2-lz3-uz2-uuz1",
                   "titel": "Zweisilber ohne besondere Markierung",
                   "empfehlungen": [
                     "offene und geschlossene/betonte und unbetonte Silbe",
@@ -869,22 +860,23 @@
                   "verweise": []
                 },
                 {
-                  "id": "deutsch-gs-1-2-lb2-lz2-uz2-uuz2",
+                  "id": "deutsch-gs-1-2-lb2-lz3-uz2-uuz2",
                   "titel": "Zweisilber mit Doppelkonsonanten",
                   "empfehlungen": [],
                   "verweise": []
                 },
                 {
-                  "id": "deutsch-gs-1-2-lb2-lz2-uz2-uuz3",
+                  "id": "deutsch-gs-1-2-lb2-lz3-uz2-uuz3",
                   "titel": "Konstanthaltung von Wortstämmen",
                   "empfehlungen": [
-                    "Ball, weil Bäll-e kommt, weil komm-en",
+                    "Ball, weil Bäll-e",
+                    "kommt, weil komm-en",
                     "Auslauslautverhärtung: Berg, weil Berg-e"
                   ],
                   "verweise": []
                 },
                 {
-                  "id": "deutsch-gs-1-2-lb2-lz2-uz2-uuz4",
+                  "id": "deutsch-gs-1-2-lb2-lz3-uz2-uuz4",
                   "titel": "Formen der Wortbildung",
                   "empfehlungen": [
                     "zusammengesetzte Nomen",
@@ -893,7 +885,7 @@
                   "verweise": []
                 },
                 {
-                  "id": "deutsch-gs-1-2-lb2-lz2-uz2-uuz5",
+                  "id": "deutsch-gs-1-2-lb2-lz3-uz2-uuz5",
                   "titel": "Großschreibung als wortbezogene Markierung",
                   "empfehlungen": [
                     "Nomen, Eigennamen"
@@ -903,13 +895,13 @@
               ]
             },
             {
-              "id": "deutsch-gs-1-2-lb2-lz2-uz3",
+              "id": "deutsch-gs-1-2-lb2-lz3-uz3",
               "titel": "Satzebene",
               "empfehlungen": [],
               "verweise": [],
               "unterunterziele": [
                 {
-                  "id": "deutsch-gs-1-2-lb2-lz2-uz3-uuz1",
+                  "id": "deutsch-gs-1-2-lb2-lz3-uz3-uuz1",
                   "titel": "Großschreibung als satzbezogene Markierung",
                   "empfehlungen": [
                     "Überschriften, Satzanfänge",
@@ -918,7 +910,7 @@
                   "verweise": []
                 },
                 {
-                  "id": "deutsch-gs-1-2-lb2-lz2-uz3-uuz2",
+                  "id": "deutsch-gs-1-2-lb2-lz3-uz3-uuz2",
                   "titel": "grammatische Gliederungszeichen",
                   "empfehlungen": [
                     "Punkt als neutrales Satzschlusszeichen",
@@ -927,7 +919,7 @@
                   "verweise": []
                 },
                 {
-                  "id": "deutsch-gs-1-2-lb2-lz2-uz3-uuz3",
+                  "id": "deutsch-gs-1-2-lb2-lz3-uz3-uuz3",
                   "titel": "kommunikative Zeichen",
                   "empfehlungen": [
                     "Fragezeichen, Ausrufezeichen"
@@ -939,25 +931,21 @@
           ]
         },
         {
-          "id": "deutsch-gs-1-2-lb2-lz3",
+          "id": "deutsch-gs-1-2-lb2-lz4",
           "titel": "Kennen von Rechtschreibstrategien",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+            "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
           ],
           "verweise": [],
           "unterziele": []
         },
         {
-          "id": "deutsch-gs-1-2-lb2-lz4",
+          "id": "deutsch-gs-1-2-lb2-lz5",
           "titel": "Kennen von Arbeitstechniken",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Schreibweisen kontrollieren, Abschreiben, aus einem Übungsrepertoire auswählen"
           ],
@@ -965,19 +953,17 @@
           "unterziele": []
         },
         {
-          "id": "deutsch-gs-1-2-lb2-lz5",
+          "id": "deutsch-gs-1-2-lb2-lz6",
           "titel": "Beherrschen der Schreibung häufiger Inhaltswörter",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit am Wortschatz"
+            "→ Rechtschreibrahmen: Arbeit am Wortschatz"
           ],
           "verweise": [],
           "unterziele": [
             {
-              "id": "deutsch-gs-1-2-lb2-lz5-uz1",
+              "id": "deutsch-gs-1-2-lb2-lz6-uz1",
               "titel": "klassenbezogene Wörter",
               "empfehlungen": [
                 "Klassenwortschatzkartei"
@@ -986,7 +972,7 @@
               "unterunterziele": []
             },
             {
-              "id": "deutsch-gs-1-2-lb2-lz5-uz2",
+              "id": "deutsch-gs-1-2-lb2-lz6-uz2",
               "titel": "individuelle Wörter",
               "empfehlungen": [
                 "persönlich bedeutsame Wörter",
@@ -998,58 +984,49 @@
           ]
         },
         {
-          "id": "deutsch-gs-1-2-lb2-lz6",
+          "id": "deutsch-gs-1-2-lb2-lz7",
           "titel": "Beherrschen ausgewählter Funktionswörter",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit am Wortschatz",
-            "systematisch üben"
-          ],
-          "verweise": [],
-          "unterziele": []
-        },
-        {
-          "id": "deutsch-gs-1-2-lb2-lz7",
-          "titel": "Kennen von nicht regelgeleiteten Schreibungen",
-          "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
-          "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit am Wortschatz",
-            "Merkschreibungen"
+            "→ Rechtschreibrahmen: Arbeit am Wortschatz systematisch üben"
           ],
           "verweise": [],
           "unterziele": []
         },
         {
           "id": "deutsch-gs-1-2-lb2-lz8",
-          "titel": "Beherrschen des Alphabets als Ordnungsprinzip",
+          "titel": "Kennen von nicht regelgeleiteten Schreibungen",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
+          "operatoren": [],
+          "empfehlungen": [
+            "→ Rechtschreibrahmen: Arbeit am Wortschatz",
+            "Merkschreibungen"
           ],
-          "empfehlungen": [],
           "verweise": [],
           "unterziele": []
         },
         {
           "id": "deutsch-gs-1-2-lb2-lz9",
+          "titel": "Beherrschen des Alphabets als Ordnungsprinzip",
+          "text": null,
+          "operatoren": [],
+          "empfehlungen": [],
+          "verweise": [],
+          "unterziele": []
+        },
+        {
+          "id": "deutsch-gs-1-2-lb2-lz10",
           "titel": "Kennen von Verfahren zum Umgang mit einem Rechtschreibwörterbuch",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit am (eigenen) Text"
+            "→ Rechtschreibrahmen: Arbeit am (eigenen) Text"
           ],
           "verweise": [],
           "unterziele": [
             {
-              "id": "deutsch-gs-1-2-lb2-lz9-uz1",
+              "id": "deutsch-gs-1-2-lb2-lz10-uz1",
               "titel": "Aufbau",
               "empfehlungen": [
                 "mit Verwendungsmöglichkeiten und Hinweisen im Wörterbuch bekannt machen",
@@ -1059,21 +1036,21 @@
               "unterunterziele": []
             },
             {
-              "id": "deutsch-gs-1-2-lb2-lz9-uz2",
+              "id": "deutsch-gs-1-2-lb2-lz10-uz2",
               "titel": "Suchhilfen",
               "empfehlungen": [],
               "verweise": [],
               "unterunterziele": []
             },
             {
-              "id": "deutsch-gs-1-2-lb2-lz9-uz3",
+              "id": "deutsch-gs-1-2-lb2-lz10-uz3",
               "titel": "Aufsuchen von Wörtern nach dem Anfangsbuchstaben",
               "empfehlungen": [],
               "verweise": [],
               "unterunterziele": []
             },
             {
-              "id": "deutsch-gs-1-2-lb2-lz9-uz4",
+              "id": "deutsch-gs-1-2-lb2-lz10-uz4",
               "titel": "Fehleraufmerksamkeit",
               "empfehlungen": [
                 "Gespür entwickeln"
@@ -1084,17 +1061,15 @@
           ]
         },
         {
-          "id": "deutsch-gs-1-2-lb2-lz10",
+          "id": "deutsch-gs-1-2-lb2-lz11",
           "titel": "Einblick gewinnen in die Bedeutung des Schreibens",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
             {
-              "id": "deutsch-gs-1-2-lb2-lz10-uz1",
+              "id": "deutsch-gs-1-2-lb2-lz11-uz1",
               "titel": "Entwickeln von Schreibfreude und -motivation",
               "empfehlungen": [
                 "Schreiben als Möglichkeit der Kommunikation",
@@ -1104,13 +1079,13 @@
               "unterunterziele": []
             },
             {
-              "id": "deutsch-gs-1-2-lb2-lz10-uz2",
+              "id": "deutsch-gs-1-2-lb2-lz11-uz2",
               "titel": "Schaffen authentischer Schreibanlässe",
               "empfehlungen": [],
               "verweise": [],
               "unterunterziele": [
                 {
-                  "id": "deutsch-gs-1-2-lb2-lz10-uz2-uuz1",
+                  "id": "deutsch-gs-1-2-lb2-lz11-uz2-uuz1",
                   "titel": "kreatives Schreiben",
                   "empfehlungen": [
                     "Schreibimpulse"
@@ -1118,7 +1093,7 @@
                   "verweise": []
                 },
                 {
-                  "id": "deutsch-gs-1-2-lb2-lz10-uz2-uuz2",
+                  "id": "deutsch-gs-1-2-lb2-lz11-uz2-uuz2",
                   "titel": "adressatengerechtes Schreiben",
                   "empfehlungen": [
                     "Brief, Glückwunsch, Einladung"
@@ -1126,7 +1101,7 @@
                   "verweise": []
                 },
                 {
-                  "id": "deutsch-gs-1-2-lb2-lz10-uz2-uuz3",
+                  "id": "deutsch-gs-1-2-lb2-lz11-uz2-uuz3",
                   "titel": "persönliches Schreiben",
                   "empfehlungen": [
                     "Lerntagebuch, Schreibbuch"
@@ -1134,7 +1109,7 @@
                   "verweise": []
                 },
                 {
-                  "id": "deutsch-gs-1-2-lb2-lz10-uz2-uuz4",
+                  "id": "deutsch-gs-1-2-lb2-lz11-uz2-uuz4",
                   "titel": "Notieren von Sachverhalten",
                   "empfehlungen": [
                     "Einkaufszettel, Wunschzettel"
@@ -1146,17 +1121,15 @@
           ]
         },
         {
-          "id": "deutsch-gs-1-2-lb2-lz11",
+          "id": "deutsch-gs-1-2-lb2-lz12",
           "titel": "Kennen von Möglichkeiten des Planens und Strukturierens von Texten",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
             {
-              "id": "deutsch-gs-1-2-lb2-lz11-uz1",
+              "id": "deutsch-gs-1-2-lb2-lz12-uz1",
               "titel": "Erkennen von Schreibanlässen",
               "empfehlungen": [
                 "über geplante Verwendung des Textes sprechen",
@@ -1166,7 +1139,7 @@
               "unterunterziele": []
             },
             {
-              "id": "deutsch-gs-1-2-lb2-lz11-uz2",
+              "id": "deutsch-gs-1-2-lb2-lz12-uz2",
               "titel": "Entwickeln von Textideen",
               "empfehlungen": [
                 "Stichwörter finden, Mindmap"
@@ -1175,7 +1148,7 @@
               "unterunterziele": []
             },
             {
-              "id": "deutsch-gs-1-2-lb2-lz11-uz3",
+              "id": "deutsch-gs-1-2-lb2-lz12-uz3",
               "titel": "Sammeln von Wortmaterial",
               "empfehlungen": [
                 "Wörter und Wortfelder"
@@ -1186,12 +1159,10 @@
           ]
         },
         {
-          "id": "deutsch-gs-1-2-lb2-lz12",
+          "id": "deutsch-gs-1-2-lb2-lz13",
           "titel": "Kennen von Möglichkeiten zum Formulieren von einfachen Texten",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "verständlich, sprachlich angemessen"
           ],
@@ -1200,7 +1171,7 @@
           ],
           "unterziele": [
             {
-              "id": "deutsch-gs-1-2-lb2-lz12-uz1",
+              "id": "deutsch-gs-1-2-lb2-lz13-uz1",
               "titel": "Ausdrücken von Erlebtem, Erdachtem",
               "empfehlungen": [
                 "Erlebniserzählung, Fantasieerzählung, Gedichtformen"
@@ -1209,7 +1180,7 @@
               "unterunterziele": []
             },
             {
-              "id": "deutsch-gs-1-2-lb2-lz12-uz2",
+              "id": "deutsch-gs-1-2-lb2-lz13-uz2",
               "titel": "Beschreiben",
               "empfehlungen": [
                 "gebundenes Schreiben: Gegenstands-, Personen-, Tierbeschreibung"
@@ -1218,7 +1189,16 @@
               "unterunterziele": []
             },
             {
-              "id": "deutsch-gs-1-2-lb2-lz12-uz3",
+              "id": "deutsch-gs-1-2-lb2-lz13-uz3",
+              "titel": "Appellieren",
+              "empfehlungen": [
+                "Brief, Glückwunsch, Einladung"
+              ],
+              "verweise": [],
+              "unterunterziele": []
+            },
+            {
+              "id": "deutsch-gs-1-2-lb2-lz13-uz4",
               "titel": "Erproben von Mitteln zur formalen Gestaltung schriftlicher Arbeiten",
               "empfehlungen": [
                 "Lineaturen und Schriftarten, Schreibraum einteilen, Textanordnung, Hervorhebung, Beschriftung",
@@ -1230,17 +1210,15 @@
           ]
         },
         {
-          "id": "deutsch-gs-1-2-lb2-lz13",
+          "id": "deutsch-gs-1-2-lb2-lz14",
           "titel": "Kennen von Möglichkeiten zum Überarbeiten von Texten",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
             {
-              "id": "deutsch-gs-1-2-lb2-lz13-uz1",
+              "id": "deutsch-gs-1-2-lb2-lz14-uz1",
               "titel": "Überarbeiten nach ausgewählten Kriterien",
               "empfehlungen": [
                 "Aufbau, Inhalt",
@@ -1252,7 +1230,7 @@
               "unterunterziele": []
             },
             {
-              "id": "deutsch-gs-1-2-lb2-lz13-uz2",
+              "id": "deutsch-gs-1-2-lb2-lz14-uz2",
               "titel": "Nutzen von Rückmeldungen zur Überprüfung von Texten",
               "empfehlungen": [
                 "Checklisten"
@@ -1263,7 +1241,7 @@
           ]
         },
         {
-          "id": "deutsch-gs-1-2-lb2-lz14",
+          "id": "deutsch-gs-1-2-lb2-lz15",
           "titel": "Verwenden der Fachbegriffe: Buchstabe, Laut, Lautieren, Buchstabieren, Silbe, Wortstamm, vorangestellter Wortbaustein, Alphabet, Punkt, Fragezeichen, Ausrufezeichen, Selbstlaut, Mitlaut, Umlaut, Zwielaut, Strategie, Verlängern, Ableiten, Erweitern, Zerlegen",
           "text": null,
           "operatoren": [],
@@ -1284,9 +1262,7 @@
           "id": "deutsch-gs-1-2-lb3-lz1",
           "titel": "Einblick gewinnen in die Bedeutung des Lesens",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Schriftspracherwerb in enger Verbindung von Lesen und Schreiben"
           ],
@@ -1317,9 +1293,7 @@
           "id": "deutsch-gs-1-2-lb3-lz2",
           "titel": "Beherrschen basaler Lesefertigkeiten",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -1379,7 +1353,7 @@
               "id": "deutsch-gs-1-2-lb3-lz2-uz2",
               "titel": "Untersuchen der Buchstaben-Laut-Zuordnungen",
               "empfehlungen": [
-                "Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
+                "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
                 "Analyse und Synthese",
                 "Schreibtabelle",
                 "Lautpositionen im Wort und in der Silbe bestimmen",
@@ -1416,7 +1390,7 @@
               "id": "deutsch-gs-1-2-lb3-lz2-uz4",
               "titel": "automatisiertes Lesen von Funktionswörtern",
               "empfehlungen": [
-                "Rechtschreibrahmen: Arbeit am Wortschatz",
+                "→ Rechtschreibrahmen: Arbeit am Wortschatz",
                 "Blitzlesen",
                 "Wortgestalt als Ganzes erfassen"
               ],
@@ -1464,9 +1438,7 @@
           "id": "deutsch-gs-1-2-lb3-lz3",
           "titel": "Übertragen der basalen Lesefertigkeiten auf das flüssige Lesen",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "vielfältig lesen und vorlesen"
           ],
@@ -1500,9 +1472,8 @@
             },
             {
               "id": "deutsch-gs-1-2-lb3-lz3-uz2",
-              "titel": "Nutzen von Lautleseverfahren",
+              "titel": "Nutzen von wiederholenden, begleitenden und wiederholend-begleitenden Lautleseverfahren",
               "empfehlungen": [
-                "wiederholende, begleitende und wiederholend-begleitende Verfahren",
                 "chorisches Lesen",
                 "Tandemlesen"
               ],
@@ -1515,9 +1486,7 @@
           "id": "deutsch-gs-1-2-lb3-lz4",
           "titel": "Kennen von Strategien zum Leseverstehen",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -1629,9 +1598,7 @@
           "id": "deutsch-gs-1-2-lb4-lz1",
           "titel": "Einblick gewinnen in Merkmale unterschiedlicher Texte",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -1668,9 +1635,7 @@
           "id": "deutsch-gs-1-2-lb4-lz2",
           "titel": "Einblick gewinnen in das vielfältige Medienangebot",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -1700,17 +1665,15 @@
           "id": "deutsch-gs-1-2-lb4-lz3",
           "titel": "Einblick gewinnen in das Erschließen und Nutzen unterschiedlicher Texte",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
             {
               "id": "deutsch-gs-1-2-lb4-lz3-uz1",
-              "titel": "Entwickeln von Lesemotivation und Leseinteresse",
+              "titel": "Entwickeln von Lesemotivation und Leseinteresse durch",
               "empfehlungen": [
-                "durch dialogisches Vorlesen durch Lesevorbilder, literarische Gespräche"
+                "dialogisches Vorlesen durch Lesevorbilder, literarische Gespräche"
               ],
               "verweise": [],
               "unterunterziele": [
@@ -1764,9 +1727,7 @@
           "id": "deutsch-gs-1-2-lb4-lz4",
           "titel": "Kennen von Kinderbüchern",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "interessengeleitete Auswahl aus einem kindgerechten und vielfaltsbewussten Angebot"
           ],
@@ -1777,9 +1738,7 @@
           "id": "deutsch-gs-1-2-lb4-lz5",
           "titel": "Einblick gewinnen in digitale Formate und Umgebungen",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [
             "SU, Kl. 1/2, LB 1"
@@ -1815,9 +1774,7 @@
           "id": "deutsch-gs-1-2-lb4-lz6",
           "titel": "Einblick gewinnen in Möglichkeiten der Textpräsentation",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -1883,9 +1840,7 @@
           "id": "deutsch-gs-1-2-lb5-lz1",
           "titel": "Einblick gewinnen in Formen des sprachlichen Handelns",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -1925,9 +1880,7 @@
           "id": "deutsch-gs-1-2-lb5-lz2",
           "titel": "Einblick gewinnen in die Grundlagen mündlicher und schriftlicher Kommunikation",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -1956,9 +1909,7 @@
           "id": "deutsch-gs-1-2-lb5-lz3",
           "titel": "Einblick gewinnen in sprachliche Vielfalt",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -1986,9 +1937,7 @@
           "id": "deutsch-gs-1-2-lb5-lz4",
           "titel": "Kennen von Merkmalen ausgewählter Wortarten",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2022,7 +1971,7 @@
               "id": "deutsch-gs-1-2-lb5-lz4-uz2",
               "titel": "Nomen",
               "empfehlungen": [
-                "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+                "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
               ],
               "verweise": [],
               "unterunterziele": [
@@ -2065,7 +2014,7 @@
                   "titel": "Begleiter des Nomens",
                   "empfehlungen": [
                     "Teil der Nominalgruppe",
-                    "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+                    "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
                   ],
                   "verweise": []
                 }
@@ -2088,7 +2037,7 @@
                   "titel": "Stellung zwischen Artikel und Nomen",
                   "empfehlungen": [
                     "Ausbau der Nominalgruppe",
-                    "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+                    "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
                   ],
                   "verweise": []
                 }
@@ -2100,11 +2049,9 @@
           "id": "deutsch-gs-1-2-lb5-lz5",
           "titel": "Kennen von Möglichkeiten der Wortbildung",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+            "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
           ],
           "verweise": [],
           "unterziele": [
@@ -2121,7 +2068,7 @@
               "id": "deutsch-gs-1-2-lb5-lz5-uz2",
               "titel": "Ableitung mit vorangestellten Wortbausteinen",
               "empfehlungen": [
-                "Unterscheidung Wortstamm und Wortbaustein"
+                "Wortstämme und andere Wortbausteine identifizieren"
               ],
               "verweise": [],
               "unterunterziele": []
@@ -2132,9 +2079,7 @@
           "id": "deutsch-gs-1-2-lb5-lz6",
           "titel": "Kennen von Formen der Wortschatzerweiterung",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2158,9 +2103,7 @@
           "id": "deutsch-gs-1-2-lb5-lz7",
           "titel": "Kennen sprachlicher Strukturen in Sätzen",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2177,7 +2120,7 @@
               "id": "deutsch-gs-1-2-lb5-lz7-uz2",
               "titel": "Satzarten mit ihren prototypischen Markierungen",
               "empfehlungen": [
-                "Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
+                "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
                 "Aussage-, Frage- und Aufforderungssatz"
               ],
               "verweise": [],
@@ -2220,7 +2163,7 @@
         },
         {
           "id": "deutsch-gs-1-2-lb5-lz8",
-          "titel": "Verwenden der Fachbegriffe: Verb, Nomen, Artikel, Adjektiv, Einzahl, Mehrzahl, Grundform, Personalform, Wortstamm, vorangestellter Wortbaustein, nachgestellter Wortbaustein, Satz, Satzschlusszeichen, Aussagesatz, Fragesatz, Aufforderungssatz, Ausrufesatz",
+          "titel": "Verwenden der Fachbegriffe: Verb, Nomen, Artikel, Adjektiv, Einzahl, Mehrzahl, Grundform, Personalform, Wortgruppe, Wortstamm, vorangestellter Wortbaustein, nachgestellter Wortbaustein, Satz, Satzschlusszeichen, Aussagesatz, Fragesatz, Aufforderungssatz, Ausrufesatz",
           "text": null,
           "operatoren": [],
           "empfehlungen": [],
@@ -2240,9 +2183,7 @@
           "id": "deutsch-gs-3-lb1-lz1",
           "titel": "Kennen von Formen des situations- und adressatengerechten Kommunizierens",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2302,9 +2243,7 @@
           "id": "deutsch-gs-3-lb1-lz2",
           "titel": "Übertragen des Wissens über Ausdrucks- und Gestaltungsmittel beim Sprechen",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Vortrag",
             "szenisches Spiel: Requisiten"
@@ -2342,9 +2281,7 @@
           "id": "deutsch-gs-3-lb1-lz3",
           "titel": "Übertragen des Wissens über Formen und Regeln des Miteinandersprechens",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2411,9 +2348,7 @@
           "id": "deutsch-gs-3-lb1-lz4",
           "titel": "Übertragen des Wissens über solistisches Sprechen",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Präsentieren vor anderen"
           ],
@@ -2479,9 +2414,7 @@
           "id": "deutsch-gs-3-lb1-lz5",
           "titel": "Übertragen des Wissens über das verstehende Zuhören",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2578,9 +2511,7 @@
           "id": "deutsch-gs-3-lb2-lz1",
           "titel": "Übertragen von Schreibfertigkeiten",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2625,11 +2556,9 @@
           "id": "deutsch-gs-3-lb2-lz2",
           "titel": "Kennen weiterer rechtschriftlicher Regelmäßigkeiten",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+            "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
           ],
           "verweise": [],
           "unterziele": [
@@ -2676,7 +2605,7 @@
                 },
                 {
                   "id": "deutsch-gs-3-lb2-lz2-uz1-uuz5",
-                  "titel": "Großschreibung als wortbezogene Markierung",
+                  "titel": "Großschreibung als kommunikative Markierung",
                   "empfehlungen": [
                     "Anredepronomina"
                   ],
@@ -2730,11 +2659,9 @@
           "id": "deutsch-gs-3-lb2-lz3",
           "titel": "Übertragen des Wissens über Rechtschreibstrategien",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+            "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
           ],
           "verweise": [],
           "unterziele": []
@@ -2743,9 +2670,7 @@
           "id": "deutsch-gs-3-lb2-lz4",
           "titel": "Beherrschen von Arbeitstechniken",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": []
@@ -2754,11 +2679,9 @@
           "id": "deutsch-gs-3-lb2-lz5",
           "titel": "Beherrschen der Schreibung häufiger Inhaltswörter",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit am Wortschatz"
+            "→ Rechtschreibrahmen: Arbeit am Wortschatz"
           ],
           "verweise": [],
           "unterziele": [
@@ -2782,11 +2705,9 @@
           "id": "deutsch-gs-3-lb2-lz6",
           "titel": "Beherrschen ausgewählter Funktionswörter",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit am Wortschatz"
+            "→ Rechtschreibrahmen: Arbeit am Wortschatz"
           ],
           "verweise": [],
           "unterziele": []
@@ -2795,9 +2716,7 @@
           "id": "deutsch-gs-3-lb2-lz7",
           "titel": "Übertragen des Wissens über nicht regelgeleitete Schreibungen",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "silbentrennendes <h> nach Zwielaut",
             "Vokalverdopplungen"
@@ -2809,11 +2728,9 @@
           "id": "deutsch-gs-3-lb2-lz8",
           "titel": "Übertragen von Verfahren zum Umgang mit einem Rechtschreibwörterbuch",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit am (eigenen) Text",
+            "→ Rechtschreibrahmen: Arbeit am (eigenen) Text",
             "analog und digital"
           ],
           "verweise": [],
@@ -2848,11 +2765,10 @@
           "id": "deutsch-gs-3-lb2-lz9",
           "titel": "Kennen der Bedeutung des Schreibens",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "adressatengerechtes Schreiben: E-Mail, Freundebuch, Klassenzeitung"
+            "adressatengerechtes Schreiben: E-Mail,",
+            "Freundebuch, Klassenzeitung"
           ],
           "verweise": [],
           "unterziele": []
@@ -2861,9 +2777,7 @@
           "id": "deutsch-gs-3-lb2-lz10",
           "titel": "Übertragen des Wissens über das Planen und Strukturieren von Texten",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2906,9 +2820,7 @@
           "id": "deutsch-gs-3-lb2-lz11",
           "titel": "Übertragen des Wissens über das Formulieren von einfachen Texten",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "kohärenzstiftend, strukturiert"
           ],
@@ -2989,9 +2901,7 @@
           "id": "deutsch-gs-3-lb2-lz12",
           "titel": "Übertragen des Wissens zur Überarbeitung eigener und fremder Texte",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3090,9 +3000,7 @@
           "id": "deutsch-gs-3-lb3-lz1",
           "titel": "Beherrschen der Lesefertigkeiten zum flüssigen Lesen",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3107,7 +3015,7 @@
             },
             {
               "id": "deutsch-gs-3-lb3-lz1-uz2",
-              "titel": "Vertiefen von Lautleseverfahren",
+              "titel": "Vertiefen von wiederholenden, begleitenden und wiederholend-begleitenden Lautleseverfahren",
               "empfehlungen": [
                 "Hörbuchlesen",
                 "Lesetheater"
@@ -3121,9 +3029,7 @@
           "id": "deutsch-gs-3-lb3-lz2",
           "titel": "Beherrschen bekannter Strategien zum Leseverstehen",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": []
@@ -3132,9 +3038,7 @@
           "id": "deutsch-gs-3-lb3-lz3",
           "titel": "Kennen weiterer Strategien zum Leseverstehen",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3206,7 +3110,7 @@
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb3-lz3-uz3-uuz1",
-                  "titel": "Finden von Informationen, deren Auswahl durch ähnliche oder entgegenwirkende Aussagen erschwert wird",
+                  "titel": "Finden von Informationen trotz ähnlicher oder widersprüchlicher Aussagen",
                   "empfehlungen": [],
                   "verweise": []
                 },
@@ -3241,9 +3145,7 @@
           "id": "deutsch-gs-3-lb4-lz1",
           "titel": "Kennen wesentlicher Merkmale ausgewählter Texte",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3283,9 +3185,7 @@
           "id": "deutsch-gs-3-lb4-lz2",
           "titel": "Kennen des vielfältigen Medienangebots",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3324,9 +3224,8 @@
             },
             {
               "id": "deutsch-gs-3-lb4-lz2-uz3",
-              "titel": "Vorstellen von Lieblingsbüchern",
+              "titel": "Vorstellen von Lieblingsbüchern situations- und adressatengerecht",
               "empfehlungen": [
-                "situations- und adressatengerecht",
                 "Auswahl begründen"
               ],
               "verweise": [],
@@ -3338,9 +3237,7 @@
           "id": "deutsch-gs-3-lb4-lz3",
           "titel": "Kennen von Möglichkeiten zur Erschließung und Nutzung unterschiedlicher Texte",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3393,9 +3290,7 @@
           "id": "deutsch-gs-3-lb4-lz4",
           "titel": "Kennen weiterer Kinderbücher",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "eigene Auswahl und Klassenlektüre"
           ],
@@ -3406,9 +3301,7 @@
           "id": "deutsch-gs-3-lb4-lz5",
           "titel": "Einblick gewinnen in Formen der Informationsgewinnung",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3439,9 +3332,7 @@
           "id": "deutsch-gs-3-lb4-lz6",
           "titel": "Kennen digitaler Formate und Umgebungen",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [
             "SU, Kl. 3, LB 1"
@@ -3468,7 +3359,8 @@
               "id": "deutsch-gs-3-lb4-lz6-uz3",
               "titel": "Verwenden digitaler Werkzeuge zur Gestaltung medialer Produkte",
               "empfehlungen": [
-                "GrundschulFächer digital, LaSuB 2021 https://publikationen.sachsen.de/bdb/artikel/38051"
+                "→ GrundschulFächer digital, LaSuB 2021",
+                "https://publikationen.sachsen.de/bdb/artikel/38051"
               ],
               "verweise": [],
               "unterunterziele": []
@@ -3479,17 +3371,14 @@
           "id": "deutsch-gs-3-lb4-lz7",
           "titel": "Kennen von Möglichkeiten des Präsentierens",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
             {
               "id": "deutsch-gs-3-lb4-lz7-uz1",
-              "titel": "Vertiefen szenischen Gestaltens von Texten",
+              "titel": "Vertiefen szenischen Gestaltens von Texten unterschiedlicher medialer Form",
               "empfehlungen": [
-                "unterschiedlicher medialer Form",
                 "Lesetheater",
                 "Theateraufführungen",
                 "szenisches Interpretieren"
@@ -3510,7 +3399,7 @@
         },
         {
           "id": "deutsch-gs-3-lb4-lz8",
-          "titel": "Verwenden der Fachbegriffe: Handlung, Figur, Sprecher/in, Erzähler/in, Illustrator/in, Illustration, Kapitel, Inhaltsverzeichnis",
+          "titel": "Verwenden der Fachbegriffe: Handlung, Figur, Sprecher/Sprecherin, Erzähler/Erzählerin, Illustrator/Illustratorin, Illustration, Kapitel, Inhaltsverzeichnis",
           "text": null,
           "operatoren": [],
           "empfehlungen": [],
@@ -3530,9 +3419,7 @@
           "id": "deutsch-gs-3-lb5-lz1",
           "titel": "Kennen von Möglichkeiten sprachlicher Verständigung als Form des Handelns",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3602,9 +3489,7 @@
           "id": "deutsch-gs-3-lb5-lz2",
           "titel": "Kennen der Grundlagen mündlicher und schriftlicher Kommunikation",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3613,7 +3498,8 @@
               "titel": "Beachten weiterer Unterschiede in mehrdeutigen Kommunikationssituationen",
               "empfehlungen": [
                 "Telefonat",
-                "digitale Kommunikation: Kurznachricht, Sprachnachricht, Chat, Emojis",
+                "digitale Kommunikation:",
+                "Kurznachricht, Sprachnachricht, Chat, Emojis",
                 "kritischer Umgang"
               ],
               "verweise": [],
@@ -3634,9 +3520,7 @@
           "id": "deutsch-gs-3-lb5-lz3",
           "titel": "Kennen von sprachlicher Vielfalt",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3680,9 +3564,7 @@
           "id": "deutsch-gs-3-lb5-lz4",
           "titel": "Übertragen des Wissens über bekannte Merkmale der Wortarten auf neue Wörter",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": []
@@ -3691,9 +3573,7 @@
           "id": "deutsch-gs-3-lb5-lz5",
           "titel": "Kennen weiterer Merkmale ausgewählter Wortarten",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3723,13 +3603,13 @@
               "id": "deutsch-gs-3-lb5-lz5-uz2",
               "titel": "Nomen",
               "empfehlungen": [
-                "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+                "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
               ],
               "verweise": [],
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb5-lz5-uz2-uuz1",
-                  "titel": "Abstrakta",
+                  "titel": "Abstrakte",
                   "empfehlungen": [
                     "Gefühle und Nichtgegenständliches"
                   ],
@@ -3741,7 +3621,7 @@
               "id": "deutsch-gs-3-lb5-lz5-uz3",
               "titel": "weitere Artikelwörter",
               "empfehlungen": [
-                "Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
+                "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
                 "Teil der Nominalgruppe",
                 "mein Haus, dieses Auto"
               ],
@@ -3776,7 +3656,7 @@
               "unterunterziele": [
                 {
                   "id": "deutsch-gs-3-lb5-lz5-uz5-uuz1",
-                  "titel": "Ersatz für Nomen",
+                  "titel": "Stellvertreter für die Nominalgruppe",
                   "empfehlungen": [
                     "Personalpronomen: ich, du, wir"
                   ],
@@ -3811,11 +3691,9 @@
           "id": "deutsch-gs-3-lb5-lz6",
           "titel": "Übertragen des Wissens über Möglichkeiten der Wortbildung",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+            "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
           ],
           "verweise": [],
           "unterziele": [
@@ -3839,9 +3717,7 @@
           "id": "deutsch-gs-3-lb5-lz7",
           "titel": "Übertragen des Wissens über Formen der Wortschatzerweiterung",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3883,9 +3759,7 @@
           "id": "deutsch-gs-3-lb5-lz8",
           "titel": "Übertragen des Wissens über sprachliche Strukturen in Sätzen",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3913,7 +3787,7 @@
               "id": "deutsch-gs-3-lb5-lz8-uz2",
               "titel": "wörtliche Rede mit vorangestelltem Begleitsatz",
               "empfehlungen": [
-                "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+                "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
               ],
               "verweise": [],
               "unterunterziele": []
@@ -3925,7 +3799,7 @@
                 "Treppengedichte",
                 "satzinterne Großschreibung",
                 "Funktion von Adjektiven in der Nominalgruppe",
-                "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+                "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
               ],
               "verweise": [],
               "unterunterziele": []
@@ -3960,7 +3834,7 @@
         },
         {
           "id": "deutsch-gs-3-lb5-lz9",
-          "titel": "Verwenden der Fachbegriffe: Präsens, Präteritum, Subjekt, Prädikat, Pronomen, Steigerungsstufe, Grundstufe, Mehrstufe, Meiststufe, Zeitform, Satzglied, Satzkern, wörtliche Rede, Begleitsatz",
+          "titel": "Verwenden der Fachbegriffe: Präsens, Präteritum, Subjekt, Prädikat, Pronomen, Steigerungsstufe, Grundstufe, Mehrstufe, Meiststufe, Zeitform, Satzglied, wörtliche Rede, Begleitsatz",
           "text": null,
           "operatoren": [],
           "empfehlungen": [],
@@ -3980,9 +3854,7 @@
           "id": "deutsch-gs-4-lb1-lz1",
           "titel": "Beherrschen von Formen des situations- und adressatengerechten Kommunizierens",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [
             "EN, Kl. 4, LB Around the year"
@@ -4026,9 +3898,7 @@
           "id": "deutsch-gs-4-lb1-lz2",
           "titel": "Beherrschen bekannter Ausdrucks- und Gestaltungsmittel beim Sprechen",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Dialoge",
             "Regieanweisungen"
@@ -4042,9 +3912,7 @@
           "id": "deutsch-gs-4-lb1-lz3",
           "titel": "Beherrschen von Formen und Regeln des Miteinandersprechens",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4060,10 +3928,8 @@
             },
             {
               "id": "deutsch-gs-4-lb1-lz3-uz2",
-              "titel": "Verwenden",
-              "empfehlungen": [
-                "Alltags-, Bildungs- und Fachsprache"
-              ],
+              "titel": "Verwenden Alltags-, Bildungs- und Fachsprache",
+              "empfehlungen": [],
               "verweise": [],
               "unterunterziele": []
             }
@@ -4073,9 +3939,7 @@
           "id": "deutsch-gs-4-lb1-lz4",
           "titel": "Sich positionieren zum Einhalten der Gesprächsregeln",
           "text": null,
-          "operatoren": [
-            "Sich positionieren"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [
             "SU, Kl. 4, LB 1"
@@ -4104,9 +3968,7 @@
           "id": "deutsch-gs-4-lb1-lz5",
           "titel": "Beherrschen des Wissens über solistisches Sprechen",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Präsentieren vor anderen"
           ],
@@ -4148,7 +4010,7 @@
                   "id": "deutsch-gs-4-lb1-lz5-uz3-uuz2",
                   "titel": "Nutzen von Techniken des Auswendiglernens",
                   "empfehlungen": [
-                    "selbstständig"
+                    "sebstständig"
                   ],
                   "verweise": []
                 }
@@ -4160,9 +4022,7 @@
           "id": "deutsch-gs-4-lb1-lz6",
           "titel": "Beherrschen des Wissens über das verstehende Zuhören",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4226,9 +4086,7 @@
           "id": "deutsch-gs-4-lb2-lz1",
           "titel": "Beherrschen von Schreibfertigkeiten",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4264,11 +4122,9 @@
           "id": "deutsch-gs-4-lb2-lz2",
           "titel": "Beherrschen rechtschriftlicher Regelmäßigkeiten",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+            "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
           ],
           "verweise": [],
           "unterziele": [
@@ -4294,11 +4150,9 @@
           "id": "deutsch-gs-4-lb2-lz3",
           "titel": "Beherrschen von Rechtschreibstrategien",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+            "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
           ],
           "verweise": [],
           "unterziele": []
@@ -4307,9 +4161,7 @@
           "id": "deutsch-gs-4-lb2-lz4",
           "titel": "Anwenden von Arbeitstechniken",
           "text": null,
-          "operatoren": [
-            "Anwenden"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": []
@@ -4318,11 +4170,9 @@
           "id": "deutsch-gs-4-lb2-lz5",
           "titel": "Beherrschen der Schreibung häufiger Inhaltswörter",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit am Wortschatz"
+            "→ Rechtschreibrahmen: Arbeit am Wortschatz"
           ],
           "verweise": [],
           "unterziele": [
@@ -4346,11 +4196,9 @@
           "id": "deutsch-gs-4-lb2-lz6",
           "titel": "Beherrschen der Funktionswörter",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit am Wortschatz"
+            "→ Rechtschreibrahmen: Arbeit am Wortschatz"
           ],
           "verweise": [],
           "unterziele": []
@@ -4359,11 +4207,9 @@
           "id": "deutsch-gs-4-lb2-lz7",
           "titel": "Beherrschen des Wissens über nicht regelgeleitete Schreibungen",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
+            "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
             "Merken von Wörtern mit sogenanntem Dehnungs <h>"
           ],
           "verweise": [],
@@ -4373,11 +4219,9 @@
           "id": "deutsch-gs-4-lb2-lz8",
           "titel": "Beherrschen des Umgangs mit einem Rechtschreibwörterbuch",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit am (eigenen) Text",
+            "→ Rechtschreibrahmen: Arbeit am (eigenen) Text",
             "Nutzen digitaler Rechtschreibhilfen"
           ],
           "verweise": [],
@@ -4387,9 +4231,7 @@
           "id": "deutsch-gs-4-lb2-lz9",
           "titel": "Beherrschen des Wissens über das Planen und Strukturieren von Texten",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4419,9 +4261,7 @@
           "id": "deutsch-gs-4-lb2-lz10",
           "titel": "Beherrschen des Wissens über das Formulieren von Texten",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4468,9 +4308,7 @@
           "id": "deutsch-gs-4-lb2-lz11",
           "titel": "Beherrschen des Wissens zur Überarbeitung eigener und fremder Texte",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "nach ausgewählten textsortenspezifischen Kriterien"
           ],
@@ -4499,9 +4337,7 @@
           "id": "deutsch-gs-4-lb3-lz1",
           "titel": "Anwenden der Lesefertigkeiten zum flüssigen Lesen",
           "text": null,
-          "operatoren": [
-            "Anwenden"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4528,9 +4364,7 @@
           "id": "deutsch-gs-4-lb3-lz2",
           "titel": "Anwenden bekannter Strategien zum Leseverstehen",
           "text": null,
-          "operatoren": [
-            "Anwenden"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": []
@@ -4539,9 +4373,7 @@
           "id": "deutsch-gs-4-lb3-lz3",
           "titel": "Kennen weiterer Strategien zum Leseverstehen",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4622,9 +4454,7 @@
           "id": "deutsch-gs-4-lb3-lz4",
           "titel": "Sich positionieren zum Gelesenen",
           "text": null,
-          "operatoren": [
-            "Sich positionieren"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4657,9 +4487,7 @@
           "id": "deutsch-gs-4-lb4-lz1",
           "titel": "Übertragen des Wissens über wesentliche Merkmale ausgewählter Texte",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": []
@@ -4668,9 +4496,7 @@
           "id": "deutsch-gs-4-lb4-lz2",
           "titel": "Kennen wesentlicher Merkmale weiterer Texte",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4707,12 +4533,11 @@
           "id": "deutsch-gs-4-lb4-lz3",
           "titel": "Übertragen des Wissens über ein vielfältiges Medienangebot",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [
-            "SU, Kl. 4, LB 1 und LB 6"
+            "SU, Kl. 4, LB 1",
+            "SU, Kl. 4, LB 6"
           ],
           "unterziele": [
             {
@@ -4754,9 +4579,7 @@
           "id": "deutsch-gs-4-lb4-lz4",
           "titel": "Beherrschen von Möglichkeiten zur Erschließung und Nutzung unterschiedlicher Texte",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4793,9 +4616,7 @@
           "id": "deutsch-gs-4-lb4-lz5",
           "titel": "Kennen weiterer Kinderbücher",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "themenbezogen, individuell"
           ],
@@ -4806,9 +4627,7 @@
           "id": "deutsch-gs-4-lb4-lz6",
           "titel": "Kennen bekannter Formen der Informationsgewinnung",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": []
@@ -4817,9 +4636,7 @@
           "id": "deutsch-gs-4-lb4-lz7",
           "titel": "Übertragen des Wissens über digitale Formate und Umgebungen",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4848,9 +4665,7 @@
           "id": "deutsch-gs-4-lb4-lz8",
           "titel": "Beherrschen von Möglichkeiten des Präsentierens",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4907,9 +4722,7 @@
           "id": "deutsch-gs-4-lb5-lz1",
           "titel": "Übertragen des Wissens über sprachliche Verständigung als Form des Handelns",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4940,9 +4753,7 @@
           "id": "deutsch-gs-4-lb5-lz2",
           "titel": "Übertragen des Wissens über mündliche und schriftliche Kommunikation",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4955,10 +4766,8 @@
             },
             {
               "id": "deutsch-gs-4-lb5-lz2-uz2",
-              "titel": "Agieren in den Rollen",
-              "empfehlungen": [
-                "Sprecher/Schreiber – Hörer/Leser"
-              ],
+              "titel": "Agieren in den Rollen Sprecher/Schreiber – Hörer/Leser",
+              "empfehlungen": [],
               "verweise": [],
               "unterunterziele": []
             }
@@ -4968,9 +4777,7 @@
           "id": "deutsch-gs-4-lb5-lz3",
           "titel": "Übertragen des Wissens über sprachliche Vielfalt",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Anglizismen"
           ],
@@ -4981,9 +4788,7 @@
           "id": "deutsch-gs-4-lb5-lz4",
           "titel": "Beherrschen des Wissens über bekannte Wortarten",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": []
@@ -4992,9 +4797,7 @@
           "id": "deutsch-gs-4-lb5-lz5",
           "titel": "Kennen weiterer Merkmale von Wortarten",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -5012,7 +4815,7 @@
                 },
                 {
                   "id": "deutsch-gs-4-lb5-lz5-uz1-uuz2",
-                  "titel": "zweiteilige Verben",
+                  "titel": "zweiteilige Verbformen",
                   "empfehlungen": [
                     "Hilfsverben"
                   ],
@@ -5024,7 +4827,7 @@
               "id": "deutsch-gs-4-lb5-lz5-uz2",
               "titel": "Nomen",
               "empfehlungen": [
-                "Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
+                "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift",
                 "Formveränderung im Satz",
                 "Gespür für die richtige Verwendung"
               ],
@@ -5046,11 +4849,9 @@
           "id": "deutsch-gs-4-lb5-lz6",
           "titel": "Beherrschen von bekannten Möglichkeiten der Wortbildung",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
+            "→ Rechtschreibrahmen: Arbeit an Strukturen der Schrift"
           ],
           "verweise": [],
           "unterziele": []
@@ -5059,9 +4860,7 @@
           "id": "deutsch-gs-4-lb5-lz7",
           "titel": "Beherrschen von Formen der Wortschatzerweiterung",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": []
@@ -5070,9 +4869,7 @@
           "id": "deutsch-gs-4-lb5-lz8",
           "titel": "Beherrschen der sprachlichen Strukturen in Sätzen",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -5081,7 +4878,7 @@
               "titel": "Erproben und Untersuchen von Ergänzungen",
               "empfehlungen": [
                 "Unterscheidung zu Subjekt/Prädikat",
-                "Subjekt/Prädikat durch inhaltliche Aussagen erweitern"
+                "Sätze um zusätzliche Satzglieder erweitern"
               ],
               "verweise": [],
               "unterunterziele": []

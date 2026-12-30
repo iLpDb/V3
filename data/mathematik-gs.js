@@ -1,4 +1,4 @@
-/* Generiert durch pipeline/build_lehrplaene.py aus data/quellen/lp_gs_mathematik_2025.json - nicht manuell bearbeiten. */
+/* Generiert durch pipeline/build_lehrplaene.py aus data/quellen/mathematik-gs.json - nicht manuell bearbeiten. */
 (function () {
   window.CURRI_DATA = window.CURRI_DATA || {};
   window.CURRI_DATA["mathematik-gs"] = {
@@ -10,7 +10,7 @@
     "landesliste": "Landesliste der Lehrpläne 2026",
     "lehrplanId": "912",
     "url": "https://www.schulportal.sachsen.de/lplandb/lehrplan/912",
-    "datei": "lp_gs_mathematik_2025.pdf"
+    "datei": "912.html"
   },
   "stufen": [
     {
@@ -20,9 +20,7 @@
         1,
         2
       ],
-      "hinweise": [
-        "Alle inhaltlichen Lernbereiche sind mit den Denk-, Arbeits- und Handlungsweisen, den prozessbezogenen Kompetenzen, im Unterricht eng zu vernetzen. Muster, Strukturen und funktionaler Zusammenhang bildet keinen eigenständigen Lernbereich, sondern ist in alle Lernbereiche zu integrieren."
-      ]
+      "hinweise": []
     },
     {
       "id": "3",
@@ -30,9 +28,7 @@
       "klassen": [
         3
       ],
-      "hinweise": [
-        "Alle inhaltlichen Lernbereiche sind mit den Denk-, Arbeits- und Handlungsweisen, den prozessbezogenen Kompetenzen, im Unterricht eng zu vernetzen. Muster, Strukturen und funktionaler Zusammenhang bildet keinen eigenständigen Lernbereich, sondern ist in alle Lernbereiche zu integrieren."
-      ]
+      "hinweise": []
     },
     {
       "id": "4",
@@ -40,9 +36,7 @@
       "klassen": [
         4
       ],
-      "hinweise": [
-        "Alle inhaltlichen Lernbereiche sind mit den Denk-, Arbeits- und Handlungsweisen, den prozessbezogenen Kompetenzen, im Unterricht eng zu vernetzen. Muster, Strukturen und funktionaler Zusammenhang bildet keinen eigenständigen Lernbereich, sondern ist in alle Lernbereiche zu integrieren."
-      ]
+      "hinweise": []
     }
   ],
   "kompetenzen": [
@@ -168,6 +162,21 @@
       ]
     },
     {
+      "id": "mathematik-gs-1-2-k7",
+      "stufe": "1-2",
+      "position": 7,
+      "titel": "Leitidee: Muster, Strukturen und funktionaler Zusammenhang",
+      "text": "Alle inhaltlichen Lernbereiche sind mit den Denk-, Arbeits- und Handlungsweisen, den prozessbezogenen Kompetenzen, im Unterricht eng zu vernetzen. Muster, Strukturen und funktionaler Zusammenhang bildet keinen eigenständigen Lernbereich, sondern ist in alle Lernbereiche zu integrieren.",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
       "id": "mathematik-gs-3-k1",
       "stufe": "3",
       "position": 1,
@@ -287,6 +296,21 @@
             "entwickeln Routinen im Umgang mit mathematischen Arbeitsmitteln.",
             "nutzen digitale Werkzeuge situationsangemessen."
           ]
+        }
+      ]
+    },
+    {
+      "id": "mathematik-gs-3-k7",
+      "stufe": "3",
+      "position": 7,
+      "titel": "Leitidee: Muster, Strukturen und funktionaler Zusammenhang",
+      "text": "Alle inhaltlichen Lernbereiche sind mit den Denk-, Arbeits- und Handlungsweisen, den prozessbezogenen Kompetenzen, im Unterricht eng zu vernetzen. Muster, Strukturen und funktionaler Zusammenhang bildet keinen eigenständigen Lernbereich, sondern ist in alle Lernbereiche zu integrieren.",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
         }
       ]
     },
@@ -417,6 +441,21 @@
           ]
         }
       ]
+    },
+    {
+      "id": "mathematik-gs-4-k7",
+      "stufe": "4",
+      "position": 7,
+      "titel": "Leitidee: Muster, Strukturen und funktionaler Zusammenhang",
+      "text": "Alle inhaltlichen Lernbereiche sind mit den Denk-, Arbeits- und Handlungsweisen, den prozessbezogenen Kompetenzen, im Unterricht eng zu vernetzen. Muster, Strukturen und funktionaler Zusammenhang bildet keinen eigenständigen Lernbereich, sondern ist in alle Lernbereiche zu integrieren.",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
     }
   ],
   "lernbereiche": [
@@ -431,9 +470,7 @@
           "id": "mathematik-gs-1-2-lb1-lz1",
           "titel": "Kennen von Lagebeziehungen",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -463,8 +500,9 @@
                 },
                 {
                   "id": "mathematik-gs-1-2-lb1-lz1-uz1-uuz3",
-                  "titel": "zwischen Objekten bei Darstellungen in der Ebene oder im Raum",
+                  "titel": "zwischen Objekten",
                   "empfehlungen": [
+                    "bei Darstellungen in der Ebene oder im Raum",
                     "visuelle Wahrnehmung und räumliche Vorstellung"
                   ],
                   "verweise": []
@@ -510,9 +548,7 @@
           "id": "mathematik-gs-1-2-lb1-lz2",
           "titel": "Kennen von Möglichkeiten des gedanklichen Orientierens und Operierens im Raum",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -543,9 +579,7 @@
           "id": "mathematik-gs-1-2-lb1-lz3",
           "titel": "Kennen linearer Figuren",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -556,7 +590,9 @@
                 "Bleistift, Lineal, Geometrieschablone, Geometriedreieck"
               ],
               "verweise": [
-                "WE, Kl. 1/2, LB 1, 2, 3"
+                "WE, Kl. 1/2, LB 1",
+                "WE, Kl. 1/2, LB 2",
+                "WE, Kl. 1/2, LB 3"
               ],
               "unterunterziele": [
                 {
@@ -620,7 +656,7 @@
                   "id": "mathematik-gs-1-2-lb1-lz3-uz2-uuz2",
                   "titel": "zueinander parallele Geraden und Strecken",
                   "empfehlungen": [
-                    "$g \\parallel h$"
+                    "g II h"
                   ],
                   "verweise": []
                 },
@@ -628,7 +664,7 @@
                   "id": "mathematik-gs-1-2-lb1-lz3-uz2-uuz3",
                   "titel": "zueinander senkrechte Geraden und Strecken",
                   "empfehlungen": [
-                    "$g \\perp h$"
+                    "g ⊥ h"
                   ],
                   "verweise": []
                 },
@@ -655,9 +691,7 @@
           "id": "mathematik-gs-1-2-lb1-lz4",
           "titel": "Übertragen des Wissens über lineare Figuren auf ebene Figuren",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -712,7 +746,8 @@
               "id": "mathematik-gs-1-2-lb1-lz4-uz2",
               "titel": "Zeichnen von ebenen Figuren",
               "empfehlungen": [
-                "Geometriedreieck, Lineal, Geometrieschablone, Umgang mit dem Zirkel"
+                "Geometriedreieck, Lineal, Geometrieschablone,",
+                "Umgang mit dem Zirkel"
               ],
               "verweise": [
                 "WE, Kl. 1/2, LB 2"
@@ -741,18 +776,17 @@
           "id": "mathematik-gs-1-2-lb1-lz5",
           "titel": "Kennen zusammengesetzter Figuren, Muster und Ornamente",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
             {
               "id": "mathematik-gs-1-2-lb1-lz5-uz1",
               "titel": "Erkennen, Beschreiben und Fortsetzen von einfachen geometrischen Mustern",
-              "empfehlungen": [],
+              "empfehlungen": [
+                "Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
+              ],
               "verweise": [
-                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang",
                 "KU, Kl. 1/2, LB 1"
               ],
               "unterunterziele": [
@@ -786,9 +820,7 @@
           "id": "mathematik-gs-1-2-lb1-lz6",
           "titel": "Kennen geometrischer Körper",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -844,9 +876,7 @@
           "id": "mathematik-gs-1-2-lb1-lz7",
           "titel": "Einblick gewinnen in Achsensymmetrie und Geradenspiegelung",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -866,7 +896,7 @@
             },
             {
               "id": "mathematik-gs-1-2-lb1-lz7-uz3",
-              "titel": "Herstellen von symmetrischen Figuren durch spiegelbildliches Ergänzen an der Spiegelachse",
+              "titel": "Herstellen von symmetrischen Figuren durch spiegelbildliches Ergänzen",
               "empfehlungen": [
                 "Zeichnen, Klecksen, Faltschnitte",
                 "Verbindung zum Halbieren und Verdoppeln"
@@ -898,9 +928,7 @@
           "id": "mathematik-gs-1-2-lb2-lz1",
           "titel": "Beherrschen von Zahldarstellungen im Zahlenraum bis 100",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Zahlverständnis",
             "Menge, Wort, Symbol"
@@ -961,7 +989,7 @@
               "id": "mathematik-gs-1-2-lb2-lz1-uz3",
               "titel": "Erfassen, Darstellen und Zerlegen von Mengen in verschiedenen Sachzusammenhängen",
               "empfehlungen": [
-                "5 - er und 10-er Strukturen zum schnellen Erfassen, Mehrsystemmaterial"
+                "5-er und 10-er Strukturen zum schnellen Erfassen, Mehrsystemmaterial"
               ],
               "verweise": [],
               "unterunterziele": [
@@ -1006,17 +1034,16 @@
                   "id": "mathematik-gs-1-2-lb2-lz1-uz3-uuz5",
                   "titel": "Teil-Ganzes-Beziehung",
                   "empfehlungen": [
-                    "Möglichkeiten der Zerlegung einer festgelegten Anzahl finden"
+                    "Möglichkeiten der Zerlegung einer festgelegten Anzahl finden",
+                    "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
                   ],
-                  "verweise": [
-                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-                  ]
+                  "verweise": []
                 }
               ]
             },
             {
               "id": "mathematik-gs-1-2-lb2-lz1-uz4",
-              "titel": "Verwenden der Fachbegriffe: „… sind mehr als …“, „… sind weniger als …“, „… sind gleich viel …“, „… sind das Doppelte …“, „… sind die Hälfte …“",
+              "titel": "Verwenden der Fachbegriffe: „… sind mehr als …“ , „… sind weniger als …“, „… sind gleich viel …“, „… sind das Doppelte …“, „… sind die Hälfte …“",
               "empfehlungen": [],
               "verweise": [],
               "unterunterziele": []
@@ -1025,11 +1052,9 @@
         },
         {
           "id": "mathematik-gs-1-2-lb2-lz2",
-          "titel": "Beherrschen von Zahlbeziehungen und der Orientierung im Zahlenraum bis 100",
+          "titel": "Beherrschen der Zahlbeziehungen und der Orientierung im Zahlenraum bis 100",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Zahlbeziehung"
           ],
@@ -1064,11 +1089,10 @@
                   "id": "mathematik-gs-1-2-lb2-lz2-uz1-uuz3",
                   "titel": "Vorgänger, Nachfolger, Nachbarzehner",
                   "empfehlungen": [
-                    "Zahlen zueinander in Beziehung setzen"
+                    "Zahlen zueinander in Beziehung setzen",
+                    "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
                   ],
-                  "verweise": [
-                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-                  ]
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz2-uz1-uuz4",
@@ -1129,9 +1153,7 @@
           "id": "mathematik-gs-1-2-lb2-lz3",
           "titel": "Beherrschen der Struktur des dekadischen Positionssystems und des Prinzips der Zahlbildung im Zahlenraum bis 100",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Stellenwertverständnis"
           ],
@@ -1148,8 +1170,9 @@
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb2-lz3-uz1-uuz1",
-                  "titel": "Bündelungsprinzip durch Bündeln und Entbündeln strukturieren",
+                  "titel": "Bündelungsprinzip",
                   "empfehlungen": [
+                    "durch Bündeln und Entbündeln strukturieren",
                     "Bündelungsergebnisse notieren"
                   ],
                   "verweise": []
@@ -1159,11 +1182,10 @@
                   "titel": "Stellenwertprinzip",
                   "empfehlungen": [
                     "Wert der Ziffer abhängig von ihrer Position in der Stellenwerttafel",
-                    "Veränderungen beim Hinzugeben, Wegnehmen, Verschieben von Plättchen beschreiben"
+                    "Veränderungen beim Hinzugeben, Wegnehmen, Verschieben von Plättchen beschreiben",
+                    "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
                   ],
-                  "verweise": [
-                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-                  ]
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz3-uz1-uuz3",
@@ -1190,20 +1212,19 @@
                   "titel": "flexibles Wechseln zwischen Handlung, Bild, Sprache, Symbol, Sachsituation",
                   "empfehlungen": [
                     "Stellenschreibweise",
-                    "Stufenschrift $38 \\rightarrow 3\\ Z + 8\\ E$, Zahlwort, Mehrsystemmaterial",
+                    "Stufenschrift 38 ➔ 3 Z + 8 E, Zahlwort, Mehrsystemmaterial",
                     "Schreib- und Sprechrichtung beachten",
                     "Identifikation des Zehners „-zig“"
                   ],
                   "verweise": []
+                },
+                {
+                  "id": "mathematik-gs-1-2-lb2-lz3-uz2-uuz3",
+                  "titel": "Verwenden der Fachbegriffe: Einer, Zehner, Hunderter, Stellenwert, Stellenwerttafel",
+                  "empfehlungen": [],
+                  "verweise": []
                 }
               ]
-            },
-            {
-              "id": "mathematik-gs-1-2-lb2-lz3-uz3",
-              "titel": "Verwenden der Fachbegriffe: Einer, Zehner, Hunderter, Stellenwert, Stellenwerttafel",
-              "empfehlungen": [],
-              "verweise": [],
-              "unterunterziele": []
             }
           ]
         },
@@ -1211,9 +1232,7 @@
           "id": "mathematik-gs-1-2-lb2-lz4",
           "titel": "Kennen der Addition und Subtraktion im Zahlenraum bis 100",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Operationsverständnis"
           ],
@@ -1251,11 +1270,10 @@
               "id": "mathematik-gs-1-2-lb2-lz4-uz2",
               "titel": "Aufstellen von Lösungsansätzen unter Nutzung von Tabellen, Schaubildern, Termen, Gleichungen, Ungleichungen",
               "empfehlungen": [
-                "Variable als Platzhalter"
+                "Variable als Platzhalter",
+                "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
               ],
-              "verweise": [
-                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
@@ -1270,10 +1288,8 @@
                   "id": "mathematik-gs-1-2-lb2-lz4-uz3-uuz1",
                   "titel": "Zurückführen auf bekannte Aufgaben, insbesondere der Grundaufgaben",
                   "empfehlungen": [
-                    "$79 - 4 = 75$",
-                    "$9 - 4 = 5$",
-                    "$90 - 40 = 50$",
-                    "$9 - 4 = 5$"
+                    "79 – 4 = 75 ⇒ 9 – 4 = 5",
+                    "90 – 40 = 50 ⇒ 9 – 4 = 5"
                   ],
                   "verweise": []
                 },
@@ -1289,7 +1305,7 @@
                   "empfehlungen": [
                     "differente Wege unter Nutzung von Material erarbeiten",
                     "Eignung eines Rechenweges erkennen",
-                    "$7 + 9 = 7 + 3 + 6$",
+                    "7 + 9 = 7 + 3 + 6",
                     "Lösungswege am Rechenstrich protokollieren"
                   ],
                   "verweise": []
@@ -1322,8 +1338,7 @@
                   "id": "mathematik-gs-1-2-lb2-lz4-uz3-uuz8",
                   "titel": "Ergänzungen",
                   "empfehlungen": [
-                    "$11 - 7 = \\_\\_\\_$",
-                    "$7 + \\_\\_\\_ = 11$"
+                    "11 – 7 = ___ ⇒ 7 + ___ = 11"
                   ],
                   "verweise": []
                 },
@@ -1331,7 +1346,7 @@
                   "id": "mathematik-gs-1-2-lb2-lz4-uz3-uuz9",
                   "titel": "gegensinniges und gleichsinniges Verändern",
                   "empfehlungen": [
-                    "$76 - 28 = 78 - 30 = 48$"
+                    "76 – 28 = 78 – 30 = 48"
                   ],
                   "verweise": []
                 }
@@ -1353,11 +1368,10 @@
               "empfehlungen": [
                 "Gewohnheit zur Selbstkontrolle",
                 "Summe von zwei geraden Zahlen ist gerade",
-                "Plausibilität am Punktefeld beschreiben"
+                "Plausibilität am Punktefeld beschreiben",
+                "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
               ],
-              "verweise": [
-                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
@@ -1371,7 +1385,8 @@
                   "titel": "Zahlenfolgen",
                   "empfehlungen": [
                     "bildlich, sprachlich und symbolisch",
-                    "Bildungsregeln"
+                    "Bildungsregeln",
+                    "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
                   ],
                   "verweise": []
                 },
@@ -1380,21 +1395,19 @@
                   "titel": "strukturierte Aufgabenformate",
                   "empfehlungen": [
                     "Zahlenmauern, Zauberquadrate, Zahlenketten, Rechentreppen, Rechendreiecke",
-                    "Gesetzmäßigkeiten erkennen"
+                    "Gesetzmäßigkeiten erkennen",
+                    "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
                   ],
-                  "verweise": [
-                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-                  ]
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-1-2-lb2-lz4-uz6-uuz3",
                   "titel": "Muster und Strukturen in operativen Aufgabenserien",
                   "empfehlungen": [
-                    "Entdeckerpäckchen, Mittel zum Forschen und Fachbegriffe verwenden"
+                    "Entdeckerpäckchen, Mittel zum Forschen und Fachbegriffe verwenden",
+                    "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
                   ],
-                  "verweise": [
-                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-                  ]
+                  "verweise": []
                 }
               ]
             },
@@ -1411,9 +1424,7 @@
           "id": "mathematik-gs-1-2-lb2-lz5",
           "titel": "Beherrschen der Grundaufgaben der Addition und Subtraktion",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Arithmetische Basisfakten"
           ],
@@ -1439,9 +1450,7 @@
           "id": "mathematik-gs-1-2-lb2-lz6",
           "titel": "Kennen der Multiplikation und Division",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Operationsverständnis"
           ],
@@ -1450,15 +1459,16 @@
             {
               "id": "mathematik-gs-1-2-lb2-lz6-uz1",
               "titel": "Entwickeln von Grundvorstellungen der Rechenoperationen",
-              "empfehlungen": [
-                "Bezug zur Alltags- und Umwelterfahrung der Schülerinnen und Schüler"
-              ],
+              "empfehlungen": [],
               "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb2-lz6-uz1-uuz1",
                   "titel": "Verdoppeln, Halbieren, Vervielfachen, Verteilen und Aufteilen",
-                  "empfehlungen": [],
+                  "empfehlungen": [
+                    "Bezug zur Alltags- und Umwelterfahrung der Schülerinnen und Schüler",
+                    "Klärung des Restes am konkreten Sachverhalt"
+                  ],
                   "verweise": []
                 },
                 {
@@ -1491,8 +1501,8 @@
                   "id": "mathematik-gs-1-2-lb2-lz6-uz2-uuz1",
                   "titel": "Kernaufgaben der 2, 5 und 10",
                   "empfehlungen": [
-                    "$7 \\cdot 8 = 5 \\cdot 8 + 2 \\cdot 8$",
-                    "$8 \\cdot 9 = 10 \\cdot 9 - 2 \\cdot 9$"
+                    "7 · 8 = 5 · 8 + 2 · 8",
+                    "8 · 9 = 10 · 9 - 2 · 9"
                   ],
                   "verweise": []
                 },
@@ -1500,7 +1510,7 @@
                   "id": "mathematik-gs-1-2-lb2-lz6-uz2-uuz2",
                   "titel": "Quadratzahlen",
                   "empfehlungen": [
-                    "$8 \\cdot 7 = 7 \\cdot 7 + 1 \\cdot 7$"
+                    "8 · 7 = 7 · 7 + 1 · 7"
                   ],
                   "verweise": []
                 },
@@ -1508,8 +1518,7 @@
                   "id": "mathematik-gs-1-2-lb2-lz6-uz2-uuz3",
                   "titel": "Tauschaufgaben",
                   "empfehlungen": [
-                    "$7 \\cdot 8 = 56$",
-                    "$8 \\cdot 7 = 56$"
+                    "7 · 8 = 56 ⇒ 8 · 7 = 56"
                   ],
                   "verweise": []
                 },
@@ -1517,8 +1526,7 @@
                   "id": "mathematik-gs-1-2-lb2-lz6-uz2-uuz4",
                   "titel": "Umkehraufgaben",
                   "empfehlungen": [
-                    "$7 \\cdot 8 = 56$",
-                    "$56 : 8 = 7$"
+                    "7 · 8 = 56 ⇒ 56 : 8 = 7"
                   ],
                   "verweise": []
                 },
@@ -1538,7 +1546,7 @@
                   "id": "mathematik-gs-1-2-lb2-lz6-uz2-uuz7",
                   "titel": "Verdoppeln und Halbieren",
                   "empfehlungen": [
-                    "$4 \\cdot 9 = 2 \\cdot 9 + 2 \\cdot 9$"
+                    "4 · 9 = 2 · 9 + 2 · 9"
                   ],
                   "verweise": []
                 },
@@ -1546,7 +1554,7 @@
                   "id": "mathematik-gs-1-2-lb2-lz6-uz2-uuz8",
                   "titel": "gegensinniges und gleichsinniges Verändern",
                   "empfehlungen": [
-                    "$6 \\cdot 5 = 3 \\cdot 10$"
+                    "6 · 5 = 3 · 10"
                   ],
                   "verweise": []
                 }
@@ -1576,9 +1584,7 @@
           "id": "mathematik-gs-1-2-lb2-lz7",
           "titel": "Beherrschen der Kernaufgaben der Multiplikation und Division",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Arithmetische Basisfakten"
           ],
@@ -1606,9 +1612,7 @@
           "id": "mathematik-gs-1-2-lb2-lz8",
           "titel": "Einblick gewinnen in das Analysieren und Mathematisieren von Texten und Spielen",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -1629,10 +1633,10 @@
               "empfehlungen": [
                 "Lösen von Gleichungen durch Probieren",
                 "einfache, alltagsnahe funktionale Beziehungen in Sachsituationen beschreiben",
-                "Menge-Preis; Halbieren-Verdoppeln"
+                "Menge-Preis; Halbieren-Verdoppeln",
+                "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
               ],
               "verweise": [
-                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang",
                 "LB Größen und Messen"
               ],
               "unterunterziele": []
@@ -1648,11 +1652,11 @@
               "id": "mathematik-gs-1-2-lb2-lz8-uz4",
               "titel": "Beschreiben von Mustern und Strategien in Spielen",
               "empfehlungen": [
-                "Nim-Spiel, Würfelspiele"
+                "Nim-Spiel, Würfelspiele",
+                "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
               ],
               "verweise": [
-                "LB Daten und Zufall",
-                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+                "LB Daten und Zufall"
               ],
               "unterunterziele": []
             }
@@ -1671,9 +1675,7 @@
           "id": "mathematik-gs-1-2-lb3-lz1",
           "titel": "Kennen des Umgangs mit der Größe Geld in Alltagssituationen",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -1745,11 +1747,10 @@
               "id": "mathematik-gs-1-2-lb3-lz1-uz5",
               "titel": "Lösen von Sachaufgaben mit einfacher Struktur und Rechnen mit Geldwerten in Sachsituationen",
               "empfehlungen": [
-                "Menge-Preis-Beziehung"
+                "Menge-Preis-Beziehung",
+                "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
               ],
-              "verweise": [
-                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
@@ -1765,9 +1766,7 @@
           "id": "mathematik-gs-1-2-lb3-lz2",
           "titel": "Kennen des Umgangs mit der Größe Länge in Alltagssituationen",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -1782,7 +1781,9 @@
                 {
                   "id": "mathematik-gs-1-2-lb3-lz2-uz1-uuz1",
                   "titel": "Millimeter, Zentimeter, Dezimeter, Meter",
-                  "empfehlungen": [],
+                  "empfehlungen": [
+                    "die Hälfte, ½, durch Faltaktivität klären"
+                  ],
                   "verweise": []
                 },
                 {
@@ -1864,9 +1865,7 @@
           "id": "mathematik-gs-1-2-lb3-lz3",
           "titel": "Kennen des Umgangs mit der Größe Zeit in Alltagssituationen",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -1886,7 +1885,8 @@
               "id": "mathematik-gs-1-2-lb3-lz3-uz2",
               "titel": "Erfassen, Vergleichen, Ordnen und Darstellen von Zeitspannen",
               "empfehlungen": [
-                "direktes und indirektes Vergleichen"
+                "direktes und indirektes Vergleichen",
+                "die Hälfte, ½, ein Viertel, ¼, drei Viertel, ¾, durch Faltaktivität klären"
               ],
               "verweise": [],
               "unterunterziele": [
@@ -1915,7 +1915,7 @@
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-1-2-lb3-lz3-uz3-uuz1",
-                  "titel": "5 - Minuten-Genauigkeit",
+                  "titel": "5-Minuten-Genauigkeit",
                   "empfehlungen": [],
                   "verweise": []
                 },
@@ -1924,7 +1924,8 @@
                   "titel": "Ablesen und Angeben des Datums am Kalender",
                   "empfehlungen": [],
                   "verweise": [
-                    "SU, Kl. 1/2, LB 5, 6"
+                    "SU, Kl. 1/2, LB 5",
+                    "SU, Kl. 1/2, LB 6"
                   ]
                 }
               ]
@@ -1940,7 +1941,7 @@
               "id": "mathematik-gs-1-2-lb3-lz3-uz5",
               "titel": "Aufbauen von Stützpunktvorstellungen und Stützpunktwissen zu Zeitspannen",
               "empfehlungen": [
-                "typische Repräsentanten: Stunden an einem Unterrichtstag, Dauer von Tätigkeiten, 5 - Minuten-Pause"
+                "typische Repräsentanten: Stunden an einem Unterrichtstag, Dauer von Tätigkeiten, 5-Minuten-Pause"
               ],
               "verweise": [],
               "unterunterziele": []
@@ -2005,9 +2006,7 @@
           "id": "mathematik-gs-1-2-lb4-lz1",
           "titel": "Kennen von Möglichkeiten des Sammelns und Darstellens von Daten",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2048,9 +2047,7 @@
           "id": "mathematik-gs-1-2-lb4-lz2",
           "titel": "Einblick gewinnen in das Lesen von Tabellen und Schaubildern",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2074,9 +2071,7 @@
           "id": "mathematik-gs-1-2-lb4-lz3",
           "titel": "Einblick gewinnen in kombinatorische Denkweisen",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2110,9 +2105,7 @@
           "id": "mathematik-gs-1-2-lb4-lz4",
           "titel": "Einblick gewinnen in Zufallsexperimente",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2121,7 +2114,7 @@
               "titel": "Durchführen von einfachen Zufallsexperimenten",
               "empfehlungen": [
                 "frequentistischer und geometrischer Zugang",
-                "asymmetrische Zufallsgeneratoren wie Glücksschweine",
+                "asymmetrische Zufallsgeneratoren wie Urne, Riemer Quader, Glücksschweine",
                 "spielerische erste Erfahrungen mit dem Zufall"
               ],
               "verweise": [],
@@ -2158,9 +2151,7 @@
           "id": "mathematik-gs-3-lb1-lz1",
           "titel": "Übertragen des Wissens über Lagebeziehungen auf Möglichkeiten zur gedanklichen Orientierung und des Operierens im Raum",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2225,11 +2216,11 @@
                   "id": "mathematik-gs-3-lb1-lz1-uz3-uuz5",
                   "titel": "Bestimmen von Anzahlen",
                   "empfehlungen": [
-                    "Zuordnen von Rechenoperationen und Termen"
+                    "Zuordnen von Rechenoperationen und Termen",
+                    "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
                   ],
                   "verweise": [
-                    "LB Zahl und Operation",
-                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+                    "LB Zahl und Operation"
                   ]
                 }
               ]
@@ -2240,9 +2231,7 @@
           "id": "mathematik-gs-3-lb1-lz2",
           "titel": "Beherrschen des Zeichnens linearer und ebener Figuren",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2283,9 +2272,7 @@
           "id": "mathematik-gs-3-lb1-lz3",
           "titel": "Übertragen des Wissens über lineare und ebene Figuren auf weitere Dreiecks- und Vierecksarten",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2341,9 +2328,7 @@
           "id": "mathematik-gs-3-lb1-lz4",
           "titel": "Einblick gewinnen in Flächeninhalt und Umfang ebener Figuren",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2410,9 +2395,7 @@
           "id": "mathematik-gs-3-lb1-lz5",
           "titel": "Kennen geometrischer Körper",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2474,9 +2457,7 @@
           "id": "mathematik-gs-3-lb1-lz6",
           "titel": "Übertragen des Wissens über Körper auf Körpernetze",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -2510,19 +2491,17 @@
           "id": "mathematik-gs-3-lb1-lz7",
           "titel": "Übertragen des Wissens über Symmetrien auf Ornamente",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
             {
               "id": "mathematik-gs-3-lb1-lz7-uz1",
               "titel": "Entwickeln, Beschreiben und Fortsetzen von Bandornamenten",
-              "empfehlungen": [],
-              "verweise": [
-                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              "empfehlungen": [
+                "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
               ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
@@ -2554,9 +2533,7 @@
           "id": "mathematik-gs-3-lb2-lz1",
           "titel": "Beherrschen von Zahldarstellungen im Zahlenraum bis 1 000",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Zahlverständnis",
             "Menge, Wort, Symbol"
@@ -2600,9 +2577,7 @@
           "id": "mathematik-gs-3-lb2-lz2",
           "titel": "Beherrschen von Zahlbeziehungen und der Orientierung im Zahlenraum bis 1 000",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Zahlbeziehung"
           ],
@@ -2612,11 +2587,10 @@
               "id": "mathematik-gs-3-lb2-lz2-uz1",
               "titel": "Nutzen von Strukturen in arithmetischen Zahldarstellungen und Anschauungsmitteln",
               "empfehlungen": [
-                "Rechenstrich, Zahlenstrahl, Mehrsystemmaterial"
+                "Rechenstrich, Zahlenstrahl, Mehrsystemmaterial",
+                "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
               ],
-              "verweise": [
-                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb2-lz2-uz1-uuz1",
@@ -2628,11 +2602,10 @@
                   "id": "mathematik-gs-3-lb2-lz2-uz1-uuz2",
                   "titel": "Vorwärts- und Rückwärtszählen in Schritten",
                   "empfehlungen": [
-                    "auch mit beliebiger Startzahl"
+                    "auch mit beliebiger Startzahl",
+                    "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
                   ],
-                  "verweise": [
-                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-                  ]
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz2-uz1-uuz3",
@@ -2663,7 +2636,7 @@
                   "titel": "Runden",
                   "empfehlungen": [
                     "Rundungsregel",
-                    "ist angenähert, Zeichen $\\approx$"
+                    "ist angenähert, Zeichen ≈"
                   ],
                   "verweise": []
                 }
@@ -2682,9 +2655,7 @@
           "id": "mathematik-gs-3-lb2-lz3",
           "titel": "Anwenden des Wissens über die Struktur des dekadischen Positionssystems und des Prinzips der Zahlbildung im Zahlenraum bis 1 000",
           "text": null,
-          "operatoren": [
-            "Anwenden"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Stellenwertverständnis"
           ],
@@ -2713,7 +2684,7 @@
                   "titel": "Stellenwertprinzip",
                   "empfehlungen": [
                     "Erweitern der Stellenwerttafel (T, H, Z, E)",
-                    "$348 \\rightarrow 3\\ H\\ 4\\ Z\\ 8\\ E$",
+                    "348 ➔ 3 H 4 Z 8 E",
                     "Zahlen als Summe von Vielfachen",
                     "Zahlwort, Stellenwertkarten"
                   ],
@@ -2747,9 +2718,7 @@
           "id": "mathematik-gs-3-lb2-lz4",
           "titel": "Übertragen des Wissens über die Addition und Subtraktion auf das Rechnen im Zahlenraum bis 1 000",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Operationsverständnis"
           ],
@@ -2801,11 +2770,11 @@
                   "id": "mathematik-gs-3-lb2-lz4-uz4-uuz2",
                   "titel": "strukturierte Aufgabenformate",
                   "empfehlungen": [
-                    "Zahlenmauern mit vorgegebener Zielzahl, Zahlenketten, Mal-Plus-Häuser"
+                    "Zahlenmauern mit vorgegebener Zielzahl,",
+                    "Zahlenketten, Rechendreiecke",
+                    "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
                   ],
-                  "verweise": [
-                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-                  ]
+                  "verweise": []
                 }
               ]
             }
@@ -2815,29 +2784,33 @@
           "id": "mathematik-gs-3-lb2-lz5",
           "titel": "Kennen des schriftlichen Verfahrens der Addition",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechenverfahren",
-            "Addieren von bis zu drei Summanden, auch mit Übertrag",
-            "Verfahren unter Verwendung von Mehrsystemmaterial und Stellenwerttafel erklären"
+            "Rechenverfahren"
           ],
           "verweise": [],
           "unterziele": [
             {
               "id": "mathematik-gs-3-lb2-lz5-uz1",
-              "titel": "Veranschaulichen des Bündelns beim Übertrag",
-              "empfehlungen": [],
+              "titel": "Addieren von bis zu drei Summanden, auch mit Übertrag",
+              "empfehlungen": [
+                "Verfahren unter Verwendung von Mehrsystemmaterial und Stellenwerttafel erklären"
+              ],
               "verweise": [],
-              "unterunterziele": []
-            },
-            {
-              "id": "mathematik-gs-3-lb2-lz5-uz2",
-              "titel": "Beschreiben des Additionsalgorithmus’",
-              "empfehlungen": [],
-              "verweise": [],
-              "unterunterziele": []
+              "unterunterziele": [
+                {
+                  "id": "mathematik-gs-3-lb2-lz5-uz1-uuz1",
+                  "titel": "Veranschaulichen des Bündelns beim Übertrag",
+                  "empfehlungen": [],
+                  "verweise": []
+                },
+                {
+                  "id": "mathematik-gs-3-lb2-lz5-uz1-uuz2",
+                  "titel": "Beschreiben des Additionsalgorithmus’",
+                  "empfehlungen": [],
+                  "verweise": []
+                }
+              ]
             }
           ]
         },
@@ -2845,31 +2818,33 @@
           "id": "mathematik-gs-3-lb2-lz6",
           "titel": "Kennen des schriftlichen Verfahrens der Subtraktion",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
-          "empfehlungen": [
-            "Rechenverfahren",
-            "Subtrahieren mit einem Subtrahenden, auch mit Übertrag",
-            "Verfahren unter Verwendung von Mehrsystemmaterial und Stellenwerttafel erklären"
-          ],
+          "operatoren": [],
+          "empfehlungen": [],
           "verweise": [],
           "unterziele": [
             {
               "id": "mathematik-gs-3-lb2-lz6-uz1",
-              "titel": "Veranschaulichen des Entbündelns im Minuenden",
-              "empfehlungen": [],
-              "verweise": [],
-              "unterunterziele": []
-            },
-            {
-              "id": "mathematik-gs-3-lb2-lz6-uz2",
-              "titel": "Beschreiben des Subtraktionsalgorithmus’",
-              "empfehlungen": [],
-              "verweise": [
-                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              "titel": "Subtrahieren mit einem Subtrahenden, auch mit Übertrag",
+              "empfehlungen": [
+                "Verfahren unter Verwendung von Mehrsystemmaterial und Stellenwerttafel erklären"
               ],
-              "unterunterziele": []
+              "verweise": [],
+              "unterunterziele": [
+                {
+                  "id": "mathematik-gs-3-lb2-lz6-uz1-uuz1",
+                  "titel": "Veranschaulichen des Entbündelns im Minuenden",
+                  "empfehlungen": [],
+                  "verweise": []
+                },
+                {
+                  "id": "mathematik-gs-3-lb2-lz6-uz1-uuz2",
+                  "titel": "Beschreiben des Subtraktionsalgorithmus’",
+                  "empfehlungen": [
+                    "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
+                  ],
+                  "verweise": []
+                }
+              ]
             }
           ]
         },
@@ -2877,9 +2852,7 @@
           "id": "mathematik-gs-3-lb2-lz7",
           "titel": "Übertragen des Wissens über die Multiplikation und Division auf das Rechnen im Zahlenraum bis 1 000",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Operationsverständnis"
           ],
@@ -2911,8 +2884,7 @@
                   "id": "mathematik-gs-3-lb2-lz7-uz1-uuz3",
                   "titel": "Nachbaraufgaben",
                   "empfehlungen": [
-                    "$10 \\cdot 8 = 80$",
-                    "$11 \\cdot 8 = 88$"
+                    "10 · 8 = 80 ⇒ 11 · 8 = 88"
                   ],
                   "verweise": []
                 },
@@ -2920,8 +2892,8 @@
                   "id": "mathematik-gs-3-lb2-lz7-uz1-uuz4",
                   "titel": "gleichsinniges und gegensinniges Verändern",
                   "empfehlungen": [
-                    "$135 : 5 = 270 : 10$",
-                    "$24 \\cdot 25 = 6 \\cdot 100$"
+                    "135 : 5 = 270 : 10",
+                    "24 · 25 = 6 · 100"
                   ],
                   "verweise": []
                 },
@@ -2943,23 +2915,29 @@
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz7-uz1-uuz7",
-                  "titel": "Teilbarkeitsregeln",
+                  "titel": "Division mit Rest",
                   "empfehlungen": [
-                    "2, 3, 5, 9, 10 und 100"
+                    "14 : 3 = 4 Rest 2"
                   ],
                   "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz7-uz1-uuz8",
-                  "titel": "Quersumme zur Teilbarkeit 9 herleiten",
+                  "titel": "Teilbarkeitsregeln 2, 3, 5, 9, 10 und 100",
                   "empfehlungen": [],
                   "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz7-uz1-uuz9",
+                  "titel": "Quersumme zur Teilbarkeit 9 herleiten",
+                  "empfehlungen": [],
+                  "verweise": []
+                },
+                {
+                  "id": "mathematik-gs-3-lb2-lz7-uz1-uuz10",
                   "titel": "Bilden von Bruchteilen",
                   "empfehlungen": [
-                    "die Hälfte, ein Viertel, drei Viertel von ..., handlungsorientiert, flächige Darstellung"
+                    "die Hälfte, ein Viertel, drei Viertel von …, handlungsorientiert, flächige Darstellung"
                   ],
                   "verweise": [
                     "LB Raum und Form"
@@ -2985,11 +2963,10 @@
                   "titel": "strukturierte Aufgabenformate",
                   "empfehlungen": [
                     "gegensinniges Verändern",
-                    "$25 \\cdot 16 \\rightarrow 50 \\cdot 8 \\rightarrow 100 \\cdot 4$"
+                    "25 · 16 ➔ 50 · 8 ➔ 100 · 4",
+                    "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
                   ],
-                  "verweise": [
-                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-                  ]
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-3-lb2-lz7-uz3-uuz2",
@@ -3014,24 +2991,28 @@
           "id": "mathematik-gs-3-lb2-lz8",
           "titel": "Beherrschen der Grundaufgaben der Multiplikation und Division",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "arithmetische Basisfakten",
-            "automatisiertes Lösen",
-            "Lern- und Übungssoftware"
+            "arithmetische Basisfakten"
           ],
           "verweise": [],
-          "unterziele": []
+          "unterziele": [
+            {
+              "id": "mathematik-gs-3-lb2-lz8-uz1",
+              "titel": "automatisiertes Lösen",
+              "empfehlungen": [
+                "Lern- und Übungssoftware"
+              ],
+              "verweise": [],
+              "unterunterziele": []
+            }
+          ]
         },
         {
           "id": "mathematik-gs-3-lb2-lz9",
           "titel": "Einblick gewinnen in Beziehungen zwischen den Rechenoperationen",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Operationsverständnis"
           ],
@@ -3059,30 +3040,33 @@
           "id": "mathematik-gs-3-lb2-lz10",
           "titel": "Kennen des schriftlichen Verfahrens der Multiplikation",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
-            "Rechenverfahren",
-            "Multiplizieren mit dreistelligem ersten und einstelligem zweiten Faktor"
+            "Rechenverfahren"
           ],
           "verweise": [],
           "unterziele": [
             {
               "id": "mathematik-gs-3-lb2-lz10-uz1",
-              "titel": "Veranschaulichen des stellenweisen Multiplizierens",
-              "empfehlungen": [
-                "Stellenwerttafel"
-              ],
-              "verweise": [],
-              "unterunterziele": []
-            },
-            {
-              "id": "mathematik-gs-3-lb2-lz10-uz2",
-              "titel": "Beschreiben des Multiplikationsalgorithmus’",
+              "titel": "Multiplizieren mit dreistelligem ersten und einstelligem zweiten Faktor",
               "empfehlungen": [],
               "verweise": [],
-              "unterunterziele": []
+              "unterunterziele": [
+                {
+                  "id": "mathematik-gs-3-lb2-lz10-uz1-uuz1",
+                  "titel": "Veranschaulichen des stellenweisen Multiplizierens",
+                  "empfehlungen": [
+                    "Stellenwerttafel"
+                  ],
+                  "verweise": []
+                },
+                {
+                  "id": "mathematik-gs-3-lb2-lz10-uz1-uuz2",
+                  "titel": "Beschreiben des Multiplikationsalgorithmus’",
+                  "empfehlungen": [],
+                  "verweise": []
+                }
+              ]
             }
           ]
         },
@@ -3090,9 +3074,7 @@
           "id": "mathematik-gs-3-lb2-lz11",
           "titel": "Kennen von Überschlags- und Kontrollverfahren bei schriftlichen Rechenverfahren",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3118,9 +3100,7 @@
           "id": "mathematik-gs-3-lb2-lz12",
           "titel": "Kennen des Analysierens und Mathematisierens von Texten und Spielen",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3129,11 +3109,10 @@
               "titel": "Erstellen von Lösungsansätzen",
               "empfehlungen": [
                 "Sachaufgaben",
-                "einfache funktionale Beziehungen in Tabellen darstellen"
+                "einfache funktionale Beziehungen in Tabellen darstellen",
+                "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
               ],
-              "verweise": [
-                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-              ],
+              "verweise": [],
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-3-lb2-lz12-uz1-uuz1",
@@ -3211,19 +3190,17 @@
           "id": "mathematik-gs-3-lb3-lz1",
           "titel": "Beherrschen des Umgangs mit der Größe Geld in Alltagssituationen",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
             {
               "id": "mathematik-gs-3-lb3-lz1-uz1",
               "titel": "Lösen von Sachaufgaben und Rechnen mit Geldbeträgen in Sachsituationen",
-              "empfehlungen": [],
-              "verweise": [
-                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              "empfehlungen": [
+                "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
               ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
@@ -3239,9 +3216,7 @@
           "id": "mathematik-gs-3-lb3-lz2",
           "titel": "Beherrschen des Umgangs mit der Größe Länge in Alltagssituationen",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3279,10 +3254,8 @@
                 },
                 {
                   "id": "mathematik-gs-3-lb3-lz2-uz1-uuz5",
-                  "titel": "Bruchteile",
-                  "empfehlungen": [
-                    "½ cm, ½ m, ½ km"
-                  ],
+                  "titel": "Bruchteile ½ cm, ½ m, ½ km",
+                  "empfehlungen": [],
                   "verweise": []
                 }
               ]
@@ -3323,7 +3296,7 @@
             },
             {
               "id": "mathematik-gs-3-lb3-lz2-uz6",
-              "titel": "Verwenden des Fachbegriffes: Kilometer (km)",
+              "titel": "Verwenden des Fachbegriffs: Kilometer (km)",
               "empfehlungen": [],
               "verweise": [],
               "unterunterziele": []
@@ -3334,9 +3307,7 @@
           "id": "mathematik-gs-3-lb3-lz3",
           "titel": "Beherrschen des Umgangs mit der Größe Zeit in Alltagssituationen",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3362,10 +3333,8 @@
                 },
                 {
                   "id": "mathematik-gs-3-lb3-lz3-uz1-uuz3",
-                  "titel": "Bruchteile",
-                  "empfehlungen": [
-                    "¼ h, ½ h, ¾ h"
-                  ],
+                  "titel": "Bruchteile ¼ h, ½ h, ¾ h",
+                  "empfehlungen": [],
                   "verweise": []
                 }
               ]
@@ -3413,9 +3382,7 @@
           "id": "mathematik-gs-3-lb3-lz4",
           "titel": "Kennen des Umgangs mit der Größe Masse in Alltagssituationen",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3441,10 +3408,8 @@
                 },
                 {
                   "id": "mathematik-gs-3-lb3-lz4-uz1-uuz3",
-                  "titel": "Bruchteil",
-                  "empfehlungen": [
-                    "½ kg"
-                  ],
+                  "titel": "Bruchteil ½ kg",
+                  "empfehlungen": [],
                   "verweise": []
                 }
               ]
@@ -3514,9 +3479,7 @@
           "id": "mathematik-gs-3-lb4-lz1",
           "titel": "Beherrschen von Grundlagen des Sammelns und Darstellens von Daten",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3525,7 +3488,8 @@
               "titel": "Anfertigen von Säulendiagrammen",
               "empfehlungen": [],
               "verweise": [
-                "WK, SU"
+                "WE",
+                "SU"
               ],
               "unterunterziele": []
             },
@@ -3542,9 +3506,7 @@
           "id": "mathematik-gs-3-lb4-lz2",
           "titel": "Kennen von Grundlagen des Lesens und Interpretierens von Tabellen und Diagrammen",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3570,9 +3532,7 @@
           "id": "mathematik-gs-3-lb4-lz3",
           "titel": "Kennen kombinatorischer Denkweisen",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3618,9 +3578,7 @@
           "id": "mathematik-gs-3-lb4-lz4",
           "titel": "Kennen von Zufallsexperimenten",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3655,7 +3613,7 @@
             },
             {
               "id": "mathematik-gs-3-lb4-lz4-uz4",
-              "titel": "Verwenden der Fachbegriffe: wahrscheinlich, unwahrscheinlich",
+              "titel": "Verwenden der Fachbegriffe: sicher, möglich, unmöglich",
               "empfehlungen": [],
               "verweise": [],
               "unterunterziele": []
@@ -3675,9 +3633,7 @@
           "id": "mathematik-gs-4-lb1-lz1",
           "titel": "Anwenden des Wissens über Lagebeziehungen auf Möglichkeiten zur gedanklichen Orientierung und des Operierens im Raum",
           "text": null,
-          "operatoren": [
-            "Anwenden"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3709,9 +3665,7 @@
           "id": "mathematik-gs-4-lb1-lz2",
           "titel": "Übertragen des Wissens über lineare und ebene Figuren auf weitere Vierecksarten",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3760,9 +3714,7 @@
           "id": "mathematik-gs-4-lb1-lz3",
           "titel": "Anwenden des Wissens über lineare und ebene Figuren",
           "text": null,
-          "operatoren": [
-            "Anwenden"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3789,9 +3741,7 @@
           "id": "mathematik-gs-4-lb1-lz4",
           "titel": "Beherrschen des Zeichnens linearer und ebener Figuren",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3801,11 +3751,10 @@
               "empfehlungen": [
                 "Genauigkeit, Sorgfalt",
                 "Muster erkennen, fortsetzen, systematisch verändern",
-                "Spiegelung von Kreismustern"
+                "Spiegelung von Kreismustern",
+                "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
               ],
-              "verweise": [
-                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-              ],
+              "verweise": [],
               "unterunterziele": []
             },
             {
@@ -3830,9 +3779,7 @@
           "id": "mathematik-gs-4-lb1-lz5",
           "titel": "Kennen von Möglichkeiten des Ermittelns von Flächeninhalt und Umfang ebener Figuren",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3899,9 +3846,7 @@
           "id": "mathematik-gs-4-lb1-lz6",
           "titel": "Anwenden des Wissens über geometrische Körper",
           "text": null,
-          "operatoren": [
-            "Anwenden"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3940,9 +3885,7 @@
           "id": "mathematik-gs-4-lb1-lz7",
           "titel": "Anwenden des Wissens über Ornamente auf Parkettierungen",
           "text": null,
-          "operatoren": [
-            "Anwenden"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -3958,11 +3901,10 @@
               "titel": "Entwickeln, Beschreiben, Fortsetzen und Verändern von Parkettierungen",
               "empfehlungen": [
                 "symmetrische Figuren herstellen",
-                "auch Fehlersuche"
+                "auch Fehlersuche",
+                "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
               ],
-              "verweise": [
-                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -3980,12 +3922,8 @@
           "id": "mathematik-gs-4-lb2-lz1",
           "titel": "Anwenden des Wissens über Zahldarstellungen im Zahlenraum bis 1 000 000 und darüber hinaus",
           "text": null,
-          "operatoren": [
-            "Anwenden"
-          ],
-          "empfehlungen": [
-            "Zahlverständnis"
-          ],
+          "operatoren": [],
+          "empfehlungen": [],
           "verweise": [],
           "unterziele": [
             {
@@ -4015,11 +3953,10 @@
               "id": "mathematik-gs-4-lb2-lz1-uz2",
               "titel": "Erfassen und Darstellen des erweiterten Zahlenraums",
               "empfehlungen": [
-                "Technik des Annäherns durch schrittweise Vergrößerung ausgehend von einer vertrauten Zehnerpotenz, Proportionalität"
+                "Technik des Annäherns durch schrittweise Vergrößerung ausgehend von einer vertrauten Zehnerpotenz, Proportionalität",
+                "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
               ],
-              "verweise": [
-                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -4028,9 +3965,7 @@
           "id": "mathematik-gs-4-lb2-lz2",
           "titel": "Beherrschen von Zahlbeziehungen und der Orientierung im Zahlenraum bis 1 000 000",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Zahlbeziehung"
           ],
@@ -4052,12 +3987,10 @@
                   "id": "mathematik-gs-4-lb2-lz2-uz1-uuz2",
                   "titel": "Vorwärts- und Rückwärtszählen in Schritten",
                   "empfehlungen": [
-                    "Überschreiten des nächsthöheren Stellenwertes",
-                    "1000, 10 000, ..."
+                    "Überschreiten des nächsthöheren Stellenwertes 1 000, 10 000, …",
+                    "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
                   ],
-                  "verweise": [
-                    "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-                  ]
+                  "verweise": []
                 },
                 {
                   "id": "mathematik-gs-4-lb2-lz2-uz1-uuz3",
@@ -4067,7 +4000,7 @@
                 },
                 {
                   "id": "mathematik-gs-4-lb2-lz2-uz1-uuz4",
-                  "titel": "Vorgänger und Nachfolger, Nachbarzehner, -hunderter, -tausender, - zehntausender, - hunderttausender",
+                  "titel": "Vorgänger und Nachfolger, Nachbarzehner, -hunderter, -tausender, -zehntausender, -hunderttausender",
                   "empfehlungen": [
                     "fortschreitende Verfeinerung: Zahlenstrahl unter der Lupe"
                   ],
@@ -4081,8 +4014,10 @@
                 },
                 {
                   "id": "mathematik-gs-4-lb2-lz2-uz1-uuz6",
-                  "titel": "Runden in Abhängigkeit vom Sachverhalt",
-                  "empfehlungen": [],
+                  "titel": "Runden",
+                  "empfehlungen": [
+                    "in Abhängigkeit vom Sachverhalt"
+                  ],
                   "verweise": []
                 }
               ]
@@ -4093,9 +4028,7 @@
           "id": "mathematik-gs-4-lb2-lz3",
           "titel": "Anwenden des Wissens über die Struktur des dekadischen Positionssystems und des Prinzips der Zahlbildung im Zahlenraum bis 1 000 000",
           "text": null,
-          "operatoren": [
-            "Anwenden"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Stellenwertverständnis"
           ],
@@ -4140,9 +4073,7 @@
           "id": "mathematik-gs-4-lb2-lz4",
           "titel": "Einblick gewinnen in das Leben und Wirken von Adam Ries",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4171,9 +4102,7 @@
           "id": "mathematik-gs-4-lb2-lz5",
           "titel": "Übertragen des Wissens über die Rechenoperationen auf den Zahlenraum bis 1 000 000",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Operationsverständnis"
           ],
@@ -4221,10 +4150,10 @@
             {
               "id": "mathematik-gs-4-lb2-lz5-uz4",
               "titel": "Nutzen von Mustern und Strukturen in operativen Aufgabenserien",
-              "empfehlungen": [],
-              "verweise": [
-                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
+              "empfehlungen": [
+                "➔ Leitidee: Muster. Strukturen und funktionaler Zusammenhang"
               ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -4233,9 +4162,7 @@
           "id": "mathematik-gs-4-lb2-lz6",
           "titel": "Anwenden des Wissens über die schriftlichen Verfahren der Addition und Subtraktion im Zahlenraum bis 1 000 000",
           "text": null,
-          "operatoren": [
-            "Anwenden"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Rechenverfahren"
           ],
@@ -4277,9 +4204,7 @@
           "id": "mathematik-gs-4-lb2-lz7",
           "titel": "Beherrschen des schriftlichen Verfahrens der Multiplikation im Zahlenraum bis 1 000 000",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Rechenverfahren"
           ],
@@ -4307,9 +4232,7 @@
           "id": "mathematik-gs-4-lb2-lz8",
           "titel": "Einblick gewinnen in das schriftliche Verfahren der Division im Zahlenraum bis 1 000 000",
           "text": null,
-          "operatoren": [
-            "Einblick gewinnen"
-          ],
+          "operatoren": [],
           "empfehlungen": [
             "Rechenverfahren"
           ],
@@ -4325,8 +4248,10 @@
               "unterunterziele": [
                 {
                   "id": "mathematik-gs-4-lb2-lz8-uz1-uuz1",
-                  "titel": "Beschreiben des Algorithmus’ mit Stellenwerttafel",
-                  "empfehlungen": [],
+                  "titel": "Beschreiben des Algorithmus’",
+                  "empfehlungen": [
+                    "mit Stellenwerttafel"
+                  ],
                   "verweise": []
                 },
                 {
@@ -4339,10 +4264,8 @@
                 },
                 {
                   "id": "mathematik-gs-4-lb2-lz8-uz1-uuz3",
-                  "titel": "Teilbarkeitsregeln",
-                  "empfehlungen": [
-                    "4, 6"
-                  ],
+                  "titel": "Teilbarkeitsregeln 4, 6",
+                  "empfehlungen": [],
                   "verweise": []
                 }
               ]
@@ -4360,9 +4283,7 @@
           "id": "mathematik-gs-4-lb2-lz9",
           "titel": "Anwenden des Wissens über das Analysieren und Mathematisieren von Texten",
           "text": null,
-          "operatoren": [
-            "Anwenden"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4377,11 +4298,14 @@
               "id": "mathematik-gs-4-lb2-lz9-uz2",
               "titel": "Untersuchen und Darstellen von funktionalen Beziehungen",
               "empfehlungen": [
-                "Tabellen, Diagramme, Skizzen als Bearbeitungshilfen nutzen"
+                "Tabellen, Diagramme, Skizzen als Bearbeitungshilfen nutzen",
+                "einfache Maßstäbe",
+                "1 cm auf der Karte entspricht z. B. 1 m (1 : 100), 10 m (1 : 1000) oder 1 km (1 : 100 000) in der Wirklichkeit.",
+                "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
               ],
               "verweise": [
-                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang",
-                "LB Größen und Messen"
+                "LB Größen und Messen",
+                "SU, Kl. 4, LB 5"
               ],
               "unterunterziele": []
             },
@@ -4391,11 +4315,10 @@
               "empfehlungen": [
                 "figurierte Zahlen",
                 "Wie viele Punkte sind im x-ten Bild?",
-                "Menge-Peis, Zeit-Herzschlag"
+                "Menge-Peis, Zeit-Herzschlag",
+                "➔ Leitidee: Muster, Strukturen, funktionaler Zusammenhang"
               ],
-              "verweise": [
-                "Leitidee: Muster, Strukturen und funktionaler Zusammenhang"
-              ],
+              "verweise": [],
               "unterunterziele": []
             }
           ]
@@ -4413,9 +4336,7 @@
           "id": "mathematik-gs-4-lb3-lz1",
           "titel": "Anwenden des Wissens über die Größen Geld, Länge und Zeit in Alltagssituationen",
           "text": null,
-          "operatoren": [
-            "Anwenden"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4441,9 +4362,7 @@
           "id": "mathematik-gs-4-lb3-lz2",
           "titel": "Beherrschen des Umgangs mit der Größe Masse in Alltagssituationen",
           "text": null,
-          "operatoren": [
-            "Beherrschen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4535,9 +4454,7 @@
           "id": "mathematik-gs-4-lb3-lz3",
           "titel": "Kennen des Umgangs mit der Größe Volumen in Alltagssituationen",
           "text": null,
-          "operatoren": [
-            "Kennen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4656,9 +4573,7 @@
           "id": "mathematik-gs-4-lb4-lz1",
           "titel": "Anwenden des Wissens über das Sammeln und Darstellen von Daten",
           "text": null,
-          "operatoren": [
-            "Anwenden"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4691,9 +4606,7 @@
           "id": "mathematik-gs-4-lb4-lz2",
           "titel": "Anwenden des Wissens über das Interpretieren von Tabellen und Diagrammen",
           "text": null,
-          "operatoren": [
-            "Anwenden"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
@@ -4715,47 +4628,14 @@
         },
         {
           "id": "mathematik-gs-4-lb4-lz3",
-          "titel": "Beurteilen von Diagrammarten",
-          "text": null,
-          "operatoren": [
-            "Beurteilen"
-          ],
-          "empfehlungen": [
-            "kritisches Hinterfragen der Darstellung von Diagrammen"
-          ],
-          "verweise": [],
-          "unterziele": [
-            {
-              "id": "mathematik-gs-4-lb4-lz3-uz1",
-              "titel": "Kennen von Wirkungen verschiedener Achsenskalierungen und -ausschnitte",
-              "empfehlungen": [
-                "gleiche Inhalte in veränderten Darstellungen",
-                "gestreckt, gestaucht"
-              ],
-              "verweise": [],
-              "unterunterziele": []
-            },
-            {
-              "id": "mathematik-gs-4-lb4-lz3-uz2",
-              "titel": "Benennen der Vor- und Nachteile von Säulen- und Kreisdiagrammen",
-              "empfehlungen": [],
-              "verweise": [],
-              "unterunterziele": []
-            }
-          ]
-        },
-        {
-          "id": "mathematik-gs-4-lb4-lz4",
           "titel": "Übertragen des Wissens über kombinatorische Denkweisen auf den Zufall",
           "text": null,
-          "operatoren": [
-            "Übertragen"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
             {
-              "id": "mathematik-gs-4-lb4-lz4-uz1",
+              "id": "mathematik-gs-4-lb4-lz3-uz1",
               "titel": "verkürztes Auszählen aller Möglichkeiten mithilfe der Multiplikation",
               "empfehlungen": [
                 "mit zwei Würfeln werfen und alle Kombinationen bestimmen",
@@ -4765,7 +4645,7 @@
               "unterunterziele": []
             },
             {
-              "id": "mathematik-gs-4-lb4-lz4-uz2",
+              "id": "mathematik-gs-4-lb4-lz3-uz2",
               "titel": "Verwenden von Netzdarstellungen, Baumdiagrammen und Tabellen zum Finden aller Möglichkeiten",
               "empfehlungen": [],
               "verweise": [],
@@ -4774,24 +4654,22 @@
           ]
         },
         {
-          "id": "mathematik-gs-4-lb4-lz5",
+          "id": "mathematik-gs-4-lb4-lz4",
           "titel": "Anwenden des Wissens über Wahrscheinlichkeit",
           "text": null,
-          "operatoren": [
-            "Anwenden"
-          ],
+          "operatoren": [],
           "empfehlungen": [],
           "verweise": [],
           "unterziele": [
             {
-              "id": "mathematik-gs-4-lb4-lz5-uz1",
+              "id": "mathematik-gs-4-lb4-lz4-uz1",
               "titel": "Vergleichen von Wahrscheinlichkeiten in einfachen Zufallsexperimenten",
               "empfehlungen": [],
               "verweise": [],
               "unterunterziele": []
             },
             {
-              "id": "mathematik-gs-4-lb4-lz5-uz2",
+              "id": "mathematik-gs-4-lb4-lz4-uz2",
               "titel": "Ordnen von Ereignissen nach ihrer Wahrscheinlichkeit",
               "empfehlungen": [
                 "Angabe von günstigen zu allen möglichen Ereignissen in Worten",
@@ -4801,7 +4679,7 @@
               "unterunterziele": []
             },
             {
-              "id": "mathematik-gs-4-lb4-lz5-uz3",
+              "id": "mathematik-gs-4-lb4-lz4-uz3",
               "titel": "Verwenden des Fachbegriffs: gleich wahrscheinlich",
               "empfehlungen": [],
               "verweise": [],
