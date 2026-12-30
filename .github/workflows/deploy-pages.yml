@@ -7,6 +7,16 @@ on:
   push:
     branches:
       - main
+  # Der Workflow "Lehrplandaten generieren" committet die erzeugten data/*.js
+  # zurueck nach main. Ein solcher Push wird mit dem GITHUB_TOKEN ausgefuehrt und
+  # loest deshalb keinen push-Workflow aus. Damit die neu erzeugten Lehrplandaten
+  # trotzdem veroeffentlicht werden, wird nach einem erfolgreichen Lauf dieses
+  # Workflows erneut deployt.
+  workflow_run:
+    workflows:
+      - "Lehrplandaten generieren"
+    types:
+      - completed
   workflow_dispatch:
 
 # Rechte, die GitHub Pages fuer den OIDC-basierten Deploy benoetigt.
@@ -23,6 +33,9 @@ concurrency:
 jobs:
   deploy:
     name: Deploy
+    # Nach einem Lauf des Generators nur deployen, wenn er erfolgreich war;
+    # bei push und workflow_dispatch immer.
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     environment:
       name: github-pages
