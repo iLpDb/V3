@@ -5,7 +5,7 @@
   "id": "deutsch-gs",
   "titel": "Deutsch",
   "schulart": "Grundschule",
-  "lehrplanjahr": "2025/2026*",
+  "lehrplanjahr": "2004/2009/2019/2025/2026*",
   "quelle": {
     "landesliste": "Landesliste der Lehrpläne 2026",
     "lehrplanId": "908",
