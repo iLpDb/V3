@@ -108,6 +108,7 @@ def umwandeln(quelle, fach):
     url = "https://www.schulportal.sachsen.de/lplandb/lehrplan/" + fach["lehrplanId"]
     ids = []  # alle vergebenen IDs, für den ID-Index
     stufen = []
+    stufen_info = []
     kompetenzen = []
     lernbereiche = []
 
@@ -205,6 +206,8 @@ def umwandeln(quelle, fach):
 
         stufen.append({"id": sid, "titel": stufe["titel"], "klassen": stufe["klassen"],
                        "hinweise": hinweise})
+        # Nur fuer den Bericht, nicht Teil des Datenmodells.
+        stufen_info.append({"quelle": stufe_quelle, "id": sid, "kompetenzen": kpos})
 
     return {
         "id": fach_id,
@@ -220,7 +223,7 @@ def umwandeln(quelle, fach):
         "stufen": stufen,
         "kompetenzen": kompetenzen,
         "lernbereiche": lernbereiche,
-    }, ids
+    }, ids, stufen_info
 
 
 def js_literal(obj):
@@ -248,6 +251,8 @@ def main():
     index = {}
     zusammenfassung = []
     faecher = {}
+    _lernbereiche = {}
+    _stufen = {}
     fehler = []
 
     for fach in FACHQUELLEN:
@@ -261,7 +266,7 @@ def main():
                           % (fach["fachId"], fach["datei"]))
             continue
 
-        modell, ids = umwandeln(quelle, fach)
+        modell, ids, stufen_info = umwandeln(quelle, fach)
         datei = DATA / (fach["fachId"] + ".js")
         datei.write_text(
             "/* Generiert durch pipeline/build_lehrplaene.py aus data/quellen/"
@@ -278,6 +283,8 @@ def main():
             index[i] = fach["fachId"]
         kz = kennzahlen(modell)
         faecher[fach["fachId"]] = kz
+        _lernbereiche[fach["fachId"]] = modell["lernbereiche"]
+        _stufen[fach["fachId"]] = stufen_info
         zusammenfassung.append((fach["fachId"], len(modell["stufen"]), len(modell["kompetenzen"]),
                                 kz["ziele"], len(ids), kz["pflicht"], kz["wahl"]))
 
@@ -290,6 +297,18 @@ def main():
     for fid, st, kp, lz, n, pf, wa in zusammenfassung:
         print("%-45s %d Stufen, %3d Kompetenzen, %3d Lernziele, %4d IDs, "
               "Lernbereiche %d / Wahl %d" % (fid, st, kp, lz, n, pf, wa))
+    # Stufen im Detail: auf welche Schreibweise der Quelle sie zurueckgehen und
+    # wie viel Inhalt darauf entfaellt (dient der Pruefung der Quellen).
+    print("\nStufen je Fach (Quelle -> id, Kompetenzen/Lernbereiche/Lernziele):")
+    for fach_id in sorted(faecher):
+        teile = []
+        for s in _stufen[fach_id]:
+            bereiche = [b for b in _lernbereiche[fach_id] if b["stufe"] == s["id"]]
+            teile.append("%s->%s k%d/lb%d/lz%d/wahl%d" % (
+                s["quelle"], s["id"], s["kompetenzen"], len(bereiche),
+                sum(len(b["lernziele"]) for b in bereiche),
+                len([b for b in bereiche if b["wahl"]])))
+        print("%-45s %s" % (fach_id, " | ".join(teile)))
     # Kompakt und direkt für die Fächerkarte in index.html (FAECHER) übernehmbar.
     print("\nFAECHER-Kennzahlen je Fach:")
     for fach_id in sorted(faecher):
