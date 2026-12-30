@@ -1,0 +1,3570 @@
+{
+ "_hinweis": "Lehrplan-IDs aus der Landesliste der Lehrpläne 2026 (PDF, Stand August 2026). lehrplanId stammt aus den Links der Landesliste und ist maßgeblich; fach, fassung und fachId sind aus dem Zeilentext der Liste abgeleitet und können bei mehrzeiligen Einträgen unvollständig sein.",
+ "stand": "2026-08",
+ "anzahl": 509,
+ "lehrplaene": [
+  {
+   "lehrplanId": "64",
+   "fach": "Kunst",
+   "schulart": "Grundschule",
+   "fachId": "kunst-gs",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "65",
+   "fach": "Geschichte",
+   "schulart": "Gymnasium",
+   "fachId": "geschichte-gy",
+   "fassung": "2004/2007/2009/"
+  },
+  {
+   "lehrplanId": "66",
+   "fach": "Geschichte",
+   "schulart": "Oberschule",
+   "fachId": "geschichte-os",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "67",
+   "fach": "Mathematik",
+   "schulart": "Oberschule",
+   "fachId": "mathematik-os",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "69",
+   "fach": "Ethik",
+   "schulart": "Grundschule",
+   "fachId": "ethik-gs",
+   "fassung": "2004/2019"
+  },
+  {
+   "lehrplanId": "70",
+   "fach": "Gemeinschaftskunde/Rechtserziehung",
+   "schulart": "Oberschule",
+   "fachId": "gemeinschaftskunde-rechtserziehung-os",
+   "fassung": "2019"
+  },
+  {
+   "lehrplanId": "71",
+   "fach": "Englisch",
+   "schulart": "Gymnasium",
+   "fachId": "englisch-gy",
+   "fassung": "2004/2007/2009/"
+  },
+  {
+   "lehrplanId": "72",
+   "fach": "Evangelische Religion",
+   "schulart": "Grundschule",
+   "fachId": "evangelische-religion-gs",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "73",
+   "fach": "Werken",
+   "schulart": "Grundschule",
+   "fachId": "werken-gs",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "74",
+   "fach": "Geographie",
+   "schulart": "Gymnasium",
+   "fachId": "geographie-gy",
+   "fassung": "2004/2009/2011/"
+  },
+  {
+   "lehrplanId": "75",
+   "fach": "Musik",
+   "schulart": "Grundschule",
+   "fachId": "musik-gs",
+   "fassung": "2004/2009/2019 i. V. m. Lied- und Werkauswahl"
+  },
+  {
+   "lehrplanId": "76",
+   "fach": "Gemeinschaftskunde/Rechtserziehung/",
+   "schulart": "Gymnasium",
+   "fachId": "gemeinschaftskunde-rechtserziehung-gy",
+   "fassung": "2019 Lk für Sächsisches Landesgymnasium Sankt Afra"
+  },
+  {
+   "lehrplanId": "77",
+   "fach": "Ethik",
+   "schulart": "Gymnasium",
+   "fachId": "ethik-gy",
+   "fassung": "2004/2009/2011/"
+  },
+  {
+   "lehrplanId": "78",
+   "fach": "Evangelische Religion",
+   "schulart": "Gymnasium",
+   "fachId": "evangelische-religion-gy",
+   "fassung": "2004/2011/2019"
+  },
+  {
+   "lehrplanId": "80",
+   "fach": "Sachunterricht",
+   "schulart": "Grundschule",
+   "fachId": "sachunterricht-gs",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "81",
+   "fach": "Katholische Religion",
+   "schulart": "Gymnasium",
+   "fachId": "katholische-religion-gy",
+   "fassung": "2004/2011/2019"
+  },
+  {
+   "lehrplanId": "82",
+   "fach": "Jüdische Religion",
+   "schulart": "Grundschule",
+   "fachId": "juedische-religion-gs",
+   "fassung": "2019"
+  },
+  {
+   "lehrplanId": "84",
+   "fach": "Geschichte bikulturell-bilingual zum",
+   "schulart": "Gymnasium",
+   "fachId": "geschichte-bikulturell-bilingual-zum-gy",
+   "fassung": "2011/2015/2019"
+  },
+  {
+   "lehrplanId": "85",
+   "fach": "Geographie zum gleichzeitigen Erwerb",
+   "schulart": "Gymnasium",
+   "fachId": "geographie-zum-gleichzeitigen-erwerb-gy",
+   "fassung": "2011/2015/2019"
+  },
+  {
+   "lehrplanId": "86",
+   "fach": "Kunst",
+   "schulart": "Gymnasium",
+   "fachId": "kunst-gy",
+   "fassung": "2004/2011/2019"
+  },
+  {
+   "lehrplanId": "87",
+   "fach": "Katholische Religion",
+   "schulart": "Grundschule",
+   "fachId": "katholische-religion-gs",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "89",
+   "fach": "Sport",
+   "schulart": "Grundschule",
+   "fachId": "sport-gs",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "90",
+   "fach": "Sorbisch",
+   "schulart": "Grundschule",
+   "fachId": "sorbisch-gs",
+   "fassung": "2004/2019"
+  },
+  {
+   "lehrplanId": "91",
+   "fach": "Englisch",
+   "schulart": "Grundschule",
+   "fachId": "englisch-gs",
+   "fassung": "2004/2009/2019 i. V. m. Empfehlungsliste für Lektüren im"
+  },
+  {
+   "lehrplanId": "92",
+   "fach": "Intensives Sprachenlernen Sorbisch",
+   "schulart": "Grundschule",
+   "fachId": "intensives-sprachenlernen-sorbisch-gs",
+   "fassung": "2006/2010/2019"
+  },
+  {
+   "lehrplanId": "93",
+   "fach": "Intensives Sprachenlernen",
+   "schulart": "Grundschule",
+   "fachId": "intensives-sprachenlernen-gs",
+   "fassung": "2004/2010/2019 Französisch, Polnisch, Tschechisch"
+  },
+  {
+   "lehrplanId": "94",
+   "fach": "Philosophie",
+   "schulart": "Gymnasium",
+   "fachId": "philosophie-gy",
+   "fassung": "2005/2019"
+  },
+  {
+   "lehrplanId": "95",
+   "fach": "Biologie",
+   "schulart": "Oberschule",
+   "fachId": "biologie-os",
+   "fassung": "2004/2009/2019/"
+  },
+  {
+   "lehrplanId": "96",
+   "fach": "Ethik",
+   "schulart": "Oberschule",
+   "fachId": "ethik-os",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "97",
+   "fach": "Herkunftssprache im Wahlbereich",
+   "schulart": "Grundschule",
+   "fachId": "herkunftssprache-im-wahlbereich-gs",
+   "fassung": "2014/2019 Rahmenplan"
+  },
+  {
+   "lehrplanId": "98",
+   "fach": "Französisch",
+   "schulart": "Gymnasium",
+   "fachId": "franzoesisch-gy",
+   "fassung": "2004/2007/2009/"
+  },
+  {
+   "lehrplanId": "99",
+   "fach": "Geographie",
+   "schulart": "Oberschule",
+   "fachId": "geographie-os",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "100",
+   "fach": "Französisch zum gleichzeitigen Erwerb",
+   "schulart": "Gymnasium",
+   "fachId": "franzoesisch-zum-gleichzeitigen-erwerb-gy",
+   "fassung": "2011/2015/2019"
+  },
+  {
+   "lehrplanId": "102",
+   "fach": "Astronomie",
+   "schulart": "Gymnasium",
+   "fachId": "astronomie-gy",
+   "fassung": "2004/2019"
+  },
+  {
+   "lehrplanId": "103",
+   "fach": "Englisch",
+   "schulart": "Oberschule",
+   "fachId": "englisch-os",
+   "fassung": "2004/2019"
+  },
+  {
+   "lehrplanId": "105",
+   "fach": "Evangelische Religion",
+   "schulart": "Oberschule",
+   "fachId": "evangelische-religion-os",
+   "fassung": "2004/2009/2012/"
+  },
+  {
+   "lehrplanId": "106",
+   "fach": "Deutsch",
+   "schulart": "Oberschule",
+   "fachId": "deutsch-os",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "107",
+   "fach": "Katholische Religion",
+   "schulart": "Oberschule",
+   "fachId": "katholische-religion-os",
+   "fassung": "2004/2019"
+  },
+  {
+   "lehrplanId": "108",
+   "fach": "Herkunftssprache",
+   "schulart": "Oberschule",
+   "fachId": "herkunftssprache-os",
+   "fassung": "2014/2019 Ersatz für die 2. Fremdsprache"
+  },
+  {
+   "lehrplanId": "109",
+   "fach": "Deutsch als Zweitsprache für Vorberei-",
+   "schulart": "Grundschule",
+   "fachId": "deutsch-als-zweitsprache-fuer-vorberei-gs",
+   "fassung": "2000/2009/2018/"
+  },
+  {
+   "lehrplanId": "110",
+   "fach": "Auf dem Weg ins Berufsleben",
+   "schulart": "Gymnasium",
+   "fachId": "auf-dem-weg-ins-berufsleben-gy",
+   "fassung": "2016 Fächerverbindender Grundkurs"
+  },
+  {
+   "lehrplanId": "111",
+   "fach": "Sorbisch",
+   "schulart": "Gymnasium",
+   "fachId": "sorbisch-gy",
+   "fassung": "2004/2005/2009/"
+  },
+  {
+   "lehrplanId": "112",
+   "fach": "Wirtschaft-Technik-Haushalt/Soziales",
+   "schulart": "Oberschule",
+   "fachId": "wirtschaft-technik-haushalt-soziales-os",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "113",
+   "fach": "Chinesisch",
+   "schulart": "Gymnasium",
+   "fachId": "chinesisch-gy",
+   "fassung": "2017/2019"
+  },
+  {
+   "lehrplanId": "114",
+   "fach": "Tschechisch",
+   "schulart": "Gymnasium",
+   "fachId": "tschechisch-gy",
+   "fassung": "2004/2007/2009/"
+  },
+  {
+   "lehrplanId": "115",
+   "fach": "Spanisch",
+   "schulart": "Gymnasium",
+   "fachId": "spanisch-gy",
+   "fassung": "2004/2007/2009/"
+  },
+  {
+   "lehrplanId": "116",
+   "fach": "Latein",
+   "schulart": "Gymnasium",
+   "fachId": "latein-gy",
+   "fassung": "2004/2007/2009/"
+  },
+  {
+   "lehrplanId": "117",
+   "fach": "Zweite Fremdsprache",
+   "schulart": "Oberschule",
+   "fachId": "zweite-fremdsprache-os",
+   "fassung": "2008/2009/2013/"
+  },
+  {
+   "lehrplanId": "118",
+   "fach": "Sorbisch",
+   "schulart": "Oberschule",
+   "fachId": "sorbisch-os",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "120",
+   "fach": "Kunst",
+   "schulart": "Oberschule",
+   "fachId": "kunst-os",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "123",
+   "fach": "Technik/Computer",
+   "schulart": "Oberschule",
+   "fachId": "technik-computer-os",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "126",
+   "fach": "Chemie",
+   "schulart": "Oberschule",
+   "fachId": "chemie-os",
+   "fassung": "2004/2009/2019/"
+  },
+  {
+   "lehrplanId": "127",
+   "fach": "Informatik, Jgst. 12",
+   "schulart": "Gymnasium",
+   "fachId": "informatik-jgst-12-gy",
+   "fassung": "2004/2007/2011/"
+  },
+  {
+   "lehrplanId": "128",
+   "fach": "Biotechnologie und Bionik",
+   "schulart": "Gymnasium",
+   "fachId": "biotechnologie-und-bionik-gy",
+   "fassung": "2008/2019 Fächerverbindender Grundkurs"
+  },
+  {
+   "lehrplanId": "129",
+   "fach": "Schulspezifisches Profil",
+   "schulart": "Gymnasium",
+   "fachId": "schulspezifisches-profil-gy",
+   "fassung": "2018"
+  },
+  {
+   "lehrplanId": "130",
+   "fach": "Technik/Computer",
+   "schulart": "Gymnasium",
+   "fachId": "technik-computer-gy",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "133",
+   "fach": "Sorbisch im Wahlbereich",
+   "schulart": "Oberschule",
+   "fachId": "sorbisch-im-wahlbereich-os",
+   "fassung": "2006 zentrale Rahmenvorgaben"
+  },
+  {
+   "lehrplanId": "134",
+   "fach": "Griechisch",
+   "schulart": "Gymnasium",
+   "fachId": "griechisch-gy",
+   "fassung": "2004/2007/2009/"
+  },
+  {
+   "lehrplanId": "135",
+   "fach": "Deutsch",
+   "schulart": "Gymnasium",
+   "fachId": "deutsch-gy",
+   "fassung": "2004/2009/2011/"
+  },
+  {
+   "lehrplanId": "136",
+   "fach": "Italienisch",
+   "schulart": "Gymnasium",
+   "fachId": "italienisch-gy",
+   "fassung": "2004/2007/2009/"
+  },
+  {
+   "lehrplanId": "137",
+   "fach": "Herkunftssprache",
+   "schulart": "Gymnasium",
+   "fachId": "herkunftssprache-gy",
+   "fassung": "2014 Ersatz für die 2. Fremdsprache"
+  },
+  {
+   "lehrplanId": "138",
+   "fach": "Polnisch",
+   "schulart": "Gymnasium",
+   "fachId": "polnisch-gy",
+   "fassung": "2004/2007/2009/"
+  },
+  {
+   "lehrplanId": "139",
+   "fach": "Mathematik",
+   "schulart": "Förderschule",
+   "fachId": "mathematik-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "140",
+   "fach": "Russisch",
+   "schulart": "Gymnasium",
+   "fachId": "russisch-gy",
+   "fassung": "2004/2007/2009/"
+  },
+  {
+   "lehrplanId": "141",
+   "fach": "Physik",
+   "schulart": "Oberschule",
+   "fachId": "physik-os",
+   "fassung": "2004/2009/2019/"
+  },
+  {
+   "lehrplanId": "143",
+   "fach": "Chemie",
+   "schulart": "Förderschule",
+   "fachId": "chemie-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "144",
+   "fach": "Biologie",
+   "schulart": "Förderschule",
+   "fachId": "biologie-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "145",
+   "fach": "Geographie",
+   "schulart": "Förderschule",
+   "fachId": "geographie-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "146",
+   "fach": "Deutsch – Heimatkunde/Sachunterricht",
+   "schulart": "Förderschule",
+   "fachId": "deutsch-heimatkunde-sachunterricht-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "147",
+   "fach": "Sport",
+   "schulart": "Förderschule",
+   "fachId": "sport-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "148",
+   "fach": "Musik",
+   "schulart": "Oberschule",
+   "fachId": "musik-os",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "149",
+   "fach": "Arbeitslehre",
+   "schulart": "Förderschule",
+   "fachId": "arbeitslehre-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "151",
+   "fach": "Musik",
+   "schulart": "Gymnasium",
+   "fachId": "musik-gy",
+   "fassung": "2004/2019"
+  },
+  {
+   "lehrplanId": "152",
+   "fach": "Orientierung/Mobilität",
+   "schulart": "Förderschule",
+   "fachId": "orientierung-mobilitaet-fs",
+   "fassung": "2015"
+  },
+  {
+   "lehrplanId": "153",
+   "fach": "Gemeinschaftskunde/Rechtserziehung",
+   "schulart": "Förderschule",
+   "fachId": "gemeinschaftskunde-rechtserziehung-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "154",
+   "fach": "Musik",
+   "schulart": "Förderschule",
+   "fachId": "musik-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "155",
+   "fach": "Ethik",
+   "schulart": "Förderschule",
+   "fachId": "ethik-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "156",
+   "fach": "Werken",
+   "schulart": "Förderschule",
+   "fachId": "werken-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "157",
+   "fach": "Evangelische Religion",
+   "schulart": "Förderschule",
+   "fachId": "evangelische-religion-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "158",
+   "fach": "Geschichte",
+   "schulart": "Förderschule",
+   "fachId": "geschichte-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "159",
+   "fach": "Deutsch",
+   "schulart": "Förderschule",
+   "fachId": "deutsch-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "160",
+   "fach": "Katholische Religion",
+   "schulart": "Förderschule",
+   "fachId": "katholische-religion-fs",
+   "fassung": "2005/2019"
+  },
+  {
+   "lehrplanId": "161",
+   "fach": "Hauswirtschaft",
+   "schulart": "Förderschule",
+   "fachId": "hauswirtschaft-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "162",
+   "fach": "Kunst",
+   "schulart": "Förderschule",
+   "fachId": "kunst-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "164",
+   "fach": "Physik",
+   "schulart": "Förderschule",
+   "fachId": "physik-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "165",
+   "fach": "Wahrnehmung, Denken, Bewegung und",
+   "schulart": "Förderschule",
+   "fachId": "wahrnehmung-denken-bewegung-und-fs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "167",
+   "fach": "Englisch",
+   "schulart": "Förderschule",
+   "fachId": "englisch-fs",
+   "fassung": "2005/2010/2019"
+  },
+  {
+   "lehrplanId": "168",
+   "fach": "Arbeit und Beruf",
+   "schulart": "Förderschule",
+   "fachId": "arbeit-und-beruf-fs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "169",
+   "fach": "Sachunterricht",
+   "schulart": "Förderschule",
+   "fachId": "sachunterricht-fs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "170",
+   "fach": "Ethik",
+   "schulart": "Förderschule",
+   "fachId": "ethik-fs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "171",
+   "fach": "Hauswirtschaft",
+   "schulart": "Förderschule",
+   "fachId": "hauswirtschaft-fs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "172",
+   "fach": "Musik",
+   "schulart": "Förderschule",
+   "fachId": "musik-fs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "173",
+   "fach": "Mathematik",
+   "schulart": "Förderschule",
+   "fachId": "mathematik-fs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "174",
+   "fach": "Persönlichkeit und soziale Beziehungen",
+   "schulart": "Förderschule",
+   "fachId": "persoenlichkeit-und-soziale-beziehungen-fs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "175",
+   "fach": "Selbstständige Lebensführung",
+   "schulart": "Förderschule",
+   "fachId": "selbststaendige-lebensfuehrung-fs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "176",
+   "fach": "Berufsorientierung",
+   "schulart": "Förderschule",
+   "fachId": "berufsorientierung-fs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "177",
+   "fach": "Werken",
+   "schulart": "Förderschule",
+   "fachId": "werken-fs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "178",
+   "fach": "Deutsch",
+   "schulart": "Förderschule",
+   "fachId": "deutsch-fs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "179",
+   "fach": "Kunst",
+   "schulart": "Förderschule",
+   "fachId": "kunst-fs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "180",
+   "fach": "Evangelische Religion",
+   "schulart": "Förderschule",
+   "fachId": "evangelische-religion-fs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "181",
+   "fach": "Katholische Religion",
+   "schulart": "Förderschule",
+   "fachId": "katholische-religion-fs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "184",
+   "fach": "Französisch",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "franzoesisch-bgy",
+   "fassung": "2006/2020"
+  },
+  {
+   "lehrplanId": "188",
+   "fach": "Geschichte/Gemeinschaftskunde",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "geschichte-gemeinschaftskunde-bgy",
+   "fassung": "2006/2017/2020"
+  },
+  {
+   "lehrplanId": "190",
+   "fach": "Agrartechnik mit Biologie",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "agrartechnik-mit-biologie-bgy",
+   "fassung": "2007/2016/2020"
+  },
+  {
+   "lehrplanId": "191",
+   "fach": "Biotechnik",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "biotechnik-bgy",
+   "fassung": "2005/2009/2016/"
+  },
+  {
+   "lehrplanId": "192",
+   "fach": "alle Mathematik",
+   "schulart": "Fachoberschule",
+   "fachId": "alle-mathematik-fos",
+   "fassung": "2006/2017/2020"
+  },
+  {
+   "lehrplanId": "194",
+   "fach": "Ernährungslehre mit Chemie",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "ernaehrungslehre-mit-chemie-bgy",
+   "fassung": "2007/2016/2020"
+  },
+  {
+   "lehrplanId": "196",
+   "fach": "Deutsch",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "deutsch-bgy",
+   "fassung": "2006/2014/2020"
+  },
+  {
+   "lehrplanId": "198",
+   "fach": "Sport",
+   "schulart": "Gymnasium",
+   "fachId": "sport-gy",
+   "fassung": "2004/2005/2007/"
+  },
+  {
+   "lehrplanId": "200",
+   "fach": "Musik",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "musik-bgy",
+   "fassung": "2006/2020"
+  },
+  {
+   "lehrplanId": "201",
+   "fach": "Englisch",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "englisch-bgy",
+   "fassung": "2005/2014/2020"
+  },
+  {
+   "lehrplanId": "202",
+   "fach": "Lebensmitteltechnologie",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "lebensmitteltechnologie-bgy",
+   "fassung": "2013/2020"
+  },
+  {
+   "lehrplanId": "203",
+   "fach": "Informatik, Jgst. 12/13",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "informatik-jgst-12-13-bgy",
+   "fassung": "2007/2018/2020*"
+  },
+  {
+   "lehrplanId": "204",
+   "fach": "Geschichte/Gemeinschaftskunde mit",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "geschichte-gemeinschaftskunde-mit-bgy",
+   "fassung": "2013/2018/2020/"
+  },
+  {
+   "lehrplanId": "205",
+   "fach": "Webtechnologie",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "webtechnologie-bgy",
+   "fassung": "2007/2020"
+  },
+  {
+   "lehrplanId": "206",
+   "fach": "Ethik",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "ethik-bgy",
+   "fassung": "2007/2020"
+  },
+  {
+   "lehrplanId": "207",
+   "fach": "Informatiksysteme",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "informatiksysteme-bgy",
+   "fassung": "2007/2016/2020"
+  },
+  {
+   "lehrplanId": "209",
+   "fach": "Wirtschaftslehre/Recht, Jgst. 12/13",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "wirtschaftslehre-recht-jgst-12-13-bgy",
+   "fassung": "2007/2018/2020*"
+  },
+  {
+   "lehrplanId": "210",
+   "fach": "Umweltanalytik",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "umweltanalytik-bgy",
+   "fassung": "2013/2020"
+  },
+  {
+   "lehrplanId": "211",
+   "fach": "Wissenschaftliches Praktikum",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "wissenschaftliches-praktikum-bgy",
+   "fassung": "2007/2020"
+  },
+  {
+   "lehrplanId": "212",
+   "fach": "Volks- und Betriebswirtschaftslehre",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "volks-und-betriebswirtschaftslehre-bgy",
+   "fassung": "2007/2011/2017/"
+  },
+  {
+   "lehrplanId": "213",
+   "fach": "Kunst",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "kunst-bgy",
+   "fassung": "2006/2020"
+  },
+  {
+   "lehrplanId": "214",
+   "fach": "Gesundheit und Soziales",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "gesundheit-und-soziales-bgy",
+   "fassung": "2017/2020"
+  },
+  {
+   "lehrplanId": "215",
+   "fach": "FSW Biologie",
+   "schulart": "Fachschule",
+   "fachId": "fsw-biologie-fsch",
+   "fassung": "2005/2017/ LP FOS"
+  },
+  {
+   "lehrplanId": "216",
+   "fach": "Polnisch",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "polnisch-bgy",
+   "fassung": "2006/2020"
+  },
+  {
+   "lehrplanId": "217",
+   "fach": "alle Geschichte/Gemeinschaftskunde",
+   "schulart": "Fachoberschule",
+   "fachId": "alle-geschichte-gemeinschaftskunde-fos",
+   "fassung": "2017/2020"
+  },
+  {
+   "lehrplanId": "218",
+   "fach": "Tschechisch",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "tschechisch-bgy",
+   "fassung": "2006/2020"
+  },
+  {
+   "lehrplanId": "219",
+   "fach": "alle Deutsch",
+   "schulart": "Fachoberschule",
+   "fachId": "alle-deutsch-fos",
+   "fassung": "2005/2017/2020"
+  },
+  {
+   "lehrplanId": "220",
+   "fach": "FSW Chemie",
+   "schulart": "Fachschule",
+   "fachId": "fsw-chemie-fsch",
+   "fassung": "2007/2016/ LP FOS"
+  },
+  {
+   "lehrplanId": "221",
+   "fach": "alle Ethik",
+   "schulart": "Fachschule",
+   "fachId": "alle-ethik-fsch",
+   "fassung": "2006/2017/ LP FOS/FS"
+  },
+  {
+   "lehrplanId": "223",
+   "fach": "T Technologie",
+   "schulart": "Fachoberschule",
+   "fachId": "t-technologie-fos",
+   "fassung": "2005/2017/2020"
+  },
+  {
+   "lehrplanId": "224",
+   "fach": "Englisch",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "englisch-bgy",
+   "fassung": "2013/2020"
+  },
+  {
+   "lehrplanId": "225",
+   "fach": "FSW Physik",
+   "schulart": "Fachschule",
+   "fachId": "fsw-physik-fsch",
+   "fassung": "2005/2016/ LP FOS"
+  },
+  {
+   "lehrplanId": "226",
+   "fach": "T Angewandte Physik",
+   "schulart": "Fachoberschule",
+   "fachId": "t-angewandte-physik-fos",
+   "fassung": "2017/2020"
+  },
+  {
+   "lehrplanId": "227",
+   "fach": "A-B-U Produktionstechnologie",
+   "schulart": "Fachoberschule",
+   "fachId": "a-b-u-produktionstechnologie-fos",
+   "fassung": "2017/2020"
+  },
+  {
+   "lehrplanId": "228",
+   "fach": "alle Literatur",
+   "schulart": "Fachoberschule",
+   "fachId": "alle-literatur-fos",
+   "fassung": "2017/2020"
+  },
+  {
+   "lehrplanId": "229",
+   "fach": "A-B-U Agrarbiologie",
+   "schulart": "Fachoberschule",
+   "fachId": "a-b-u-agrarbiologie-fos",
+   "fassung": "2017/2020"
+  },
+  {
+   "lehrplanId": "230",
+   "fach": "Russisch",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "russisch-bgy",
+   "fassung": "2006/2020"
+  },
+  {
+   "lehrplanId": "231",
+   "fach": "GESO Gesundheitsförderung und Soziale",
+   "schulart": "Fachoberschule",
+   "fachId": "geso-gesundheitsfoerderung-und-soziale-fos",
+   "fassung": "2017/2019/2020"
+  },
+  {
+   "lehrplanId": "232",
+   "fach": "GESO Rechtskunde",
+   "schulart": "Fachoberschule",
+   "fachId": "geso-rechtskunde-fos",
+   "fassung": "2006/2017/2020"
+  },
+  {
+   "lehrplanId": "233",
+   "fach": "WuV Volks- und",
+   "schulart": "Fachoberschule",
+   "fachId": "wuv-volks-und-fos",
+   "fassung": "2007/2017/2020"
+  },
+  {
+   "lehrplanId": "234",
+   "fach": "alle Kunst",
+   "schulart": "Fachoberschule",
+   "fachId": "alle-kunst-fos",
+   "fassung": "2005/2017/2020 gültig für alle FR, außer FR Gestaltung"
+  },
+  {
+   "lehrplanId": "235",
+   "fach": "alle Musik",
+   "schulart": "Fachoberschule",
+   "fachId": "alle-musik-fos",
+   "fassung": "2005/2017/2020"
+  },
+  {
+   "lehrplanId": "236",
+   "fach": "Wirtschaftslehre/Recht",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "wirtschaftslehre-recht-bgy",
+   "fassung": "2007/2018/2020"
+  },
+  {
+   "lehrplanId": "237",
+   "fach": "alle Englisch",
+   "schulart": "Fachoberschule",
+   "fachId": "alle-englisch-fos",
+   "fassung": "2005/2017/2020"
+  },
+  {
+   "lehrplanId": "238",
+   "fach": "Volks- und Betriebswirtschaftslehre",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "volks-und-betriebswirtschaftslehre-bgy",
+   "fassung": "2013/2018/2020"
+  },
+  {
+   "lehrplanId": "239",
+   "fach": "G Kunst- und Kulturgeschichte",
+   "schulart": "Fachoberschule",
+   "fachId": "g-kunst-und-kulturgeschichte-fos",
+   "fassung": "2005/2017/2020"
+  },
+  {
+   "lehrplanId": "240",
+   "fach": "Wirtschaftsgeographie",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "wirtschaftsgeographie-bgy",
+   "fassung": "2007/2020"
+  },
+  {
+   "lehrplanId": "241",
+   "fach": "G Künstlerisch-ästhetische Praxis",
+   "schulart": "Fachoberschule",
+   "fachId": "g-kuenstlerisch-aesthetische-praxis-fos",
+   "fassung": "2005/2017/2020"
+  },
+  {
+   "lehrplanId": "242",
+   "fach": "alle Fachpraktischer Teil der",
+   "schulart": "Fachoberschule",
+   "fachId": "alle-fachpraktischer-teil-der-fos",
+   "fassung": "2006/2017/2020"
+  },
+  {
+   "lehrplanId": "248",
+   "fach": "Deutsch als Zweitsprache mit Grundlagen",
+   "schulart": "Berufsschule",
+   "fachId": "deutsch-als-zweitsprache-mit-grundlagen-bs",
+   "fassung": "2017 i. V. m. Praxishilfe zur Nutzung der Niveaubeschrei-"
+  },
+  {
+   "lehrplanId": "249",
+   "fach": "Ethik",
+   "schulart": "Berufsschule",
+   "fachId": "ethik-bs",
+   "fassung": "2007/2020"
+  },
+  {
+   "lehrplanId": "250",
+   "fach": "Deutsch/Kommunikation",
+   "schulart": "Berufsschule",
+   "fachId": "deutsch-kommunikation-bs",
+   "fassung": "2020"
+  },
+  {
+   "lehrplanId": "251",
+   "fach": "Mathematik",
+   "schulart": "Berufsschule",
+   "fachId": "mathematik-bs",
+   "fassung": "2020"
+  },
+  {
+   "lehrplanId": "252",
+   "fach": "Gemeinschaftskunde",
+   "schulart": "Berufsschule",
+   "fachId": "gemeinschaftskunde-bs",
+   "fassung": "2020 i. V. m. Hinweise zum Einsatz der Lehrpläne für die"
+  },
+  {
+   "lehrplanId": "253",
+   "fach": "Englisch – Wahlpflichtbereich/",
+   "schulart": "Berufsschule",
+   "fachId": "englisch-wahlpflichtbereich-bs",
+   "fassung": "2020"
+  },
+  {
+   "lehrplanId": "254",
+   "fach": "Evangelische Religion",
+   "schulart": "Berufsschule",
+   "fachId": "evangelische-religion-bs",
+   "fassung": "2007/2020"
+  },
+  {
+   "lehrplanId": "255",
+   "fach": "Katholische Religion",
+   "schulart": "Berufsschule",
+   "fachId": "katholische-religion-bs",
+   "fassung": "2007/2020"
+  },
+  {
+   "lehrplanId": "257",
+   "fach": "Evangelische Religion",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "evangelische-religion-bgy",
+   "fassung": "2007/2020"
+  },
+  {
+   "lehrplanId": "258",
+   "fach": "Katholische Religion",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "katholische-religion-bgy",
+   "fassung": "2007/2020"
+  },
+  {
+   "lehrplanId": "259",
+   "fach": "alle Katholische Religion",
+   "schulart": "Fachschule",
+   "fachId": "alle-katholische-religion-fsch",
+   "fassung": "2005/2017/ LP FOS/FS"
+  },
+  {
+   "lehrplanId": "260",
+   "fach": "alle Evangelische Religion",
+   "schulart": "Fachschule",
+   "fachId": "alle-evangelische-religion-fsch",
+   "fassung": "2005/2017/ LP FOS/FS"
+  },
+  {
+   "lehrplanId": "264",
+   "fach": "Sport",
+   "schulart": "Förderschule",
+   "fachId": "sport-fs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "265",
+   "fach": "Sport",
+   "schulart": "Oberschule",
+   "fachId": "sport-os",
+   "fassung": "2004/2009/2019"
+  },
+  {
+   "lehrplanId": "278",
+   "fach": "Geigenbauer",
+   "schulart": "Berufsfachschule",
+   "fachId": "geigenbauer-bfs",
+   "fassung": "2015/2020"
+  },
+  {
+   "lehrplanId": "280",
+   "fach": "Sport",
+   "schulart": "Berufsschule",
+   "fachId": "sport-bs",
+   "fassung": "2021 i. V. m. Handreichung zum LP"
+  },
+  {
+   "lehrplanId": "281",
+   "fach": "Medizinischer Dokumentationsassistent",
+   "schulart": "Berufsfachschule",
+   "fachId": "medizinischer-dokumentationsassistent-bfs",
+   "fassung": "2005/2020"
+  },
+  {
+   "lehrplanId": "282",
+   "fach": "Staatlich geprüfter Sozialassistent",
+   "schulart": "Berufsfachschule",
+   "fachId": "staatlich-gepruefter-sozialassistent-bfs",
+   "fassung": "2005/2020"
+  },
+  {
+   "lehrplanId": "286",
+   "fach": "Ergotherapeut",
+   "schulart": "Berufsfachschule",
+   "fachId": "ergotherapeut-bfs",
+   "fassung": "2004/2012/2020"
+  },
+  {
+   "lehrplanId": "287",
+   "fach": "FST Bautechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-bautechnik-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "289",
+   "fach": "alle Wirtschafts- und Sozialpolitik",
+   "schulart": "Fachschule",
+   "fachId": "alle-wirtschafts-und-sozialpolitik-fsch",
+   "fassung": "2021"
+  },
+  {
+   "lehrplanId": "290",
+   "fach": "FSG Ausbildung der Ausbilderinnen",
+   "schulart": "Fachschule",
+   "fachId": "fsg-ausbildung-der-ausbilderinnen-fsch",
+   "fassung": "2011/2021"
+  },
+  {
+   "lehrplanId": "291",
+   "fach": "FSG Kommunikationsdesign",
+   "schulart": "Fachschule",
+   "fachId": "fsg-kommunikationsdesign-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "292",
+   "fach": "Staatlich geprüfter Krankenpflegehelfer",
+   "schulart": "Berufsfachschule",
+   "fachId": "staatlich-gepruefter-krankenpflegehelfer-bfs",
+   "fassung": "2011/2020"
+  },
+  {
+   "lehrplanId": "293",
+   "fach": "Notfallsanitäter",
+   "schulart": "Berufsfachschule",
+   "fachId": "notfallsanitaeter-bfs",
+   "fassung": "2015/2020 i. V. m. Ausbildungs- und Prüfungs-VO für Notfallsa-"
+  },
+  {
+   "lehrplanId": "294",
+   "fach": "Bogenmacher",
+   "schulart": "Berufsschule",
+   "fachId": "bogenmacher-bs",
+   "fassung": "2015/2020 mit Geigenbauer/mit Zupfinstrumentenmacher"
+  },
+  {
+   "lehrplanId": "316",
+   "fach": "W Industriekaufmann",
+   "schulart": "Duale Berufsausbildung mit Abitur",
+   "fachId": "w-industriekaufmann-dubas",
+   "fassung": "2017/2020"
+  },
+  {
+   "lehrplanId": "317",
+   "fach": "FSL Gartenbau,",
+   "schulart": "Fachschule",
+   "fachId": "fsl-gartenbau-fsch",
+   "fassung": "2011/2014/2017/2021"
+  },
+  {
+   "lehrplanId": "318",
+   "fach": "FST Bergbautechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-bergbautechnik-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "319",
+   "fach": "FSS Heilerziehungspflege",
+   "schulart": "Fachschule",
+   "fachId": "fss-heilerziehungspflege-fsch",
+   "fassung": "2008/2016/2017/2020"
+  },
+  {
+   "lehrplanId": "321",
+   "fach": "alle Deutsch",
+   "schulart": "Fachschule",
+   "fachId": "alle-deutsch-fsch",
+   "fassung": "2020"
+  },
+  {
+   "lehrplanId": "325",
+   "fach": "FST Bekleidungstechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-bekleidungstechnik-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "326",
+   "fach": "FST Holztechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-holztechnik-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "327",
+   "fach": "FST Chemietechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-chemietechnik-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "329",
+   "fach": "FST Bohrtechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-bohrtechnik-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "331",
+   "fach": "Änderungsschneider",
+   "schulart": "Berufsschule",
+   "fachId": "aenderungsschneider-bs",
+   "fassung": "2005/2020 mit Maßschneider"
+  },
+  {
+   "lehrplanId": "332",
+   "fach": "FST Textiltechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-textiltechnik-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "333",
+   "fach": "FST Elektrotechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-elektrotechnik-fsch",
+   "fassung": "2009/2017/2018/2021"
+  },
+  {
+   "lehrplanId": "335",
+   "fach": "FST Fahrzeugtechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-fahrzeugtechnik-fsch",
+   "fassung": "2011/2017/2018/2021"
+  },
+  {
+   "lehrplanId": "336",
+   "fach": "FST Geologietechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-geologietechnik-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "337",
+   "fach": "FSS Sorbisch",
+   "schulart": "Fachschule",
+   "fachId": "fss-sorbisch-fsch",
+   "fassung": "2015/2020"
+  },
+  {
+   "lehrplanId": "338",
+   "fach": "FST Maschinentechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-maschinentechnik-fsch",
+   "fassung": "2011/2017/2018/2021"
+  },
+  {
+   "lehrplanId": "339",
+   "fach": "Bäcker",
+   "schulart": "Berufsschule",
+   "fachId": "baecker-bs",
+   "fassung": "2004/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "343",
+   "fach": "FST Kunststofftechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-kunststofftechnik-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "344",
+   "fach": "FST Lebensmitteltechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-lebensmitteltechnik-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "345",
+   "fach": "FST Gießereitechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-giessereitechnik-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "346",
+   "fach": "FST Feinwerktechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-feinwerktechnik-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "347",
+   "fach": "FST Farb- und Lacktechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-farb-und-lacktechnik-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "348",
+   "fach": "FST Mechatronik",
+   "schulart": "Fachschule",
+   "fachId": "fst-mechatronik-fsch",
+   "fassung": "2005/2017/2018/2021"
+  },
+  {
+   "lehrplanId": "349",
+   "fach": "FST Sanitär-, Heizungs- und Klima-",
+   "schulart": "Fachschule",
+   "fachId": "fst-sanitaer-heizungs-und-klima-fsch",
+   "fassung": "2011/2017/2018/2021"
+  },
+  {
+   "lehrplanId": "351",
+   "fach": "FSL Landwirtschaft",
+   "schulart": "Fachschule",
+   "fachId": "fsl-landwirtschaft-fsch",
+   "fassung": "2011/2014/2017/2021"
+  },
+  {
+   "lehrplanId": "353",
+   "fach": "FST Kälte- und Klimasystemtechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-kaelte-und-klimasystemtechnik-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "356",
+   "fach": "FST Informatik",
+   "schulart": "Fachschule",
+   "fachId": "fst-informatik-fsch",
+   "fassung": "2004/2017/2021"
+  },
+  {
+   "lehrplanId": "358",
+   "fach": "Deutsch/Kommunikation",
+   "schulart": "Berufsschule",
+   "fachId": "deutsch-kommunikation-bs",
+   "fassung": "2007/2020"
+  },
+  {
+   "lehrplanId": "359",
+   "fach": "FSW Hotel- und Gaststättengewerbe",
+   "schulart": "Fachschule",
+   "fachId": "fsw-hotel-und-gaststaettengewerbe-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "361",
+   "fach": "Gemeinschaftskunde",
+   "schulart": "Berufsschule",
+   "fachId": "gemeinschaftskunde-bs",
+   "fassung": "2020"
+  },
+  {
+   "lehrplanId": "362",
+   "fach": "FSS Sozialpädagogik",
+   "schulart": "Fachschule",
+   "fachId": "fss-sozialpaedagogik-fsch",
+   "fassung": "2008/2016/2017/2020"
+  },
+  {
+   "lehrplanId": "363",
+   "fach": "Augenoptiker",
+   "schulart": "Berufsschule",
+   "fachId": "augenoptiker-bs",
+   "fassung": "2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "365",
+   "fach": "Sport",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "sport-bgy",
+   "fassung": "2005/2011/2020"
+  },
+  {
+   "lehrplanId": "366",
+   "fach": "Handzuginstrumentenmacher",
+   "schulart": "Berufsschule",
+   "fachId": "handzuginstrumentenmacher-bs",
+   "fassung": "2004/2020"
+  },
+  {
+   "lehrplanId": "367",
+   "fach": "Anlagenmechaniker",
+   "schulart": "Berufsschule",
+   "fachId": "anlagenmechaniker-bs",
+   "fassung": "2005/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "368",
+   "fach": "Anlagenmechaniker für Sanitär-,",
+   "schulart": "Berufsschule",
+   "fachId": "anlagenmechaniker-fuer-sanitaer-bs",
+   "fassung": "2017/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "369",
+   "fach": "Automobilkaufmann",
+   "schulart": "Berufsschule",
+   "fachId": "automobilkaufmann-bs",
+   "fassung": "2017/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "370",
+   "fach": "Bankkaufmann",
+   "schulart": "Berufsschule",
+   "fachId": "bankkaufmann-bs",
+   "fassung": "2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "372",
+   "fach": "Mechatroniker",
+   "schulart": "Berufsschule",
+   "fachId": "mechatroniker-bs",
+   "fassung": "2019/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "373",
+   "fach": "Metallbauer",
+   "schulart": "Berufsschule",
+   "fachId": "metallbauer-bs",
+   "fassung": "2002/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "374",
+   "fach": "alle Sport",
+   "schulart": "Fachoberschule",
+   "fachId": "alle-sport-fos",
+   "fassung": "2005/2017/2020"
+  },
+  {
+   "lehrplanId": "375",
+   "fach": "Sport",
+   "schulart": "Berufsschule",
+   "fachId": "sport-bs",
+   "fassung": "2021 i. V. m. Hinweise zum Einsatz der Lehrpläne für die"
+  },
+  {
+   "lehrplanId": "378",
+   "fach": "FSL Hauswirtschaft",
+   "schulart": "Fachschule",
+   "fachId": "fsl-hauswirtschaft-fsch",
+   "fassung": "2011/2014/2017/2021"
+  },
+  {
+   "lehrplanId": "380",
+   "fach": "FSW Betriebswirtschaft",
+   "schulart": "Fachschule",
+   "fachId": "fsw-betriebswirtschaft-fsch",
+   "fassung": "2006/2017/2018/2021"
+  },
+  {
+   "lehrplanId": "383",
+   "fach": "Dachdecker",
+   "schulart": "Berufsschule",
+   "fachId": "dachdecker-bs",
+   "fassung": "2017/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "386",
+   "fach": "Fleischer",
+   "schulart": "Berufsschule",
+   "fachId": "fleischer-bs",
+   "fassung": "2006/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "387",
+   "fach": "Holzmechaniker",
+   "schulart": "Berufsschule",
+   "fachId": "holzmechaniker-bs",
+   "fassung": "2015/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "389",
+   "fach": "Buchhändler",
+   "schulart": "Berufsschule",
+   "fachId": "buchhaendler-bs",
+   "fassung": "2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "390",
+   "fach": "Gärtner",
+   "schulart": "Berufsschule",
+   "fachId": "gaertner-bs",
+   "fassung": "2018/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "391",
+   "fach": "Fischwirt",
+   "schulart": "Berufsschule",
+   "fachId": "fischwirt-bs",
+   "fassung": "2016/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "392",
+   "fach": "Bauzeichner, 2./3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "bauzeichner-2-3-aj-bs",
+   "fassung": "2008/2020* i. V. m. RLP"
+  },
+  {
+   "lehrplanId": "395",
+   "fach": "Elektroniker für Betriebstechnik",
+   "schulart": "Berufsschule",
+   "fachId": "elektroniker-fuer-betriebstechnik-bs",
+   "fassung": "2003/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "396",
+   "fach": "Fahrzeuglackierer",
+   "schulart": "Berufsschule",
+   "fachId": "fahrzeuglackierer-bs",
+   "fassung": "2003/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "397",
+   "fach": "Fluggerätmechaniker, 1. – 3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "fluggeraetmechaniker-1-3-aj-bs",
+   "fassung": "2024* i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "398",
+   "fach": "Fachinformatiker",
+   "schulart": "Berufsschule",
+   "fachId": "fachinformatiker-bs",
+   "fassung": "2020 mit IT-System-Elektroniker"
+  },
+  {
+   "lehrplanId": "399",
+   "fach": "Keramiker",
+   "schulart": "Berufsschule",
+   "fachId": "keramiker-bs",
+   "fassung": "2009/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "400",
+   "fach": "Elektroniker für Automatisierungs-",
+   "schulart": "Berufsschule",
+   "fachId": "elektroniker-fuer-automatisierungs-bs",
+   "fassung": "2003/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "401",
+   "fach": "Geomatiker",
+   "schulart": "Berufsschule",
+   "fachId": "geomatiker-bs",
+   "fassung": "2011/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "404",
+   "fach": "Fertigungsmechaniker",
+   "schulart": "Berufsschule",
+   "fachId": "fertigungsmechaniker-bs",
+   "fassung": "2014/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "405",
+   "fach": "Immobilienkaufmann",
+   "schulart": "Berufsschule",
+   "fachId": "immobilienkaufmann-bs",
+   "fassung": "2007/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "407",
+   "fach": "Flachglastechnologe",
+   "schulart": "Berufsschule",
+   "fachId": "flachglastechnologe-bs",
+   "fassung": "2018/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "408",
+   "fach": "Kaufmann für Tourismus und Freizeit",
+   "schulart": "Berufsschule",
+   "fachId": "kaufmann-fuer-tourismus-und-freizeit-bs",
+   "fassung": "2006/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "409",
+   "fach": "Gestalter für visuelles Marketing",
+   "schulart": "Berufsschule",
+   "fachId": "gestalter-fuer-visuelles-marketing-bs",
+   "fassung": "2004/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "410",
+   "fach": "Kaufmann im E-Commerce",
+   "schulart": "Berufsschule",
+   "fachId": "kaufmann-im-e-commerce-bs",
+   "fassung": "2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "411",
+   "fach": "Industriekeramiker Verfahrenstechnik",
+   "schulart": "Berufsschule",
+   "fachId": "industriekeramiker-verfahrenstechnik-bs",
+   "fassung": "2005/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "412",
+   "fach": "Industriemechaniker",
+   "schulart": "Berufsschule",
+   "fachId": "industriemechaniker-bs",
+   "fassung": "2005/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "413",
+   "fach": "Gebäudereiniger",
+   "schulart": "Berufsschule",
+   "fachId": "gebaeudereiniger-bs",
+   "fassung": "2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "414",
+   "fach": "Elektroniker für Gebäude- und",
+   "schulart": "Berufsschule",
+   "fachId": "elektroniker-fuer-gebaeude-und-bs",
+   "fassung": "2003/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "415",
+   "fach": "Gießereimechaniker",
+   "schulart": "Berufsschule",
+   "fachId": "giessereimechaniker-bs",
+   "fassung": "2015/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "416",
+   "fach": "Elektroniker für Geräte und Systeme",
+   "schulart": "Berufsschule",
+   "fachId": "elektroniker-fuer-geraete-und-systeme-bs",
+   "fassung": "2003/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "418",
+   "fach": "Berufskraftfahrer",
+   "schulart": "Berufsschule",
+   "fachId": "berufskraftfahrer-bs",
+   "fassung": "2004/2020"
+  },
+  {
+   "lehrplanId": "419",
+   "fach": "Industriekeramiker Modelltechnik",
+   "schulart": "Berufsschule",
+   "fachId": "industriekeramiker-modelltechnik-bs",
+   "fassung": "2005/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "420",
+   "fach": "Industriekeramiker Anlagentechnik",
+   "schulart": "Berufsschule",
+   "fachId": "industriekeramiker-anlagentechnik-bs",
+   "fassung": "2005/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "421",
+   "fach": "Fachkraft im Fahrbetrieb",
+   "schulart": "Berufsschule",
+   "fachId": "fachkraft-im-fahrbetrieb-bs",
+   "fassung": "2018/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "422",
+   "fach": "Industriekeramiker Dekorationstechnik",
+   "schulart": "Berufsschule",
+   "fachId": "industriekeramiker-dekorationstechnik-bs",
+   "fassung": "2005/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "423",
+   "fach": "Karosserie- und Fahrzeugbaumechaniker",
+   "schulart": "Berufsschule",
+   "fachId": "karosserie-und-fahrzeugbaumechaniker-bs",
+   "fassung": "2023* i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "424",
+   "fach": "Kaufmann für Büromanagement, 3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "kaufmann-fuer-bueromanagement-3-aj-bs",
+   "fassung": "2014/2020 i. V. m. RLP"
+  },
+  {
+   "lehrplanId": "426",
+   "fach": "Fachangestellter für Arbeitsmarktdienst-",
+   "schulart": "Berufsschule",
+   "fachId": "fachangestellter-fuer-arbeitsmarktdienst-bs",
+   "fassung": "2013/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "427",
+   "fach": "Elektroniker für Informations- und",
+   "schulart": "Berufsschule",
+   "fachId": "elektroniker-fuer-informations-und-bs",
+   "fassung": "2003/2012/2013/ i. V. m. RLP, s www.kmk.org"
+  },
+  {
+   "lehrplanId": "429",
+   "fach": "Kosmetiker",
+   "schulart": "Berufsschule",
+   "fachId": "kosmetiker-bs",
+   "fassung": "2003/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "430",
+   "fach": "Konditor",
+   "schulart": "Berufsschule",
+   "fachId": "konditor-bs",
+   "fassung": "2003/2013/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "431",
+   "fach": "Lacklaborant",
+   "schulart": "Berufsschule",
+   "fachId": "lacklaborant-bs",
+   "fassung": "2000/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "432",
+   "fach": "Mediengestalter Bild und Ton",
+   "schulart": "Berufsschule",
+   "fachId": "mediengestalter-bild-und-ton-bs",
+   "fassung": "2020/2021 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "434",
+   "fach": "Kaufmann im Einzelhandel",
+   "schulart": "Berufsschule",
+   "fachId": "kaufmann-im-einzelhandel-bs",
+   "fassung": "2005/2017/ mit Verkäufer"
+  },
+  {
+   "lehrplanId": "435",
+   "fach": "Medientechnologe Siebdruck",
+   "schulart": "Berufsschule",
+   "fachId": "medientechnologe-siebdruck-bs",
+   "fassung": "2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "438",
+   "fach": "Medientechnologe Druck",
+   "schulart": "Berufsschule",
+   "fachId": "medientechnologe-druck-bs",
+   "fassung": "2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "439",
+   "fach": "Kraftfahrzeugmechatroniker",
+   "schulart": "Berufsschule",
+   "fachId": "kraftfahrzeugmechatroniker-bs",
+   "fassung": "2014/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "440",
+   "fach": "Buchbinder",
+   "schulart": "Berufsschule",
+   "fachId": "buchbinder-bs",
+   "fassung": "2012/2020 mit Medientechnologe Druckverarbeitung"
+  },
+  {
+   "lehrplanId": "441",
+   "fach": "Notarfachangestellter",
+   "schulart": "Berufsschule",
+   "fachId": "notarfachangestellter-bs",
+   "fassung": "2015/2020 mit Rechtsanwaltsfachangestellter/Rechtsanwalts-"
+  },
+  {
+   "lehrplanId": "443",
+   "fach": "Medienkaufmann Digital und Print",
+   "schulart": "Berufsschule",
+   "fachId": "medienkaufmann-digital-und-print-bs",
+   "fassung": "2007/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "444",
+   "fach": "Kaufmann für Dialogmarketing",
+   "schulart": "Berufsschule",
+   "fachId": "kaufmann-fuer-dialogmarketing-bs",
+   "fassung": "2007/2020 mit Servicefachkraft für Dialogmarketing"
+  },
+  {
+   "lehrplanId": "446",
+   "fach": "Herkunftssprache im Wahlbereich",
+   "schulart": "Oberschule",
+   "fachId": "herkunftssprache-im-wahlbereich-os",
+   "fassung": "2015/2019"
+  },
+  {
+   "lehrplanId": "447",
+   "fach": "Kaufmann für Marketingkommunikation",
+   "schulart": "Berufsschule",
+   "fachId": "kaufmann-fuer-marketingkommunikation-bs",
+   "fassung": "2007/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "448",
+   "fach": "Kaufmann für Groß- und Außenhandels-",
+   "schulart": "Berufsschule",
+   "fachId": "kaufmann-fuer-gross-und-aussenhandels-bs",
+   "fassung": "2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "450",
+   "fach": "Land- und Baumaschinenmechatroniker",
+   "schulart": "Berufsschule",
+   "fachId": "land-und-baumaschinenmechatroniker-bs",
+   "fassung": "2015/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "452",
+   "fach": "Oberflächenbeschichter",
+   "schulart": "Berufsschule",
+   "fachId": "oberflaechenbeschichter-bs",
+   "fassung": "2001/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "453",
+   "fach": "Jüdische Religion",
+   "schulart": "Gymnasium",
+   "fachId": "juedische-religion-gy",
+   "fassung": "2020"
+  },
+  {
+   "lehrplanId": "455",
+   "fach": "Jüdische Religion",
+   "schulart": "Oberschule",
+   "fachId": "juedische-religion-os",
+   "fassung": "2020"
+  },
+  {
+   "lehrplanId": "457",
+   "fach": "Graecum und antike Kultur",
+   "schulart": "Gymnasium",
+   "fachId": "graecum-und-antike-kultur-gy",
+   "fassung": "2020 Fächerverbindender Grundkurs"
+  },
+  {
+   "lehrplanId": "458",
+   "fach": "Graecum und antike Kultur",
+   "schulart": "Gymnasium",
+   "fachId": "graecum-und-antike-kultur-gy",
+   "fassung": "2020 Schulspezifisches Profil"
+  },
+  {
+   "lehrplanId": "459",
+   "fach": "Latinum und antike Kultur",
+   "schulart": "Gymnasium",
+   "fachId": "latinum-und-antike-kultur-gy",
+   "fassung": "2020 Fächerverbindender Grundkurs"
+  },
+  {
+   "lehrplanId": "460",
+   "fach": "Latinum und antike Kultur",
+   "schulart": "Gymnasium",
+   "fachId": "latinum-und-antike-kultur-gy",
+   "fassung": "2020 Schulspezifisches Profil"
+  },
+  {
+   "lehrplanId": "461",
+   "fach": "Mathematik",
+   "schulart": "Gymnasium",
+   "fachId": "mathematik-gy",
+   "fassung": "2004/2009/2011/"
+  },
+  {
+   "lehrplanId": "463",
+   "fach": "Schornsteinfeger, 3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "schornsteinfeger-3-aj-bs",
+   "fassung": "2013/2020* i. V. m. RLP"
+  },
+  {
+   "lehrplanId": "467",
+   "fach": "Pferdewirt",
+   "schulart": "Berufsschule",
+   "fachId": "pferdewirt-bs",
+   "fassung": "2011/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "468",
+   "fach": "Tierwirt",
+   "schulart": "Berufsschule",
+   "fachId": "tierwirt-bs",
+   "fassung": "2006/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "469",
+   "fach": "Parkettleger",
+   "schulart": "Berufsschule",
+   "fachId": "parkettleger-bs",
+   "fassung": "2002/2012/2015/ i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "470",
+   "fach": "Personaldienstleistungskaufmann",
+   "schulart": "Berufsschule",
+   "fachId": "personaldienstleistungskaufmann-bs",
+   "fassung": "2009/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "471",
+   "fach": "Raumausstatter",
+   "schulart": "Berufsschule",
+   "fachId": "raumausstatter-bs",
+   "fassung": "2004/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "472",
+   "fach": "Pharmakant",
+   "schulart": "Berufsschule",
+   "fachId": "pharmakant-bs",
+   "fassung": "2001/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "473",
+   "fach": "Polsterer",
+   "schulart": "Berufsschule",
+   "fachId": "polsterer-bs",
+   "fassung": "2014/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "474",
+   "fach": "Tiermedizinischer Fachangestellter",
+   "schulart": "Berufsschule",
+   "fachId": "tiermedizinischer-fachangestellter-bs",
+   "fassung": "2007/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "475",
+   "fach": "Tourismuskaufmann",
+   "schulart": "Berufsschule",
+   "fachId": "tourismuskaufmann-bs",
+   "fassung": "2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "476",
+   "fach": "Produktgestalter-Textil",
+   "schulart": "Berufsschule",
+   "fachId": "produktgestalter-textil-bs",
+   "fassung": "2003/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "477",
+   "fach": "Produktionsmechaniker-Textil",
+   "schulart": "Berufsschule",
+   "fachId": "produktionsmechaniker-textil-bs",
+   "fassung": "2005/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "478",
+   "fach": "Schilder- und Lichtreklamehersteller",
+   "schulart": "Berufsschule",
+   "fachId": "schilder-und-lichtreklamehersteller-bs",
+   "fassung": "2013/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "479",
+   "fach": "Steinmetz und Steinbildhauer",
+   "schulart": "Berufsschule",
+   "fachId": "steinmetz-und-steinbildhauer-bs",
+   "fassung": "2018/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "480",
+   "fach": "Produktveredler-Textil",
+   "schulart": "Berufsschule",
+   "fachId": "produktveredler-textil-bs",
+   "fassung": "2005/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "481",
+   "fach": "Stanz- und Umformmechaniker",
+   "schulart": "Berufsschule",
+   "fachId": "stanz-und-umformmechaniker-bs",
+   "fassung": "2014/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "482",
+   "fach": "Textil- und Modenäher",
+   "schulart": "Berufsschule",
+   "fachId": "textil-und-modenaeher-bs",
+   "fassung": "2015/2020 mit Textil- und Modeschneider"
+  },
+  {
+   "lehrplanId": "483",
+   "fach": "Technischer Systemplaner",
+   "schulart": "Berufsschule",
+   "fachId": "technischer-systemplaner-bs",
+   "fassung": "2013/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "485",
+   "fach": "Technischer Modellbauer",
+   "schulart": "Berufsschule",
+   "fachId": "technischer-modellbauer-bs",
+   "fassung": "2009/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "487",
+   "fach": "Vermessungstechniker",
+   "schulart": "Berufsschule",
+   "fachId": "vermessungstechniker-bs",
+   "fassung": "2011/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "488",
+   "fach": "Tischler",
+   "schulart": "Berufsschule",
+   "fachId": "tischler-bs",
+   "fassung": "2007/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "493",
+   "fach": "Technischer Produktdesigner",
+   "schulart": "Berufsschule",
+   "fachId": "technischer-produktdesigner-bs",
+   "fassung": "2013/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "506",
+   "fach": "Textilreiniger",
+   "schulart": "Berufsschule",
+   "fachId": "textilreiniger-bs",
+   "fassung": "2002/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "507",
+   "fach": "Verfahrensmechaniker Glastechnik,",
+   "schulart": "Berufsschule",
+   "fachId": "verfahrensmechaniker-glastechnik-bs",
+   "fassung": "2000/2012/2020 i. V. m. RLP"
+  },
+  {
+   "lehrplanId": "511",
+   "fach": "Verfahrensmechaniker für",
+   "schulart": "Berufsschule",
+   "fachId": "verfahrensmechaniker-fuer-bs",
+   "fassung": "2000/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "512",
+   "fach": "Informatik",
+   "schulart": "Förderschule",
+   "fachId": "informatik-fs",
+   "fassung": "2022/2025"
+  },
+  {
+   "lehrplanId": "514",
+   "fach": "Informatik",
+   "schulart": "Oberschule",
+   "fachId": "informatik-os",
+   "fassung": "2022"
+  },
+  {
+   "lehrplanId": "515",
+   "fach": "Informatik, Kl. 7 – 10, Jgst. 11",
+   "schulart": "Gymnasium",
+   "fachId": "informatik-kl-7-10-jgst-11-gy",
+   "fassung": "2022* Neuerarbeitung 2022 für Sekundarstufe I"
+  },
+  {
+   "lehrplanId": "517",
+   "fach": "Verfahrenstechnologe Metall",
+   "schulart": "Berufsschule",
+   "fachId": "verfahrenstechnologe-metall-bs",
+   "fassung": "2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "518",
+   "fach": "Zerspanungsmechaniker",
+   "schulart": "Berufsschule",
+   "fachId": "zerspanungsmechaniker-bs",
+   "fassung": "2005/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "520",
+   "fach": "Pharmazeutisch-technischer Assistent",
+   "schulart": "Berufsfachschule",
+   "fachId": "pharmazeutisch-technischer-assistent-bfs",
+   "fassung": "2022* i. V. m. Ausbildungs- und Prüfungs-VO für pharma-"
+  },
+  {
+   "lehrplanId": "521",
+   "fach": "Chemie",
+   "schulart": "Gymnasium",
+   "fachId": "chemie-gy",
+   "fassung": "2004/2007/2009/"
+  },
+  {
+   "lehrplanId": "522",
+   "fach": "Biologie",
+   "schulart": "Gymnasium",
+   "fachId": "biologie-gy",
+   "fassung": "2004/2007/2009/"
+  },
+  {
+   "lehrplanId": "523",
+   "fach": "Physik",
+   "schulart": "Gymnasium",
+   "fachId": "physik-gy",
+   "fassung": "2004/2007/2009/ Anpassung 2026"
+  },
+  {
+   "lehrplanId": "524",
+   "fach": "Zweiradmechatroniker",
+   "schulart": "Berufsschule",
+   "fachId": "zweiradmechatroniker-bs",
+   "fassung": "2015/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "527",
+   "fach": "Verwaltungsfachangestellter",
+   "schulart": "Berufsschule",
+   "fachId": "verwaltungsfachangestellter-bs",
+   "fassung": "2005/2009/2016/"
+  },
+  {
+   "lehrplanId": "528",
+   "fach": "Medizinischer Fachangestellter",
+   "schulart": "Berufsschule",
+   "fachId": "medizinischer-fachangestellter-bs",
+   "fassung": "2007/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "529",
+   "fach": "Betonfertigteilbauer",
+   "schulart": "Berufsschule",
+   "fachId": "betonfertigteilbauer-bs",
+   "fassung": "2015/2020 mit Werksteinhersteller"
+  },
+  {
+   "lehrplanId": "531",
+   "fach": "Werkzeugmechaniker",
+   "schulart": "Berufsschule",
+   "fachId": "werkzeugmechaniker-bs",
+   "fassung": "2005/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "532",
+   "fach": "Werkstoffprüfer",
+   "schulart": "Berufsschule",
+   "fachId": "werkstoffpruefer-bs",
+   "fassung": "2014/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "533",
+   "fach": "Literatur",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "literatur-bgy",
+   "fassung": "2006/2020"
+  },
+  {
+   "lehrplanId": "534",
+   "fach": "Biologielaborant",
+   "schulart": "Berufsschule",
+   "fachId": "biologielaborant-bs",
+   "fassung": "2002/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "536",
+   "fach": "Bodenleger",
+   "schulart": "Berufsschule",
+   "fachId": "bodenleger-bs",
+   "fassung": "2002/2012/2015/ i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "537",
+   "fach": "Chemielaborant",
+   "schulart": "Berufsschule",
+   "fachId": "chemielaborant-bs",
+   "fassung": "2000/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "538",
+   "fach": "Chemikant",
+   "schulart": "Berufsschule",
+   "fachId": "chemikant-bs",
+   "fassung": "2001/2009/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "542",
+   "fach": "Fachpraktiker für Bäcker",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-baecker-bs",
+   "fassung": "2020"
+  },
+  {
+   "lehrplanId": "543",
+   "fach": "Physik",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "physik-bgy",
+   "fassung": "2007/2020/2022"
+  },
+  {
+   "lehrplanId": "544",
+   "fach": "Biologie",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "biologie-bgy",
+   "fassung": "2007/2020/2022"
+  },
+  {
+   "lehrplanId": "545",
+   "fach": "Chemie",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "chemie-bgy",
+   "fassung": "2007/2020/2022"
+  },
+  {
+   "lehrplanId": "546",
+   "fach": "Konstruktionsmechaniker",
+   "schulart": "Berufsschule",
+   "fachId": "konstruktionsmechaniker-bs",
+   "fassung": "2005/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "548",
+   "fach": "Kaufmann für Versicherungen und",
+   "schulart": "Berufsschule",
+   "fachId": "kaufmann-fuer-versicherungen-und-bs",
+   "fassung": "2022 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "549",
+   "fach": "FSL Agrarwirtschaft,",
+   "schulart": "Fachschule",
+   "fachId": "fsl-agrarwirtschaft-fsch",
+   "fassung": "2011/2014/2017/2021"
+  },
+  {
+   "lehrplanId": "552",
+   "fach": "Anästhesietechnischer Assistent",
+   "schulart": "Berufsfachschule",
+   "fachId": "anaesthesietechnischer-assistent-bfs",
+   "fassung": "2021"
+  },
+  {
+   "lehrplanId": "553",
+   "fach": "Operationstechnischer Assistent",
+   "schulart": "Berufsfachschule",
+   "fachId": "operationstechnischer-assistent-bfs",
+   "fassung": "2021"
+  },
+  {
+   "lehrplanId": "555",
+   "fach": "Latein",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "latein-bgy",
+   "fassung": "2021"
+  },
+  {
+   "lehrplanId": "556",
+   "fach": "alle Englisch",
+   "schulart": "Fachschule",
+   "fachId": "alle-englisch-fsch",
+   "fassung": "2021"
+  },
+  {
+   "lehrplanId": "558",
+   "fach": "BB Textiltechnik und Bekleidung",
+   "schulart": "Berufsschule",
+   "fachId": "bb-textiltechnik-und-bekleidung-bs",
+   "fassung": "2005/2020"
+  },
+  {
+   "lehrplanId": "559",
+   "fach": "Fachpraktiker für Büromanagement",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-bueromanagement-bs",
+   "fassung": "2022 nur für die Kammerbereiche der IHK Leipzig, IHK"
+  },
+  {
+   "lehrplanId": "560",
+   "fach": "Brauer und Mälzer",
+   "schulart": "Berufsschule",
+   "fachId": "brauer-und-maelzer-bs",
+   "fassung": "2021 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "561",
+   "fach": "Fachpraktiker für Fachinformatik",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-fachinformatik-bs",
+   "fassung": "2021 nur für den Kammerbereich der IHK Dresden"
+  },
+  {
+   "lehrplanId": "562",
+   "fach": "Hotelfachmann",
+   "schulart": "Berufsschule",
+   "fachId": "hotelfachmann-bs",
+   "fassung": "2022 mit Kaufmann für Hotelmanagement"
+  },
+  {
+   "lehrplanId": "564",
+   "fach": "Fachkraft Küche",
+   "schulart": "Berufsschule",
+   "fachId": "fachkraft-kueche-bs",
+   "fassung": "2022 mit Koch"
+  },
+  {
+   "lehrplanId": "565",
+   "fach": "Fachkraft für Gastronomie",
+   "schulart": "Berufsschule",
+   "fachId": "fachkraft-fuer-gastronomie-bs",
+   "fassung": "2022 mit Fachmann für Systemgastronomie, Fachmann"
+  },
+  {
+   "lehrplanId": "566",
+   "fach": "Ethik",
+   "schulart": "Berufsschule",
+   "fachId": "ethik-bs",
+   "fassung": "2007/2020 i. V. m. Hinweise zum Einsatz der Lehrpläne für die"
+  },
+  {
+   "lehrplanId": "567",
+   "fach": "BB Agrarwirtschaft2)",
+   "schulart": "Berufsschule",
+   "fachId": "bb-agrarwirtschaft2-bs",
+   "fassung": "2004/2020 LP Landwirt"
+  },
+  {
+   "lehrplanId": "568",
+   "fach": "BB Bautechnik",
+   "schulart": "Berufsschule",
+   "fachId": "bb-bautechnik-bs",
+   "fassung": "2004/2020"
+  },
+  {
+   "lehrplanId": "569",
+   "fach": "BB Drucktechnik3)",
+   "schulart": "Berufsschule",
+   "fachId": "bb-drucktechnik3-bs",
+   "fassung": "2012/2020 AM Medientechnologe Druck und AM Medientech-"
+  },
+  {
+   "lehrplanId": "571",
+   "fach": "BB Elektrotechnik",
+   "schulart": "Berufsschule",
+   "fachId": "bb-elektrotechnik-bs",
+   "fassung": "2005/2020 i. V. m. RLP"
+  },
+  {
+   "lehrplanId": "572",
+   "fach": "BB Ernährung, Gästebetreuung und haus-",
+   "schulart": "Berufsschule",
+   "fachId": "bb-ernaehrung-gaestebetreuung-und-haus-bs",
+   "fassung": "2011/2020"
+  },
+  {
+   "lehrplanId": "573",
+   "fach": "BB Fahrzeugtechnik",
+   "schulart": "Berufsschule",
+   "fachId": "bb-fahrzeugtechnik-bs",
+   "fassung": "2014/2020"
+  },
+  {
+   "lehrplanId": "574",
+   "fach": "BB Farbtechnik und Raumgestaltung",
+   "schulart": "Berufsschule",
+   "fachId": "bb-farbtechnik-und-raumgestaltung-bs",
+   "fassung": "2004/2020"
+  },
+  {
+   "lehrplanId": "575",
+   "fach": "BB Holztechnik",
+   "schulart": "Berufsschule",
+   "fachId": "bb-holztechnik-bs",
+   "fassung": "2006/2020"
+  },
+  {
+   "lehrplanId": "576",
+   "fach": "BB Körperpflege",
+   "schulart": "Berufsschule",
+   "fachId": "bb-koerperpflege-bs",
+   "fassung": "2010/2020 AM Friseur, Kl. 1 und AM Kosmetiker, Kl. 1"
+  },
+  {
+   "lehrplanId": "577",
+   "fach": "BB Metalltechnik",
+   "schulart": "Berufsschule",
+   "fachId": "bb-metalltechnik-bs",
+   "fassung": "2004/2020"
+  },
+  {
+   "lehrplanId": "579",
+   "fach": "alle Mathematik",
+   "schulart": "Fachschule",
+   "fachId": "alle-mathematik-fsch",
+   "fassung": "2021"
+  },
+  {
+   "lehrplanId": "580",
+   "fach": "Eisenbahner im Betriebsdienst Lokführer",
+   "schulart": "Berufsschule",
+   "fachId": "eisenbahner-im-betriebsdienst-lokfuehrer-bs",
+   "fassung": "2022 mit Eisenbahner in der Zugverkehrssteuerung"
+  },
+  {
+   "lehrplanId": "581",
+   "fach": "Zahntechniker",
+   "schulart": "Berufsschule",
+   "fachId": "zahntechniker-bs",
+   "fassung": "2022 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "582",
+   "fach": "Maler und Lackierer",
+   "schulart": "Berufsschule",
+   "fachId": "maler-und-lackierer-bs",
+   "fassung": "2003/2021 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "583",
+   "fach": "Wirtschaftskunde",
+   "schulart": "Berufsschule",
+   "fachId": "wirtschaftskunde-bs",
+   "fassung": "2007/2017/2020/"
+  },
+  {
+   "lehrplanId": "584",
+   "fach": "Englisch",
+   "schulart": "Berufsschule",
+   "fachId": "englisch-bs",
+   "fassung": "2007/2020"
+  },
+  {
+   "lehrplanId": "585",
+   "fach": "Altenpfleger",
+   "schulart": "Berufsfachschule",
+   "fachId": "altenpfleger-bfs",
+   "fassung": "2020"
+  },
+  {
+   "lehrplanId": "589",
+   "fach": "Gesundheits- und Kinderkrankenpfleger",
+   "schulart": "Berufsfachschule",
+   "fachId": "gesundheits-und-kinderkrankenpfleger-bfs",
+   "fassung": "2020"
+  },
+  {
+   "lehrplanId": "590",
+   "fach": "Zahnmedizinischer Fachangestellter",
+   "schulart": "Berufsschule",
+   "fachId": "zahnmedizinischer-fachangestellter-bs",
+   "fassung": "2022 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "592",
+   "fach": "Pflegefachmann",
+   "schulart": "Berufsfachschule",
+   "fachId": "pflegefachmann-bfs",
+   "fassung": "2020"
+  },
+  {
+   "lehrplanId": "594",
+   "fach": "Physiotherapeut",
+   "schulart": "Berufsfachschule",
+   "fachId": "physiotherapeut-bfs",
+   "fassung": "2005/2020 i. V. m. Ausbildungs- und Prüfungs-VO für Physio-"
+  },
+  {
+   "lehrplanId": "595",
+   "fach": "Podologe",
+   "schulart": "Berufsfachschule",
+   "fachId": "podologe-bfs",
+   "fassung": "2005/2020 i. V. m. Ausbildungs- und Prüfungs-VO für Podolo-"
+  },
+  {
+   "lehrplanId": "596",
+   "fach": "Uhrmacher",
+   "schulart": "Berufsschule",
+   "fachId": "uhrmacher-bs",
+   "fassung": "2002/2012/2020"
+  },
+  {
+   "lehrplanId": "598",
+   "fach": "Elektroniker für Maschinen und",
+   "schulart": "Berufsschule",
+   "fachId": "elektroniker-fuer-maschinen-und-bs",
+   "fassung": "2021 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "599",
+   "fach": "Elektroniker",
+   "schulart": "Berufsschule",
+   "fachId": "elektroniker-bs",
+   "fassung": "2021 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "602",
+   "fach": "Fachpraktiker für Bürokommunikation",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-buerokommunikation-bs",
+   "fassung": "2014/2020 nur für die Kammerbereiche der IHK Dresden/IHK"
+  },
+  {
+   "lehrplanId": "603",
+   "fach": "Fachpraktiker für Elektroniker,",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-elektroniker-bs",
+   "fassung": "2010 nur für die Kammerbereiche der HWK Dres-"
+  },
+  {
+   "lehrplanId": "604",
+   "fach": "Fachpraktiker für Fahrzeuglackierung",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-fahrzeuglackierung-bs",
+   "fassung": "2020 nur für den Kammerbereich der HWK Leipzig"
+  },
+  {
+   "lehrplanId": "605",
+   "fach": "Fachpraktiker für Fleischer",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-fleischer-bs",
+   "fassung": "2014 nur für die Kammerbereiche der HWK Dresden/"
+  },
+  {
+   "lehrplanId": "606",
+   "fach": "Fachpraktiker für Gebäudereiniger",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-gebaeudereiniger-bs",
+   "fassung": "2015 nur für den Kammerbereich der HWK Dresden"
+  },
+  {
+   "lehrplanId": "607",
+   "fach": "Fachpraktiker für Holzverarbeitung",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-holzverarbeitung-bs",
+   "fassung": "2010/2020 nur für die Kammerbereiche der HWK Dres-"
+  },
+  {
+   "lehrplanId": "608",
+   "fach": "Fachpraktiker für Industrieelektrik",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-industrieelektrik-bs",
+   "fassung": "2014 nur für die Kammerbereiche der IHK Dresden/IHK"
+  },
+  {
+   "lehrplanId": "609",
+   "fach": "Fachpraktiker für Industriemechanik",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-industriemechanik-bs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "610",
+   "fach": "Fachpraktiker Küche",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-kueche-bs",
+   "fassung": "2014 für die Kammerbereiche der IHK Chemnitz/IHK"
+  },
+  {
+   "lehrplanId": "611",
+   "fach": "Fachpraktiker für Maler und Lackierer",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-maler-und-lackierer-bs",
+   "fassung": "2021"
+  },
+  {
+   "lehrplanId": "612",
+   "fach": "Fachpraktiker für Medientechnologie Druck",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-medientechnologie-druck-bs",
+   "fassung": "2017 nur für die Kammerbereiche der IHK Chem-"
+  },
+  {
+   "lehrplanId": "614",
+   "fach": "Fachpraktiker für Metallbauer,",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-metallbauer-bs",
+   "fassung": "2010 nur für die Kammerbereiche der HWK Chem-"
+  },
+  {
+   "lehrplanId": "615",
+   "fach": "Fachpraktiker für Metalltechnik",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-metalltechnik-bs",
+   "fassung": "2017"
+  },
+  {
+   "lehrplanId": "616",
+   "fach": "Fachpraktiker für Recycling",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-recycling-bs",
+   "fassung": "2015 nur für den Kammerbereich der IHK Dresden"
+  },
+  {
+   "lehrplanId": "617",
+   "fach": "Fachpraktiker für Zerspanungsmechanik",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-zerspanungsmechanik-bs",
+   "fassung": "2014"
+  },
+  {
+   "lehrplanId": "619",
+   "fach": "Fachpraktiker Gartenbau",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-gartenbau-bs",
+   "fassung": "2021 i. V. m. den inhaltlichen Konkretisierungen bzw."
+  },
+  {
+   "lehrplanId": "621",
+   "fach": "Fachpraktiker Lager",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-lager-bs",
+   "fassung": "2014/2020 für die Kammerbereiche der IHK Chemnitz/IHK"
+  },
+  {
+   "lehrplanId": "623",
+   "fach": "Fachpraktiker Landwirtschaft",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-landwirtschaft-bs",
+   "fassung": "2021 i. V. m. den inhaltlichen Konkretisierungen bzw."
+  },
+  {
+   "lehrplanId": "624",
+   "fach": "Fachpraktiker Verkauf",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-verkauf-bs",
+   "fassung": "2016 nur für die Kammerbereiche der IHK Chemnitz/"
+  },
+  {
+   "lehrplanId": "631",
+   "fach": "Zupfinstrumentenmacher",
+   "schulart": "Berufsfachschule",
+   "fachId": "zupfinstrumentenmacher-bfs",
+   "fassung": "2015/2020"
+  },
+  {
+   "lehrplanId": "660",
+   "fach": "FST Medizintechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-medizintechnik-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "661",
+   "fach": "FST Metallbautechnik",
+   "schulart": "Fachschule",
+   "fachId": "fst-metallbautechnik-fsch",
+   "fassung": "2017/2021"
+  },
+  {
+   "lehrplanId": "664",
+   "fach": "Logopäde",
+   "schulart": "Berufsfachschule",
+   "fachId": "logopaede-bfs",
+   "fassung": "2005/2020"
+  },
+  {
+   "lehrplanId": "666",
+   "fach": "FSL Agrartechnik,",
+   "schulart": "Fachschule",
+   "fachId": "fsl-agrartechnik-fsch",
+   "fassung": "2011/2014/2017/2019/"
+  },
+  {
+   "lehrplanId": "678",
+   "fach": "Zimmerer, 2./3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "zimmerer-2-3-aj-bs",
+   "fassung": "2004 Bezugsquelle: Stoba-Druck"
+  },
+  {
+   "lehrplanId": "681",
+   "fach": "Wärme-, Kälte- und Schallschutzisolierer,",
+   "schulart": "Berufsschule",
+   "fachId": "waerme-kaelte-und-schallschutzisolierer-bs",
+   "fassung": "2004 Bezugsquelle: Stoba-Druck"
+  },
+  {
+   "lehrplanId": "687",
+   "fach": "Stuckateur, 2./3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "stuckateur-2-3-aj-bs",
+   "fassung": "2004 Bezugsquelle: Stoba-Druck"
+  },
+  {
+   "lehrplanId": "688",
+   "fach": "Straßenwärter",
+   "schulart": "Berufsschule",
+   "fachId": "strassenwaerter-bs",
+   "fassung": "2003/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "689",
+   "fach": "Straßenbauer, 2./3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "strassenbauer-2-3-aj-bs",
+   "fassung": "2004 Bezugsquelle: Stoba-Druck"
+  },
+  {
+   "lehrplanId": "691",
+   "fach": "Brunnenbauer, 2./3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "brunnenbauer-2-3-aj-bs",
+   "fassung": "2004 mit Spezialtiefbauer"
+  },
+  {
+   "lehrplanId": "692",
+   "fach": "Fachkraft für Schutz und Sicherheit",
+   "schulart": "Berufsschule",
+   "fachId": "fachkraft-fuer-schutz-und-sicherheit-bs",
+   "fassung": "2009/2020 mit Servicekraft für Schutz und Sicherheit"
+  },
+  {
+   "lehrplanId": "693",
+   "fach": "FSL Agrartechnik,",
+   "schulart": "Fachschule",
+   "fachId": "fsl-agrartechnik-fsch",
+   "fassung": "2011/2014/2017/2019/"
+  },
+  {
+   "lehrplanId": "694",
+   "fach": "FSL Agrartechnik,",
+   "schulart": "Fachschule",
+   "fachId": "fsl-agrartechnik-fsch",
+   "fassung": "2011/2014/2017/2021"
+  },
+  {
+   "lehrplanId": "695",
+   "fach": "FSL Agrarwirtschaft",
+   "schulart": "Fachschule",
+   "fachId": "fsl-agrarwirtschaft-fsch",
+   "fassung": "2011/2014/2017/2021"
+  },
+  {
+   "lehrplanId": "696",
+   "fach": "Ausbaufacharbeiter,",
+   "schulart": "Berufsschule",
+   "fachId": "ausbaufacharbeiter-bs",
+   "fassung": "2004 mit Estrichleger"
+  },
+  {
+   "lehrplanId": "699",
+   "fach": "Verfahrensmechaniker in der Steine- und",
+   "schulart": "Berufsschule",
+   "fachId": "verfahrensmechaniker-in-der-steine-und-bs",
+   "fassung": "2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "702",
+   "fach": "Veranstaltungskaufmann",
+   "schulart": "Berufsschule",
+   "fachId": "veranstaltungskaufmann-bs",
+   "fassung": "2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "704",
+   "fach": "Trockenbaumonteur, 2./3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "trockenbaumonteur-2-3-aj-bs",
+   "fassung": "2004 Bezugsquelle: Stoba-Druck"
+  },
+  {
+   "lehrplanId": "706",
+   "fach": "Tiefbaufacharbeiter,",
+   "schulart": "Berufsschule",
+   "fachId": "tiefbaufacharbeiter-bs",
+   "fassung": "2004 mit Brunnenbauer/Spezialtiefbauer"
+  },
+  {
+   "lehrplanId": "708",
+   "fach": "Tiefbaufacharbeiter,",
+   "schulart": "Berufsschule",
+   "fachId": "tiefbaufacharbeiter-bs",
+   "fassung": "2004 mit Kanalbauer"
+  },
+  {
+   "lehrplanId": "709",
+   "fach": "Tiefbaufacharbeiter,",
+   "schulart": "Berufsschule",
+   "fachId": "tiefbaufacharbeiter-bs",
+   "fassung": "2004 mit Rohrleitungsbauer"
+  },
+  {
+   "lehrplanId": "710",
+   "fach": "Tiefbaufacharbeiter,",
+   "schulart": "Berufsschule",
+   "fachId": "tiefbaufacharbeiter-bs",
+   "fassung": "2004 mit Straßenbauer"
+  },
+  {
+   "lehrplanId": "711",
+   "fach": "Textilgestalter im Handwerk",
+   "schulart": "Berufsschule",
+   "fachId": "textilgestalter-im-handwerk-bs",
+   "fassung": "2011/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "715",
+   "fach": "Sportfachmann",
+   "schulart": "Berufsschule",
+   "fachId": "sportfachmann-bs",
+   "fassung": "2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "716",
+   "fach": "Sport- und Fitnesskaufmann",
+   "schulart": "Berufsschule",
+   "fachId": "sport-und-fitnesskaufmann-bs",
+   "fassung": "2008/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "718",
+   "fach": "Sozialversicherungsfachangestellter",
+   "schulart": "Berufsschule",
+   "fachId": "sozialversicherungsfachangestellter-bs",
+   "fassung": "2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "720",
+   "fach": "Rohrleitungsbauer, 2./3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "rohrleitungsbauer-2-3-aj-bs",
+   "fassung": "2004 Bezugsquelle: Stoba-Druck"
+  },
+  {
+   "lehrplanId": "722",
+   "fach": "Produktionsfachkraft Chemie",
+   "schulart": "Berufsschule",
+   "fachId": "produktionsfachkraft-chemie-bs",
+   "fassung": "2005/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "724",
+   "fach": "Pharmazeutisch-kaufmännischer",
+   "schulart": "Berufsschule",
+   "fachId": "pharmazeutisch-kaufmaennischer-bs",
+   "fassung": "2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "725",
+   "fach": "Mikrotechnologe",
+   "schulart": "Berufsschule",
+   "fachId": "mikrotechnologe-bs",
+   "fassung": "1998/2011/2020"
+  },
+  {
+   "lehrplanId": "726",
+   "fach": "Metallblasinstrumentenmacher",
+   "schulart": "Berufsschule",
+   "fachId": "metallblasinstrumentenmacher-bs",
+   "fassung": "2004/2020"
+  },
+  {
+   "lehrplanId": "727",
+   "fach": "Mechatroniker für Kältetechnik",
+   "schulart": "Berufsschule",
+   "fachId": "mechatroniker-fuer-kaeltetechnik-bs",
+   "fassung": "2007/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "729",
+   "fach": "Mechaniker für Reifen- und",
+   "schulart": "Berufsschule",
+   "fachId": "mechaniker-fuer-reifen-und-bs",
+   "fassung": "2014/2020 gültig für 1. Aj., i. V. m. Grundstufe BB Fahrzeug-"
+  },
+  {
+   "lehrplanId": "731",
+   "fach": "Maurer, 2./3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "maurer-2-3-aj-bs",
+   "fassung": "2004 Bezugsquelle: Stoba-Druck"
+  },
+  {
+   "lehrplanId": "733",
+   "fach": "Manufakturporzellanmaler",
+   "schulart": "Berufsschule",
+   "fachId": "manufakturporzellanmaler-bs",
+   "fassung": "1995/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "735",
+   "fach": "Landwirt",
+   "schulart": "Berufsschule",
+   "fachId": "landwirt-bs",
+   "fassung": "2004/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "738",
+   "fach": "FSL Agrartechnik,",
+   "schulart": "Fachschule",
+   "fachId": "fsl-agrartechnik-fsch",
+   "fassung": "2011/2014/2017/2019/"
+  },
+  {
+   "lehrplanId": "740",
+   "fach": "Kaufmann im Gesundheitswesen",
+   "schulart": "Berufsschule",
+   "fachId": "kaufmann-im-gesundheitswesen-bs",
+   "fassung": "2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "741",
+   "fach": "Kaufmann für Verkehrsservice, 2./3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "kaufmann-fuer-verkehrsservice-2-3-aj-bs",
+   "fassung": "2020* i. V. m. RLP"
+  },
+  {
+   "lehrplanId": "742",
+   "fach": "Kaufmann für Spedition und Logistikdienst-",
+   "schulart": "Berufsschule",
+   "fachId": "kaufmann-fuer-spedition-und-logistikdienst-bs",
+   "fassung": "2005/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "743",
+   "fach": "Fachkraft für Kurier-, Express- und",
+   "schulart": "Berufsschule",
+   "fachId": "fachkraft-fuer-kurier-express-und-bs",
+   "fassung": "2006/2020 mit Kaufmann für Kurier-, Express- und Postdienst-"
+  },
+  {
+   "lehrplanId": "744",
+   "fach": "Kaufmann für Digitalisierungsmanagement",
+   "schulart": "Berufsschule",
+   "fachId": "kaufmann-fuer-digitalisierungsmanagement-bs",
+   "fassung": "2020 mit Kaufmann für IT-System-Management"
+  },
+  {
+   "lehrplanId": "745",
+   "fach": "Kaufmann für audiovisuelle Medien",
+   "schulart": "Berufsschule",
+   "fachId": "kaufmann-fuer-audiovisuelle-medien-bs",
+   "fassung": "2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "747",
+   "fach": "Kanalbauer, 2./3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "kanalbauer-2-3-aj-bs",
+   "fassung": "2004 Bezugsquelle: Stoba-Druck"
+  },
+  {
+   "lehrplanId": "750",
+   "fach": "Informationselektroniker",
+   "schulart": "Berufsschule",
+   "fachId": "informationselektroniker-bs",
+   "fassung": "2021 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "752",
+   "fach": "Industriekaufmann",
+   "schulart": "Berufsschule",
+   "fachId": "industriekaufmann-bs",
+   "fassung": "2024* i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "753",
+   "fach": "Industrieelektriker KMK 2020 i. V. m. RLP, s. www.kmk.org",
+   "schulart": "Berufsschule",
+   "fachId": "industrieelektriker-kmk-2020-i-v-m-rlp-s-www-kmk-org-bs",
+   "fassung": null
+  },
+  {
+   "lehrplanId": "756",
+   "fach": "Drechsler, 1. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "drechsler-1-aj-bs",
+   "fassung": "2002/2012/2020 mit Holzspielzeugmacher/Holzbildhauer"
+  },
+  {
+   "lehrplanId": "757",
+   "fach": "Holzspielzeugmacher, 2./3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "holzspielzeugmacher-2-3-aj-bs",
+   "fassung": "2002/2012/2020"
+  },
+  {
+   "lehrplanId": "758",
+   "fach": "Holzblasinstrumentenmacher",
+   "schulart": "Berufsschule",
+   "fachId": "holzblasinstrumentenmacher-bs",
+   "fassung": "2003/2020"
+  },
+  {
+   "lehrplanId": "759",
+   "fach": "Baugeräteführer",
+   "schulart": "Berufsschule",
+   "fachId": "baugeraetefuehrer-bs",
+   "fassung": "2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "763",
+   "fach": "Berg- und Maschinenmann",
+   "schulart": "Berufsschule",
+   "fachId": "berg-und-maschinenmann-bs",
+   "fassung": "2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "764",
+   "fach": "Beton- und Stahlbetonbauer, 2./3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "beton-und-stahlbetonbauer-2-3-aj-bs",
+   "fassung": "2004 Bezugsquelle: Stoba-Druck"
+  },
+  {
+   "lehrplanId": "769",
+   "fach": "Drechsler, 2./3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "drechsler-2-3-aj-bs",
+   "fassung": "2002/2020"
+  },
+  {
+   "lehrplanId": "770",
+   "fach": "Drogist",
+   "schulart": "Berufsschule",
+   "fachId": "drogist-bs",
+   "fassung": "2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "771",
+   "fach": "Elektroanlagenmonteur, 2./3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "elektroanlagenmonteur-2-3-aj-bs",
+   "fassung": "1998/2012/2020"
+  },
+  {
+   "lehrplanId": "773",
+   "fach": "Friseur",
+   "schulart": "Berufsschule",
+   "fachId": "friseur-bs",
+   "fassung": "2009/2020/2021 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "774",
+   "fach": "Forstwirt",
+   "schulart": "Berufsschule",
+   "fachId": "forstwirt-bs",
+   "fassung": "2005/2020"
+  },
+  {
+   "lehrplanId": "775",
+   "fach": "Florist, 3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "florist-3-aj-bs",
+   "fassung": "2004/2020*"
+  },
+  {
+   "lehrplanId": "778",
+   "fach": "Estrichleger, 2./3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "estrichleger-2-3-aj-bs",
+   "fassung": "2004 Bezugsquelle: Stoba-Druck"
+  },
+  {
+   "lehrplanId": "780",
+   "fach": "Ausbaufacharbeiter,",
+   "schulart": "Berufsschule",
+   "fachId": "ausbaufacharbeiter-bs",
+   "fassung": "2004 mit Fliesen-, Platten- und Mosaikleger"
+  },
+  {
+   "lehrplanId": "781",
+   "fach": "Ausbaufacharbeiter,",
+   "schulart": "Berufsschule",
+   "fachId": "ausbaufacharbeiter-bs",
+   "fassung": "2004 mit Stuckateur"
+  },
+  {
+   "lehrplanId": "782",
+   "fach": "Ausbaufacharbeiter,",
+   "schulart": "Berufsschule",
+   "fachId": "ausbaufacharbeiter-bs",
+   "fassung": "2004 mit Trockenbaumonteur"
+  },
+  {
+   "lehrplanId": "784",
+   "fach": "Ausbaufacharbeiter,",
+   "schulart": "Berufsschule",
+   "fachId": "ausbaufacharbeiter-bs",
+   "fassung": "2004 mit Zimmerer"
+  },
+  {
+   "lehrplanId": "786",
+   "fach": "Hochbaufacharbeiter,",
+   "schulart": "Berufsschule",
+   "fachId": "hochbaufacharbeiter-bs",
+   "fassung": "2004 mit Maurer"
+  },
+  {
+   "lehrplanId": "787",
+   "fach": "Hochbaufacharbeiter,",
+   "schulart": "Berufsschule",
+   "fachId": "hochbaufacharbeiter-bs",
+   "fassung": "2004 mit Beton- und Stahlbetonbauer"
+  },
+  {
+   "lehrplanId": "788",
+   "fach": "Hauswirtschafter",
+   "schulart": "Berufsschule",
+   "fachId": "hauswirtschafter-bs",
+   "fassung": "2007 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "790",
+   "fach": "Gleisbauer, 2./3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "gleisbauer-2-3-aj-bs",
+   "fassung": "2004 Bezugsquelle: Stoba-Druck"
+  },
+  {
+   "lehrplanId": "792",
+   "fach": "Fachangestellter für Bäderbetriebe",
+   "schulart": "Berufsschule",
+   "fachId": "fachangestellter-fuer-baederbetriebe-bs",
+   "fassung": "2008/2020"
+  },
+  {
+   "lehrplanId": "793",
+   "fach": "Fachangestellter für Medien- und",
+   "schulart": "Berufsschule",
+   "fachId": "fachangestellter-fuer-medien-und-bs",
+   "fassung": "2004/2020"
+  },
+  {
+   "lehrplanId": "794",
+   "fach": "Fachkraft Agrarservice",
+   "schulart": "Berufsschule",
+   "fachId": "fachkraft-agrarservice-bs",
+   "fassung": "2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "795",
+   "fach": "Fachkraft für Lagerlogistik",
+   "schulart": "Berufsschule",
+   "fachId": "fachkraft-fuer-lagerlogistik-bs",
+   "fassung": "2004/2020 mit Fachlagerist"
+  },
+  {
+   "lehrplanId": "796",
+   "fach": "Fachkraft für Lebensmitteltechnik",
+   "schulart": "Berufsschule",
+   "fachId": "fachkraft-fuer-lebensmitteltechnik-bs",
+   "fassung": "2000/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "797",
+   "fach": "Fachkraft für Metalltechnik",
+   "schulart": "Berufsschule",
+   "fachId": "fachkraft-fuer-metalltechnik-bs",
+   "fassung": "2014/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "798",
+   "fach": "Fachkraft für Möbel-, Küchen- und",
+   "schulart": "Berufsschule",
+   "fachId": "fachkraft-fuer-moebel-kuechen-und-bs",
+   "fassung": "2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "800",
+   "fach": "Fachverkäufer im Lebensmittelhandwerk",
+   "schulart": "Berufsschule",
+   "fachId": "fachverkaeufer-im-lebensmittelhandwerk-bs",
+   "fassung": "2007/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "801",
+   "fach": "Fahrradmonteur, 1. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "fahrradmonteur-1-aj-bs",
+   "fassung": "2014/2020 i. V. m. Grundstufe BB Fahrzeugtechnik"
+  },
+  {
+   "lehrplanId": "803",
+   "fach": "Feinwerkmechaniker",
+   "schulart": "Berufsschule",
+   "fachId": "feinwerkmechaniker-bs",
+   "fassung": "2002/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "805",
+   "fach": "Figurenkeramformer",
+   "schulart": "Berufsschule",
+   "fachId": "figurenkeramformer-bs",
+   "fassung": "2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "807",
+   "fach": "Fliesen-, Platten- und Mosaikleger, 2./3. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "fliesen-platten-und-mosaikleger-2-3-aj-bs",
+   "fassung": "2004 Bezugsquelle: Stoba-Druck"
+  },
+  {
+   "lehrplanId": "810",
+   "fach": "FSS Verkürzte Ausbildung Erzieher",
+   "schulart": "Fachschule",
+   "fachId": "fss-verkuerzte-ausbildung-erzieher-fsch",
+   "fassung": "2017/2020"
+  },
+  {
+   "lehrplanId": "812",
+   "fach": "Glaser",
+   "schulart": "Berufsschule",
+   "fachId": "glaser-bs",
+   "fassung": "2001/2012/2020 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "815",
+   "fach": "Berufsbezogener Bereich",
+   "schulart": "Berufsschule",
+   "fachId": "berufsbezogener-bereich-bs",
+   "fassung": "2004/2020/2022"
+  },
+  {
+   "lehrplanId": "818",
+   "fach": "Medizinischer Technologe für",
+   "schulart": "Berufsfachschule",
+   "fachId": "medizinischer-technologe-fuer-bfs",
+   "fassung": "2022 i. V. m. Ausbildungs- und Prüfungs-VO für Medizini-"
+  },
+  {
+   "lehrplanId": "819",
+   "fach": "Medizinischer Technologe für",
+   "schulart": "Berufsfachschule",
+   "fachId": "medizinischer-technologe-fuer-bfs",
+   "fassung": "2022 i. V. m. Ausbildungs- und Prüfungs-VO für Medizini-"
+  },
+  {
+   "lehrplanId": "820",
+   "fach": "Medizinischer Technologe für",
+   "schulart": "Berufsfachschule",
+   "fachId": "medizinischer-technologe-fuer-bfs",
+   "fassung": "2022 i. V. m. Ausbildungs- und Prüfungs-VO für Medizini-"
+  },
+  {
+   "lehrplanId": "821",
+   "fach": "Medizinischer Technologe für",
+   "schulart": "Berufsfachschule",
+   "fachId": "medizinischer-technologe-fuer-bfs",
+   "fassung": "2022 i. V. m. Ausbildungs- und Prüfungs-VO für Medizini-"
+  },
+  {
+   "lehrplanId": "823",
+   "fach": "Sport",
+   "schulart": "Berufsschule",
+   "fachId": "sport-bs",
+   "fassung": "2021"
+  },
+  {
+   "lehrplanId": "824",
+   "fach": "Fachpraktiker für Buchbinderei",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-fuer-buchbinderei-bs",
+   "fassung": "2017 nur für den Kammerbereich der HWK Chemnitz"
+  },
+  {
+   "lehrplanId": "837",
+   "fach": "Steuerfachangestellter",
+   "schulart": "Berufsschule",
+   "fachId": "steuerfachangestellter-bs",
+   "fassung": "2023 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "846",
+   "fach": "alle Informatik",
+   "schulart": "Fachoberschule",
+   "fachId": "alle-informatik-fos",
+   "fassung": "2006/2017/2020/2023"
+  },
+  {
+   "lehrplanId": "849",
+   "fach": "Gestalter für immersive Medien",
+   "schulart": "Berufsschule",
+   "fachId": "gestalter-fuer-immersive-medien-bs",
+   "fassung": "2023 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "851",
+   "fach": "Helfer im Gastgewerbe",
+   "schulart": "Berufsschule",
+   "fachId": "helfer-im-gastgewerbe-bs",
+   "fassung": "2003/2013/2020 nur für den Kammerbereich der IHK Chemnitz"
+  },
+  {
+   "lehrplanId": "852",
+   "fach": "Hochbaufachwerker",
+   "schulart": "Berufsschule",
+   "fachId": "hochbaufachwerker-bs",
+   "fassung": "1997/2012/2020 nur für den Kammerbereich der IHK Chemnitz"
+  },
+  {
+   "lehrplanId": "857",
+   "fach": "FSL Ökologischer Landbau",
+   "schulart": "Fachschule",
+   "fachId": "fsl-oekologischer-landbau-fsch",
+   "fassung": "2023"
+  },
+  {
+   "lehrplanId": "858",
+   "fach": "Mediengestalter Digital und Print",
+   "schulart": "Berufsschule",
+   "fachId": "mediengestalter-digital-und-print-bs",
+   "fassung": "2023 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "859",
+   "fach": "Kunststoff- und Kautschuktechnologe",
+   "schulart": "Berufsschule",
+   "fachId": "kunststoff-und-kautschuktechnologe-bs",
+   "fassung": "2023 i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "860",
+   "fach": "Fachpraktiker Hauswirtschaft",
+   "schulart": "Berufsschule",
+   "fachId": "fachpraktiker-hauswirtschaft-bs",
+   "fassung": "2023 Anpassung i. V. m. inhaltlichen Konkretisierungen"
+  },
+  {
+   "lehrplanId": "861",
+   "fach": "HW Elektroniker",
+   "schulart": "Duale Berufsausbildung mit Abitur",
+   "fachId": "hw-elektroniker-dubas",
+   "fassung": "2021/2023"
+  },
+  {
+   "lehrplanId": "862",
+   "fach": "HW Metallbauer",
+   "schulart": "Duale Berufsausbildung mit Abitur",
+   "fachId": "hw-metallbauer-dubas",
+   "fassung": "2019/2020/2023"
+  },
+  {
+   "lehrplanId": "863",
+   "fach": "M Industriemechaniker",
+   "schulart": "Duale Berufsausbildung mit Abitur",
+   "fachId": "m-industriemechaniker-dubas",
+   "fassung": "2013/2017/2020/"
+  },
+  {
+   "lehrplanId": "864",
+   "fach": "ME Mechatroniker",
+   "schulart": "Duale Berufsausbildung mit Abitur",
+   "fachId": "me-mechatroniker-dubas",
+   "fassung": "2018/2020/2023"
+  },
+  {
+   "lehrplanId": "865",
+   "fach": "I Fachinformatiker",
+   "schulart": "Duale Berufsausbildung mit Abitur",
+   "fachId": "i-fachinformatiker-dubas",
+   "fassung": "2020/2023"
+  },
+  {
+   "lehrplanId": "894",
+   "fach": "Bildungsgang Berufsreife",
+   "schulart": "Förderschule",
+   "fachId": "bildungsgang-berufsreife-fs",
+   "fassung": "2024 Klassen zur Erlangung der Berufsreife"
+  },
+  {
+   "lehrplanId": "902",
+   "fach": "Produktionstechnologe, 1./2. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "produktionstechnologe-1-2-aj-bs",
+   "fassung": "2025* i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "903",
+   "fach": "Unternehmerische Bildung",
+   "schulart": "Gymnasium",
+   "fachId": "unternehmerische-bildung-gy",
+   "fassung": "2025 Schulspezifisches Profil"
+  },
+  {
+   "lehrplanId": "905",
+   "fach": "Umwelttechnologe für Abwasserbewirt-",
+   "schulart": "Berufsschule",
+   "fachId": "umwelttechnologe-fuer-abwasserbewirt-bs",
+   "fassung": "2024* mit Umwelttechnologe für Kreislauf- und Abfallwirt-"
+  },
+  {
+   "lehrplanId": "906",
+   "fach": "Spanisch",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "spanisch-bgy",
+   "fassung": "2006/2020/2024* Überarbeitung 2024"
+  },
+  {
+   "lehrplanId": "908",
+   "fach": "Deutsch",
+   "schulart": "Grundschule",
+   "fachId": "deutsch-gs",
+   "fassung": "2004/2009/2019/ i. V. m. Sächsischem Rechtschreibrahmen für die"
+  },
+  {
+   "lehrplanId": "911",
+   "fach": "Kaufmann für Büromanagement, 1./2. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "kaufmann-fuer-bueromanagement-1-2-aj-bs",
+   "fassung": "2025* i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "912",
+   "fach": "Mathematik",
+   "schulart": "Grundschule",
+   "fachId": "mathematik-gs",
+   "fassung": "2004/2009/2019/ Anpassung 2026"
+  },
+  {
+   "lehrplanId": "913",
+   "fach": "Technik",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "technik-bgy",
+   "fassung": "2007/2014/2019/ Schwerpunkt Gestaltungs- und Medientechnik ab"
+  },
+  {
+   "lehrplanId": "915",
+   "fach": "Florist, 1./2. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "florist-1-2-aj-bs",
+   "fassung": "2025* i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "916",
+   "fach": "Schornsteinfeger, 1./2. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "schornsteinfeger-1-2-aj-bs",
+   "fassung": "2025* i. V. m. RLP, s. www.kmk.org"
+  },
+  {
+   "lehrplanId": "925",
+   "fach": "Ausbaufacharbeiter,",
+   "schulart": "Berufsschule",
+   "fachId": "ausbaufacharbeiter-bs",
+   "fassung": "2026* mit Estrichleger"
+  },
+  {
+   "lehrplanId": "931",
+   "fach": "Mathematik",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "mathematik-bgy",
+   "fassung": "2006/2007/2008/ Anpassung 2026"
+  },
+  {
+   "lehrplanId": "932",
+   "fach": "Wirtschaftslehre/Recht, Kl. 11",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "wirtschaftslehre-recht-kl-11-bgy",
+   "fassung": "2007/2018/2020/ Überarbeitung 2026"
+  },
+  {
+   "lehrplanId": "933",
+   "fach": "Informatik, Kl. 11",
+   "schulart": "Berufliches Gymnasium",
+   "fachId": "informatik-kl-11-bgy",
+   "fassung": "2007/2018/2020/ Überarbeitung 2026"
+  },
+  {
+   "lehrplanId": "934",
+   "fach": "Bautechnischer Konstrukteur, 1. Aj.",
+   "schulart": "Berufsschule",
+   "fachId": "bautechnischer-konstrukteur-1-aj-bs",
+   "fassung": "2026* Neuordnung 2025, gültig ab 01.08.2026"
+  },
+  {
+   "lehrplanId": "935",
+   "fach": "Verfahrensmechaniker Glastechnik,",
+   "schulart": "Berufsschule",
+   "fachId": "verfahrensmechaniker-glastechnik-bs",
+   "fassung": "2026* Neuordnung 2025, gültig ab 01.08.2026"
+  },
+  {
+   "lehrplanId": "937",
+   "fach": "Kaufmann für Mobilität und Verkehrsser-",
+   "schulart": "Berufsschule",
+   "fachId": "kaufmann-fuer-mobilitaet-und-verkehrsser-bs",
+   "fassung": "2026* Neuordnung 2025, gültig ab 01.08.2026"
+  }
+ ]
+}
