@@ -1,0 +1,63 @@
+name: Veraltete Dateien entfernen
+
+# Loescht einzelne Dateien aus dem Repository (z. B. abgeloeste Quellen).
+# Die GitHub-Anbindung kann Dateien nur anlegen und aendern, nicht loeschen;
+# deshalb dieser Weg ueber einen manuell gestarteten Workflow.
+# Nur Pfade unter data/ sind erlaubt.
+
+on:
+  workflow_dispatch:
+    inputs:
+      pfade:
+        description: "Zu loeschende Pfade, je Zeile einer (muss mit data/ beginnen)"
+        required: true
+        type: string
+      commit:
+        description: "Loeschung wirklich committen und pushen"
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  entfernen:
+    name: Entfernen
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Pfade pruefen und entfernen
+        env:
+          PFADE: ${{ inputs.pfade }}
+        run: |
+          set -euo pipefail
+          while IFS= read -r pfad; do
+            pfad="$(printf '%s' "$pfad" | tr -d '\r' | sed 's/^[[:space:]]*//; s/[[:space:]]*$//')"
+            [ -z "$pfad" ] && continue
+            case "$pfad" in
+              data/*) ;;
+              *) echo "::error::Nur Pfade unter data/ erlaubt: $pfad"; exit 1 ;;
+            esac
+            if [ -e "$pfad" ]; then
+              git rm -f -- "$pfad"
+              echo "entfernt: $pfad"
+            else
+              echo "nicht vorhanden, uebersprungen: $pfad"
+            fi
+          done <<< "$PFADE"
+          git status --short
+
+      - name: Ergebnis committen
+        if: ${{ inputs.commit }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --cached --quiet; then
+            echo "Keine Aenderungen zu committen."
+          else
+            git commit -m "Veraltete Dateien entfernt"
+            git push
+          fi
