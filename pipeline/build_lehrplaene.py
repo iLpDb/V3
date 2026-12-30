@@ -21,25 +21,39 @@ QUELLEN = DATA / "quellen"
 # Zuordnung Quelldatei -> Fach-ID und Metadaten aus der Landesliste.
 # lehrplanId: ID aus der Landesliste (Link lplanid=...), URL-Muster lplandb/lehrplan/{ID}.
 FACHQUELLEN = [
+    # Erzeugt mit pipeline/import_lehrplan_html.py und pipeline/html_zu_quelle.py
+    # aus dem HTML des Schulportals (Lehrplan-IDs aus quellen/lehrplaene.json).
     {
-        "datei": "lp_gs_deutsch_2025_final.json",
+        "datei": "deutsch-gs.json",
         "fachId": "deutsch-gs",
         "titel": "Deutsch",
         "lehrplanId": "908",
         "lehrplanjahr": "2025/2026*",
     },
     {
-        "datei": "lp_gs_mathematik_2025.json",
+        "datei": "mathematik-gs.json",
         "fachId": "mathematik-gs",
         "titel": "Mathematik",
         "lehrplanId": "912",
         "lehrplanjahr": "2025/2026*",
+    },
+    {
+        "datei": "ethik-gs.json",
+        "fachId": "ethik-gs",
+        "titel": "Ethik",
+        "lehrplanId": "69",
+        "lehrplanjahr": "2004/2019",
     },
 ]
 
 # Lernbereiche, die in der Quelle als Hinweis (kein Lernbereich) stehen, z. B. die
 # Leitidee in Mathematik. Ihr Text wird als Hinweis je Klassenstufe übernommen.
 HINWEIS_TITEL_PREFIX = "Leitidee"
+
+# Lernbereiche mit Wahlcharakter stehen im HTML des Schulportals als
+# "Wahlbereich 1: Titel" ohne eigene Nummer (z. B. Ethik Grundschule).
+# Sie werden zu wahl=True, eigener Nummer und Titel ohne Praefix umgewandelt.
+WAHL_MUSTER = re.compile(r"^Wahlbereich\s+(\d+)\s*:\s*(.+)$", re.IGNORECASE)
 
 # Klassenstufen der Quelle auf App-Stufen abbilden (id muss URL-tauglich sein, ohne "/").
 STUFEN_MAP = {
@@ -93,12 +107,27 @@ def umwandeln(quelle, fach):
             ids.append(kid)
 
         # Lernbereiche: Nummer aus der Quelle übernehmen. Ist sie leer (Deutsch GS),
-        # wird die Reihenfolge im Dokument verwendet.
+        # wird die Reihenfolge im Dokument verwendet. Wahlbereiche tragen ihre Nummer
+        # im Titel ("Wahlbereich 1: ..."), sie erhalten ein eigenes ID-Kürzel "wb",
+        # damit sie nicht mit "lb" (Lernbereich) derselben Nummer kollidieren.
         bereiche = [b for b in abschnitt["lernbereiche"]
                     if not (b["nummer"] is None and b["titel"].startswith(HINWEIS_TITEL_PREFIX))]
-        for position, bereich in enumerate(bereiche, start=1):
-            nr = bereich["nummer"] if bereich["nummer"] is not None else position
-            bid = "%s-%s-lb%d" % (fach_id, sid, nr)
+        pflicht_pos = 0
+        wahl_pos = 0
+        for bereich in bereiche:
+            titel = bereich["titel"].strip()
+            treffer = WAHL_MUSTER.match(titel)
+            if treffer:
+                wahl = True
+                wahl_pos += 1
+                # Nummer aus dem Titel; fehlt sie, zaehlt die Position im Wahlbereich.
+                nr = int(treffer.group(1)) or wahl_pos
+                titel = treffer.group(2).strip()
+            else:
+                wahl = False
+                pflicht_pos += 1
+                nr = bereich["nummer"] if bereich["nummer"] is not None else pflicht_pos
+            bid = "%s-%s-%s%d" % (fach_id, sid, "wb" if wahl else "lb", nr)
             lernziele = []
             for zi, ziel in enumerate(bereich["lernziele"], start=1):
                 zid = "%s-lz%d" % (bid, zi)
@@ -137,8 +166,8 @@ def umwandeln(quelle, fach):
                 "id": bid,
                 "stufe": sid,
                 "nummer": nr,
-                "titel": bereich["titel"],
-                "wahl": False,
+                "titel": titel,
+                "wahl": wahl,
                 "lernziele": lernziele,
             })
             ids.append(bid)
