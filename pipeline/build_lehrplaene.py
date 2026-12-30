@@ -12,6 +12,7 @@ in data/quellen/ oder an der Zuordnung FACHQUELLEN vornehmen und neu erzeugen.
 """
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -20,31 +21,48 @@ QUELLEN = DATA / "quellen"
 
 # Zuordnung Quelldatei -> Fach-ID und Metadaten aus der Landesliste.
 # lehrplanId: ID aus der Landesliste (Link lplanid=...), URL-Muster lplandb/lehrplan/{ID}.
+# Die IDs stammen aus quellen/lehrplaene.json (Landesliste der Lehrpläne 2026).
 FACHQUELLEN = [
     # Erzeugt mit pipeline/import_lehrplan_html.py und pipeline/html_zu_quelle.py
-    # aus dem HTML des Schulportals (Lehrplan-IDs aus quellen/lehrplaene.json).
-    {
-        "datei": "deutsch-gs.json",
-        "fachId": "deutsch-gs",
-        "titel": "Deutsch",
-        "lehrplanId": "908",
-        "lehrplanjahr": "2025/2026*",
-    },
-    {
-        "datei": "mathematik-gs.json",
-        "fachId": "mathematik-gs",
-        "titel": "Mathematik",
-        "lehrplanId": "912",
-        "lehrplanjahr": "2025/2026*",
-    },
-    {
-        "datei": "ethik-gs.json",
-        "fachId": "ethik-gs",
-        "titel": "Ethik",
-        "lehrplanId": "69",
-        "lehrplanjahr": "2004/2019",
-    },
+    # aus dem HTML des Schulportals.
+    {"datei": "deutsch-gs.json", "fachId": "deutsch-gs", "titel": "Deutsch",
+     "lehrplanId": "908", "lehrplanjahr": "2004/2009/2019/2025/2026*"},
+    {"datei": "mathematik-gs.json", "fachId": "mathematik-gs", "titel": "Mathematik",
+     "lehrplanId": "912", "lehrplanjahr": "2004/2009/2019/2025/2026*"},
+    {"datei": "ethik-gs.json", "fachId": "ethik-gs", "titel": "Ethik",
+     "lehrplanId": "69", "lehrplanjahr": "2004/2019"},
+    {"datei": "englisch-gs.json", "fachId": "englisch-gs", "titel": "Englisch",
+     "lehrplanId": "91", "lehrplanjahr": "2004/2009/2019"},
+    {"datei": "evangelische-religion-gs.json", "fachId": "evangelische-religion-gs",
+     "titel": "Evangelische Religion", "lehrplanId": "72", "lehrplanjahr": "2004/2009/2019"},
+    {"datei": "herkunftssprache-im-wahlbereich-gs.json",
+     "fachId": "herkunftssprache-im-wahlbereich-gs", "titel": "Herkunftssprache im Wahlbereich",
+     "lehrplanId": "97", "lehrplanjahr": "2014/2019"},
+    {"datei": "intensives-sprachenlernen-gs.json", "fachId": "intensives-sprachenlernen-gs",
+     "titel": "Intensives Sprachenlernen", "lehrplanId": "93", "lehrplanjahr": "2004/2010/2019"},
+    {"datei": "intensives-sprachenlernen-sorbisch-gs.json",
+     "fachId": "intensives-sprachenlernen-sorbisch-gs",
+     "titel": "Intensives Sprachenlernen Sorbisch als Fremdsprache",
+     "lehrplanId": "92", "lehrplanjahr": "2006/2010/2019"},
+    {"datei": "juedische-religion-gs.json", "fachId": "juedische-religion-gs",
+     "titel": "Jüdische Religion", "lehrplanId": "82", "lehrplanjahr": "2019"},
+    {"datei": "katholische-religion-gs.json", "fachId": "katholische-religion-gs",
+     "titel": "Katholische Religion", "lehrplanId": "87", "lehrplanjahr": "2004/2009/2019"},
+    {"datei": "kunst-gs.json", "fachId": "kunst-gs", "titel": "Kunst",
+     "lehrplanId": "64", "lehrplanjahr": "2004/2009/2019"},
+    {"datei": "musik-gs.json", "fachId": "musik-gs", "titel": "Musik",
+     "lehrplanId": "75", "lehrplanjahr": "2004/2009/2019"},
+    {"datei": "sachunterricht-gs.json", "fachId": "sachunterricht-gs", "titel": "Sachunterricht",
+     "lehrplanId": "80", "lehrplanjahr": "2004/2009/2019"},
+    {"datei": "sorbisch-gs.json", "fachId": "sorbisch-gs", "titel": "Sorbisch",
+     "lehrplanId": "90", "lehrplanjahr": "2004/2019"},
+    {"datei": "werken-gs.json", "fachId": "werken-gs", "titel": "Werken",
+     "lehrplanId": "73", "lehrplanjahr": "2004/2009/2019"},
 ]
+
+# Nicht aufgenommen, weil der HTML-Import keine Klassenstufe gefunden hat
+# (Quelldatei enthält "abschnitte": []):
+#   sport-gs.json (Lehrplan-ID 89), deutsch-als-zweitsprache-fuer-vorberei-gs.json (ID 109)
 
 # Lernbereiche, die in der Quelle als Hinweis (kein Lernbereich) stehen, z. B. die
 # Leitidee in Mathematik. Ihr Text wird als Hinweis je Klassenstufe übernommen.
@@ -55,133 +73,149 @@ HINWEIS_TITEL_PREFIX = "Leitidee"
 # Sie werden zu wahl=True, eigener Nummer und Titel ohne Praefix umgewandelt.
 WAHL_MUSTER = re.compile(r"^Wahlbereich\s+(\d+)\s*:\s*(.+)$", re.IGNORECASE)
 
-# Klassenstufen der Quelle auf App-Stufen abbilden (id muss URL-tauglich sein, ohne "/").
-STUFEN_MAP = {
-    "1/2": {"id": "1-2", "titel": "Klasse 1/2", "klassen": [1, 2]},
-    "3": {"id": "3", "titel": "Klasse 3", "klassen": [3]},
-    "4": {"id": "4", "titel": "Klasse 4", "klassen": [4]},
-}
+
+def stufe_aus(wert):
+    """Klassenstufe der Quelle auf eine App-Stufe abbilden.
+
+    "1/2" -> id "1-2", Titel "Klasse 1/2", Klassen [1, 2]. Die Ableitung ist
+    bewusst generisch, damit neue Quellen mit anderen Stufen nicht abbrechen.
+    """
+    text = str(wert).strip()
+    sid = re.sub(r"[^0-9]+", "-", text).strip("-") or "0"
+    klassen = [int(zahl) for zahl in re.findall(r"\d+", text)]
+    return {"id": sid, "titel": "Klasse " + text, "klassen": klassen}
 
 
-def slug(text):
-    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+def gruppiere_abschnitte(abschnitte):
+    """Abschnitte nach Klassenstufe zusammenfassen (Reihenfolge des Dokuments).
+
+    Enthält eine Quelle mehrere Abschnitte derselben Klassenstufe (z. B. je
+    Sprache oder Schulart), werden sie zu einer Stufe zusammengelegt.
+    """
+    gruppen = []
+    nach_stufe = {}
+    for abschnitt in abschnitte:
+        schluessel = str(abschnitt["klassenstufe"])
+        if schluessel not in nach_stufe:
+            nach_stufe[schluessel] = []
+            gruppen.append((schluessel, nach_stufe[schluessel]))
+        nach_stufe[schluessel].append(abschnitt)
+    return gruppen
 
 
 def umwandeln(quelle, fach):
     fach_id = fach["fachId"]
-    fach_titel = fach["titel"]
     url = "https://www.schulportal.sachsen.de/lplandb/lehrplan/" + fach["lehrplanId"]
     ids = []  # alle vergebenen IDs, für den ID-Index
     stufen = []
     kompetenzen = []
     lernbereiche = []
 
-    for abschnitt in quelle["abschnitte"]:
-        stufe_quelle = str(abschnitt["klassenstufe"])
-        if stufe_quelle not in STUFEN_MAP:
-            raise ValueError("Unbekannte Klassenstufe in Quelle: " + stufe_quelle)
-        stufe = STUFEN_MAP[stufe_quelle]
+    for stufe_quelle, abschnitte in gruppiere_abschnitte(quelle["abschnitte"]):
+        stufe = stufe_aus(stufe_quelle)
         sid = stufe["id"]
         hinweise = []
-        for bereich in abschnitt["lernbereiche"]:
-            if bereich["nummer"] is None and bereich["titel"].startswith(HINWEIS_TITEL_PREFIX):
-                for ziel in bereich["lernziele"]:
-                    hinweise.append(ziel["text"])
+        pflicht_pos = 0
+        wahl_pos = 0
+        kpos = 0
+
+        for abschnitt in abschnitte:
+            # Kompetenzen: Beschreibung[0] ist die Einleitung, der Rest sind Stichpunkte.
+            for komp in abschnitt.get("kompetenzen") or []:
+                kpos += 1
+                kid = "%s-%s-k%d" % (fach_id, sid, kpos)
+                beschreibung = komp.get("beschreibung") or []
+                einleitung = beschreibung[0] if beschreibung else ""
+                punkte = beschreibung[1:]
+                kompetenzen.append({
+                    "id": kid,
+                    "stufe": sid,
+                    "position": kpos,
+                    "titel": komp.get("kompetenzbereich") or "",
+                    "text": einleitung,
+                    "abschnitte": [{"ebene": 2, "titel": None, "text": None, "punkte": punkte}],
+                })
+                ids.append(kid)
+
+            # Lernbereiche: Nummer aus der Quelle übernehmen; fehlt sie (Deutsch GS),
+            # zählt die Reihenfolge. Wahlbereiche tragen ihre Nummer im Titel und
+            # erhalten das eigene ID-Kürzel "wb", damit sie nicht mit "lb" kollidieren.
+            for bereich in abschnitt.get("lernbereiche") or []:
+                titel = (bereich.get("titel") or "").strip()
+                if bereich.get("nummer") is None and titel.startswith(HINWEIS_TITEL_PREFIX):
+                    for ziel in bereich.get("lernziele") or []:
+                        hinweise.append(ziel.get("text") or "")
+                    continue
+                treffer = WAHL_MUSTER.match(titel)
+                if treffer:
+                    wahl = True
+                    wahl_pos += 1
+                    nr = int(treffer.group(1)) or wahl_pos
+                    titel = treffer.group(2).strip()
+                else:
+                    wahl = False
+                    pflicht_pos += 1
+                    nr = bereich.get("nummer")
+                    if nr is None:
+                        nr = pflicht_pos
+                bid = "%s-%s-%s%d" % (fach_id, sid, "wb" if wahl else "lb", nr)
+                lernziele = []
+                for zi, ziel in enumerate(bereich.get("lernziele") or [], start=1):
+                    zid = "%s-lz%d" % (bid, zi)
+                    ids.append(zid)
+                    unterziele = []
+                    for ui, uz in enumerate(ziel.get("unterziele") or [], start=1):
+                        uid = "%s-uz%d" % (zid, ui)
+                        ids.append(uid)
+                        unter = []
+                        for uui, uuz in enumerate(uz.get("unterziele") or [], start=1):
+                            uuid_ = "%s-uuz%d" % (uid, uui)
+                            ids.append(uuid_)
+                            unter.append({
+                                "id": uuid_,
+                                "titel": uuz.get("text") or "",
+                                "empfehlungen": uuz.get("empfehlungen") or [],
+                                "verweise": uuz.get("verweise") or [],
+                            })
+                        unterziele.append({
+                            "id": uid,
+                            "titel": uz.get("text") or "",
+                            "empfehlungen": uz.get("empfehlungen") or [],
+                            "verweise": uz.get("verweise") or [],
+                            "unterunterziele": unter,
+                        })
+                    lernziele.append({
+                        "id": zid,
+                        "titel": ziel.get("text") or "",
+                        "text": None,
+                        "operatoren": ziel.get("operatoren") or [],
+                        "empfehlungen": ziel.get("empfehlungen") or [],
+                        "verweise": ziel.get("verweise") or [],
+                        "unterziele": unterziele,
+                    })
+                lernbereiche.append({
+                    "id": bid,
+                    "stufe": sid,
+                    "nummer": nr,
+                    "titel": titel,
+                    "wahl": wahl,
+                    "lernziele": lernziele,
+                })
+                ids.append(bid)
+
         stufen.append({"id": sid, "titel": stufe["titel"], "klassen": stufe["klassen"],
                        "hinweise": hinweise})
 
-        # Kompetenzen: Beschreibung[0] ist die Einleitung, die übrigen Einträge sind Stichpunkte.
-        for pos, komp in enumerate(abschnitt["kompetenzen"], start=1):
-            kid = "%s-%s-k%d" % (fach_id, sid, pos)
-            beschreibung = komp.get("beschreibung") or []
-            einleitung = beschreibung[0] if beschreibung else ""
-            punkte = beschreibung[1:]
-            kompetenzen.append({
-                "id": kid,
-                "stufe": sid,
-                "position": pos,
-                "titel": komp["kompetenzbereich"],
-                "text": einleitung,
-                "abschnitte": [{"ebene": 2, "titel": None, "text": None, "punkte": punkte}],
-            })
-            ids.append(kid)
-
-        # Lernbereiche: Nummer aus der Quelle übernehmen. Ist sie leer (Deutsch GS),
-        # wird die Reihenfolge im Dokument verwendet. Wahlbereiche tragen ihre Nummer
-        # im Titel ("Wahlbereich 1: ..."), sie erhalten ein eigenes ID-Kürzel "wb",
-        # damit sie nicht mit "lb" (Lernbereich) derselben Nummer kollidieren.
-        bereiche = [b for b in abschnitt["lernbereiche"]
-                    if not (b["nummer"] is None and b["titel"].startswith(HINWEIS_TITEL_PREFIX))]
-        pflicht_pos = 0
-        wahl_pos = 0
-        for bereich in bereiche:
-            titel = bereich["titel"].strip()
-            treffer = WAHL_MUSTER.match(titel)
-            if treffer:
-                wahl = True
-                wahl_pos += 1
-                # Nummer aus dem Titel; fehlt sie, zaehlt die Position im Wahlbereich.
-                nr = int(treffer.group(1)) or wahl_pos
-                titel = treffer.group(2).strip()
-            else:
-                wahl = False
-                pflicht_pos += 1
-                nr = bereich["nummer"] if bereich["nummer"] is not None else pflicht_pos
-            bid = "%s-%s-%s%d" % (fach_id, sid, "wb" if wahl else "lb", nr)
-            lernziele = []
-            for zi, ziel in enumerate(bereich["lernziele"], start=1):
-                zid = "%s-lz%d" % (bid, zi)
-                ids.append(zid)
-                unterziele = []
-                for ui, uz in enumerate(ziel.get("unterziele", []), start=1):
-                    uid = "%s-uz%d" % (zid, ui)
-                    ids.append(uid)
-                    unter = []
-                    for uui, uuz in enumerate(uz.get("unterziele", []), start=1):
-                        uuid_ = "%s-uuz%d" % (uid, uui)
-                        ids.append(uuid_)
-                        unter.append({
-                            "id": uuid_,
-                            "titel": uuz["text"],
-                            "empfehlungen": uuz.get("empfehlungen", []),
-                            "verweise": uuz.get("verweise", []),
-                        })
-                    unterziele.append({
-                        "id": uid,
-                        "titel": uz["text"],
-                        "empfehlungen": uz.get("empfehlungen", []),
-                        "verweise": uz.get("verweise", []),
-                        "unterunterziele": unter,
-                    })
-                lernziele.append({
-                    "id": zid,
-                    "titel": ziel["text"],
-                    "text": None,
-                    "operatoren": ziel.get("operatoren", []),
-                    "empfehlungen": ziel.get("empfehlungen", []),
-                    "verweise": ziel.get("verweise", []),
-                    "unterziele": unterziele,
-                })
-            lernbereiche.append({
-                "id": bid,
-                "stufe": sid,
-                "nummer": nr,
-                "titel": titel,
-                "wahl": wahl,
-                "lernziele": lernziele,
-            })
-            ids.append(bid)
-
     return {
         "id": fach_id,
-        "titel": fach_titel,
-        "schulart": "Grundschule",
+        "titel": fach["titel"],
+        "schulart": fach.get("schulart", "Grundschule"),
         "lehrplanjahr": fach["lehrplanjahr"],
         "quelle": {
             "landesliste": "Landesliste der Lehrpläne 2026",
             "lehrplanId": fach["lehrplanId"],
             "url": url,
-            "datei": quelle.get("quelldatei"),
+            "datei": quelle.get("quelldatei") or fach["datei"],
         },
         "stufen": stufen,
         "kompetenzen": kompetenzen,
@@ -194,11 +228,39 @@ def js_literal(obj):
     return json.dumps(obj, ensure_ascii=False, indent=2).replace("</", "<\\/")
 
 
+def kennzahlen(modell):
+    """Werte für die Fächerkarte in index.html (FAECHER) aus dem Modell ableiten."""
+    pflicht = wahl = 0
+    for stufe in modell["stufen"]:
+        bereiche = [b for b in modell["lernbereiche"] if b["stufe"] == stufe["id"]]
+        pflicht = max(pflicht, len([b for b in bereiche if not b["wahl"]]))
+        wahl = max(wahl, len([b for b in bereiche if b["wahl"]]))
+    return {
+        "stufen": modell["stufen"],
+        "pflicht": pflicht,
+        "wahl": wahl,
+        "ziele": sum(len(b["lernziele"]) for b in modell["lernbereiche"]),
+        "hatInhalte": bool(modell["lernbereiche"]),
+    }
+
+
 def main():
     index = {}
     zusammenfassung = []
+    faecher = {}
+    fehler = []
+
     for fach in FACHQUELLEN:
-        quelle = json.loads((QUELLEN / fach["datei"]).read_text(encoding="utf-8"))
+        pfad = QUELLEN / fach["datei"]
+        if not pfad.exists():
+            fehler.append("%s: Quelldatei fehlt (%s)" % (fach["fachId"], fach["datei"]))
+            continue
+        quelle = json.loads(pfad.read_text(encoding="utf-8"))
+        if not quelle.get("abschnitte"):
+            fehler.append("%s: keine Klassenstufe in der Quelle erfasst (%s)"
+                          % (fach["fachId"], fach["datei"]))
+            continue
+
         modell, ids = umwandeln(quelle, fach)
         datei = DATA / (fach["fachId"] + ".js")
         datei.write_text(
@@ -211,18 +273,37 @@ def main():
             encoding="utf-8",
         )
         for i in ids:
+            if i in index:
+                fehler.append("%s: doppelte ID %s (auch in %s)" % (fach["fachId"], i, index[i]))
             index[i] = fach["fachId"]
+        kz = kennzahlen(modell)
+        faecher[fach["fachId"]] = kz
         zusammenfassung.append((fach["fachId"], len(modell["stufen"]), len(modell["kompetenzen"]),
-                                sum(len(b["lernziele"]) for b in modell["lernbereiche"]), len(ids)))
+                                kz["ziele"], len(ids), kz["pflicht"], kz["wahl"]))
 
     (DATA / "index.js").write_text(
         "/* Generiert durch pipeline/build_lehrplaene.py - nicht manuell bearbeiten. */\n"
         "window.CURRI_ID_INDEX = " + js_literal(index) + ";\n",
         encoding="utf-8",
     )
-    for fid, st, kp, lz, n in zusammenfassung:
-        print("%s: %d Stufen, %d Kompetenzen, %d Lernziele, %d IDs im Index" % (fid, st, kp, lz, n))
+
+    for fid, st, kp, lz, n, pf, wa in zusammenfassung:
+        print("%-45s %d Stufen, %3d Kompetenzen, %3d Lernziele, %4d IDs, "
+              "Lernbereiche %d / Wahl %d" % (fid, st, kp, lz, n, pf, wa))
+    # Kompakt und direkt für die Fächerkarte in index.html (FAECHER) übernehmbar.
+    print("\nFAECHER-Kennzahlen je Fach:")
+    for fach_id in sorted(faecher):
+        werte = dict(faecher[fach_id])
+        werte["stufen"] = [{k: s[k] for k in ("id", "titel", "klassen")}
+                           for s in werte["stufen"]]
+        print("%s %s" % (fach_id, json.dumps(werte, ensure_ascii=False, sort_keys=True)))
+    if fehler:
+        print("\nFehler:", file=sys.stderr)
+        for zeile in fehler:
+            print("  - " + zeile, file=sys.stderr)
+        return 1
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
