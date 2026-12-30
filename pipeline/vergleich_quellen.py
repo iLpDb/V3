@@ -273,11 +273,8 @@ def bericht(html_daten: dict, pdf_daten: dict, html_pfad: Path, pdf_pfad: Path,
         zeilen.append("")
 
     # Zusatzfelder, die es nur in der HTML-Quelle gibt
-    html_inhalte = sum(1 for e in eintraege(html_daten) if e["ebene"] > 0)
-    verweise = 0
-    for s in html_daten.get("stufen", []):
-        for b in s.get("lernbereiche", []):
-            verweise += _zaehle_verweise(b.get("lernziele", []))
+    html_inhalte = len(eintraege(html_daten))
+    verweise = _zaehle_verweise(html_daten)
     inhaltsangaben = _zaehle_inhalte(html_daten)
     zeilen.append("## Zusatzangaben aus dem HTML (in der PDF-Fassung nicht enthalten)")
     zeilen.append("")
@@ -292,28 +289,42 @@ def bericht(html_daten: dict, pdf_daten: dict, html_pfad: Path, pdf_pfad: Path,
     return "\n".join(zeilen)
 
 
-def _zaehle_verweise(ziele: list[dict]) -> int:
+def _ziele_aus(daten: dict):
+    """Liefert alle Lernziel-Knoten beider Schemata (HTML und Quellschema)."""
+    if "abschnitte" in daten:
+        for abschnitt in daten.get("abschnitte") or []:
+            for bereich in abschnitt.get("lernbereiche") or []:
+                for ziel in bereich.get("lernziele") or []:
+                    yield ziel
+                    yield from _unterziele_aus(ziel)
+    else:
+        for stufe in daten.get("stufen") or []:
+            for bereich in stufe.get("lernbereiche") or []:
+                for ziel in bereich.get("lernziele") or []:
+                    yield ziel
+                    yield from _unterziele_aus(ziel)
+
+
+def _unterziele_aus(knoten: dict):
+    for unter in knoten.get("unterziele") or []:
+        yield unter
+        yield from _unterziele_aus(unter)
+
+
+def _zaehle_verweise(daten: dict) -> int:
     summe = 0
-    for ziel in ziele:
-        summe += len(ziel.get("verweise") or [])
-        summe += _zaehle_verweise(ziel.get("unterziele") or [])
+    for ziel in _ziele_aus(daten):
+        verweise = ziel.get("verweise") or []
+        if isinstance(verweise, list):
+            summe += len(verweise)
     return summe
 
 
 def _zaehle_inhalte(daten: dict) -> int:
     summe = 0
-    for stufe in daten.get("stufen", []):
-        for bereich in stufe.get("lernbereiche", []):
-            summe += _zaehle_inhalte_knoten(bereich.get("lernziele", []))
-    return summe
-
-
-def _zaehle_inhalte_knoten(ziele: list[dict]) -> int:
-    summe = 0
-    for ziel in ziele:
-        if ziel.get("inhalt"):
+    for ziel in _ziele_aus(daten):
+        if ziel.get("inhalt") or ziel.get("empfehlungen"):
             summe += 1
-        summe += _zaehle_inhalte_knoten(ziel.get("unterziele") or [])
     return summe
 
 
