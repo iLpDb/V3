@@ -25,6 +25,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import random
 import sys
 import time
 import urllib.error
@@ -37,6 +38,9 @@ KENNUNG = "iLpDb-Lehrplanimport/1.0 (+https://github.com/iLpDb/V3)"
 MINDESTGROESSE = 20_000
 # Muss im HTML vorkommen, sonst wurde eine Fehler- oder Hinweisseite geladen.
 MERKMAL = "lplanpage"
+
+
+WARTEZEITEN = (5, 15, 45)  # Sekunden vor dem 2., 3., 4. Versuch
 
 
 def lade_seite(url: str, versuche: int = 3, zeitlimit: int = 60) -> tuple[bytes, str]:
@@ -64,7 +68,7 @@ def lade_seite(url: str, versuche: int = 3, zeitlimit: int = 60) -> tuple[bytes,
         except (urllib.error.URLError, TimeoutError, OSError) as fehler:
             letzter_fehler = f"Netzwerkfehler: {fehler}"
         if versuch < versuche:
-            time.sleep(2 ** versuch)
+            time.sleep(WARTEZEITEN[min(versuch - 1, len(WARTEZEITEN) - 1)])
     return b"", letzter_fehler or "unbekannter Fehler"
 
 
@@ -89,7 +93,19 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument("--manifest", required=True, type=Path, help="JSON mit Lehrplan-IDs")
     parser.add_argument("--ziel", default=Path("quellen/html"), type=Path, help="Zielverzeichnis")
-    parser.add_argument("--pause", type=float, default=2.0, help="Pause zwischen Abrufen in Sekunden")
+    parser.add_argument("--pause", type=float, default=5.0, help="Pause zwischen Abrufen in Sekunden")
+    parser.add_argument(
+        "--wiederholungen",
+        type=int,
+        default=1,
+        help="Wie oft fehlgeschlagene Seiten am Ende erneut versucht werden",
+    )
+    parser.add_argument(
+        "--pause-wiederholung",
+        type=float,
+        default=45.0,
+        help="Pause vor dem erneuten Versuch fehlgeschlagener Seiten",
+    )
     parser.add_argument("--schulart", help="nur Lehrpläne dieser Schulart laden")
     parser.add_argument("--nur", nargs="*", help="nur diese Lehrplan-IDs laden")
     parser.add_argument("--max", type=int, help="höchstens so viele Seiten laden")
@@ -178,7 +194,40 @@ def main(argv: list[str] | None = None) -> int:
             print(f"[{nummer}/{len(eintraege)}] {lehrplan_id}: {len(inhalt)} Bytes")
 
         if nummer < len(eintraege):
-            time.sleep(max(0.0, args.pause))
+            # Streuung, damit die Abrufe nicht im festen Takt erfolgen.
+            time.sleep(max(0.0, args.pause) + random.uniform(0.0, 1.5))
+
+    # Fehlgeschlagene Seiten am Ende erneut versuchen: das Portal sperrt
+    # offenbar nach vielen raschen Abrufen zeitweise neue Verbindungen.
+    for runde in range(args.wiederholungen):
+        if not fehler:
+            break
+        offen = [eintrag for eintrag in eintraege if str(eintrag["lehrplanId"]) in {f[0] for f in fehler}]
+        print(f"\nNachziehrunde {runde + 1}: {len(offen)} Seite(n), "
+              f"{args.pause_wiederholung:.0f} s Pause zuvor")
+        time.sleep(max(0.0, args.pause_wiederholung))
+        noch_offen = []
+        for eintrag in offen:
+            lehrplan_id = str(eintrag["lehrplanId"])
+            url = BASIS + lehrplan_id
+            inhalt, meldung = lade_seite(url)
+            if not inhalt or MERKMAL not in inhalt.decode("utf-8", errors="replace"):
+                noch_offen.append((lehrplan_id, meldung or "keine Lehrplanstruktur"))
+                continue
+            (args.ziel / f"{lehrplan_id}.html").write_bytes(inhalt)
+            ok += 1
+            index[lehrplan_id] = {
+                "status": "geladen",
+                "bytes": len(inhalt),
+                "sha256": hashlib.sha256(inhalt).hexdigest(),
+                "url": url,
+                "zeit": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                "fach": eintrag.get("fach"),
+                "fachereich": eintrag.get("fachId"),
+            }
+            print(f"  {lehrplan_id}: nachgeladen ({len(inhalt)} Bytes)")
+            time.sleep(max(0.0, args.pause) + random.uniform(0.0, 1.5))
+        fehler = noch_offen
 
     index_pfad.write_text(
         json.dumps(index, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8"
