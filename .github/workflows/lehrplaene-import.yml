@@ -1,0 +1,103 @@
+name: Lehrpläne laden und importieren
+
+# Lädt die Lehrplanseiten aus dem Schulportal (dort ist Netzwerk verfügbar),
+# importiert sie in das Quellschema und legt die Vergleichsberichte als
+# Artefakt ab. Der Wechsel der Datenquelle in pipeline/build_lehrplaene.py ist
+# bewusst ein eigener Schritt: die App-IDs sind positionsbasiert, ein Wechsel
+# verschiebt Deep-Links (siehe Bericht "verschoben"/"entfallen").
+
+on:
+  workflow_dispatch:
+    inputs:
+      schulart:
+        description: "Nur diese Schulart laden (leer = alle)"
+        required: false
+        default: "Grundschule"
+      commit:
+        description: "Neue Quelldateien nach data/quellen/ committen"
+        type: boolean
+        required: false
+        default: false
+      pause:
+        description: "Pause zwischen zwei Abrufen in Sekunden"
+        required: false
+        default: "2"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lehrplaene-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    name: Laden und importieren
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python einrichten
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Lehrplanseiten laden
+        env:
+          SCHULART: ${{ inputs.schulart }}
+          PAUSE: ${{ inputs.pause }}
+        run: |
+          python3 pipeline/lade_lehrplaene.py \
+            --manifest quellen/lehrplaene.json \
+            --ziel "$RUNNER_TEMP/html" \
+            --pause "${PAUSE:-2}" \
+            ${SCHULART:+--schulart "$SCHULART"}
+
+      - name: Importieren und in das Quellschema wandeln
+        env:
+          SCHULART: ${{ inputs.schulart }}
+        run: |
+          python3 pipeline/importiere_lehrplaene.py \
+            --manifest quellen/lehrplaene.json \
+            --html-dir "$RUNNER_TEMP/html" \
+            --quellen-dir data/quellen \
+            ${SCHULART:+--schulart "$SCHULART"}
+
+      - name: Vergleich mit den bisherigen PDF-Quellen
+        run: |
+          mkdir -p berichte
+          vergleiche() {
+            fach="$1"; alt="$2"
+            if [ -f "data/quellen/${fach}.json" ] && [ -f "data/quellen/${alt}" ]; then
+              python3 pipeline/vergleich_quellen.py \
+                --html-json "data/quellen/${fach}.json" \
+                --pdf-json "data/quellen/${alt}" \
+                --out "berichte/${fach}.md" || true
+            else
+              echo "Übersprungen: ${fach} (Quelldatei fehlt)"
+            fi
+          }
+          vergleiche deutsch-gs lp_gs_deutsch_2025_final.json
+          vergleiche mathematik-gs lp_gs_mathematik_2025.json
+
+      - name: Berichte als Artefakt bereitstellen
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lehrplan-berichte
+          path: berichte/
+          if-no-files-found: warn
+
+      - name: Neue Quelldateien committen
+        if: ${{ inputs.commit }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/quellen
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen an data/quellen."
+          else
+            git commit -m "Lehrplanquellen aus dem HTML-Import erneuert"
+            git push
+          fi
