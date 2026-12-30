@@ -26,6 +26,14 @@ on:
         description: "Pause zwischen zwei Abrufen in Sekunden"
         required: false
         default: "5"
+      paket:
+        description: "Nach so vielen Abrufen eine längere Pause"
+        required: false
+        default: "10"
+      pause_paket:
+        description: "Längere Pause nach jedem Paket in Sekunden"
+        required: false
+        default: "60"
 
 permissions:
   contents: write
@@ -47,9 +55,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      # Das Schulportal sperrt nach vielen raschen Abrufen zeitweise neue
-      # Verbindungen. Deshalb: Pause mit Streuung, Nachziehrunde am Ende und
-      # kein Abbruch des Jobs, damit die bereits geladenen Seiten genutzt werden.
+      # Das Schulportal drosselt nach vielen raschen Abrufen. Deshalb werden
+      # geladene Seiten zwischen den Läufen aufbewahrt: jeder Lauf macht dort
+      # weiter, wo der vorige aufgehört hat, statt alles neu abzurufen.
+      # Der Schlüssel enthält die Lauf-ID, damit ein neuer Stand entsteht;
+      # restore-keys zieht den jüngsten vorhandenen Stand heran.
+      - name: Zwischenspeicher für geladene Seiten
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/html
+          key: lehrplan-html-${{ hashFiles('quellen/lehrplaene.json') }}-${{ github.run_id }}
+          restore-keys: |
+            lehrplan-html-${{ hashFiles('quellen/lehrplaene.json') }}-
+
       - name: Lehrplanseiten laden
         id: laden
         continue-on-error: true
@@ -57,12 +75,16 @@ jobs:
           SCHULART: ${{ inputs.schulart }}
           NUR: ${{ inputs.nur }}
           PAUSE: ${{ inputs.pause }}
+          PAKET: ${{ inputs.paket }}
+          PAUSE_PAKET: ${{ inputs.pause_paket }}
         run: |
           IDS=$(echo "$NUR" | tr ',' ' ')
           python3 pipeline/lade_lehrplaene.py \
             --manifest quellen/lehrplaene.json \
             --ziel "$RUNNER_TEMP/html" \
             --pause "${PAUSE:-5}" \
+            --paket "${PAKET:-10}" \
+            --pause-paket "${PAUSE_PAKET:-60}" \
             ${SCHULART:+--schulart "$SCHULART"} \
             ${IDS:+--nur $IDS}
 
@@ -150,6 +172,7 @@ jobs:
           for k, v in fehler.items():
               print(f"  - {k}: {v.get('meldung')}")
           if fehler:
-              print("Hinweis: Seiten mit Fehlern können mit dem Eingabefeld 'nur' erneut geladen werden.")
+              print("Hinweis: fehlende Seiten mit dem Eingabefeld 'nur' erneut laden; "
+                    "der Zwischenspeicher behält die bereits geladenen Seiten.")
               sys.exit(1)
           PY
