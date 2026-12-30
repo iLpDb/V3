@@ -1,0 +1,1358 @@
+{
+  "quelldatei": "73.html",
+  "schulart": "Grundschule",
+  "fach": "Werken",
+  "lehrplanId": "73",
+  "fassung": "2004/2009/2019",
+  "abschnitte": [
+    {
+      "klassenstufe": "1/2",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Entdecken von Technik im Alltag",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Zweck und Funktionsweise eines ausgewählten technischen Objekts",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begegnungssituationen mit Technik schaffen und Technik bewusst wahrnehmen",
+                "Spielzeug, Technik in Schule, Haushalt, Freizeit",
+                "Einsatz von traditionellen und digitalen Medien"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Zweckbezogenheit",
+                  "empfehlungen": [
+                    "Transportmittel auf dem Wasser, Land und in der Luft",
+                    "Vor- und Nachteile",
+                    "Kufen, Räder, Flügel"
+                  ],
+                  "verweise": [
+                    "SU, Kl. 1/2, LB 4"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "Funktionsweise",
+                  "empfehlungen": [
+                    "Untersuchungen an einem Real- oder Funktionsmodell",
+                    "bewegliche und gelagerte Teile",
+                    "Welle/Achse, Rad"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "schematisches Darstellen",
+                  "empfehlungen": [
+                    "Gegenstand oder Funktionsteil mit Bleistift skizzieren"
+                  ],
+                  "verweise": [
+                    "MA, Kl. 1/2, LB 1"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen des Wissens über Zweck und Funktionsweise auf das Bauen oder die Montage eines technischen Objekts",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wasserrad, Drachen, Windrad, Papierflieger, Windsegler, Gleiter, Fahrzeuge"
+              ],
+              "verweise": [
+                "LB 2",
+                "SU, Kl. 1/2, LBW 6"
+              ],
+              "unterziele": [
+                {
+                  "text": "Material oder Baukästen vergleichen und auswählen",
+                  "empfehlungen": [
+                    "Papierwerkstoffe, textile Werkstoffe, Holz",
+                    "verschiedene Baukästen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Arbeitsschritte planen",
+                  "empfehlungen": [
+                    "methodische Reihe, Bildsymbole"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Werkzeuge kennen lernen und handhaben",
+                  "empfehlungen": [
+                    "Sicherheitsvorschriften beachten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in das Bewerten des technischen Objekts",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Funktionsprobe durchführen",
+                  "empfehlungen": [
+                    "Erproben auch im Freien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Aufgabe und Einsatzzweck benennen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Kommunikationsfähigkeit"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Umgehen mit Material und Werkzeug",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in technische Planungsprozesse",
+              "operatoren": [],
+              "empfehlungen": [
+                "vom Bedarf zur Idee"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lösungsansätze diskutieren",
+                  "empfehlungen": [
+                    "Partner- und Gruppenarbeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Kommunikationsfähigkeit"
+                  ]
+                },
+                {
+                  "text": "Planen",
+                  "empfehlungen": [
+                    "Individueller Planungsprozess"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Skizzen lesen und anfertigen",
+                      "empfehlungen": [
+                        "Entwurfsskizze"
+                      ],
+                      "verweise": [
+                        "MA, Kl. 1/2, LB 1"
+                      ],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Arbeitsabläufe",
+                      "empfehlungen": [
+                        "zunehmend selbstständig erkennen"
+                      ],
+                      "verweise": [],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Methodenkompetenz",
+                        "Werteorientierung",
+                        "Sozialkompetenz"
+                      ]
+                    },
+                    {
+                      "text": "Eigenschaften von Werkstoffen untersuchen, insbesondere von Papierwerkstoffen hinsichtlich Festigkeit und Oberflächenbeschaffenheit",
+                      "empfehlungen": [
+                        "Eigenschaften von Papierwerkstoffen mit einem anderen Werkstoff vergleichen; Holz, textile Werkstoffe, Kunststoffe, Kriterien festlegen, die zur Auswahl der Werkstoffe führen"
+                      ],
+                      "verweise": [
+                        "LB 1"
+                      ],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Bildung für nachhaltige Entwicklung"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in technische Herstellungsprozesse",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Herstellen von technischen Objekten",
+                  "empfehlungen": [
+                    "Einsatz verschiedener Werkstoffe",
+                    "Drachen",
+                    "Modelle vom Spielplatz, Flugzeug, Hubschrauber, Boot, Räderfahrzeug, Haus",
+                    "Brückenkonstruktionen"
+                  ],
+                  "verweise": [
+                    "RE/e, Kl. 1/2, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Arbeitstechniken und Werkzeughandhabung",
+                  "empfehlungen": [
+                    "angemessene Wahl von Werkzeugen, pfleglicher Umgang mit Werkzeugen und rationeller Einsatz von Werkstoffen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Arbeitsschutz",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Prüfen, Messen, Anreißen mit Stahlmaßstab, Zirkel, Schablone",
+                      "empfehlungen": [
+                        "Vorteil des Anreißens mit Schablone, Genauigkeit"
+                      ],
+                      "verweise": [
+                        "MA, Kl. 1/2, LB 1",
+                        "MA, Kl. 1/2, LB 3"
+                      ],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Fertigungsverfahren einsetzen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Umformen: Falten, Falzen, Biegen",
+                      "empfehlungen": [
+                        "verschiedene Papiere oder Modellbögen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Trennen: Schneiden, Lochen oder Stanzen",
+                      "empfehlungen": [
+                        "Arbeitssicherheit: Schere"
+                      ],
+                      "verweise": [
+                        "KU, Kl. 1/2, LBW 3"
+                      ],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Fügen: Klammern, Kleben",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Kontrolle und Optimierung",
+                  "empfehlungen": [
+                    "Funktionalität, Genauigkeit, Sauberkeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der Arbeitsergebnisse",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen von Verwendungsmöglichkeiten von Papierwerkstoffen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Werkstoffsammlung anlegen, Ausstellung über Papierwerkstoffe",
+                "Recyclingpapiere, Abfallvermeidung"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Bauen stabiler Konstruktionen",
+          "lernziele": [
+            {
+              "text": "Kennen des Zwecks unterschiedlicher Bau- oder Tragwerke der Umgebung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begegnung mit Realobjekten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in funktionale und konstruktive Zusammenhänge von Bau- oder Tragwerken",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Profile",
+                  "empfehlungen": [
+                    "Experimente zur Stabilität"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bauweisen",
+                  "empfehlungen": [
+                    "Schichten – Verbinden – Überbrücken"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schraub- und Steckverbindungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden des Wissens über funktionale und konstruktive Zusammenhänge beim Bauen technischer Objekte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Situationsfelder",
+                "Türme, einfache Brücken",
+                "Schule, Wohnhaus"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Funktionsweise",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Skizze",
+                  "empfehlungen": [
+                    "Entwurfsskizze"
+                  ],
+                  "verweise": [
+                    "MA, Kl. 1/2, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Material von Baukästen vergleichen und auswählen",
+                  "empfehlungen": [
+                    "Papierwerkstoffe, Holz, Textilien, Kunststoffe",
+                    "Baukästen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Arbeitsschritte und Werkzeuge",
+                  "empfehlungen": [
+                    "Auswählen aus Arbeitsmitteln"
+                  ],
+                  "verweise": [
+                    "LB 2"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in das Beurteilen des technischen Objekts",
+              "operatoren": [],
+              "empfehlungen": [
+                "Stabilität, Funktionalität, Genauigkeit"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Eine praktische Erfindung: Das Rad",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in einfache Lösungen für den Transport",
+              "operatoren": [],
+              "empfehlungen": [
+                "Auswahl von Beispielen aus dem unmittelbaren Lebensumfeld"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Rad als technische Erfindung",
+                  "empfehlungen": [
+                    "Einsatz traditioneller und digitaler Medien, Internetrecherche"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedeutung des Rades",
+                  "empfehlungen": [
+                    "Vergleichen und Erproben",
+                    "Bewegen von Lasten mit und ohne Hilfsmittel"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Herstellen eines einfachen Modells",
+                  "empfehlungen": [
+                    "Bereitstellen unterschiedlicher Materialien",
+                    "Funktionsprobe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Vom Töpfern",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Töpferhandwerk",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Werkstoff",
+                  "empfehlungen": [
+                    "Experimente zu den Eigenschaften von Ton"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Nutzung",
+                  "empfehlungen": [
+                    "Vergleich früher – heute"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Herstellen eines Gegenstands",
+                  "empfehlungen": [
+                    "Hände als wichtigstes Werkzeug"
+                  ],
+                  "verweise": [
+                    "KU, Kl. 1/2, LB 2"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Vom Nutzen textiler Werkstoffe",
+          "lernziele": [
+            {
+              "text": "Kennen textiler Werkstoffe",
+              "operatoren": [],
+              "empfehlungen": [
+                "technische Textilien",
+                "Transportwege, Textilrecycling"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Werkstoffe und Verwendung",
+                  "empfehlungen": [
+                    "natürliche und synthetische Fasern"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Eigenschaften",
+                  "empfehlungen": [
+                    "Experiment",
+                    "Einsatz traditioneller und digitaler Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Herstellen eines Gegenstandes",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB 1",
+                    "LB 2",
+                    "LB 3"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "3",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Nutzen von elektrischem Strom",
+          "lernziele": [
+            {
+              "text": "Kennen erneuerbarer Energiequellen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sonne, Wind, Wasser, Biomasse",
+                "Einsatz von traditionellen und digitalen Medien"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Anwenden des Wissens über einfache Stromkreise auf das Entwickeln und Bauen technischer Objekte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Elektrofahrzeuge, Solarlüfter",
+                "Nutzen von Baukastensystemen, Halbzeugen und Montageanleitungen",
+                "Entwickeln eines Lösungsansatzes und seine Realisierung",
+                "Gruppen- und Partnerarbeit"
+              ],
+              "verweise": [
+                "LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Bauteile",
+                  "empfehlungen": [
+                    "Spannungsquelle, Leitungen, Schalter, Summer, Leuchtmittel, Motor"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schaltplan",
+                  "empfehlungen": [
+                    "Lesen und Anfertigen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lösungsvarianten vergleichen und bewerten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Beurteilen von elektrisch betriebenen Einrichtungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kriterien wie Funktionalität, Stabilität, Ästhetik, Sicherheit diskutieren"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Umgang mit elektrischem Strom",
+                  "empfehlungen": [
+                    "Bedeutung für das eigene Leben und die Gesellschaft",
+                    "energieeffiziente Haushaltsgeräte",
+                    "Materialien auf ihre Eignung als Leiter und Isolator untersuchen"
+                  ],
+                  "verweise": [
+                    "LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "Schutzmaßnahmen und Verhaltensweisen",
+                  "empfehlungen": [
+                    "im Haushalt, in der Schule",
+                    "Regeln für den Umgang mit elektrischem Strom"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Planen und Herstellen eines Gegenstandes",
+          "lernziele": [
+            {
+              "text": "Kennen des Rohstoffes Holz",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bedeutung als nachwachsender Rohstoff",
+                "Einsatz traditioneller und digitaler Medien"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Eigenschaften",
+                  "empfehlungen": [
+                    "Härte, Quellvermögen, Bearbeitbarkeit",
+                    "Beachten von Sicherheitsvorschriften, GUV"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einsatzbereiche",
+                  "empfehlungen": [
+                    "Erkunden in Haushalt, Handwerk, Industrie"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Anwenden des Wissens über den technischen Planungsprozess beim Herstellen eines technischen Objektes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Halbzeuge aus Weichholz",
+                "Sperrholz",
+                "Entwickeln eines Lösungsansatzes"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Arbeitsplanung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Werkstoffe auswählen",
+                      "empfehlungen": [
+                        "Vergleichen verschiedener Werkstoffe"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Skizzen lesen und anfertigen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Arbeitsschritte und Werkzeuge festlegen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Arbeitsplatz einrichten",
+                      "empfehlungen": [
+                        "Zweckmäßigkeit, Sicherheit, Arbeitsschutz"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Übertragen des Wissens über den Werkstoff Holz auf die Herstellung eines Gegenstandes",
+              "operatoren": [],
+              "empfehlungen": [
+                "einfache Räderfahrzeuge, Stempel, Spiele"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Umgang mit materialspezifischen Werkzeugen",
+                  "empfehlungen": [
+                    "Sicherheitsvorschriften",
+                    "pfleglicher Umgang mit Werkzeugen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Prüfen, Messen in der Maßeinheit mm, Anreißen",
+                  "empfehlungen": [
+                    "rationeller Einsatz von Werkstoffen"
+                  ],
+                  "verweise": [
+                    "MA, Kl. 3, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Fertigungsverfahren",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Trennen: Feilen, Raspeln, Sägen, Schleifen",
+                      "empfehlungen": [
+                        "unterschiedliche Sägen, Feilen und Raspeln"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Fügen: Kleben, Nageln, Schrauben",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Beschichten: Streichen, Wachsen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der Arbeitsergebnisse und des eigenen Handelns",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vergleich Modell – Realobjekt hinsichtlich Funktionalität, Aussehen, Sicherheit, Preis"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "Sozialkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Traditionen in der Region",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in eine ausgewählte technisch-handwerkliche Tradition der Region",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erlebnisberichte der Schüler, Exkursion",
+                "Einbeziehen der Interessen aller Schüler unabhängig von ihrer Geschlechtsidentität"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "historische Entwicklung",
+                  "empfehlungen": [
+                    "Einsatz traditioneller und digitaler Medien, Internetrecherche"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Traditionspflege und ihre Bedeutung",
+                  "empfehlungen": [
+                    "Anregungen für den Freizeitbereich",
+                    "außerschulische Lernorte aufsuchen"
+                  ],
+                  "verweise": [
+                    "SU, Kl. 3, LB 5"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Technische Erfindungen gestern und heute",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Historie eines technischen Objekts",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einsatz traditioneller und digitaler Medien",
+                "Automobil, Eisenbahn, Flugzeug, Druckmaschine, Telefon, Glühlampe",
+                "regionale Bauwerke, technische Denkmale",
+                "Nachnutzungsmöglichkeiten",
+                "außerschulische Lernorte wählen",
+                "Präsentation, Modell"
+              ],
+              "verweise": [
+                "SU, Kl. 3, LB 1"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Brücken, Türme und Mauern",
+          "lernziele": [
+            {
+              "text": "Kennen von technischen Bauwerken und deren Funktion",
+              "operatoren": [],
+              "empfehlungen": [
+                "technische Bauwerke im Umfeld"
+              ],
+              "verweise": [
+                "SU, Kl. 3, LBW 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Grundbedingungen für Festigkeit und Tragfähigkeit",
+                  "empfehlungen": [
+                    "Experimentieren, konstruktive Sicherheit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Herstellen eines technischen Objekts",
+                  "empfehlungen": [
+                    "unterschiedliche Werkstoffe und Baukastensysteme"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "4",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Warten und Pflegen technischer Objekte",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in den Aufbau technischer Objekte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Spielzeugmodelle, Baukastensysteme, Fahrrad",
+                "Gruppen- und Partnerarbeit"
+              ],
+              "verweise": [
+                "SU, Kl. 4, LB 5"
+              ],
+              "unterziele": [
+                {
+                  "text": "Baugruppen",
+                  "empfehlungen": [
+                    "Antrieb, Übertragung, Abtrieb"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bauteile",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Fehlersuche am technischen Objekt",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Funktionsprobe",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedienungsanleitung",
+                  "empfehlungen": [
+                    "unterschiedliche Darstellungsformen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Demontage",
+                  "empfehlungen": [
+                    "Schrittfolge"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Pflege und Wartung technischer Objekte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Werkzeuge, Pflegemittel",
+                "Einsatz traditioneller und digitaler Medien"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "einfache Wartungstätigkeiten",
+                  "empfehlungen": [
+                    "Teile des Fahrrades"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bewertungskriterien",
+                  "empfehlungen": [
+                    "Kostenvergleich:"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Entsorgung und Wiederverwendung",
+                  "empfehlungen": [
+                    "Reparieren statt Wegwerfen",
+                    "Umwelt und Ressourcen:",
+                    "Trennung von Werkstoffen und Recycling",
+                    "Gefahrenstoffe in Batterien"
+                  ],
+                  "verweise": [
+                    "SU, Kl. 4, LB 4",
+                    "SU, Kl. 4, LBW 6"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Vergleichen von Werkstoffen und Herstellen eines Produkts",
+          "lernziele": [
+            {
+              "text": "Kennen ausgewählter Eigenschaften von Holzwerkstoffen und Kunststoffen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Experimente, Stationslernen",
+                "Vollholz, Furnier, Sperrholz",
+                "Thermoplaste, Duroplast, Elastomere",
+                "Einsatzbereiche von Holzwerkstoffen und Kunststoffen",
+                "Vor- und Nachteile",
+                "Umweltauswirkungen bei der Herstellung und Entsorgung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vergleichen hinsichtlich:",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Trennbarkeit",
+                      "empfehlungen": [
+                        "schneiden, sägen, bohren, schleifen, feilen, raspeln"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Umformbarkeit",
+                      "empfehlungen": [
+                        "biegen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Fügbarkeit",
+                      "empfehlungen": [
+                        "kleben, schrauben, nageln"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Oberflächenbeschaffenheit",
+                      "empfehlungen": [
+                        "wachsen, lackieren",
+                        "Berufe, Erkundungsaufträge",
+                        "Vergleich früher – heute"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Anwenden des Wissens über Werkstoffe auf den technischen Herstellungsprozess",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bücherstütze, Staffelei"
+              ],
+              "verweise": [
+                "SU, Kl. 4, LBW 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Arbeitsvorbereitung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "technische Skizze",
+                      "empfehlungen": [],
+                      "verweise": [
+                        "MA, Kl. 4, LB 1"
+                      ],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Stückliste",
+                      "empfehlungen": [
+                        "Nutzung von Software"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Technologie",
+                      "empfehlungen": [
+                        "Arbeitsschritte und Werkzeuge, rationeller Einsatz von Werkstoffen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Arbeitsplatz",
+                      "empfehlungen": [
+                        "sichere und zweckmäßige Gestaltung des Arbeitsplatzes"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Fertigung",
+                  "empfehlungen": [
+                    "Gruppen- und Partnerarbeit",
+                    "sachgerechtes Umgehen mit Werkzeug und Material"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                },
+                {
+                  "text": "Qualitätskontrolle",
+                  "empfehlungen": [
+                    "Prüfen der Maßhaltigkeit und Form",
+                    "sachgerechtes Umgehen mit Mess- und Prüfzeugen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen von Zwischen- und Endergebnissen der Arbeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bewertungskriterien gemeinsam festlegen",
+                "Funktionalität, Planung, Fertigung, Materialeinsatz, Sicherheit"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Begegnung mit Robotern und Automaten",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Einsatzbereiche von Robotern und Automaten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rasenmähroboter, Staubsaugerroboter",
+                "Getränkeautomat, Fahrkartenautomat"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Eingabe-Verarbeitung-Ausgabe",
+                  "empfehlungen": [
+                    "E - V - A",
+                    "Aktor",
+                    "Sensor",
+                    "Einsatzbereiche",
+                    "Vor- und Nachteile",
+                    "Einsatz traditioneller und digitaler Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in eine einfache Programmierumgebung zur Steuerung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Symbolsprache, kurze Anweisungsfolgen"
+              ],
+              "verweise": [
+                "MA, Kl. 4, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Sachverhaltsanalyse",
+                  "empfehlungen": [
+                    "Erkennen des konstruktiven Problems"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Entwicklung eines Modells",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Programmierung eines einfachen Ablaufs",
+                  "empfehlungen": [
+                    "Erproben von Varianten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Prüfen der Funktionalität",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen des Wissens auf die Umsetzung einer konkreten Aufgabenstellung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Anleitungen zum Bauen und Programmieren unterschiedlicher Modelle",
+                "Bauanleitung, Baukästen",
+                "Partner- und Gruppenarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Nachvollziehen von E-V-A",
+                  "empfehlungen": [
+                    "Benennen der Bauteile/Baugruppen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bauen eines Modells",
+                  "empfehlungen": [
+                    "Fehlersuche, Optimierungsvorschläge"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Beurteilen der Umsetzung",
+                  "empfehlungen": [
+                    "Bewertungskriterien gemeinsam festlegen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung",
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Technik in der Freizeit",
+          "lernziele": [
+            {
+              "text": "Übertragen des Wissens über Zweck und Funktionsweise eines technischen Geräts zur Freizeitgestaltung auf die Wartung und Pflege",
+              "operatoren": [],
+              "empfehlungen": [
+                "Experimentieren, Untersuchen",
+                "Gruppen- und Partnerarbeit",
+                "Auswahl an Trendsport- und Spielgeräten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Schrittfolge",
+                  "empfehlungen": [
+                    "Einsatz von Werkzeugen und Pflegemitteln",
+                    "TÜV, StVO"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Funktionsprüfung",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB 1",
+                    "SU, Kl. 4, LB 5"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Bewegungen weiterleiten",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Zweck und Funktionsweise von Einrichtungen zur Kraft- und Bewegungsübertragung",
+              "operatoren": [],
+              "empfehlungen": [
+                "mechanischer und elektrischer Antrieb"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bauen eines einfachen Modells",
+                  "empfehlungen": [
+                    "Baukästen, Halbzeuge und verschiedene Werkstoffe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Funktionsprobe",
+                  "empfehlungen": [
+                    "Experimentieren mit Drehzahl, Drehrichtung, Bewegungsform",
+                    "Einsatz von traditionellen und digitalen Medien",
+                    "Simulationssoftware",
+                    "Einzel-, Partner- und Gruppenarbeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz",
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

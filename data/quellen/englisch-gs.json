@@ -1,0 +1,3187 @@
+{
+  "quelldatei": "91.html",
+  "schulart": "Grundschule",
+  "fach": "Englisch",
+  "lehrplanId": "91",
+  "fassung": "2004/2009/2019 i. V. m. Empfehlungsliste für Lektüren im",
+  "abschnitte": [
+    {
+      "klassenstufe": "3/4",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Hör- und Hör-/Sehverstehen",
+          "beschreibung": [
+            "Die Schüler",
+            "erkennen und erfassen Klang, Rhythmus und Melodie der Zielsprache,",
+            "erfassen ein elementares Repertoire an sprachlichen Mitteln in vielseitigen Situationen,",
+            "verstehen Redemittel, die Dinge und Handlungen des unmittelbaren Umfeldes bezeichnen,",
+            "folgen einem normalen Sprechtempo und verstehen einfache Äußerungen in Standardsprache, wenn deutlich gesprochen und der Themenbezug eingehalten wird,",
+            "können sich über variantenreiche Hör- und Hör-/Seherfahrungen auf unterschiedliche Sprecher und verschiedene Medienarten einstellen,",
+            "achten auf Gestik, Mimik, Stimmstärke und Intonation sowie Visualisierungen als Hilfen zum Verstehen der Unterrichtssprache,",
+            "lernen Erwartungshaltungen zum Inhalt von Geschichten, Liedern, Reimen etc. aufzubauen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Sprechen",
+          "beschreibung": [
+            "Die Schüler",
+            "entwickeln wachsende Sicherheit im phonetisch richtigen Sprechen, in Betonung, Bindung, Rhythmus und Intonation,",
+            "setzen ein elementares Repertoire an sprachlichen Mitteln ein, um sich zu den Themen der Lernbereiche vorwiegend reagierend zu äußern,",
+            "realisieren über einen individuell differenzierten Wortschatz und die verbindlichen Redemittel einfache kommunikative Situationen innerhalb der vorgegebenen Themen der Lernbereiche,",
+            "nutzen sprachliche und nichtsprachliche Mittel, um sich so zu äußern, dass Sinn und Mitteilungsabsicht erkannt und im Wesentlichen verstanden werden."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Lesen",
+          "beschreibung": [
+            "Die Schüler",
+            "gewinnen erste Einsichten in die Beziehungen zwischen Klang- und Schriftbild,",
+            "erkennen im Klangbild gesicherte Einzelwörter und Redemittel ganzheitlich wieder und verstehen diese,",
+            "memorieren anhand des Schriftbildes bekannte Reime, Lieder etc."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Schreiben",
+          "beschreibung": [
+            "Die Schüler",
+            "können im Klangbild gesicherte Einzelwörter und Redemittel Abbildungen zuordnen und von Vorlagen schriftlich übernehmen,",
+            "lernen Lückentexte mit Wortvorgaben zu bearbeiten,",
+            "schreiben kleine Texte zu authentischen Anlässen ab."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Interkulturelle Handlungsfähigkeit",
+          "beschreibung": [
+            "Die Schüler",
+            "erwerben erstes Wissen über Zielsprachenländer,",
+            "öffnen sich auf der Basis der eigenen Erfahrungswelt kulturellen Hintergründen und Traditionen,",
+            "lernen sprachliche Vielfalt als soziale Normalität zu empfinden."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Sprachbewusstsein",
+          "beschreibung": [
+            "Die Schüler",
+            "entdecken sprachliche Vielfalt und vertiefen Neugier auf und Interesse an Sprache(n),",
+            "entwickeln Verständnis für die Rolle der Sprache(n) im sozialen Miteinander,",
+            "entdecken und erkennen Gemeinsamkeiten und Unterschiede zwischen deutscher und englischer Sprache,",
+            "entwickeln erste Fähigkeiten zur Organisation von Sprache."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": []
+    },
+    {
+      "klassenstufe": "3",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [],
+      "lernbereiche": [
+        {
+          "nummer": null,
+          "titel": "Me, my family and my friends",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Englisch als zunächst fremde Sprache",
+              "operatoren": [],
+              "empfehlungen": [
+                "Dialog mit Handpuppe: Phonetik, Intonation, Rhythmus"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "thematisches Spracherlebnis",
+                  "empfehlungen": [
+                    "Einsatz von Tonträgern, Postern und Videos, kultureller Landkarte"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Einflüssen der englischen Sprache auf das Alltagsleben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erwerb der englischen Sprache als Bereicherung für interkulturelle Verständigung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "thematische Bereiche",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Häufigkeit von englischen Wörtern im alltäglichen Sprachgebrauch",
+                  "empfehlungen": [
+                    "Recherche von einfachen fremdsprachlichen Begriffen in traditionellen und digitalen Medien",
+                    "Erstellung einer Mindmap Computerbranche, Musikszene, Lebensmittel, Kleidungsstücke, Spiele, Spiel- und Sportgeräte",
+                    "gemeinsames Herstellen von Collagen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung",
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Begrüßen Verabschieden",
+                  "empfehlungen": [
+                    "Vergleich deutschsprachiger/englischsprachiger und anderer Kulturen: Höflichkeitsformen, Umgangsnormen",
+                    "Kreisspiel: One two three, come to me."
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorstellen/Bekanntmachen",
+                  "empfehlungen": [
+                    "Lieder: Hello, What’s Your Name? Good Morning!"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Hilfen beim Hör- und Hör-/Sehverstehen hinsichtlich unterschiedlicher",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Sprecher",
+                  "empfehlungen": [
+                    "Lippenlesen, Beobachten von Tonfall und Stimmlage"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Medien",
+                  "empfehlungen": [
+                    "Zusammenspiel von Bild und Ton"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen",
+                  "empfehlungen": [
+                    "Name, Alter, Familienmitglieder"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "zu eigener Person/Familie/Freunden",
+                      "empfehlungen": [
+                        "Have you got a brother? How old is your brother?"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Befinden und Gefühle ausdrücken",
+                  "empfehlungen": [
+                    "How are you? I’m fine, thanks."
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen der Bezeichnungen der Zahlen 0 bis 12",
+              "operatoren": [],
+              "empfehlungen": [
+                "Varianten der Null"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "My body and my clothes",
+          "lernziele": [
+            {
+              "text": "Kennen von Bezeichnungen ausgewählter",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis",
+                "Geschichte: The Snowman Story",
+                "Lieder: Head And Shoulders, Hokey Cokey Song"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Körperteile",
+                  "empfehlungen": [
+                    "Ratespiel Puzzle"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bekleidungsstücke",
+                  "empfehlungen": [
+                    "Anziehpuppen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wettererscheinungen",
+                  "empfehlungen": [
+                    "It’s rainy. It’s sunny."
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Grund- und Mischfarben",
+                  "empfehlungen": [
+                    "Bingospiel zu Farben, Colour Mix"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Möglichkeiten der Organisation von Sprache",
+              "operatoren": [],
+              "empfehlungen": [
+                "Memorieren, Sammeln, Vernetzen: Gegenstand – Gehörtes, Bild – Gehörtes, Bewegung – Gehörtes"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen von Hör- und Hör-/Sehverstehenserfahrungen auf das Erfassen ausgewählter Inhalte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenhang zwischen Wetter und Kleidung: Zuordnen von Geräuschen zu verschiedenen Wettersituationen und Auswahl der passenden"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "thematisches Spracherlebnis",
+                  "empfehlungen": [
+                    "Kleidung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. AnhangArbeit in Lerngruppen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vorlieben und Abneigungen ausdrücken",
+                  "empfehlungen": [
+                    "Befragungen zur Lieblingskleidung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Farben",
+                      "empfehlungen": [
+                        "My favourite colour is red."
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Bekleidungsstücke",
+                      "empfehlungen": [
+                        "I like blue jeans and green sweaters."
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen",
+                  "empfehlungen": [
+                    "Rollenspiel: In a clothes shop"
+                  ],
+                  "verweise": [
+                    "LB Let’s go shopping"
+                  ],
+                  "unterziele": [
+                    {
+                      "text": "Besitzverhältnisse ausdrücken",
+                      "empfehlungen": [
+                        "Is this your jacket? Yes, this is my jacket. / Yes, it is."
+                      ],
+                      "verweise": [],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Sozialkompetenz"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "At home",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in unterschiedliche Wohnraumgestaltungen, Lebensgewohnheiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kamine, farbige Eingangstüren, Zimmerbenennung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "thematisches Spracherlebnis",
+              "operatoren": [],
+              "empfehlungen": [
+                "Fotos, Prospekte aus Zielsprachenländern",
+                "Nutzen traditioneller und digitaler Medien"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen von Bezeichnungen für",
+              "operatoren": [],
+              "empfehlungen": [
+                "Geschichten: Three Little Pigs"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Zimmer",
+                  "empfehlungen": [
+                    "Bingo, Jigsaw-Puzzle, Kim’s Game"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "ausgewählte Einrichtungs- und Gebrauchsgegenstände",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Möglichkeiten der Organisation von Sprache",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zuordnungen, Memory: Zimmer – entsprechende Einrichtungsgegenstände"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen ausgewählter Redemittel zur Realisierung der Sprachfunktion",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. AnhangSuchspiel: Where is mummy?"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Lage von Zimmern, Gegenständen",
+                      "empfehlungen": [],
+                      "verweise": [
+                        "LB Me, my family and my friends"
+                      ],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Aufenthaltsort von Personen",
+                      "empfehlungen": [],
+                      "verweise": [
+                        "LB My body and my clothes"
+                      ],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Food and drink",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in kulturelle Besonderheiten und Vielfalt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt SpracherlebnisZubereitung eines landestypischen Gerichtes"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Mahlzeiten",
+                  "empfehlungen": [
+                    "verschiedene Mahlzeiten: breakfast, teatime, lunch, dinner",
+                    "unterschiedliche Tischsitten: Verzicht auf Sich-“Guten Appetit“-Wünschen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Speisen zu Festen und Feiertagen",
+                  "empfehlungen": [
+                    "Thanksgiving meal, Christmas meal, Pancake Day"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "landestypische Speisen",
+                  "empfehlungen": [
+                    "apple pie, muffins, brownies, fish and chips Nutzen digitaler Medien zur Rezeptrecherche"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Hörbeispielen auf",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "einfache Dialoge",
+                  "empfehlungen": [
+                    "Interview mit Freunden"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Formulieren von Ablehnungen",
+                  "empfehlungen": [
+                    "Höflichkeitsformen",
+                    "Nutzen digitaler Medien zur Aufnahme und Analyse mündlicher Schülerbeiträge"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Bezeichnungen des erweiterten Zahlenraumes bis 100",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zahlenspiele und -diktate, Bingo"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Bezeichnungen für Lebensmittel",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Obst-, Gemüsesorten",
+                  "empfehlungen": [
+                    "Geschichte: The Very Hungry Caterpillar"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Süßwaren/Kuchen",
+                  "empfehlungen": [
+                    "Sprachvergleich"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Fleisch/Wurst/Käse",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Gesundheitserziehung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Befinden und Gefühle ausdrücken",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Hunger und Durst",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Äußern von Vorlieben und Abneigungen gegenüber Speisen und Getränken",
+                  "empfehlungen": [
+                    "I like hot dogs. I don’t like cheese."
+                  ],
+                  "verweise": [
+                    "LB Let’s go shopping"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorschlagen/Wünschen",
+                  "empfehlungen": [
+                    "Would you like some ice cream? No, thanks. I’d like a banana."
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bitten/Bedanken",
+                  "empfehlungen": [
+                    "Here you are. Thank you."
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Let’s go shopping",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Möglichkeiten der Organisation von Sprache",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt SpracherlebnisSortieren und Erweitern des individuell differenzierten und des Klassenwortschatzes: Einrichten verschiedener Verkaufsräume zum Dialogspiel"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen von Bezeichnungen für",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bekleidungsstücke",
+                  "empfehlungen": [
+                    "Dialog/Spielszene: At the market"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lebensmittel",
+                  "empfehlungen": [
+                    "Farben, Zahlen",
+                    "Aufstellen von Einkaufslisten",
+                    "Sammeln von Prospekten mit Werbungen von Bekleidungsstücken, Lebensmitteln zur Herstellung von Collagen",
+                    "Nutzen traditioneller und digitaler Medien zur Recherche"
+                  ],
+                  "verweise": [
+                    "LB My body and my clothes",
+                    "LB Food and drink"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Spielsachen",
+                  "empfehlungen": [
+                    "Mitbringen von Lieblingsspielsachen",
+                    "Dialog/Spielszene: In a toy shop"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Mengen und Preise",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "MA, Kl. 3, LB 3"
+                  ],
+                  "unterziele": [
+                    {
+                      "text": "britische Währungseinheiten: penny, pence, pound",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "erweiterter Zahlenraum bis 100",
+                      "empfehlungen": [],
+                      "verweise": [
+                        "LB Food and drink"
+                      ],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. AnhangDialog: At the clothes shop"
+              ],
+              "verweise": [
+                "LB Let’s go shopping"
+              ],
+              "unterziele": [
+                {
+                  "text": "Bitten/Bedanken",
+                  "empfehlungen": [
+                    "I’d like this red shirt, please."
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorschlagen/Wünschen",
+                  "empfehlungen": [
+                    "Would you like this shirt?"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen zu Preisen",
+                  "empfehlungen": [
+                    "How much is it?"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedauern/Ablehnen",
+                  "empfehlungen": [
+                    "Sorry! I haven’t got the money.",
+                    "I don’t have enough money."
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Hör- und Hör-/Seherfahrungen auf kommunikative Situationen beim Einkaufen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Szenisches Spiel: Führen von Einkaufsgesprächen",
+                "Einstellen auf unterschiedliche Partner durch Einbeziehen traditioneller und digitaler Medien LB Me, my family and my friends"
+              ],
+              "verweise": [
+                "LB Food and drink"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "Sozialkompetenz",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "At school",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in den Schulalltag anderer Länder",
+              "operatoren": [],
+              "empfehlungen": [
+                "Videosequenz zur Schule in Großbritannien"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "thematisches Spracherlebnis",
+                  "empfehlungen": [
+                    "Unterschiede und Ähnlichkeiten zum Schulsystem englischsprachiger Länder",
+                    "Ganztagsschule, Vor-, Nachteile von Schuluniformen",
+                    "Onlineauftritte von Grundschulen in englischsprachigen Ländern"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung",
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen von",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "ausgewählten Formen der Zeitangabe",
+                  "empfehlungen": [
+                    "volle Stunden"
+                  ],
+                  "verweise": [
+                    "MA, Kl. 3, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bezeichnungen für Schulsachen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bezeichnungen für Wochentage",
+                  "empfehlungen": [
+                    "genaue Unterscheidung Tuesday/Thursday: auf exakte Aussprache und Differenzierung beim Hören achten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bezeichnungen für Schulfächer",
+                  "empfehlungen": [
+                    "Stundenplan, Fächerabkürzungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bezeichnungen für Einrichtungsgegenstände",
+                  "empfehlungen": [
+                    "spezielle Schuleinrichtungsgegenstände"
+                  ],
+                  "verweise": [
+                    "LB At home"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Möglichkeiten der Organisation von Sprache",
+                  "empfehlungen": [
+                    "sprachlicher Zusammenhang zwischen Schulsachen, Farben, Lagebeziehungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen ausgewählter Redemittel zur Realisierung der Sprachfunktion",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen zu Schulsachen",
+                  "empfehlungen": [
+                    "Have you got a pen? / Do you have a pen?"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Besitzverhältnisse ausdrücken",
+                      "empfehlungen": [
+                        "This is my pencil."
+                      ],
+                      "verweise": [
+                        "LB My body and my clothes",
+                        "LB Let’s go shopping"
+                      ],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Redemitteln sowie Hör- und Hör-/Seherfahrungen auf verschiedene kommunikative Situationen im Schulalltag",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einsetzen verbaler und nonverbaler Mittel"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "My hobbies",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in ausgewählte Formen der Freizeitgestaltung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis",
+                "Dialoge von digitalen Medien"
+              ],
+              "verweise": [
+                "SPO, Kl. 3/4, LB 2",
+                "SPO, Kl. 3/4, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Sportarten",
+                  "empfehlungen": [
+                    "Bekannte Sportarten: football, volleyball, basketball, tennis, hockey, badminton",
+                    "Spiele und Sportspiele im englischsprachigen Raum",
+                    "Fußball als Weltspiel"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Spiele",
+                  "empfehlungen": [
+                    "Aufgreifen bekannter Spiele: Kofferpacken, Himmel und Hölle"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "musisch-künstlerische Neigungen",
+                  "empfehlungen": [
+                    "ein Instrument spielen, fotografieren, zeichnen, basteln"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Haustiere",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB Animals"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von ausgewählten Bezeichnungen für",
+              "operatoren": [],
+              "empfehlungen": [
+                "Eingehen auf Neigungen, Interessen, Talente"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Spielmöglichkeiten",
+                  "empfehlungen": [
+                    "Pantomime"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sportmöglichkeiten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen ausgewählter Redemittel zur Realisierung der Sprachfunktion",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vorlieben und Abneigungen ausdrücken",
+                  "empfehlungen": [
+                    "Do you like tennis?"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Hör- und Hör-/Seherfahrungen auf kommunikative Situationen in Verbindung mit Freizeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Interviews zu Freizeitmöglichkeiten, Top-Ten-Listen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Animals",
+          "lernziele": [
+            {
+              "text": "Kennen ausgewählter Bezeichnungen zur Benennung von",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis",
+                "Entwicklung des individuellen und des Klassenwortschatzes"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Haustieren",
+                  "empfehlungen": [
+                    "Herstellen eines Posters: Pets in our class",
+                    "Nutzen traditioneller und digitaler Medien",
+                    "Kreisspiel: Pet Shop",
+                    "Ratespiel: Guess what I’m thinking of"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Tieren auf dem Bauernhof",
+                  "empfehlungen": [
+                    "Tiere, Farben, Zahlen im sprachlichen Zusammenhang",
+                    "Lieder und Reime"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Möglichkeiten zur Beschreibung von Tieren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Pantomime, Einsatz von Tonträgern, Videobeiträge aus dem Internet",
+                "Erstellen von Tiersteckbriefen: It’s name is … It has got four legs. It’s brown.",
+                "Differenzierungsmöglichkeiten: My dog likes …, It doesn’t like …, It can … My budgie lives in a cage. My fish live in a tank."
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vorlieben und Abneigungen ausdrücken",
+                  "empfehlungen": [
+                    "Lieblingstiere",
+                    "I like cats. I don’t like dogs."
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen zu Tieren",
+                  "empfehlungen": [
+                    "Rollenspiel: At a farm"
+                  ],
+                  "verweise": [
+                    "LB At home",
+                    "LB My hobbies"
+                  ],
+                  "unterziele": [
+                    {
+                      "text": "Besitzverhältnisse ausdrücken",
+                      "empfehlungen": [
+                        "I have (got) a black cat."
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Vorschlagen und Wünschen",
+                  "empfehlungen": [
+                    "Geburtstagswunsch",
+                    "What would you like for your birthday? I would like…."
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Let’s go on a trip",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Bezeichnungen für",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis",
+                "Einsatz von Handpuppen",
+                "Einsatz verschiedener Medien: Broschüren, Kataloge",
+                "Entwicklung des individuell differenzierten und des Klassenwortschatzes"
+              ],
+              "verweise": [
+                "LB At home"
+              ],
+              "unterziele": [
+                {
+                  "text": "Ausflugsziele",
+                  "empfehlungen": [
+                    "Wasser, Gebirge, Wald, ländliche Gegend, Campingplatz, Stadt",
+                    "Nachhaltigkeit beim Reisen",
+                    "verschiedene Verkehrsmittel und Urlaubsformen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "Verkehrsmittel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sehenswürdigkeiten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vorlieben und Abneigungen ausdrücken",
+                  "empfehlungen": [
+                    "I like planes.",
+                    "I don’t like museums."
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen zu einem Ausflug",
+                  "empfehlungen": [
+                    "Ticketkauf, Preisnachfrage"
+                  ],
+                  "verweise": [
+                    "LB Let’s go shopping"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Erfahrungen beim Hör- und Hör-/ Sehverstehen auf kommunikative Situationen in Verbindung mit Ausflügen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einsatz traditioneller und digitaler Medien",
+                "Where is the airport?"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Around the year",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Feste und Ereignisse im Jahreskreis",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis",
+                "Geschichten, Lieder, Reime, Spiele"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Easter",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Halloween",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Christmas/New Year",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Birthday",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Festen und Ereignissen im Jahreskreis",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schätzen und Achten von Traditionen und Kulturen",
+                "Verbindung mit Projekt: Traditionelles Begehen der Feiertage"
+              ],
+              "verweise": [
+                "RE/e, Kl. 3, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Kennen von Bezeichnungen für",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "- Monate - Jahreszeiten",
+                  "empfehlungen": [
+                    "Vergleich der Schreibung: Monate groß, Jahreszeiten klein"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Möglichkeiten der Organisation von Sprache",
+              "operatoren": [],
+              "empfehlungen": [
+                "Entwickeln von Begriffssammlungen nach verschiedenen Kriterien: Feste nach Jahreszeiten, nach Beliebtheit"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen ausgewählter Redemittel zur Realisierung der Sprachfunktionen:",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen zu Festen",
+                  "empfehlungen": [
+                    "When is your birthday? My birthday is in May. What would you like for your birthday?",
+                    "I would like …",
+                    "Is Hallowe’en in October? Yes, it is."
+                  ],
+                  "verweise": [
+                    "LB Food and drink"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gratulieren",
+                  "empfehlungen": [
+                    "Formulieren einfacher Texte, Grüße und Wünsche nach Vorlage:"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Wünsche mündlich und schriftlich formulieren",
+                      "empfehlungen": [
+                        "Oster- bzw. Weihnachtsgrüße, Geburtstagsglückwünsche",
+                        "Arbeitsteilung innerhalb von Gruppen: Einfügen von Bildern in passende Textvorlagen, Abschreiben kurzer Textvorlagen",
+                        "Arbeit am Computer und oder an mobilen digitalen Endgeräten"
+                      ],
+                      "verweise": [],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "informatische Vorbildung"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Erfahrungen beim Hör- und Hör-/Sehverstehen in Verbindung mit dem Formulieren von Glückwünschen",
+              "operatoren": [],
+              "empfehlungen": [
+                "szenisches Spiel"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "My Portfolio",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Formen der Dokumentation von Lernprozessen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Selbstbewertung",
+                "Reflektieren von Spracherwerbs- und Sprachgebrauchsprozessen",
+                "Einbinden aller LB"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Sprachenpass",
+                  "empfehlungen": [
+                    "Aufgreifen von Herkunftssprachen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Nennen von Sprachen, die gelernt und benutzt werden",
+                      "empfehlungen": [
+                        "Einbeziehung von individuellen Spracherfahrungen der Schüler wie Urlaub, Familiensprachen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Sprachenbiografie",
+                  "empfehlungen": [
+                    "Betonung der Stärken"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Auskunft geben über Lernerfolge",
+                      "empfehlungen": [
+                        "Eigenmotivation entwickeln, um Lernfortschritte zu erzielen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Dokumentieren von erreichtem Sprachenkönnen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Dossier",
+                  "empfehlungen": [
+                    "Auswahl besonders gelungener Arbeiten"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Sammeln von Arbeiten, die das Sprachenkönnen in besonderer Weise dokumentieren",
+                      "empfehlungen": [
+                        "Auswahl besonders wichtiger Arbeiten"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Let’s discover a new country",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in ein Zielsprachenland und seine Kultur",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis",
+                "Verbindung mit Projekt:"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Landestypisches/Sitten/Bräuche/Feiertage",
+                  "empfehlungen": [
+                    "landestypische Gerichte kochen, Feste"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Hauptstadt/bedeutende Städte/Sehenswürdigkeiten",
+                  "empfehlungen": [
+                    "traditionell feiern",
+                    "eigene Erfahrungen oder spezielle Gegebenheiten der Klasse nutzen",
+                    "Nutzen traditioneller und digitaler Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang",
+                "Rollenspiele, die auf landestypische Besonderheiten eingehen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen zu Ortsangaben",
+                  "empfehlungen": [
+                    "Wege durch eine Stadt"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorlieben und Abneigungen ausdrücken",
+                  "empfehlungen": [
+                    "I like parks."
+                  ],
+                  "verweise": [
+                    "LB Let’s go on a trip"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung",
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Special activities in all seasons",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in ausgewählte Aspekte der Jahreszeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis",
+                "Erweiterung LB Around the year",
+                "Dekorieren des Klassenzimmers"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wetter",
+                  "empfehlungen": [
+                    "Wetterbeobachtungen in verschiedenen Jahreszeiten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Natur",
+                  "empfehlungen": [
+                    "Frühblüher: tulips, daffodils"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Kleidung",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB My body and my clothes"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Aktivitäten",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB My hobbies"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Feiertage und Feste",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB Let’s go shopping"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen zu entsprechenden Jahreszeiten",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB Around the year"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorlieben und Abneigungen ausdrücken, bezogen auf die Besonderheiten von Jahreszeiten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: An English children’s book",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in ein authentisches Kinderbuch",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis",
+                "Bücher"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Aufbauen von Erwartungshaltungen zum Inhalt",
+                  "empfehlungen": [
+                    "Titel, Cover, Illustrationen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Handlungskern",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Handlungsträger",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Ort und Zeit der Handlung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ],
+                  "verweiseKompetenz": [
+                    "ästhetisches Empfinden"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Erfahrungen beim Hör- und Hör-/Sehverstehen auf die Erschließung des Textinhaltes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vorlesen, Hörbuch"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Handlungsträger",
+                  "empfehlungen": [
+                    "Lückentexte mit Schlüsselwörtern füllen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ereignisse entsprechend dem Handlungsverlauf",
+                  "empfehlungen": [
+                    "Bilder dem Handlungsverlauf zuordnen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zum Buch",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Handlungsträger",
+                  "empfehlungen": [
+                    "Do you like …?"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verlauf/Ausgang",
+                  "empfehlungen": [
+                    "I like the end of the story."
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "4",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [],
+      "lernbereiche": [
+        {
+          "nummer": null,
+          "titel": "Me, my family and my friends",
+          "lernziele": [
+            {
+              "text": "Beurteilen von Notwendigkeit und Nutzen des Gebrauchs der englischen Sprache im Alltag",
+              "operatoren": [],
+              "empfehlungen": [
+                "Projekt: selbstständiges Auffinden und Sammeln von Beispielen zu verschiedenen Themengebieten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "thematisches Spracherlebnis",
+                  "empfehlungen": [
+                    "unter Einbeziehung persönlicher Erlebnisse in der Begegnung mit der englischen Sprache: Bedienen eines Handys, CD-Players, Computers"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Möglichkeiten des Beobachtens, Wahrnehmens und Einsetzens nonverbaler Mittel zur Unterstützung des Hör- und Hör-/ Sehverstehens und der Aufrechterhaltung der Kommunikation",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis",
+                "Mimik und Gestik"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Begrüßen",
+                  "empfehlungen": [
+                    "Dialoge mit Handpuppen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorstellen/Bekanntmachen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                },
+                {
+                  "text": "Verabschieden",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Kommunikationsfähigkeit"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen zur eigenen Person/Familie/Freunden",
+                  "empfehlungen": [
+                    "Interviews, Befragungen: innerhalb der Klasse/unterFreunden/in der Familie",
+                    "Ratespiel",
+                    "digitale Aufnahme der Dialoge zur Sprachreflexion und als Bewertungsgrundlage"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Name, Alter, Herkunft",
+                      "empfehlungen": [
+                        "Vertiefen und Erweitern durch komplexere Beschreibungen",
+                        "I have got two uncles. Marko is my best friend.",
+                        "Hobbys, Haustiere einbeziehen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Befinden und Gefühle ausdrücken",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "My body and my clothes",
+          "lernziele": [
+            {
+              "text": "Beherrschen bekannter und Kennen weiterer Bezeichnungen für",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt SpracherlebnisGeschichten, Lieder, Spiele"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Körperteile",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bekleidungsstücke",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wettererscheinungen",
+                  "empfehlungen": [
+                    "It’s foggy. It’s misty. It’s snowy.",
+                    "an Wettererscheinungen angepasste Kleidung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Grund- und Mischfarben",
+                  "empfehlungen": [
+                    "Bingospiel zu Farben/Nuancen",
+                    "light green, dark blue"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Möglichkeiten der Organisation von Sprache",
+              "operatoren": [],
+              "empfehlungen": [
+                "Memorieren, Sammeln, Vernetzen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang",
+                "Arbeit in Lerngruppen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vorlieben und Abneigungen ausdrücken",
+                  "empfehlungen": [
+                    "Interview, Befragungen: Lieblingskleidung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Besitzverhältnisse ausdrücken",
+                      "empfehlungen": [
+                        "Have you got a dark brown shirt?",
+                        "Is this your jacket?"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Hör- und Hör-/Sehverstehenserfahrungen, um Erwartungshaltungen in kommunikativen Situationen aufzubauen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenhang zwischen Vorhaben und zweckentsprechender Kleidung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "At home",
+          "lernziele": [
+            {
+              "text": "Beherrschen von Bezeichnungen für Zimmer und Kennen weiterer Bezeichnungen für",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis",
+                "Gestaltungsmöglichkeiten mit traditionellen und"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einrichtungsgegenstände",
+                  "empfehlungen": [
+                    "digitalen Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gebrauchsgegenstände",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Möglichkeiten der Organisation von Sprache",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zuordnungen: Ober-, Unterbegriffe, Wortfelder"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen ausgewählter Redemittel zur Darstellung der Lagebeziehungen von Zimmern und Gegenständen im entsprechenden Kontext",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einsetzen visueller Hilfen",
+                "The new table is in the kitchen. The bedroom is next to the kitchen."
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "thematisches Spracherlebnis",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen ausgewählter Redemittel zur Realisierung der Sprachfunktion",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen zu",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB Me, my family and my friends",
+                    "LB My body and my clothes"
+                  ],
+                  "unterziele": [
+                    {
+                      "text": "Lage von Zimmern und Gegenständen",
+                      "empfehlungen": [
+                        "Where is your sister?"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Aufenthaltsort von Personen",
+                      "empfehlungen": [
+                        "She’s in the garden."
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Food and drink",
+          "lernziele": [
+            {
+              "text": "Übertragen von Hör- und Hör-/Seherfahrungen auf kommunikative Situationen zu Essen und Trinken",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis",
+                "Spielszene: In the kitchen/restaurant/snackbar.",
+                "Tischgespräche führen, Bestellungen aufgeben,"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "unterschiedliche Sprecher, Orte, Situationen",
+                  "empfehlungen": [
+                    "Preise erfragen",
+                    "Einstellen auf unterschiedliche Geräuschkulissen",
+                    "Höflichkeitsformen",
+                    "Einsetzen verbaler und nonverbaler Mittel"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Kommunikationsfähigkeit"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen bekannter und Kennen weiterer Bezeichnungen für Lebensmittel",
+              "operatoren": [],
+              "empfehlungen": [
+                "chants, songs",
+                "Erstellen von Rezeptbuch oder Speisekarte"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "thematisches Spracherlebnis",
+                  "empfehlungen": [
+                    "Differenzierungsmöglichkeiten durch Einsatz digitaler Medien bei der Gestaltung von Texten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von weiteren Bezeichnungen landestypischer Speisen und Getränke",
+              "operatoren": [],
+              "empfehlungen": [
+                "Projektarbeit/Gruppenarbeit: Herstellen von fruit salads, milk shakes"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen von Möglichkeiten der Organisation von Sprache",
+              "operatoren": [],
+              "empfehlungen": [
+                "Mindmap"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "landestypischen Besonderheiten",
+                  "empfehlungen": [
+                    "Einbringen individuell differenzierter Erfahrungen von Urlaubsreisen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "gesunder Ernährung",
+                  "empfehlungen": [
+                    "gemeinsames/individuelles Aufstellen eines abwechslungsreichen Essensplanes für einzelne Mahlzeiten/einen Tag/eine Woche",
+                    "Bezug zu Fastfood"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang"
+              ],
+              "verweise": [
+                "LB My body and my clothes",
+                "LB Let’s go shopping"
+              ],
+              "unterziele": [
+                {
+                  "text": "Wünschen, Bitten, Grüßen",
+                  "empfehlungen": [
+                    "szenisches Spiel /Dialog: In a snackbar"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Befinden und Gefühle ausdrücken",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorlieben und Abneigungen ausdrücken",
+                  "empfehlungen": [
+                    "My favourite drink is banana milk shake."
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Gesundheitserziehung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Let’s go shopping",
+          "lernziele": [
+            {
+              "text": "Übertragen von Möglichkeiten der Organisation von Sprache",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sortieren nach Bedeutsamkeit Wunschliste für Weihnachten, Geburtstag",
+                "Einsatz von Software und digitalen Lernprogrammen für die Arbeit in Gruppen/mit Partnern an Stationen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen von bekannten und Kennen weiterer Bezeichnungen für",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis",
+                "fantasy trip in ein Kaufhaus von London, Vielfalt des Angebotes; Anzeigen, Werbeartikel, Onlineauftritt eines Kaufhauses"
+              ],
+              "verweise": [
+                "LB My body and my clothes"
+              ],
+              "unterziele": [
+                {
+                  "text": "Bekleidungsstücke",
+                  "empfehlungen": [
+                    "Modenschau"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Spielsachen",
+                  "empfehlungen": [
+                    "Farben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Mengen und Preise",
+                  "empfehlungen": [
+                    "Herstellen von Preisschildern, Geld für Verkaufsspiele,"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Zahlenraum bis 100",
+                      "empfehlungen": [
+                        "eigene Zahlenspiele"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Übertragen von Hör- und Hör-/Seherfahrungen auf neue und erweiterte Situationen beim Einkaufen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einstellen auf Situationen, Partner, Orte, Anlässe"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Beginn und Abschluss einer mündlichen Kommunikation",
+                  "empfehlungen": [
+                    "Höflichkeitsformen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz",
+                    "Kommunikationsfähigkeit"
+                  ]
+                },
+                {
+                  "text": "Aufrechterhalten mündlicher Kommunikation",
+                  "empfehlungen": [
+                    "Beobachten und Einsetzen von Körpersprache"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang",
+                "Gruppenarbeit: Aufbauen kleiner Verkaufsstände",
+                "Differenzierung über Umsetzungsvarianten bzw. Aktion und Reaktion im Verkaufsgespräch"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen zu Preisen",
+                  "empfehlungen": [
+                    "Preisbenennungen, Preiszuordnungen"
+                  ],
+                  "verweise": [
+                    "MA, Kl. 4, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorschlagen/Wünschen",
+                  "empfehlungen": [
+                    "Would you like this pullover? Yes, I would.",
+                    "I’d like a pair of shoes."
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedauern/Ablehnen",
+                  "empfehlungen": [
+                    "Sorry, we haven’t got a football."
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden des erweiterten Zahlenraumes bis 100",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "At school",
+          "lernziele": [
+            {
+              "text": "Kennen von Bezeichnungen für",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Tagesabschnitte",
+                  "empfehlungen": [
+                    "in the morning"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schulfächer",
+                  "empfehlungen": [
+                    "meine/unsere Schule"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen von Bezeichnungen für",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "bekannte Einrichtungsgegenstände",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB At home"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "bekannte Schulsachen",
+                  "empfehlungen": [
+                    "Inhalt Schultasche, Ranzen oder Koffer"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wochentage",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Bezeichnungen für weitere Schulsachen und Einrichtungsgegenstände",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sportsachen, Zeichenmaterial"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen von Unterschieden und Ähnlichkeiten zwischen deutschen und britischen Schulen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Fächer, Tagesablauf, Schulleben, UniformOnlineauftritte englischsprachiger Schulen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "ausgewählte Aspekte",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung",
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen ausgewählter Formen des Erfragens und Angebens der Zeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "What’s the time, please?It’s nine twenty. It’s nine o’clock."
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "thematisches Spracherlebnis",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "MA, Kl. 4, LB 3"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Umzug, eine neue Klasse"
+              ],
+              "verweise": [
+                "LB Me, my family and my friends"
+              ],
+              "unterziele": [
+                {
+                  "text": "Begrüßen",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB My hobbies"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorstellen/Bekanntmachen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Befinden und Gefühle ausdrücken",
+                  "empfehlungen": [
+                    "I’m o.k./I’m not so well./I’m tired"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorschlagen/Wünschen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen",
+                  "empfehlungen": [
+                    "Hilfe anbieten/Hilfe suchen: May I help you?Could I have your pencil?"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedauern/Ablehnen",
+                  "empfehlungen": [
+                    "Sorry, I’m late."
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "My hobbies",
+          "lernziele": [
+            {
+              "text": "Kennen weiterer Bezeichnungen von Formen der Freizeitgestaltung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis",
+                "Anfertigen einer Bastelarbeit nach englischer Anleitung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Sportarten/Spiele",
+                  "empfehlungen": [
+                    "spezielle englische/amerikanische Sportarten: American football, cricket"
+                  ],
+                  "verweise": [
+                    "SPO, Kl. 3/4, LBW 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lesen/Mediennutzung",
+                  "empfehlungen": [
+                    "Kinderbücher in englischer Sprache",
+                    "Computerspiele, (Hör-)Bücher",
+                    "Onlineangebote für Kinder von Bildungseinrichtungen und Verlagen"
+                  ],
+                  "verweise": [
+                    "LBW An English children’s book"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "musisch-künstlerische Neigungen",
+                  "empfehlungen": [
+                    "ein Instrument spielen, fotografieren, zeichnen, basteln"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Möglichkeiten, sich in Medien über Freizeitgestaltungen im Zielsprachenland zu informieren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Informationen über typische Sportarten/Spiele suchen und finden",
+                "Internet"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Möglichkeiten, über Medien mit Schülern im Zielland zu kommunizieren",
+              "operatoren": [],
+              "empfehlungen": [
+                "E-Mail-Partnerschaften, gemeinsame Blogs,",
+                "Videoanrufe"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang",
+                "szenisches Gestalten, Dialoge",
+                "Differenzierung in Lerngruppen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vorlieben und Abneigungen ausdrücken",
+                  "empfehlungen": [
+                    "Ratespiele"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorschlagen/Wünschen",
+                  "empfehlungen": [
+                    "Would you like to play with me? Yes, I would."
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Erfahrungen beim Hör- und Hör-/Sehverstehen auf erweiterte kommunikative Situationen zur Freizeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Aufrechterhalten der Kommunikation"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Animals",
+          "lernziele": [
+            {
+              "text": "Beherrschen ausgewählter Bezeichnungen für Haus- und Bauernhoftiere und Kennen ausgewählter Bezeichnungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis",
+                "Einsatz von Weltkarte und Bildmaterial: Auffinden und Zuordnen von Lebensräumen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "für Tiere in freier Natur",
+                  "empfehlungen": [
+                    "vom Aussterben bedrohte Tiere"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "für Zootiere",
+                  "empfehlungen": [
+                    "Erweiterung Zirkus",
+                    "Geschichten, Lieder, Spiele"
+                  ],
+                  "verweise": [
+                    "LB Let’s go on a trip"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Möglichkeiten der Organisation von Sprache",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen von Möglichkeiten zur Beschreibung verschiedener Tiere und deren Lebensräume",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ratespiele unter Verwendung von erstellten Tiersteckbriefen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen von Erfahrungen beim Hör- und Hör-/ Sehverstehen auf das Erfassen eines Textinhaltes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Achten auf vertrautes Wortmaterial",
+                  "empfehlungen": [
+                    "gemeinsames Vor- und Nachlesen eines Textes in englischer Sprache"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erkennen von Schlüsselwörtern",
+                  "empfehlungen": [
+                    "Informationen über Lebensweise und Aussehen: Lexika, Internet"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vorlieben und Abneigungen ausdrücken",
+                  "empfehlungen": [
+                    "Befragungen von Mitschülern zu Tieren: Lieblingstiere"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen",
+                  "empfehlungen": [
+                    "im Zoo, im Park, auf Safari"
+                  ],
+                  "verweise": [
+                    "LB My body and my clothes",
+                    "LB My hobbies"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Haltung von Tieren",
+                  "empfehlungen": [
+                    "Verantwortung für Tiere sowie Natur und Umwelt"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Let’s go on a trip",
+          "lernziele": [
+            {
+              "text": "Kennen ausgewählter Bezeichnungen für",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Ausflugsziele",
+                  "empfehlungen": [
+                    "Klassenfotoausstellung: Ferienerlebnisse, Ausflugsmöglichkeiten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verkehrsmittel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sehenswürdigkeiten",
+                  "empfehlungen": [
+                    "Videosequenzen, Software",
+                    "Onlineangebote von Reiseveranstaltern"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen ausgewählter Sehenswürdigkeiten der britischen Hauptstadt London",
+              "operatoren": [],
+              "empfehlungen": [
+                "Video: Stadtrundfahrt durch London",
+                "Internetseiten mit touristischen Informationen zu"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "thematisches Spracherlebnis",
+                  "empfehlungen": [
+                    "London",
+                    "Werbung/Dokumentation: Ausflugsmöglichkeiten, Sehenswürdigkeiten, Stadtplan",
+                    "Arbeit in Lerngruppen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vorschlagen/Wünschen",
+                  "empfehlungen": [
+                    "Kaufwünsche, Ausflugsziele"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bitten/Bedanken",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen zu einem Ausflug",
+                  "empfehlungen": [
+                    "Fahrkartenkauf, Preisauskunft",
+                    "I’d like a ticket to London, please."
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorlieben und Abneigungen gegenüber Ausflugszielen ausdrücken",
+                  "empfehlungen": [
+                    "I like London. I like the river."
+                  ],
+                  "verweise": [
+                    "LB My hobbies"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Erfahrungen beim Hör- und Hör-/Sehverstehen auf kommunikative Situationen zum Thema Ausflug",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vorbereitung/Auswertung eines Ausfluges",
+                "Möglichkeit der Differenzierung durch Gebrauch der Vergangenheitsformen: I was in America. I went by airplane. I spent time in the snow."
+              ],
+              "verweise": [
+                "LB Me, my family and my friends",
+                "LB Around the year"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Around the year",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in weitere Feste und Ereignisse im Jahreskreis",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schätzen und Achten von kultureller Vielfalt und Traditionen: Valentine’s Day, Pancake Day, April"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "thematisches Spracherlebnis",
+                  "empfehlungen": [
+                    "Fool’s Day, Mother’s Day, Thanksgiving, Guy Fawkes Night, St. Patrick’s Day"
+                  ],
+                  "verweise": [
+                    "LB Food and drink",
+                    "RE/k, Kl. 4, LBW 2"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz",
+                    "Werteorientierung",
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Bezeichnungen für",
+              "operatoren": [],
+              "empfehlungen": [
+                "Angabe von Feiertagen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Ordnungszahlen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Datumsangaben",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen der Bezeichnungen für Wochentage, Monate, Jahreszeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen ausgewählter Redemittel zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen zu Festen",
+                  "empfehlungen": [
+                    "Zeitpunkt, Vorbereitungen"
+                  ],
+                  "verweise": [
+                    "LB Food and drink"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gratulieren",
+                  "empfehlungen": [
+                    "Glückwunschkarten zu bestimmten Anlässen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Formulieren einfacher Texte, Grüße und Wünsche nach Vorlage mündlich und schriftlich",
+                      "empfehlungen": [
+                        "erstellen: Valentinstag, Muttertag",
+                        "Weihnachtswunschzettel",
+                        "Abschreiben kurzer Textvorlagen, Einfügen von Bildern in passende Textvorlagen",
+                        "Arbeit am Computer und an digitalen Endgeräten"
+                      ],
+                      "verweise": [
+                        "DE, Kl. 4, LB Sprechen und Zuhören"
+                      ],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Medienbildung",
+                        "ästhetisches Empfinden"
+                      ]
+                    },
+                    {
+                      "text": "Vergleich von britischer und deutscher Tradition",
+                      "empfehlungen": [
+                        "Unterschiede in Bedeutsamkeit und Gestaltung von Grußkarten zu speziellen Anlässen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Erfahrungen beim Hör- und Hör-/Sehverstehen auf kommunikative Situationen zum Thema Feste und Feiern",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einsetzen verbaler und nonverbaler Mittel",
+                "Einstellen auf unterschiedliche Sprecher"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "My Portfolio",
+          "lernziele": [
+            {
+              "text": "Kennen von Formen der Dokumentation von Lernprozessen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Sprachenpass",
+                  "empfehlungen": [
+                    "Aktualisierung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sprachenbiografie",
+                  "empfehlungen": [
+                    "Aktualisierung und Gegenüberstellung der Sprachenbiografien Klassenstufen 3 und 4"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Dossier",
+                  "empfehlungen": [
+                    "selbstständiges Auswählen von ca.10 geeigneten Arbeiten für das Dossier"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in das Beschreiben von Lernfortschritten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einbeziehen von Möglichkeiten der Fremd- und Selbsteinschätzung",
+                "Vergleich Klassenstufen 3 und 4",
+                "Schätzen und Achten der Leistungen von Mitschülern",
+                "Arbeit in Lerngruppen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz",
+                "Sozialkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Let’s discover a new country",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in ein anderes Zielsprachenland und seine Kultur",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis",
+                "Nutzen traditioneller und digitaler Medien"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Landestypisches/Sitten/Bräuche/Feiertage",
+                  "empfehlungen": [
+                    "eigene Erfahrungen oder spezielle Gege-"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Hauptstadt/bedeutende Städte",
+                  "empfehlungen": [
+                    "benheiten der Klasse nutzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sehenswürdigkeiten",
+                  "empfehlungen": [
+                    "Projekt: landestypische Gerichte kochen, Feste traditionell feiern"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang",
+                "Rollenspiele, die auf landestypische Besonderheiten eingehen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen zu Ortsangaben",
+                  "empfehlungen": [
+                    "Wege durch ein Land"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorlieben und Abneigungen ausdrücken",
+                  "empfehlungen": [
+                    "Musical, Theater, Kino"
+                  ],
+                  "verweise": [
+                    "LB At home",
+                    "LB My hobbies"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Special activities in all seasons",
+          "lernziele": [
+            {
+              "text": "Kennen ausgewählter Aspekte der Jahreszeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis",
+                "Programm, Dekorieren des Schulhauses"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Pflanzen und Tiere",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB Animals"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Feiertage und Feste",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB Around the year",
+                    "LB Let’s go shopping"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Aktivitäten",
+                  "empfehlungen": [
+                    "Drachensteigen und Blättersammeln im Herbst"
+                  ],
+                  "verweise": [
+                    "LB My body and my clothes",
+                    "LB Hobbies"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Redemittel – s. Anhang",
+                "Erweitern des individuell differenzierten und des Klassenwortschatzes",
+                "Arbeiten in unterschiedlichen Lernergruppen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einholen, Weitergeben und Austauschen von Informationen zu entsprechenden Jahreszeiten",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB Around the year"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorlieben und Abneigungen ausdrücken, bezogen auf die Besonderheiten von Jahreszeiten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: An English children’s book",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in ein authentisches Kinderbuch",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausgangspunkt Spracherlebnis"
+              ],
+              "verweise": [
+                "LB My hobbies"
+              ],
+              "unterziele": [
+                {
+                  "text": "Handlungskern",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "ästhetisches Empfinden"
+                  ]
+                },
+                {
+                  "text": "Handlungsträger",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ort und Zeit der Handlung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Erfahrungen beim Hör- und Hör-/Sehverstehen zum Erschließen unbekannter Texte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einsatz authentischer Materialien: Videosequenz, Internet, Auszug aus Hörbuch, Film"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Achten auf Schlüsselwörter und vertrautes Wortmaterial",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen ausgewählter Schlüsselwörter und Wendungen aus dem Text auf das Darstellen des Handlungsverlaufes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erweitern von vertrautem Wortmaterial",
+                "stereotype sprachliche Wendungen in der Literatur: Once upon a time ..."
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

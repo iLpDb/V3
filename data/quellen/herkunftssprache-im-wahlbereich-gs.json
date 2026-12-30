@@ -1,0 +1,916 @@
+{
+  "quelldatei": "97.html",
+  "schulart": "Grundschule",
+  "fach": "Herkunftssprache im Wahlbereich",
+  "lehrplanId": "97",
+  "fassung": "2014/2019 Rahmenplan",
+  "abschnitte": [
+    {
+      "klassenstufe": "1/4",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln der Sprachfähigkeit",
+          "beschreibung": [
+            "Sprechen und Zuhören",
+            "entwickeln ihre Fähigkeit zum aktiven Zuhören,",
+            "entwickeln ihre Fähigkeit, Äußerungen weitgehend normgerecht zu artikulieren und zu intonieren,",
+            "nutzen ihr spontanes Mitteilungsbedürfnis und entwickeln ihre Ausdrucksfähigkeit in alltäglichen Situationen,",
+            "beachten Regeln für ein angemessenes Gesprächsverhalten im interkulturellen Vergleich,",
+            "entwickeln ihre Fähigkeit des zuhörerbezogenen Sprechens,",
+            "kennen verschiedene Formen des Informierens und können Informationen zusammenhängend wiedergeben,",
+            "entwickeln ihre Fähigkeit, vor einer Gruppe zu sprechen.",
+            "entwickeln ein individuelles Leseinteresse,",
+            "entwickeln ihre Lesesicherheit und -geläufigkeit,",
+            "kennen Texte unterschiedlicher Art,",
+            "erfassen Inhalte einfacher Texte verschiedener Textsorten in angemessener Zeit und können sie mit eigenen Worten wiedergeben,",
+            "kennen verschiedene Medienangebote in der Herkunftssprache.",
+            "entwickeln ihre Schreibsicherheit und -geläufigkeit und gestalten ihr Schriftbild nach formal-ästhetischen Aspekten,",
+            "entwickeln grundlegende schriftsprachliche Fähigkeiten,",
+            "erweitern ihren individuell differenzierten und themenbezogenen Wortschatz,",
+            "entwickeln ein grundlegendes Verständnis für Rechtschreibregeln,",
+            "schreiben kurze einfache Texte zu authentischen Anlässen,",
+            "erwerben erste Einsichten in Verbesserungsmöglichkeiten eigener Texte.",
+            "Die Schüler",
+            "Lesen",
+            "Die Schüler",
+            "Schreiben",
+            "Die Schüler"
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der interkulturellen und kommunikativen Handlungsfähigkeit",
+          "beschreibung": [
+            "Die Schüler",
+            "nehmen interkulturelle Vielfalt im Kontext ihrer Migrationssituation sowie unterschiedliche Normen, Werte und Sichtweisen wahr,",
+            "erwerben auf der Basis der eigenen Erfahrungswelt Wissen über ihre Herkunftsländer,",
+            "entdecken, dass es in unterschiedlichen sprachlich-kulturellen Kontexten unterschiedliche partner- und situationsbezogene Regeln gibt."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Reflexionsfähigkeit über Sprachen",
+          "beschreibung": [
+            "Die Schüler",
+            "entdecken und erkennen Auffälligkeiten, Gemeinsamkeiten und Unterschiede zwischen der deutschen Sprache und den Herkunftssprachen,",
+            "erwerben Wissen über die Form und Bedeutung von Wörtern sowie die Struktur von einfachen Sätzen und Texten."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von Strategien zum Erwerb und Gebrauch der Herkunftssprache",
+          "beschreibung": [
+            "Die Schüler",
+            "gebrauchen grundlegende Verfahren zum sinnverstehenden Lesen,",
+            "erwerben Strategien zur Überwindung von Verstehens- und Ausdrucksproblemen,",
+            "erwerben Strategien zum vergleichenden Betrachten der Herkunftssprache und der deutschen Sprache,",
+            "entwickeln ihre Fähigkeit, situativ angemessen zwischen der deutschen Sprache und der Herkunftssprache zu wechseln."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Sprachhandlungen und Themen",
+          "lernziele": [
+            {
+              "text": "Beherrschen von sprachlichen Mitteln zur Bewältigung von elementaren Alltagssituationen",
+              "operatoren": [],
+              "empfehlungen": [
+                "mündlich: grüßen, sich vorstellen, sich entschuldigen, bitten, danken, beglückwünschen, einladen",
+                "schriftlich: Einladung, Glückwunsch, Notiz, Brief",
+                "interkulturelle Aspekte einbeziehen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen von Gesprächsregeln im interkulturellen Vergleich",
+              "operatoren": [],
+              "empfehlungen": [
+                "Dialekte, Soziolekte, migrationsspezifische Varietäten wertschätzen und thematisieren"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "aufmerksam zuhören",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "gesprächsbereit sein",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "sich zu Wort melden",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "deutlich und normgerecht sprechen",
+                  "empfehlungen": [
+                    "auf migrationsbedingte phonetische Abweichungen eingehen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zusammenhängend sprechen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "ausreden lassen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Anrede- und Höflichkeitsformen verwenden",
+                  "empfehlungen": [
+                    "du – Sie"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen des Erzählens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erlebnisse, erfundene Geschichten und Nacherzählungen, Erzählimpulse geben, über die Umsetzung der Erzählabsicht reflektieren"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zuhör- und situationsbezogen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zusammenhängend",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Textmuster zum Erzählen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Aufbau",
+                  "empfehlungen": [
+                    "Texte strukturieren, Erzählgerüste anbieten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "sprachliche Ausdrucksmittel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Formen des Informierens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Informationen zu einem Thema einholen, eigene Notizen zulassen, Medien wie Fotos u. Ä. einbeziehen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Fragen stellen – Antworten geben",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Mitteilungen und Anweisungen verstehen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "anderen etwas erklären",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zusammenhängend Informationen wiedergeben",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "vor einer Gruppe sprechen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Wissen: Lernkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Anforderungen an das Beschreiben",
+              "operatoren": [],
+              "empfehlungen": [
+                "mündlich und schriftlich"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "adressaten- und situationsbezogen",
+                  "empfehlungen": [
+                    "Gegenstände, Lebewesen, Vorgänge"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Textmuster zum Beschreiben",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Aufbau",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "sprachliche Ausdrucksmittel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von sprachlichen Mitteln zu ausgewählten Themen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kenntnisse und Erfahrungen der Schüler einbeziehen, altersgerechten Wortschatz entwickeln"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "meine Familie, meine Freunde und ich",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "in der Schule",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "mein Körper, meine Kleidung und mein Befinden",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "SU, Kl. 1/2, LB 2",
+                    "SU, Kl. 3, LB 2",
+                    "SU, Kl. 4, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sport und Freizeit",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "die Natur im Laufe des Jahres",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Städte in den Herkunftsländern entdecken",
+                  "empfehlungen": [
+                    "ausgewählte Aspekte zur Stadt: Sehenswürdigkeiten, Lage, Klima, Geschichte"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Pflanzen und Tiere entdecken",
+                  "empfehlungen": [
+                    "Bezeichnungen typischer Pflanzen und Tiere in den Herkunftsländern, regionale Varianten zulassen"
+                  ],
+                  "verweise": [
+                    "SU, Kl. 1/2, LB 3",
+                    "SU, Kl. 3, LB 3",
+                    "SU, Kl. 4, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "aus der Märchen- und Sagenwelt der Herkunftsländer",
+                  "empfehlungen": [
+                    "kulturelle Hintergründe und Traditionen, Brauchtum, Familien- und Generationenverhältnisse, Anredeformen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedeutende Persönlichkeiten der Herkunftsländer",
+                  "empfehlungen": [
+                    "auf den historischen Kontext eingehen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Produkte der Herkunftsländer",
+                  "empfehlungen": [
+                    "Herstellungsprozess, Nutzung eines typischen Produktes"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Strategien zum Erwerb und Gebrauch der Herkunftssprache",
+          "lernziele": [
+            {
+              "text": "Beherrschen der Lesetechnik",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Analyse und Synthese",
+                  "empfehlungen": [
+                    "Laute, Schriftzeichen und Silben* weglassen, hinzufügen oder austauschen",
+                    "Aufbau von Wörtern und Silben beachten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lesen von Wörtern, Sätzen und Texten",
+                  "empfehlungen": [
+                    "differenzierte Textangebote in verschiedenen Schriftgrößen und Schriftarten nutzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Erfassen der Wortgestalt als Ganzes",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Wörter in Schreibrichtung aufbauen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "wort- und zeilenübergreifendes Lesen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "überschauendes Lesen von Wortgruppen",
+                      "empfehlungen": [
+                        "auf migrationsbedingte phonetische Abweichungen eingehen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Satzgrenzen und Satzintonation",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Vorlesen",
+                      "empfehlungen": [],
+                      "verweise": [
+                        "LB 4"
+                      ],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Wissen: Lernkompetenz"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen von Verfahren zum sinnverstehenden Lesen von Wörtern, Sätzen und Texten",
+              "operatoren": [],
+              "empfehlungen": [
+                "differenzierte Textangebote nutzen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wiedergeben des Textinhalts mit eigenen Worten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Austauschen über Gelesenes",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Thematisieren auftretender Verstehensschwierigkeiten",
+                  "empfehlungen": [
+                    "Klären von Rückfragen, Geben von sprachlicher Hilfe in der Erst- oder Zweitsprache"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Überprüfen des Gelesenen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Aufbauen von Leseerwartungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "lautes, leises und stilles Lesen",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB 4"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen einer Schreibschrift",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Erfassen von Formen und Verbindungen von Schriftzeichen*",
+                  "empfehlungen": [
+                    "individuelles und differenziertes Üben der Formen und Bewegungsabläufe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schreiben von Wörtern, Sätzen und Texten",
+                  "empfehlungen": [
+                    "Unterschiede zur Schulausgangsschrift beim lateinischen Alphabet beachten"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 1/2, LB Schriftspracherwerb"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "eigene kleine Texte für andere lesbar aufschreiben",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erkennen und Beheben individueller Schreibschwierigkeiten",
+                  "empfehlungen": [
+                    "Linkshändigkeit berücksichtigen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Entwickeln eines angemessenen Schreibtempos",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Wissen: Lernkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Strategien zur Überwindung von Ausdrucksproblemen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Umschreibungen, Eigenbildungen, Rückfragen sprachliche Hilfe in der Erst- oder Zweitsprache einfordern"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in formale Mittel zur Gestaltung eigener schriftlicher Arbeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Normen in den jeweiligen Herkunftsländern beachten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in den Umgang mit einem einbzw. zweisprachigen Wörterbuch",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Aufbau",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Suchhilfen",
+                  "empfehlungen": [
+                    "mit Verwendungsmöglichkeiten und Hinweisen im Wörterbuch bekannt machen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Aufsuchen von Wörtern",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Aufbau und Regeln des Sprachsystems",
+          "lernziele": [
+            {
+              "text": "Beherrschen des Aufbaus der Schriftsprache",
+              "operatoren": [],
+              "empfehlungen": [
+                "in Abhängigkeit vom erreichten Stand",
+                "Alphabetisierung in der Herkunftssprache kontrastiv und parallel zur deutschen Sprache"
+              ],
+              "verweise": [
+                "DE, Kl. 1/2, LB Schriftspracherwerb",
+                "OS, DaZ, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Laute und Lautkomplexe",
+                  "empfehlungen": [
+                    "Lautieren, Zerlegen von Wörtern* und Zeichen*",
+                    "Lautpositionen im Wort und in der Silbe bestimmen",
+                    "Lautqualitäten erkennen und unterscheiden"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Tonmarkierungen*",
+                  "empfehlungen": [
+                    "in Verbindung mit Schrift- bzw. Tonzeichen*"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schriftzeichen und Zeichenfolgen",
+                  "empfehlungen": [
+                    "Zeichenformen zeigen und benennen",
+                    "Druck- in Schreibschrift übertragen",
+                    "Varianten der Schreibschrift erkennen",
+                    "häufige Zeichenfolgen erkennen",
+                    "Grundstriche, Strichfolge, Strichzahl, Proportionen, Radikale*"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Laut-Schriftzeichen-Beziehungen",
+                  "empfehlungen": [
+                    "Laute und Schriftzeichen zuordnen",
+                    "Zeichenfolgen klanglich erschließen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Selbst-, Mit-, Zwielaute*",
+                  "empfehlungen": [
+                    "Abweichungen von der elementaren Laut-Schriftzeichen-Zuordnung* erkennen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wörter",
+                  "empfehlungen": [
+                    "in Wortbausteine und Silben gliedern",
+                    "ein Gespür für normrichtiges Schreiben entwickeln",
+                    "wichtige Radikale* berücksichtigen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "das Alphabet als Ordnungssystem",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB 2"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen elementarer Rechtschreibregeln",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "auf der Laut- und Buchstabenebene*",
+                  "empfehlungen": [
+                    "am Beispiel von Abweichungen der elementaren Laut-Schriftzeichen-Zuordnung*"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "auf der Wortebene",
+                  "empfehlungen": [
+                    "am Beispiel von Großschreibung, Wortbausteinen, Flexionsformen*"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "auf der Satzebene",
+                  "empfehlungen": [
+                    "am Beispiel von Großschreibung von Satzanfängen, Interpunktion∗"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der wichtigsten Wortarten und ihrer allgemeinen Merkmale",
+              "operatoren": [],
+              "empfehlungen": [
+                "Merkmale im kommunikativen Kontext entdecken",
+                "Gespür für die allgemeinen Merkmale der Wortarten entwickeln",
+                "eigene Bezeichnungen zur Begriffserklärung zulassen"
+              ],
+              "verweise": [
+                "OS, DaZ, LB 2",
+                "DE, Kl. 1/2, LB Sprache untersuchen"
+              ],
+              "unterziele": [
+                {
+                  "text": "Verb",
+                  "empfehlungen": [
+                    "Tätigkeiten, Vorgänge benennen Grundform/Personalform*"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Substantiv",
+                  "empfehlungen": [
+                    "Menschen, Tiere, Pflanzen, Gegenstände benennen",
+                    "Groß- und Kleinschreibung beachten",
+                    "Genus*, Singular, Dual*, Plural"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Adjektiv",
+                  "empfehlungen": [
+                    "Eigenschaften kennzeichnen",
+                    "Steigerung",
+                    "Vokalharmonie beachten*"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in weitere Wortarten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gespür für die allgemeinen Merkmale der Wortarten entwickeln"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Artikel*",
+                  "empfehlungen": [
+                    "als Begleiter des Substantivs"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Personalpronomen",
+                  "empfehlungen": [
+                    "als Ersatz für Substantive"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zahlwörter*",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "eine weitere für die Herkunftssprachen wichtige Wortart",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Formen der Wortschatzerweiterung",
+              "operatoren": [],
+              "empfehlungen": [
+                "unterschiedliche Wortbedeutungen bei ähnlich lautenden Wörtern in verschiedenen Sprachen bewusstmachen: „falsche Freunde“",
+                "positiver Umgang mit Code switching und Eigenbildungen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wortfamilie",
+                  "empfehlungen": [
+                    "Prinzip der Stammschreibung erkennen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wortfeld",
+                  "empfehlungen": [
+                    "andere Ausdrücke für einen Begriff suchen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bilden von Oberbegriffen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Entschlüsseln mehrdeutiger Wörter",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in eine wichtige Form der Wortbildung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammensetzung und Ableitung* in Wortbausteine* gliedern"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen von Satzarten und -funktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Aussage, Frage, Aufforderung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in den unterschiedlichen Satzbau in den Herkunftssprachen und der deutschen Sprache",
+              "operatoren": [],
+              "empfehlungen": [
+                "Reihenfolge von Subjekt, Prädikat und Ergänzung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Umgang mit Texten und Medien",
+          "lernziele": [
+            {
+              "text": "Kennen unterschiedlicher Textsorten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Sachtexte",
+                  "empfehlungen": [
+                    "Tafelbilder, Notizen, Handlungsanweisungen, Zeitschriftenbeiträge"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "literarische Texte",
+                  "empfehlungen": [
+                    "Erzählungen, Märchen, Sagen, Kinderbücher, Gedichte, Comics"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "ästhetisches Empfinden"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen unterschiedlicher Medien",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "auditive Medien",
+                  "empfehlungen": [
+                    "Lieder, Hörbücher, Hörspiele"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "audiovisuelle Medien",
+                  "empfehlungen": [
+                    "Filme"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

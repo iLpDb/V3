@@ -1,0 +1,1035 @@
+{
+  "quelldatei": "82.html",
+  "schulart": "Grundschule",
+  "fach": "Jüdische Religion",
+  "lehrplanId": "82",
+  "fassung": "2019",
+  "abschnitte": [
+    {
+      "klassenstufe": "1/2",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Tora",
+          "lernziele": [
+            {
+              "text": "Kennen von Beriat ha‘Olam",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erzählungen der Tora und rabbinische Auslegungen hören und erzählenBereschit 1 und 2 Bildercollage"
+              ],
+              "verweise": [
+                "DE, Kl. 1/2, LB Sprechen und Zuhören",
+                "KU, Kl. 1/2, LBW 3"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Geschichte Mabul und deren Symbole",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bereschit 6 und 7,",
+                "Mahnung zur Umkehr, Scheitern, Fürsorge",
+                "szenisches Gestalten"
+              ],
+              "verweise": [
+                "KU, Kl. 1/2, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Taube",
+                  "empfehlungen": [
+                    "Symbolverständnis",
+                    "Neuanfang, Frieden"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Regenbogen",
+                  "empfehlungen": [
+                    "Zeichen des Bundes, Zeichen der Mahnung",
+                    "Regenbogen memorieren, tanzen, legen"
+                  ],
+                  "verweise": [
+                    "RE/e, Kl. 1/2, LB 2",
+                    "RE/k, Kl. 1/2, LB 2"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Erzählungen über die Urväter und Urmütter unter dem Aspekt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erzählungen der Tora und rabbinische Auslegungen hören und erzählen",
+                "Awraham/Sara, Jizchak/Riwka und Ja’akow/Rachel und Lea"
+              ],
+              "verweise": [
+                "DE, Kl. 1/2, LB Sprechen und Zuhören"
+              ],
+              "unterziele": [
+                {
+                  "text": "des Glaubens",
+                  "empfehlungen": [
+                    "Vertrauen in G-tt, Opferung Isaaks"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "des versprochenen Landes",
+                  "empfehlungen": [
+                    "Das Versprechen G-ttes an Awraham und Sara",
+                    "Nachdenken über die Problematik der Aus- und Einwanderung",
+                    "Wanderungserfahrungen, Umzug, Neuanfang in der eigenen Biografie",
+                    "Rollenspiele, Episoden zeichnen",
+                    "eigene Familiengeschichten erzählen"
+                  ],
+                  "verweise": [
+                    "RE/e, Kl. 1/2, LB 2",
+                    "RE/k, Kl. 1/2"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung",
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen des Aspektes Vertrauen in den Erzählungen von den Urvätern und Urmüttern auf die eigenen Lebenserfahrungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bedeutung von Vertrauen im Alltag",
+                "Vertrauensmissbrauch in Familie und Schule",
+                "Ausdrucksformen für Vertrauen: Gesten, Vertrauensspiele"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Jüdischer Jahreszyklus",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Zeiteinteilung in der jüdischen Religion",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zeitverständnis"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Tag und Nacht",
+                  "empfehlungen": [
+                    "Unterschied zur Zeitrechnung in Europa, in der Umwelt"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umgang mit der Zeit",
+                  "empfehlungen": [
+                    "Bereschit 2, 1-3Arbeiten und Ruhen"
+                  ],
+                  "verweise": [
+                    "RE/e, Kl. 4, LB 1",
+                    "LB 4",
+                    "SU, Kl. 1/2, LB 5"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in den jüdischen Kalender",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenhang von Monaten und Festen",
+                "Klassenkalender gestalten",
+                "Feiertage in den Klassenkalender eintragen",
+                "Monatsnamen auf Hebräisch lesen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Feiertage und ihre Symbole",
+              "operatoren": [],
+              "empfehlungen": [
+                "Geschichten erzählen, Rollenspiele, Lieder Bezug zur Lebenswirklichkeit der Schüler Stationenlernen",
+                "Empathie und Perspektivenwechsel"
+              ],
+              "verweise": [
+                "LBW 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Rosch haSchana",
+                  "empfehlungen": [
+                    "Jahresanfang",
+                    "aus Fehlern des vergangenen Jahres lernen",
+                    "Apfel mit Honig, Schofar",
+                    "Lied: BeRosch haSchana jikatewun"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Jom Kippur",
+                  "empfehlungen": [
+                    "bereuen, sich entschuldigen, Wiedergutmachen",
+                    "Lied: Awinu Malkenu",
+                    "Rollenspiele"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sukkot",
+                  "empfehlungen": [
+                    "Schutz G-ttes, Danken, Erinnern",
+                    "Schmuck für die Sukka herstellen",
+                    "Lied: Wessamachta beChagecha"
+                  ],
+                  "verweise": [
+                    "LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Simchat Tora",
+                  "empfehlungen": [
+                    "Toralesung als Bestandteil des G-ttesdienstes, Ende und Wiederbeginn",
+                    "Fähnchen basteln, die Chuppa nachbilden oder malen",
+                    "Lied: Sissu wessimchu"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Chanukka",
+                  "empfehlungen": [
+                    "Chanukka-Geschichte, Chanukka-Leuchter jüdische Eigenständigkeit",
+                    "Lied: Ner li / Sewiwon / Maos Zur jeschuati"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Purim",
+                  "empfehlungen": [
+                    "Purim-Geschichte, Einheit und Freundschaft, Purim als Symbol",
+                    "Schenken als Zeichen der Verbindung der Menschen untereinander, Fürsorge für die Schwachen",
+                    "Schenken in der Klasse",
+                    "Brauchtum: Ratschen, Verkleidung, Hamantaschen, Mischlo’ach Manot",
+                    "Lied: Chag Purim"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Pessach",
+                  "empfehlungen": [
+                    "Befreiung",
+                    "Auszug aus Ägypten, Mazza, Sederabend",
+                    "Lied: Ma Nischtana"
+                  ],
+                  "verweise": [
+                    "LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schawu‘ot",
+                  "empfehlungen": [
+                    "Tora-Gebung, Asseret haDibrot",
+                    "Lied: Tora ziwa lanu Mosche"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Verantwortliches Handeln",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse der Mizwot von der Nächstenliebe und der Gastfreundschaft auf die eigene Lebenswirklichkeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Mizwa: Weahawta leRe‘acha kamocha",
+                "Wajikra 19,18",
+                "Geschichte von den zwei Brüdern",
+                "Hachnassat Orechim, Mizwa: Dewarim 13,5; 28,9 bT Sota 14a",
+                "Geschichten: Riwka und Elieser, Bereschit 24,15 ff; Awraham und die drei Fremden, Bereschit 18,1 ff",
+                "von eigenen Beispielen der Nächstenliebe und der Gastfreundschaft berichten",
+                "Umgang mit fremden Kindern in der Klasse, in der Nachbarschaft, in der Gemeinde",
+                "Bibliodrama"
+              ],
+              "verweise": [
+                "LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Nächstenliebe und Gastfreundschaft im Christentum und Islam",
+              "operatoren": [],
+              "empfehlungen": [
+                "Nächstenliebe: Mt 5, 43-48; Lk 10, 25-37",
+                "Gastfreundschaft: Röm 12, 13",
+                "Umgang mit Waisen und Bettlern: Sure 93 Goldene Regel"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Schabbat",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Bedeutung des Schabbats für das Zusammenleben der Menschen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bereschit 2, 1-3. Schöpfungstag, Vollkommenheit, Ruhetag"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der wesentlichen Mizwot des Schabbats",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schemot 20, 8-12, Schabbatritual und -tisch darstellen",
+                "hebräische Begriffe einführen: Hawdala"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Kabbalat Schabbat",
+              "operatoren": [],
+              "empfehlungen": [
+                "Geschichten von Schabbat erzählen",
+                "Die zweite Seele: bTJom tow 16a",
+                "Das Schabbat-Gewürz: bTSchabb 119a",
+                "Die zwei Schabbat-Engel: bTSchabb 119b"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Familie",
+          "lernziele": [
+            {
+              "text": "Kennen der Bedeutung der Familie",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriffsverständnis"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Gemeinschaft",
+                  "empfehlungen": [
+                    "Kibud Aw wa‘Em"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Tradition",
+                  "empfehlungen": [
+                    "Rolle und Aufgaben der Eltern an verschiedenen Feiertagen",
+                    "Rollenspiele, Erzählungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Tu biSchwat",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Bedeutung und Symbolik von Tu biSchwat",
+              "operatoren": [],
+              "empfehlungen": [
+                "Umwelt, Natur, Neujahr der Bäume, Lebensfreude",
+                "Bräuche: 7 Arten zu Essen , 15 Baum-Früchte dekorieren",
+                "eigene Erfahrungen thematisieren",
+                "Geschichten erzählen",
+                "Lied: HaSchkedia porachat"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Jüdische Lieder I",
+          "lernziele": [
+            {
+              "text": "Kennen von Liedern",
+              "operatoren": [],
+              "empfehlungen": [
+                "Singen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "des Kabbalat Schabbat",
+                  "empfehlungen": [
+                    "Lecha dodi, Schabbat Schalom (9./10.), HaJom Jom schischi, Schalom alechem, Kiddusch am Freitagabend"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "aus der Tora",
+                  "empfehlungen": [
+                    "Ma Towu, 1. Abschnitt Schema"
+                  ],
+                  "verweise": [
+                    "MU, Kl. 1/2, LB 4"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Jüdische Lieder II",
+          "lernziele": [
+            {
+              "text": "Kennen von Liedern",
+              "operatoren": [],
+              "empfehlungen": [
+                "Singen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "aus den Psalmen",
+                  "empfehlungen": [
+                    "Mi ha-Isch, Essa Einai, Jissmechu haSchamajim, Ps. 150 Haleluja, Hine ma tow"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "der Rabbiner",
+                  "empfehlungen": [
+                    "Mitzwa gedola, Jigdal, Adon Olam, Elokaj Neschama"
+                  ],
+                  "verweise": [
+                    "MU, Kl. 1/2, LB 4"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 5: Erzählungen aus dem Talmud",
+          "lernziele": [
+            {
+              "text": "Kennen von Erzählungen aus dem Talmud über",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriffsklärung,",
+                "hören und nacherzählen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "die Familie",
+                  "empfehlungen": [
+                    "bT Taanit 24b-25a, bT Ketubot 62b"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "den Schabbat",
+                  "empfehlungen": [
+                    "bT Schabbat 119a, bT Schabbat 119b"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "3/4",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Tora",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in den Aufbau und wesentliche Inhalte der Tora",
+              "operatoren": [],
+              "empfehlungen": [
+                "Inhaltsangabe, die hebräischen Namen der fünf Bücher der Tora"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Erzählungen von Josef im Blick auf die Beziehung zum Vater und den Geschwistern",
+              "operatoren": [],
+              "empfehlungen": [
+                "Konkurrenz um Anerkennung der Vaterliebe, Geschwisterneid, Auswirkungen des Geschwisterkonflikts, Versöhnung in der Familie, Wahrheit oder Frieden",
+                "eigene Erfahrungen im Umgang mit Konflikten",
+                "Bereschit 37-50"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen der Erzählungen von Mosche",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erzählungen der Tora und rabbinische Auslegungen",
+                "Schemot 1-3,13-15"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Leben in der Sklaverei",
+                  "empfehlungen": [
+                    "Errettung als Kind, steht den Unterdrückten bei"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Berufung",
+                  "empfehlungen": [
+                    "Beauftragung zur Führung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Auszug aus Ägypten",
+                  "empfehlungen": [
+                    "Befreiung aus der Sklaverei, Pessach"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Geschichte der Übergabe der Matan Tora",
+              "operatoren": [],
+              "empfehlungen": [
+                "rabbinische Auslegungen: Schemot Rabba, Par. Jitro",
+                "Asseret haDibrot"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen der Geschichte über Egel haSahaw auf die eigene Lebenswirklichkeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Das Zerbrechen der Tafeln",
+                "Das Gebet von Mosche",
+                "aktuelle Bezüge herstellen: Markenmode, Handy, Idole in Film und Sport/Fußball",
+                "Verlieren lernen, Umgang mit Misserfolg"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Grundregeln von Kaschrut",
+              "operatoren": [],
+              "empfehlungen": [
+                "Waijkra 11,1-17, Dewarim 14,3-21"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Bedeutung von Erez Jissrael für die Juden",
+              "operatoren": [],
+              "empfehlungen": [
+                "Versprechen an Awraham und Mosche",
+                "Eroberung durch Jehoschu’a bin Nun",
+                "geographische Lage, Landkarte",
+                "1948 Staat Israel: Heimstätte aller Juden",
+                "Jom Ha‘Azma’ut",
+                "Fahne; Nationalhymne HaTikwa, Wappen"
+              ],
+              "verweise": [
+                "LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Jüdischer Jahreszyklus",
+          "lernziele": [
+            {
+              "text": "Kennen des Unterschieds von gregorianischem und jüdischem Kalender",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sonnen- und Mondkalender",
+                "Jahreszeiten und Monate im Sonnen- und im Mondjahr",
+                "Notwendigkeit von Schaltjahren"
+              ],
+              "verweise": [
+                "MA, Kl. 4, LB 3",
+                "SU, Kl. 4, LBW 3"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen der Kenntnisse über die Festtagspraxis und der Bedeutung der Schalosch Regalim auf die eigene Lebenswirklichkeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Pessach, Schawu‘ot, Sukkot",
+                "Wortbedeutungen der Pilgerfeste",
+                "verschiedene Ursprünge der Feste",
+                "Pessach: Freiheit, Geschichte und Zukunft",
+                "Mizwa Koscher lePessach, Erew Pessach, Elemente des Sederabends, Textstellen aus Haggada schel Pessach singen und lesen",
+                "Schawu’ot, Tora-Gebung, Erntedank",
+                "Häuser und Synagogen mit grünen Zweigen und Blumen schmücken, Chalawi vorbereiten und essen, Tora in der Nacht lernen",
+                "Sukkot: Erfahren des Lebens im Provisorium, eigenes Wohlergehen spüren und schätzen Feststrauß als Symbol der Vielfalt der Gesellschaft",
+                "hebräische Lesefähigkeit"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Verantwortliches Handeln",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zur Verantwortung des Menschen für die Natur und die Tiere anhand ausgewählter Torastellen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Dewarim 20,19-20: Schutz der Bäume im Krieg, Ökologie, Tu biSchwat",
+                "Torastellen zum Tierschutz: Dewarim 22,6-7,10; 25,4; Wajikra 22,28",
+                "Achtsamkeit, Mitgefühl und Fürsorge für die Tiere",
+                "Artenerhalt",
+                "Biodiversität",
+                "Mizwot: Bal Taschchit",
+                "Haltung der Achtsamkeit",
+                "Plakate erstellen"
+              ],
+              "verweise": [
+                "SU, Kl. 4, LB 3",
+                "SU, Kl. 4, LBW 2",
+                "SPO, Kl. 1/2, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Kennen der Bedeutung von Mizwot für das Zusammenleben der Menschen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriffsverständnis",
+                "Zusammenhang von Mizwot und Werten",
+                "gutes Handeln"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Zedaka und Chessed",
+                  "empfehlungen": [
+                    "Unterschied von Zedaka und Chessed",
+                    "Wohltätigkeit, Schutz des Fremden, Pe’a-Gebot",
+                    "jüdische Wohltätigkeitsorganisationen",
+                    "Bikur Cholim, Mitzvah Day Deutschland",
+                    "Hachnassat Orechim"
+                  ],
+                  "verweise": [
+                    "ETH, Kl. 4, LB 3"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung",
+                    "Sozialkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Laschon haRa als Beispiel für die Bedeutung des Redens für das Miteinander der Menschen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kamza und Bar-Kamza: bTGit 55b-56a",
+                "Verleumdung: Pirkej Awot 3,13;2,16",
+                "Erfahrung und Umgang mit Mobbing im Schulalltag und im digitalen Raum"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Übertragen der Bedeutung der Bräuche von Rosch haSchana zur Versöhnung auf die eigene Lebenspraxis",
+              "operatoren": [],
+              "empfehlungen": [
+                "Was ist Versöhnung?",
+                "Gebete der Neujahrstage",
+                "Schofar",
+                "Taschlich"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Religion des Christentums und des Islams",
+              "operatoren": [],
+              "empfehlungen": [
+                "Christentum: Jesus, Bibel, Kirche, Feste",
+                "Islam: Mohamed, Koran, Moschee, Feste",
+                "Berichten eigener Erlebnisse mit Christen und Muslimen",
+                "Christentum und Islam im Kinderbuch",
+                "Internetrecherche"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "T e fillla",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Arten und Bedeutung der Tefilla",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lob, Bitte, Dank",
+                "Begründung bTBer 26b, (Ps. 145) bTBer 4b"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen das Schema Jissrael",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lesen auf Hebräisch"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Berachot vor und nach dem Essen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erste drei Segenssprüche der Amida",
+                "Bitten für sich und andere",
+                "hervorgehobene Bedeutung des Dankens",
+                "Lesen und Singen auf Hebräisch"
+              ],
+              "verweise": [
+                "LBW 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Kabbalat Schabbat",
+              "operatoren": [],
+              "empfehlungen": [
+                "Besuch einer Synagoge"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Synagoge",
+          "lernziele": [
+            {
+              "text": "Kennen der Synagoge als Versammlungs- und Gebetsort",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bet Knesset"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Aufbau",
+                  "empfehlungen": [
+                    "Stiftszelt, Tempel, Synagoge, Richtung Jerusalem",
+                    "Raumwahrnehmung : Modell erstellen 3D-Animation",
+                    "Internetrecherche"
+                  ],
+                  "verweise": [
+                    "KU, Kl. 1/2, LB 2",
+                    "MA, Kl. 1/2, LBW 4"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                },
+                {
+                  "text": "Gegenstände",
+                  "empfehlungen": [
+                    "Bima, Aron haKodesch, Amud, Ner Tamid",
+                    "Stationenlernen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in den Ablauf des G-ttesdienstes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Toralesung, Torarolle, Wochenabschnitt, Siddur",
+                "Schacharit, Mincha, Ma‘ariw"
+              ],
+              "verweise": [
+                "LB 4"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: B e rachot",
+          "lernziele": [
+            {
+              "text": "Anwenden der Berachot auf den Alltag",
+              "operatoren": [],
+              "empfehlungen": [
+                "Besondere Berachot",
+                "„Schehechejanu“ bei Feiertagen oder Anziehen von neuer Kleidung",
+                "beim Hören guter/schlechter Nachricht",
+                "beim Anblick des Regenbogens",
+                "Erfüllen der Mizwot",
+                "Lob und Dank"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Erzählungen aus dem Talmud",
+          "lernziele": [
+            {
+              "text": "Kennen von Erzählungen aus dem Talmud zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Chessed",
+                  "empfehlungen": [
+                    "Hillels Frau und der Bettler: Massechet Derech Erez 6"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Mensch und Tier",
+                  "empfehlungen": [
+                    "Die fromme Kuh: Pesikta Rabbati, 14",
+                    "Nacherzählen, Rollenspiel, Bildergeschichten"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung",
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Jüdische Gemeinde",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Jüdische Gemeinde als religiöser und kultureller Mittelpunkt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Teilnahme an Tefilla, Minjan, Seder-Abend, Besuch der Sukka",
+                "Unterricht",
+                "Sozialfürsorge",
+                "Chewra Kadischa, Bestattungen und Trauerfürsorge",
+                "Veranstaltungen, Konzerte"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Rabbiner",
+          "lernziele": [
+            {
+              "text": "Kennen der Bedeutung des Rabbiners",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lehren, Vorbeten, Seelsorge, Öffentlichkeitsarbeit, Kaschrutaufsicht",
+                "Interview, Chatten mit einem Rabbiner"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 5: Jerusalem",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Bedeutung der Stadt Jerusalem",
+              "operatoren": [],
+              "empfehlungen": [
+                "Akedat Jizchak, Morija/Har haBajit",
+                "Erzählung von Har Zion",
+                "Tempel, Klagemauer als Symbol des Judentums",
+                "Zion",
+                "Film, Video, Lieder, 3D-Animation"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 6: Die drei monotheistischen Weltreligionen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Gemeinsamkeiten und Unterschiede der drei monotheistischen Religionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verbindendes und das Unterscheidendes benennen",
+                "Glaube an einen G-tt",
+                "Offenbarung, G-tt spricht zu den Menschen",
+                "Awraham",
+                "Jerusalem als heilige Stadt",
+                "Gebote, Speisevorschriften, Heilige Schriften",
+                "friedliches und gerechtes Miteinander",
+                "Arbeit an Stationen"
+              ],
+              "verweise": [
+                "RE/e, Kl. 4, LBW 5",
+                "RE/k, Kl. 3, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

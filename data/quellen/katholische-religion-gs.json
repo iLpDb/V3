@@ -1,0 +1,2322 @@
+{
+  "quelldatei": "87.html",
+  "schulart": "Grundschule",
+  "fach": "Katholische Religion",
+  "lehrplanId": "87",
+  "fassung": "2004/2009/2019",
+  "abschnitte": [
+    {
+      "klassenstufe": "1/2",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Ziele",
+          "beschreibung": [
+            "In einem vertrauensvollen dialogischen Miteinander lernen sich die Schüler als eigenständige Persönlichkeiten mit individuellen Fähigkeiten und religiösen Vorerfahrungen kennen. Sie entwickeln ein Bewusstsein der Zugehörigkeit zu einer Gemeinschaft und kennen deren schützende Funktion. In der Auseinandersetzung mit menschlichen Grunderfahrungen lernen sie eigene Gefühle zu beschreiben, Bedürfnisse und Wünsche auszudrücken und beides bei anderen wertzuschätzen. Im selbstständigen, kritischen Entwickeln von Möglichkeiten des Umgangs mit Leid, Enttäuschung und Traurigkeit werden sie ermutigt, die Zusage der Nähe und Liebe Gottes als weitere Möglichkeit zu entdecken, in ihrer Lebensgeschichte Geborgenheit und Beistand zu erfahren. Sie erleben dabei, wie sich christlicher Glaube als Lebensfreude und Lebensbejahung äußert.",
+            "Die Schüler gewinnen Einblick in Stilleübungen und meditative Methoden. Sie lernen Aspekte der Schöpfung mehrperspektivisch wahrzunehmen und erweitern ihre Sprach- und Symbolfähigkeit. Sie entwickeln Ansätze eigener Spiritualität und werden ermutigt, diese auszudrücken. Sie stellen existenzielle Fragen nach dem Ich und dem Wir, nach Welt, Sinn und Gott. Sie werden sich ihrer Gottes- und Weltbildvorstellungen ansatzweise bewusst und erweitern diese.",
+            "Die Schüler lernen Jesus von Nazaret im Kontext seiner Zeit kennen und wissen beispielhaft, wie in seinem Wirken und Reden Gottes Liebe zu den Menschen sichtbar wird. Sie werden ermutigt, die Qualität dieser Zusage kritisch in die eigene Lebensdeutung einzubeziehen. Sie kennen alttestamentliche Beispiele dafür, wie das Leben von Menschen trotz Zweifeln im Vertrauen auf die Nähe und den Beistand Gottes gelingen kann.",
+            "Die Schüler kennen ausgewählte Festtraditionen und Brauchtümer des Kirchenjahres und verbinden eigene Erfahrungen mit Festtraditionen in Kirche und Gemeinde. Sie lernen die Bedeutung der Kirche und zentraler Ausstattungsgegenstände des Kirchenraumes kennen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Miteinander leben",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Leben in Gemeinschaft",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vorstellungs- und Kennenlernspiele"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Ich und die eigenen Fähigkeiten",
+                  "empfehlungen": [
+                    "gemeinsame Aktivitäten und Rituale"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "andere Kinder in der Lerngruppe",
+                  "empfehlungen": [
+                    "Familie, Freunde, Gemeinde, Sportverein"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedeutung der Aussage „Wir gehören zusammen“ in der Religionsgruppe",
+                  "empfehlungen": [
+                    "Gemeinschaft erfahren: singen, die Hände reichen, spielen, zuhören, ein Fest feiern",
+                    "Bedeutung von Regeln für ein friedliches Miteinander",
+                    "Interaktionsspiele, sich gegenseitig helfen, Misereor, Kinderaktionen"
+                  ],
+                  "verweise": [
+                    "LB 3",
+                    "RE/e, Kl. 1/2, LB 1",
+                    "ETH, Kl. 1/2, LB 2",
+                    "DE, Kl. 1/2, LB Sprechen und Zuhören",
+                    "SU, Kl. 1/2, LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz",
+                    "Werteorientierung",
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Freude und Leid und anderen Gefühlen/Befindlichkeiten bei sich und anderen",
+              "operatoren": [],
+              "empfehlungen": [
+                "verschiedene Gefühls- und Bedürfnissituationen wahrnehmen und zum Ausdruck bringen",
+                "Tanz, Rhythmusinstrumente, Pantomime, szenisches Darstellen, Basteln von Freud-Leid-Gesicht"
+              ],
+              "verweise": [
+                "RE/e, Kl. 1/2, LB 1",
+                "DE, Kl. 1/2, LB Sprechen und Zuhören",
+                "MU, Kl. 1/2, LB 3"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen von Möglichkeiten, selbst Trost zu finden und andere zu trösten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Fragen: Was tue ich, wenn ich traurig bin? Was tue ich, wenn andere traurig sind? Was tue ich, wenn ich enttäuscht bin? Wie geht es mir, wenn ich getröstet werde?",
+                "Trosterfahrungen",
+                "Rollenspiel, Pantomime, Erzählungen",
+                "Gott als Tröster thematisieren (Ps 23,1-4; Jes 66,13)"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in religiöse Vorerfahrungen in der Lerngruppe",
+              "operatoren": [],
+              "empfehlungen": [
+                "von eigenen Erfahrungen mit Religion und Kirche erzählen: aus Familie, Wohnort, Urlaub",
+                "Fragerunde, ob die Kinder schon einmal von Gott gehört haben, ob sie schon einmal gebetet haben, was sie über Weihnachten/Ostern wissen",
+                "Gegenstände/ Fotos mit religiösem Hintergrund mitbringen, etwas dazu erzählen und eine Ausstellung im Klassenraum gestalten",
+                "nach Gemeinsamkeiten und Unterschieden der religionsbezogenen Erfahrungen und Interessen der Kinder fragen"
+              ],
+              "verweise": [
+                "RE/e, Kl. 1/2, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen der Zugehörigkeit/Nichtzugehörigkeit zu einer Religionsgemeinschaft als Aspekte der eigenen Herkunft/Lebenswelt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kinder fragen ihre Eltern, Großeltern und andere Verwandte, ob sie einer Kirche angehören und erzählen davon.",
+                "Kinder erfragen zu Hause, ob sie getauft worden sind und erzählen davon. Sie erzählen, was sie einmal in einer Kirche erlebt haben.",
+                "Legebilder mit Fotos nahe gelegener Kirchen und den Namen/ Fotos der Kinder erstellen und Teilgruppen in der Gruppe veranschaulichen die Begriffe katholisch, evangelisch, andere/ Konfessionslose einführen",
+                "Kinder aus christlichen Familien erzählen, wie sich die Zugehörigkeit zu einer Kirche in ihrem Leben auswirkt; Kinder ohne Religionszugehörigkeit erzählen, welche Erfahrungen sie beim Besuch einer Kirche/ mit christlichen Menschen gemacht haben."
+              ],
+              "verweise": [
+                "RE/e, Kl. 1/2, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Das Geheimnis entdecken",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Licht als religiöses Symbol",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wahrnehmungsübungen zu Licht und Dunkelheit im Tages- und Jahreslauf, in Farben",
+                "Licht erleben – im Advent (Adventskranz) und zu Ostern (Osterfeuer, Osterkerze)",
+                "Licht für andere sein – wie Martin, Nikolaus",
+                "Lichtlieder, Lichtertanz"
+              ],
+              "verweise": [
+                "LB 1",
+                "LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Lichtsymbolik im Kirchenjahr",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Menschen, die ein Licht für andere sind",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "ästhetisches Empfinden"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Wasser als Symbol menschlicher Grunderfahrungen und in die Bedeutung des Wasserritus bei der Taufe",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sinneswahrnehmungen mit Wasser",
+                "Wassermeditationen",
+                "Bedeutung des Wassers für den Menschen verdeutlichen als lebenserhaltend und lebensbedrohend, verantwortungsvoller Umgang mit der Ressource Wasser als Quell des Lebens",
+                "Taufwasser als Symbol für Leben und Heil"
+              ],
+              "verweise": [
+                "LB 4",
+                "RE/e, Kl. 1/2, LB 2",
+                "SU, Kl. 1/2, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Stille, Stilleübungen und meditative Methoden",
+              "operatoren": [],
+              "empfehlungen": [
+                "Stille- und Wahrnehmungsübungen durchführen: hören, sehen, das eigene Herz fühlen, natürliche Geräusche und gestaltete Klänge",
+                "Deutung der Märchensprache – Frau Holle (Brote und Äpfel), Sterntaler (Sterne), Gestik und Inhalt von „ganz Ohr sein“ in Kunstdarstellungen und Pantomime",
+                "Sehen mit den Augen üben: sich selbst, andere Menschen, Tiere und Pflanzen",
+                "Sterntaler, Kleiner Prinz, Korbgeschichte"
+              ],
+              "verweise": [
+                "LB 3",
+                "SPO, LBW 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Bedeutung des Zuhörens und die Sprache der Dinge",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "verschiedene Sehweisen: inneres und äußeres Sehen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz",
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Bildsprache der Bibel",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bibelworte und Psalmen mit eigenen Erlebnissen verbinden, illustrieren, verklanglichen",
+                "meditative Übungen"
+              ],
+              "verweise": [
+                "RE/e, Kl. 1/2, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Gott ist mein Licht (Ps 27,1)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "der Herr ist mein Hirte (Ps 23)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Frage nach Gott",
+              "operatoren": [],
+              "empfehlungen": [
+                "den Vorstellungen und Erklärungen der Kinder zu Gott, Welt, Natur, Leben, Sinn und der Frage „Wer und woher bin ich?“ Raum geben",
+                "malen",
+                "Geschichten als Gesprächsanlässe und zur Förderung von Gedankenexperimenten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Formen des Nachdenkens über Gottesvorstellungen und Sinnfragen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "eigene Vorstellungen und Bilder von Gott",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Schönheit/Vielfalt der Schöpfung und des biblischen Bildes von Gott als Schöpfer (Gen 1 – 2,4a)",
+              "operatoren": [],
+              "empfehlungen": [
+                "durch Wahrnehmungsübungen eine Haltung der Achtsamkeit entwickeln",
+                "eigene Vorstellungen von der Entstehung der Welt malen, beschreiben und mit denen anderer Kinder/Erwachsener vergleichen",
+                "biblische Schöpfungsgeschichte erzählen und mit den Vorstellungen der Kinder vergleichen",
+                "Schöpfungslob",
+                "sich selbst als Teil der Schöpfung verstehen und Freude, Lob und Dank hierüber gestalten",
+                "Schöpfung bewahren",
+                "Benennen und Darstellen eigener vielfältiger Gaben"
+              ],
+              "verweise": [
+                "LB 1",
+                "RE/e, Kl. 1/2, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden",
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen der Erzählung von Noah",
+              "operatoren": [],
+              "empfehlungen": [
+                "Geschichte von Noah, der großen Flut und dem Überleben in der Arche hören und gestalten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen wie Leben im Vertrauen zu Gott Zukunft findet",
+              "operatoren": [],
+              "empfehlungen": [
+                "Regenbogen als Bundeszeichen des neuen Anfangs memorieren, tanzen, legen",
+                "Chaoserfahrungen",
+                "Arche-Erfahrungen",
+                "Gestaltung von Bildern, Texten, Collagen"
+              ],
+              "verweise": [
+                "RE/e, Kl. 1/2, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in den Begriff Segen und ausgewählter Segenshandlungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Segen als Wunsch und Bitte, oft mit Erinnerung an Gottes frühere Hilfe und verbunden mit Zeichenhandlung (Handauflegung, Besprengung mit Weihwasser)",
+                "Glückwunsch- und Segenskarten, Segenssprüche aus Irland",
+                "Lied „Viel Glück und viel Segen“",
+                "selbst einen Wunsch/Bitte für eine andere Person formulieren und gestalten, Segenswürfel"
+              ],
+              "verweise": [
+                "LB 3",
+                "RE/e, Kl. 1/2, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Segensverheißung an Abraham",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Segen im Gottesdienst",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Eltern segnen ihre Kinder",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Segnung der Felder",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Die biblische Botschaft kennen lernen",
+          "lernziele": [
+            {
+              "text": "Kennen der Bartimäusgeschichte (Mk 10,46-52)",
+              "operatoren": [],
+              "empfehlungen": [
+                "Geschichte lesen, szenisch darstellen",
+                "Tastübungen, um die Hilflosigkeit von Blinden wahrzunehmen",
+                "Vergleichen des Verhaltens Jesu mit dem Verhalten der Menge",
+                "eigenes Verhalten bei Notsituationen anderer bedenken",
+                "hinsehen, übersehen, wegsehen"
+              ],
+              "verweise": [
+                "LB 2",
+                "RE/e, Kl. 1/2, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Jesus sieht die Not und hilft",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Jesus, dem man vertrauen kann",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Jesus verändert das Leben von Menschen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen der Wertschätzung der Kinder durch Jesus in der Perikope Mk 10,13-16",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rolle der Mädchen und Jungen in Israel zur Zeit Jesu",
+                "Verhalten der Jünger und ihre Motive",
+                "Bedeutung der Reaktion Jesu und seine Motive",
+                "Situation von Kindern damals und heute",
+                "Vergleich der Handlungsweise Jesu mit der der Jünger und mancher Erwachsenen in der Gegenwart",
+                "Erfahrungen der Kinder mit der Zuwendung Erwachsener einbeziehen"
+              ],
+              "verweise": [
+                "RE/e, Kl. 1/2, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Heimat Jesu",
+              "operatoren": [],
+              "empfehlungen": [
+                "durch Filme, Bilder und mitgebrachte Nahrungsmittel aus Israel veranschaulichen",
+                "jüdisches Kinderlied singen, Fladenbrot zeigen und essen, Haus basteln"
+              ],
+              "verweise": [
+                "LB 3",
+                "RE/e, Kl. 1/2, LBW 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Landschaft, Klima, Tiere und Pflanzen in Palästina",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wohn- und Lebensverhältnisse zur Zeit Jesu",
+                  "empfehlungen": [
+                    "Leben in Dörfern und Städten, Stellung und Aufgaben der Familienmitglieder, Bekleidung, Essen, Arbeit, Gebet"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in verschiedene biblische Gottesbilder",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erfahrungen mit Eltern, Vertrauens- und Bezugspersonen einbeziehen"
+              ],
+              "verweise": [
+                "LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Gott als guter Vater (Abba; Lk 11,9-13)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gott als liebende Mutter (Jes 66,13; Hos 11,3a; 4b)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen des Vaterunsers als Gebet aller Christen, das Jesus seine Jünger gelehrt hat",
+              "operatoren": [],
+              "empfehlungen": [
+                "Text lesen, schreiben und gestalten, als Puzzle bearbeiten, sprechen und memorieren",
+                "von anderen Gebetsformen erzählen",
+                "still werden, mit eigenen Worten zu Gott sprechen, singen",
+                "Stilleübungen",
+                "Differenzierung: Kinder aus christlichen Familien sprechen darüber, welche Bedeutung das Vaterunser und andere Gebete in ihrem Leben spielen; Kinder ohne Religionszugehörigkeit sprechen über Eindrücke beim Hören von Gebeten und bei Stilleübungen."
+              ],
+              "verweise": [
+                "LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Kennen der Erzählung von Abraham und Sara",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erzählstränge kindgemäß verbinden und veranschaulichen",
+                "Bilder, Bastelarbeiten",
+                "Situation von Menschen mit Fluchterfahrungen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "die Verheißung Gottes (Gen 12,1-3)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Probleme beim Verlassen der Heimat",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Abrahams und Saras Zweifel (Gen 18,10-13)",
+                  "empfehlungen": [
+                    "Leben der Nomaden und Bedeutung von Vertrauen im Alltag besprechen, Erfahrungen der Kinder mit Vertrauen einbeziehen",
+                    "Gen 18,10-13"
+                  ],
+                  "verweise": [
+                    "LB 2",
+                    "RE/e, Kl. 1/2, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gottes Zusage erfüllt sich und das Leben gelingt im Vertrauen auf Gott (Gen 21,1-4)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen der Josefserzählung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Situation von Josef mit eigenen Erlebnissen vergleichen: Lieblingskind, Lieblingsschüler abgelehnt werden und Angst haben",
+                "von der Hochkultur Ägyptens erzählen",
+                "Erfahrungen der Kinder mit Träumen einbeziehen",
+                "Wegerfahrungen damals und heute, Migration",
+                "szenisch gestalten, malen"
+              ],
+              "verweise": [
+                "RE/e, Kl. 1/2, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Zuspitzung des Konfliktes zwischen Josef und seinen Brüdern (Gen 37,1-36)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Josef als Sklave in Ägypten (Gen 39,1-23)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Josef als Deuter von Träumen (Gen 41,1-36)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Stellvertreter des Pharao (Gen 41,37-57)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Versöhnung mit der Familie (Gen 42-45)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Mit der Kirche feiern",
+          "lernziele": [
+            {
+              "text": "Kennen des Erntedankfestes und seiner Bedeutung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Geschenke der Erde",
+                "Einsatz anderer Menschen",
+                "Erntedanktisch im Klassenzimmer gestalten und gemeinsam danken, teilen und essen",
+                "Herkunft und Erzeugungsbedingungen von Nahrungsmitteln regional und weltweit",
+                "verantwortungsvoller Umgang mit Nahrungsmitteln",
+                "Lied „Alle guten Gaben“"
+              ],
+              "verweise": [
+                "RE/e, Kl. 1/2, LB 4",
+                "ETH, Kl. 1/2, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden",
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen des Advents als Zeit der Erwartung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Stilleübungen, Adventslieder, Lichterfahrungen, Kerzentanz, Lichtmeditation",
+                "Zeit füreinander haben, Spiele, Geschichten, Lieder, Basteleien",
+                "Aktion Adveniat"
+              ],
+              "verweise": [
+                "RE/e, Kl. 1/2, LB 4",
+                "MU, Kl. 1/2, LBW 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden",
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen der Bedeutung von christlichem Brauchtum im Advent und zu Weihnachten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Adventskranz, Sterne, Krippe, Weihnachtsbaum, Geschenke",
+                "Kinder erzählen über Advents- und Weihnachtstage"
+              ],
+              "verweise": [
+                "DE, Kl. 1/2, LB Lesen/Mit Medien umgehen",
+                "RE/e, Kl. 1/2, LB 4",
+                "ETH, Kl. 1/2, LB 3"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Weihnachtsgeschichte nach Lk 2,1-20",
+              "operatoren": [],
+              "empfehlungen": [
+                "Texte, Bilder, figürliche Darstellungen, Weihnachtslieder, szenische Darstellung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in das Leiden und Sterben Jesu",
+              "operatoren": [],
+              "empfehlungen": [
+                "von eigenen Leiderfahrungen erzählen: Verlust, Schmerz, Trauer, Angst, Ausgrenzung",
+                "Bildbetrachtung: Kreuzdarstellungen",
+                "Erzählen vom Tod Jesu",
+                "Kreuz selbst gestalten: Papierreißarbeit, Farbarbeit, Naturmaterialien"
+              ],
+              "verweise": [
+                "LB 1",
+                "RE/e, Kl. 1/2, LB 4"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Auferstehungserzählung nach Lk 24,1-11 und die Lichtsymbolik zu Ostern",
+              "operatoren": [],
+              "empfehlungen": [
+                "Geschichte hören",
+                "von der Osternacht erzählen: Osterfeuer, Osterkerze, Wasserweihe, Taufe, Osterlieder, Halleluja-Ruf als Zeichen der Freude",
+                "Ostergaben, Ostereier mit christlichen Motiven, Osterfahne"
+              ],
+              "verweise": [
+                "LB 2",
+                "RE/e, Kl. 1/2, LB 4"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Heilige Woche/Karwoche",
+              "operatoren": [],
+              "empfehlungen": [
+                "Palmsonntag: Joh 12,12-19; Hosanna-Ruf, Palmweihe",
+                "Gründonnerstag: nach Mk 14,17-25",
+                "Karfreitag: Kreuzweg",
+                "Karsamstag als Tag der Grabesruhe",
+                "Ostersonntag: Joh 20,11-18",
+                "christliches Brauchtum: Palmprozession, Palmstöcke, Kreuzwegandachten, Osterkerzen, Osterreiten",
+                "Kinder erzählen von ihren Erfahrungen und Beobachtungen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Bedeutung von Kirchenräumen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Beobachtungen und Erfahrungen der Schüler, Gebäude und Personen der Gemeinde(n) einbeziehen",
+                "Gestaltung eines Unterrichtsganges zur Erkundung von Kirchen",
+                "Nutzung traditioneller und digitaler Medien"
+              ],
+              "verweise": [
+                "LB 1",
+                "RE/e, Kl. 1/2, LB 4, konfessionell – kooperativ",
+                "SU, Kl. 1/2, LB 5",
+                "KU, Kl. 1/2, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "die Kirche als Raum, in dem Christen Gottesdienst feiern",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zentrale Ausstattungsgegenstände einer katholischen Kirche",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden",
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Taufe als Zeichen der Zugehörigkeit zu Jesus Christus und Aufnahme in die Gemeinde der Christen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Fotos, Erlebnisse, Erinnerungsstücke der Kinder einbeziehen",
+                "weitere Symbolhandlungen erschließen: Taufkerze anzünden, Taufkleid anziehen, mit Chrisam salben",
+                "Apg 8,26-39",
+                "Legebild erstellen mit Fotos nahe gelegener katholischer und evangelischer Kirchen und Namen der Kinder, die dort getauft worden sind",
+                "Getaufte Kinder fragen zu Hause nach, bringen Fotos von der eigenen Taufe mit; konfessionslose Kinder erarbeiten Erstinformation und sammeln Fragen."
+              ],
+              "verweise": [
+                "LB 1",
+                "LB 2",
+                "RE/e, Kl. 1/2, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Symbolhandlungen der Taufe",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "die Taufe als Gemeinsamkeit aller Christen und als Eintritt in verschiedene Kirchen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "Sozialkompetenz",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Berufungserzählungen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Berufungserzählungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "besprechen, wie Kinder Freunde suchen und finden",
+                "Stellung von Fischern, Zöllnern und Frauen in der jüdischen Gesellschaft thematisieren",
+                "historische Berufsbilder beschreiben, Bildmaterial verwenden"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Berufung des Petrus und anderer Jünger am See Gennesaret",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Frauen im Freundeskreis Jesu",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Stillung des Seesturmes",
+          "lernziele": [
+            {
+              "text": "Kennen der Erzählung über die Stillung des Seesturms (Lk 8,22-25)",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriff Jünger einführen",
+                "Gefährlichkeit des Fischerberufes bei Stürmen auf dem See Gennesaret besprechen, Bildbetrachtung",
+                "nach Verbindungen zwischen den Erfahrungen der Jünger und eigenen Erlebnissen mit Angst fragen",
+                "Vertrauen als Geschenk Gottes und eigene Haltung thematisieren"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Martinstag",
+          "lernziele": [
+            {
+              "text": "Kennen der Martinsgeschichte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Legende hören, Spiellied"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bedeutung von Martins Beispiel im eigenen Leben",
+                  "empfehlungen": [
+                    "Licht sein für andere, Mt 25,40 „... das habt ihr mir getan“"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorbereitung einer Martinsfeier",
+                  "empfehlungen": [
+                    "Laternen gestalten, Martinslieder"
+                  ],
+                  "verweise": [
+                    "LB 2",
+                    "RE/e, Kl. 1/2, LBW 1",
+                    "ETH, Kl. 1/2, LBW 4",
+                    "MU, Kl. 1/2, LBW 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Nikolaustag",
+          "lernziele": [
+            {
+              "text": "Kennen einer Nikolauslegende",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rettung vor Hungersnot",
+                "Die drei goldenen Äpfel, Das steinerne Herz",
+                "Brauchtumserlebnisse der Kinder einbeziehen",
+                "Geschenke basteln, durch Lieder erfreuen, anderen helfen"
+              ],
+              "verweise": [
+                "LB 2",
+                "RE/e, Kl. 1/2, LB 4",
+                "ETH, Kl. 1/2, LB 3",
+                "MU, Kl. 1/2, LBW 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Bedeutung des Brauchtums zum Nikolaustag",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedeutung von Schenken und Helfen im eigenen Leben",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 5: Wege nach Bethlehem",
+          "lernziele": [
+            {
+              "text": "Kennen der Geschichte von Maria und Josef auf der Herbergssuche (Lk 2,1-7)",
+              "operatoren": [],
+              "empfehlungen": [
+                "Geschichte hören, szenisch darstellen, Spiellied, Bildbetrachtung, Jesus „eine Herberge im Herzen“ geben",
+                "das Symbol Weg erschließen"
+              ],
+              "verweise": [
+                "LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in den biblischen Hintergrund und das Brauchtum des Festes Erscheinung des Herrn (Mt 2,1-12)",
+              "operatoren": [],
+              "empfehlungen": [
+                "erschließen, dass die Weisen aus dem Osten sich dem Stern folgend auf einen langen Weg machen, dass sie Jesus an einem unscheinbaren Ort entdecken und Christen feiern: Gott tritt für alle Völker aus seiner Verborgenheit hervor",
+                "Bedeutung von Gold, Weihrauch, Myrrhe",
+                "Heilige drei Könige, Sternsinger, Häuserweihe"
+              ],
+              "verweise": [
+                "LB 4",
+                "RE/e, Kl. 1/2, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 6: Heilige",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Lebensgeschichte eines ausgewählten Heiligen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Franz von Assisi",
+                "Elisabeth von Thüringen",
+                "Nächstenliebe, Gerechtigkeit, Umgang mit Ausgrenzung",
+                "Heilige, die in nahe gelegenen Gemeinden besonders verehrt werden",
+                "Lebensgeschichte(n), Legenden und Wirkungsgeschichte",
+                "Lieder, szenisches Gestalten, malen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 7: Gut und Böse",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Gut und Böse als Orientierung im Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Auszüge aus Märchen und Geschichten",
+                "Erlebnisse der Kinder mit Gut und Böse einbeziehen",
+                "über unterschiedliche Wertvorstellungen sowie Möglichkeiten und Grenzen der Toleranz sprechen",
+                "Gott als guter Vater/Gott als Schöpfer, der sah, dass alles gut war; und die Fragen der Kinder dazu thematisieren"
+              ],
+              "verweise": [
+                "LB 2",
+                "RE/e, Kl. 1/2, LBW 5",
+                "DE, Kl. 1/2, LBW 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "3",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Ziele",
+          "beschreibung": [
+            "Ausgehend von alltäglichen Erfahrungen und dem Wunsch nach einem friedlichen Miteinander erkennen die Schüler die Notwendigkeit von Regeln und Geboten für das Zusammenleben. Sie lernen zu unterscheiden, wodurch Leben gestärkt oder bedroht wird und sie gewinnen Einblick in Begründungen für Mitmenschlichkeit und solidarisches Handeln aus christlicher Perspektive. Die Schüler gewinnen Einblick in den Prozess der Vergebung und kennen die Zusage der Zuwendung, Vergebung und Liebe Gottes für jeden Menschen. Sie gewinnen Einblick in das Judentum zur Zeit Jesu und in jüdische Glaubenstradition heute.",
+            "Die Schüler kennen Brot als allgemeines und religiöses Symbol und übertragen ihre Kenntnisse auf das Brot in der Eucharistiefeier. Sie kennen meditative Methoden und Formen des Hörens, die mehr sind als akustische Wahrnehmungen. Sie gewinnen Einblick in das Hören und Sprechen von und zu Gott in Metaphern, Symbolen und Bildern. Sie hinterfragen, erweitern und gestalten eigene Vorstellungen von Gott und vergleichen diese mit Bildern der biblischen Tradition.",
+            "Die Schüler kennen neutestamentliche Gleichnisse und weitere Jesusgeschichten. Sie verstehen Jesu Wirken als Zeichen des mit ihm anbrechenden Gottesreiches. Beim Kennenlernen beispielhafter Geschichten begegnen sie dem Grund christlicher Hoffnung und können diese ermutigende Erfahrung auf das eigene Leben beziehen. Sie setzen sich mit Maßstäben des Handelns Jesu auseinander und positionieren sich dazu. Sie kennen die Mose-Geschichte als wichtigste Glaubenserfahrung Israels und setzen sich mit der Botschaft von Gottes Führung, Befreiung und der Zusage „Ich bin bei dir“ auseinander. Sie kennen die 10 Gebote als Hilfe zur Bewahrung von Freiheit und Frieden.",
+            "Die Schüler lernen den biblischen Hintergrund bedeutsamer christlicher Feste kennen. Sie wissen, dass Jesus im Mittelpunkt der Feste steht und entdecken, dass Gottes Handeln im Erinnern und Feiern immer wieder neu lebendig wird."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Miteinander leben",
+          "lernziele": [
+            {
+              "text": "Kennen der Bedeutung von Regeln und Geboten zum Schutz des menschlichen Lebens und der Natur",
+              "operatoren": [],
+              "empfehlungen": [
+                "Regeln im alltäglichen Miteinander: Spielregeln, Verkehrsregeln, Hausordnung der Schule, Regeln für die digitale Kommunikation",
+                "Menschenrechte, Kinderrechte, Tierschutzgesetze",
+                "sinnvolle Regeln für das Zusammenleben in der Schule formulieren",
+                "Goldene Regel (Mt 7,12)",
+                "sondieren, welches Gebot für das eigene Leben wichtig ist",
+                "ein Gebot darstellen"
+              ],
+              "verweise": [
+                "LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Bildung für nachhaltige Entwicklung",
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Wirkungen von Rache und Vergebung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vergebung ermöglicht Neuanfang",
+                "Rache und Gewalt zerstören",
+                "Recherche in traditionellen und digitalen Medien zu Unrecht und Ungerechtigkeit in der Gesellschaft",
+                "Schwierigkeiten beim Verzeihen und Neuanfangen im szenischen Spiel darstellen",
+                "Bilder malen und erklären",
+                "Spielszenen, Standbilder",
+                "Vaterunser: Und vergib uns unsere Schuld"
+              ],
+              "verweise": [
+                "LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "eigene Erfahrungen mit Ungerechtigkeit, Schuld, Vergebung und Versöhnung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gott nimmt die Menschen so an, wie sie sind, und schenkt Vergebung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Konfliktsituationen",
+              "operatoren": [],
+              "empfehlungen": [
+                "eigene Erfahrungen mit der Entstehung von Konfliktsituationen benennen",
+                "Neid, Wut, verletztes Gerechtigkeitsempfinden",
+                "Gefühle beschreiben und darstellen",
+                "Wünsche sammeln, Lösungsmöglichkeiten entwickeln und verhandeln",
+                "Kompromiss und Integration verschiedener Interessen",
+                "Rollenspiele"
+              ],
+              "verweise": [
+                "RE/e, Kl. 3, LB 1",
+                "ETH, Kl. 3, LB 4",
+                "DE, Kl. 3, LB Sprechen und Zuhören"
+              ],
+              "unterziele": [
+                {
+                  "text": "Wahrnehmung eigener Gefühle und Bedürfnisse",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wahrnehmung der Bedürfnisse und Gefühle anderer",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Formen konstruktiver Konfliktlösung, des Brückenbauens und der Versöhnung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in das Judentum als Wurzel des christlichen Glaubens",
+              "operatoren": [],
+              "empfehlungen": [
+                "sichtbare Aspekte jüdischer Religion und ihre Bedeutung erschließen: Kippa, Gebetsschal, Davidsstern, Menora, Thoraschrein",
+                "Lieder und Tänze",
+                "von einer Sabbatfeier und dazugehörigen Bräuchen erzählen: Sabbattisch, Tischgemeinschaft, Brot und Wein, Segen",
+                "Gestaltung einer Thorarolle",
+                "Besuch einer Synagoge oder eines Gedenkortes",
+                "Ausgrenzung, Verfolgung und Vernichtung in der Geschichte",
+                "Nutzen von traditionellen und digitalen Medien"
+              ],
+              "verweise": [
+                "RE/e, Kl. 3, LB 1",
+                "SU, Kl. 3, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Glaube an den einen Gott",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Thora als heilige Schrift",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Synagoge als Gebets- und Versammlungshaus",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sabbat als Gedenk- und Ruhetag",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Das Geheimnis entdecken",
+          "lernziele": [
+            {
+              "text": "Kennen der Bedeutung des Symboles Brot in der biblischen Brotgeschichte (Mt 14,13-21) sowie deren Bezug zu Jesus",
+              "operatoren": [],
+              "empfehlungen": [
+                "Broterfahrungen: brechen, riechen, schmecken, teilen, essen",
+                "Mahlgemeinschaft: in Kirche, in Familie, mit Freunden und in der Fremde",
+                "Recherche mit traditionellen und digitalen Medien zum Thema Hunger in der Welt",
+                "kirchliche Hilfsaktionen: Misereor, Brot für die Welt",
+                "Collage gestalten",
+                "Brotsymbolik bei der Eucharistiefeier",
+                "Leib Gottes",
+                "Mk 14,22-25",
+                "Erlebnisse der Erstkommunionkinder"
+              ],
+              "verweise": [
+                "LB 4",
+                "SU, Kl. 3, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Kennen von Stilleübungen und meditativen Methoden",
+              "operatoren": [],
+              "empfehlungen": [
+                "Hören als Verinnerlichung von Stille",
+                "Samuel hört Gottes Stimme (1 Sam 3)",
+                "Stillegeschichten „Die drei Federn“, „Der goldene Schlüssel“",
+                "Stillelieder",
+                "Samuelgeschichte malen",
+                "szenisches Spiel"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen der biblischen Bildrede von Gott und eigener Vorstellungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ps 84,12; 3,4; 146,7; 18,30",
+                "Jes 11,6-8",
+                "Pantomimen, Klang- und Wortbilder gestalten, Kurztexte verfassen, Gott ist weit, aber mir nah – eigene spannungsvolle Bildworte finden",
+                "Gottesvorstellungen malen, beschreiben, vergleichen mit früheren eigenen Vorstellungen und mit denen anderer Kinder/Erwachsener"
+              ],
+              "verweise": [
+                "DE, Kl. 3, LB Sprechen und Zuhören"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "Medienbildung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen der Bildsprache der Gleichnisse Jesu",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bildrede in Geschichten und im Spiel verdeutlichen",
+                "Redewendungen",
+                "Begriff Gleichnisse einführen",
+                "kreativ erschließen durch Umschreibung, narrative Entfaltung",
+                "Gestaltung, z. B. Gleichnisse vom verlorenen Schaf (Lk 15,1-7), vom barmherzigen Vater (Lk 15,11-32) und vom Senfkorn (Lk 13,18-19)"
+              ],
+              "verweise": [
+                "LB 3",
+                "RE/e, Kl. 3, LB 2",
+                "RE/e, Kl. 3, LB 3",
+                "SU, Kl. 3, LBW 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Reich Gottes als zentrales Thema der Gleichnisse Jesu",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Die biblische Botschaft kennen lernen",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zur Handlungsweise Jesu in der Zachäusgeschichte (Lk 19,1-10)",
+              "operatoren": [],
+              "empfehlungen": [
+                "szenisch gestalten, malen",
+                "Bedeutung der Mahlgemeinschaft und Stellung der Zöllner in Israel zur Zeit Jesu besprechen"
+              ],
+              "verweise": [
+                "LB 1",
+                "RE/e, Kl. 3, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen der Gleichnisse Jesu vom Schatz im Acker und vom Festmahl",
+              "operatoren": [],
+              "empfehlungen": [
+                "Phantasiegeschichten: Wenn ich einen Schatz finden würde ..."
+              ],
+              "verweise": [
+                "LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Beispielerzählung vom barmherzigen Samariter (Lk 10,25-37) und des Begriffes „Nächster“",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bilder, Zeichnungen oder Beschreibungen der Landschaft einbeziehen, szenisches Gestalten",
+                "erörtern, wie wichtig es ist, die Not anderer zu sehen und Notwendiges zu tun",
+                "Die Schüler erzählen, wie sie anderen Mitgefühl schenken, wie sie selbst Mitgefühl empfangen.",
+                "von Beispielen christlicher Nächstenliebe berichten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Kennen der Mose-Geschichte in Auszügen",
+                  "empfehlungen": [
+                    "Erfahrungen des Abgelehntwerdens und Fremdseins äußern, Wegerfahrungen",
+                    "Begriff Sklave klären",
+                    "Bedeutung einer Namensnennung und die Bedeutung dieses Gottesnamens als Zusage und Einladung zum Vertrauen erschließen",
+                    "Vertrauensspiele",
+                    "von den Plagen und Reaktionen des Pharaos erzählen, Bildgestaltung",
+                    "das Lied der Mirjam sprechen und malen",
+                    "die Deutung der Befreiung als Erfahrung der Zuverlässigkeit und Treue Gottes erschließen",
+                    "die Verbindung zwischen dem Paschamahl und dem letzten Abendmahl Jesu herstellen",
+                    "Situation in der Wüste erschließen",
+                    "Symbole Wasser und Brot im Zusammenhang mit der Erfahrung der Wüste thematisieren"
+                  ],
+                  "verweise": [
+                    "RE/e, Kl. 3, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Not und Unterdrückung des Volkes Israel in Ägypten (Ex 1,1-17.22)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Kindheitsgeschichte des Mose (Ex 2,1-21)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Berufung des Mose und Offenbarung des Gottesnamens (Ex 3,1-15)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "die Paschanacht mit dem Aufbruch aus Ägypten (nach Ex 12)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "die Rettung im Schilfmeer (Ex 13,17 – 15,21)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erfahrungen in der Wüste (Ex 16,1-4.12-15; Ex 17,3-7)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Bedeutung des Bundes zwischen Gott und seinem Volk (Ex 19,1-9.16-19)",
+              "operatoren": [],
+              "empfehlungen": [
+                "das Bild vom Adlerspruch erschließen, nachgestalten",
+                "Symbol Bund ganzheitlich erschließen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der 10 Gebote als Angebot Gottes zur Bewahrung der geschenkten Freiheit (Ex 20,1-17)",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einführungsworte (Ex 20,1f.)"
+              ],
+              "verweise": [
+                "LB 1",
+                "RE/e, Kl. 3, LB 3",
+                "ETH, Kl. 3, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Mit der Kirche feiern",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in den biblischen Hintergrund des Festes der Verkündigung des Herrn",
+              "operatoren": [],
+              "empfehlungen": [
+                "Symbol Engel thematisieren, Engel als Gestalten des göttlichen Lichtes mit Farben gestalten",
+                "Maria als Magd des Herrn (Lk 1,26-28), Magnifikat-Lied, Stillwerden – Hören lernen und dem Herzen folgen"
+              ],
+              "verweise": [
+                "LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in das Geheimnis der Menschwerdung Gottes in Jesus Christus",
+              "operatoren": [],
+              "empfehlungen": [
+                "Text lesen, Bildbetrachtung",
+                "Angelus-Gebet, Sprache der Weihnachtslieder, eigene Sprachformen entdecken, andere Ausdrucksformen suchen"
+              ],
+              "verweise": [
+                "RE/e, Kl. 3, LB 4",
+                "ETH, Kl. 3, LB 3",
+                "MU, Kl. 3, LBW 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Mt 2,1-12",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnis über das Gleichnis vom Weizenkorn (Joh 12,24) auf das Ostergeschehen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Weizenkörner aussäen, Sterben und Neuwerden bedenken, Bereitschaft zur Hingabe als Beginn neuen Lebens thematisieren, 1 Kor 15,3-4"
+              ],
+              "verweise": [
+                "SU, Kl. 3, LB 3"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Geschichte vom Emmausgang Lk 24,13-35",
+              "operatoren": [],
+              "empfehlungen": [
+                "Die Schüler erzählen von erlebter Mahlgemeinschaft in der Familie, von der Eucharistiefeier in der Gemeinde und von der Erstkommunion; sie bringen Gegenstände davon mit und gestalten eine Ausstellung im Klassenraum."
+              ],
+              "verweise": [
+                "LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Verhalten der Jünger auf dem Weg",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erfahrung der Mahlgemeinschaft",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in das Pfingstereignis (nach Apg 2,1-47) als Geburtsstunde der Kirche",
+              "operatoren": [],
+              "empfehlungen": [
+                "Glaube als Wirken des Heiligen Geistes",
+                "Glaube kann wachsen und stark machen",
+                "Erfahrungen der Jünger in der Fremde: Toleranz vs. Verfolgung",
+                "Chancen und Grenzen der Jüngermission verständlich machen",
+                "Text lesen, Bildbetrachtung",
+                "Symbole erschließen: Feuer, Sturm, Taube",
+                "sich verstehen können: durch Mimik, Gestik, Pantomime"
+              ],
+              "verweise": [
+                "LB 4",
+                "RE/e, Kl. 3, LB 4",
+                "ETH, Kl. 3, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in den christlichen Gottesdienst",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schüler erzählen von Familiengottesdienst, Andacht, Wortgottesdienst, Eucharistiefeier, Heiliger Messe, Gottesdiensten zu besonderen Anlässen wie Taufe, Hochzeit, Beerdigung, ökumenischen Gottesdiensten",
+                "Übertragung von Gottesdiensten in traditionellen und digitalen Medien",
+                "zentrale Gemeinsamkeiten und Unterschiede von katholischem und evangelischem Gottesdienst thematisieren"
+              ],
+              "verweise": [
+                "RE/e, Kl. 3, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "beten, singen, das Wort Gottes hören",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gottesdienste in der Nähe der Schule durch Recherche in verschiedenen Medien erkunden",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse über Gottesdienste bei der Gestaltung einer liturgischen Feier in der Lerngruppe",
+              "operatoren": [],
+              "empfehlungen": [
+                "eine einfache liturgische Feier gemeinsam vorbereiten und durchführen",
+                "einen ökumenischen Gottesdienst vorbereiten",
+                "Projektarbeit mit einer evangelischen Lerngruppe",
+                "Schulgottesdienst feiern mit Vaterunser und Bitte um den Segen Gottes"
+              ],
+              "verweise": [
+                "RE/e, Kl. 3, LB 4",
+                "MU, Kl. 3, LB 4"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Jerusalem als heilige Stadt",
+          "lernziele": [
+            {
+              "text": "Kennen von Jerusalem als heilige Stadt dreier Religionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Jerusalem als Hauptstadt Israels mit Tempel, Klagemauer, Grabeskirche, Moscheen",
+                "Stadt, in der Menschen verschiedener Religionszugehörigkeit leben",
+                "Phantasiereise, Einbeziehen von Foto- und Filmaufnahmen zur Veranschaulichung"
+              ],
+              "verweise": [
+                "LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Medienbildung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Brücken bauen",
+          "lernziele": [
+            {
+              "text": "Kennen der Brücke als Symbol der Verbindung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Brückenbilder, Collagen",
+                "Vom Vater, der Brücken baut (Lk 15,11-32)",
+                "Kommunikations-, Kooperationsspiele"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            },
+            {
+              "text": "Kennen der Tischgemeinschaft Jesu mit Zöllnern und Sündern als versöhnendes Handeln (Mt 9,9-13)",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bildbetrachtung, Fest der Versöhnung/Brückenfest feiern"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "Sozialkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Fastenzeit",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Bedeutung der Fastenzeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Karneval und Aschermittwoch als Tor zur Fastenzeit, Ostern als Ziel",
+                "Ermutigung zu sinnvoller und bewusster Gestaltung",
+                "Misereor-Fastenaktion",
+                "die Sprache eines Hungertuches erschließen, Bildbetrachtung, Hungertuch gestalten"
+              ],
+              "verweise": [
+                "LB 4",
+                "ETH, Kl. 3, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Maria",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in wichtige Begebenheiten aus dem Leben Marias und in einige Formen der Marienverehrung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Marienverehrung Verkündigung des Herrn, Marias Besuch bei Elisabeth, Geburt Jesu, Darstellung Jesu im Tempel, der zwölfjährige Jesus, Maria beim Kreuz, im Kreis der Apostel",
+                "Bildbetrachtung, Texte, Lieder",
+                "Gegrüßet seist du Maria, Marienfeste, Marienfiguren, Wallfahrts- und Gnadenorte, Marienmonat Mai, Rosenkranzmonat Oktober, Maria als Schutzpatronin",
+                "Recherche in traditionellen und digitalen Medien"
+              ],
+              "verweise": [
+                "LB 4",
+                "RE/e, Kl. 3, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden",
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 5: Engel",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Vorstellungen von Engeln",
+              "operatoren": [],
+              "empfehlungen": [
+                "Engel als Boten Gottes und Verbindung zwischen Himmel und Erde",
+                "Schutzengel",
+                "Engel „ohne Flügel“ im Alltagsleben",
+                "Redewendungen im Alltag wie „Du bist ein Engel!“",
+                "eigene Engelsvorstellungen kreativ gestalten, beschreiben und vergleichen mit denen anderer Kinder/Erwachsener",
+                "Darstellungen, Geschichten, Lieder und Verse von Engeln",
+                "biblische Erzählungen: Lk 1,26ff.; 24,1ff."
+              ],
+              "verweise": [
+                "LB 4",
+                "RE/e, Kl. 3, LBW 3"
+              ],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "4",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Ziele",
+          "beschreibung": [
+            "Die Schüler kennen die Zusage der Zuwendung und Liebe Gottes zu jedem Menschen und fühlen sich in ihrem Selbstvertrauen gestärkt. Aus ihrem Bestreben nach Gerechtigkeit entwickeln sie Mitverantwortungsgefühl und suchen Möglichkeiten, dies in ihrem Umfeld anzuwenden. In der Beschäftigung mit islamischen Glaubens- und Lebensformen entwickeln sie Achtung und Verständnis für Menschen aus anderen Religionen und Kulturen.",
+            "Die Schüler kennen den Baum als ein Symbol des Lebens und des Glaubens. Sie kennen das Symbol Labyrinth als Bild des menschlichen Suchens nach der Sinnmitte. Sie beherrschen Stilleübungen als meditative Methode und fragen nach Spuren Gottes in der eigenen Lebensgeschichte. Sie entwickeln mit eigenen Worten Bilder, in denen sie ihre Lebenserfahrungen ausdrücken können und vergleichen diese mit Bildern in biblischen Psalmen.",
+            "Die Schüler kennen die Jakobsgeschichte und gewinnen die Einsicht, dass die unbedingte Zusage Gottes unabhängig vom Verhalten des Menschen gilt.",
+            "Sie gewinnen Einblick in Jesu heilvolle Zuwendung zu Benachteiligten. Im Kennenlernen entsprechender Jesusgeschichten beziehen sie die Maßstäbe seines Handelns auf ihr eigenes Leben und positionieren sich. Sie gewinnen Einblick in Bedeutung, Entstehung und Aufbau der Bibel.",
+            "Die Schüler beherrschen Inhalt und Folge wichtiger christlicher Feste im Kirchenjahr, können dies selbstständig darstellen und den Wert der Feste für das eigene Leben beurteilen. Sie kennen Möglichkeiten, den Sonntag als Ruhe- und Feiertag für sich selbst und ihre Familie bewusst zu gestalten. Die Schüler kennen zentrale Gemeinsamkeiten und einige Unterschiede in der Festtradition von evangelischen und katholischen Christen. Sie kennen den Wunsch nach Gemeinschaft und Einheit aller Christen auf der Welt und setzen sich mit Zielen der Ökumene auseinander."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Miteinander leben",
+          "lernziele": [
+            {
+              "text": "Kennen der Bedeutung von Selbstvertrauen und Zuversicht",
+              "operatoren": [],
+              "empfehlungen": [
+                "sich über eigene Wünsche und Lebensträume austauschen und dazu einen persönlichen Baum malen",
+                "eigene Talente und Begabungen thematisieren",
+                "Ausstellung zu Hobbys, Pantomime",
+                "von Menschen erzählen, die den Mut zu etwas Großem haben",
+                "Gleichnis Mt 25,14-27 lesen und als Ermutigung für das eigene Leben verstehen",
+                "Wirkung von Zuwendung und Lob besprechen sowie Ermutigung und Zuwendung Gottes zu jedem"
+              ],
+              "verweise": [
+                "LB 2",
+                "ETH, Kl. 4, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "im eigenen Leben",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "im Leben anderer Menschen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zuwendung, Anerkennung und Ermutigung durch andere und durch Gott",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Gesundheitserziehung"
+              ]
+            },
+            {
+              "text": "Kennen der eigenen Verantwortung",
+              "operatoren": [],
+              "empfehlungen": [
+                "verantwortlich sein für eigenes Tun und Unterlassen im Umgang mit anderen Menschen und der Natur (Gen 1,27-31a)",
+                "eigener Beitrag zum Umwelt- und Klimaschutz",
+                "Verantwortungsbereiche der Kinder thematisieren und zu verantwortlichem Handeln ermutigen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen von Erfahrungen mit Gerechtigkeit und Ungerechtigkeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kinder erzählen von sich und ihren Wahrnehmungen und vergleichen ihre Vorstellungen von Gerechtigkeit",
+                "Umgang mit Mobbing im Schulalltag und im digitalen Raum"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Beurteilen der Verwirklichung von Kinderrechten",
+              "operatoren": [],
+              "empfehlungen": [
+                "UN-Kinderrechtskonvention",
+                "Lebenswirklichkeit von Kindern in Deutschland und in der Welt",
+                "Collage, Lapbook gestalten",
+                "Misereor, Adveniat, Kinderarbeit"
+              ],
+              "verweise": [
+                "ETH, Kl. 4, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Kinderrechte als Teil der Menschenrechte",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "den Anspruch und die Verwirklichung von Kinderrechten mit Hilfe einer Internetrecherche vergleichen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in das Leben von Muslimen und die islamische Religion",
+              "operatoren": [],
+              "empfehlungen": [
+                "Muslime in Deutschland und ihre Herkunftsländer",
+                "Tagesablauf, Essen, Trinken, Feste, Kleidung gläubiger Muslime",
+                "muslimische Gäste einladen, die von ihrem religiösen Leben erzählen",
+                "Recherche in traditionellen und digitalen Medien"
+              ],
+              "verweise": [
+                "ETH, Kl. 4, LB 1",
+                "RE/e, Kl. 4, LBW 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Glaube an Allah",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Koran als heilige Schrift",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Moschee als Gebetshaus, Gebet",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Pflichten: Glaubensbekenntnis, Gebet, Almosen, Fasten, Wallfahrt",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Bildung für nachhaltige Entwicklung",
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Das Geheimnis entdecken",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse vom Symbol Baum auf das menschliche Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bäume entdecken in ihrer Ganzheit und als Heiligtümer",
+                "Eiche von Mamre",
+                "das Geheimnis von Bäumen erschließen",
+                "Bildworte meditieren: standfest/alt wie ein Baum, Halt geben, Früchte bringen, sich entfalten",
+                "von Menschen erzählen, die „Frucht bringen“:",
+                "Mutter Teresa, Nachbarschaftshelfer/innen"
+              ],
+              "verweise": [
+                "LB 1",
+                "SU, Kl. 4, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Baum als Bild für das Leben des Menschen (Ps 1,3)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Baum der Erkenntnis (Gen 2,8-9.16-17)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Baum als Symbol der Hoffnung (Mk 4,30-32)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Früchte von Bäumen als Symbol menschlicher Handlungen (Mt 3,8-10)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen von Stilleübungen und meditativen Methoden",
+              "operatoren": [],
+              "empfehlungen": [
+                "anschauen und wahrnehmen von Formen, die eine Mitte haben",
+                "Gänseblumen, Baumscheiben",
+                "die Mitte als konzentrierende Kraft erleben"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Übertragen der Symbolik des Labyrinthes auf das eigene Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "unterschiedliche Labyrinthe wahrnehmen und gestalten",
+                "Rundtänze",
+                "Erfahrung der Mitte",
+                "in Gesprächskreisen der Mitte nachspüren: das Labyrinth als Bild des Suchens nach der Lebensmitte und nach Gott"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            },
+            {
+              "text": "Kennen von Psalmen und Gebeten als Formen des Sprechens zu Gott, in denen",
+              "operatoren": [],
+              "empfehlungen": [
+                "sich in beglückenden und belastenden Erfahrungen der Sprecher biblischer Psalmen wiederfinden und Psalmverse mit kreativen Ausdrucksformen gestalten",
+                "Psalmen singen und verklanglichen"
+              ],
+              "verweise": [
+                "LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Menschen ihre Erfahrungen vor Gott bringen,",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Menschen Gottes Spuren im eigenen Leben entdecken",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Übertragen eigener Lebenserfahrungen in Bildsprache und selbst formulierte Psalmen",
+              "operatoren": [],
+              "empfehlungen": [
+                "mit eigenen Worten Bilder entwickeln bzw. Bilder auswählen, die zu Episoden des persönlichen Lebens passen, und eigene Psalmverse schreiben",
+                "von Formen persönlichen Betens, Fürbitten und Vaterunser erzählen",
+                "die bergende, entlastende Gemeinschaft stiftende Kraft des Gebetes beschreiben"
+              ],
+              "verweise": [
+                "RE/e, Kl. 4, LB 2"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Die biblische Botschaft kennen lernen",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu Erzählungen, in denen Jesus sich für Benachteiligte einsetzt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Möglichkeiten der Nachfolge Jesu diskutieren"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Heilung des Aussätzigen (Lk 5,12-16)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Hauptmann von Kafarnaum (Lk 7,1-10)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Bibel als Buch des Lebens, in dem Menschen von ihren Erfahrungen mit Gott und mit Jesus Christus erzählen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vergleich mit anderen Büchern",
+                "Umgang Jesu mit der Heiligen Schrift",
+                "Jesus als Zwölfjähriger im Tempel",
+                "die Berufung auf die Heilige Schrift in seiner Lehre, Auslegung der Schrift zur Ehre Gottes und zum Wohl der Menschen",
+                "Austausch unterschiedlicher Eindrücke durch die Lektüre von Kinderbibeln und Filmen mit biblischen Inhalten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen ausgewählter Kenntnisse über Entstehung und Aufbau der Bibel beim Suchen und Einordnen ausgewählter Textstellen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Übergang von mündlicher zu schriftlicher Überlieferung schildern",
+                "drucken, Schriftrolle basteln",
+                "die Bibel als Bibliothek entdecken"
+              ],
+              "verweise": [
+                "RE/e, Kl. 4, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen der Jakobserzählung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Geschichte erzählen und Auszüge lesen",
+                "Erfahrungen der Schüler mit Dominanzverhalten und Streit einbeziehen",
+                "szenisches Gestalten von Teilen der Geschichte",
+                "verschiedene Erzählperspektiven nutzen",
+                "Empfindungen und Erwartungen Jakobs vor und nach dem Traum thematisieren",
+                "Bilder von Gottes Nähe und Symbol Himmel erschließen"
+              ],
+              "verweise": [
+                "RE/e, Kl. 4, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Lebensverhältnisse Jakobs und Esaus (Gen 25,21-34)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bruderkonflikt um den Segen des Vaters (Gen 27,1-45)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Traum von der Himmelstreppe als Symbol für Gottes Nähe und die Verbindung von Himmel und Erde (Gen 28,10-22)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Versöhnungsgeschichte der Brüder (Gen 33,1-11)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Mit der Kirche feiern",
+          "lernziele": [
+            {
+              "text": "Kennen der Passionsgeschichte (Lk 23,26-49) und des Kreuzes als Symbol",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sachfragen klären, Text lesen",
+                "Gestaltungsarbeit: Kreuz des Todes, Kreuz des Lebens",
+                "Baum, Baumstamm, Kreuzesstamm"
+              ],
+              "verweise": [
+                "LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zur Ungläubigkeit des Tomas (Joh 20,24-29)",
+              "operatoren": [],
+              "empfehlungen": [
+                "Geschichte hören oder lesen",
+                "eigenen Glaubenszweifeln und Fragen nachgehen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden der Kenntnisse über Inhalte und Verlauf des Kirchenjahres bei der eigenständigen Gestaltung eines Kirchenjahreskreises",
+              "operatoren": [],
+              "empfehlungen": [
+                "Weihnachtsfestkreis, Osterfestkreis, allgemeine Zeit im Kirchenjahr systematisieren",
+                "Kirchenjahreskreis oder Kalender zum Kirchenjahr gestalten",
+                "Erfahrungen der Kinder mit Geschenken",
+                "Ausstellung zum Kirchenjahr",
+                "einen evangelischen Christen einladen und die Festtraditionen vergleichen"
+              ],
+              "verweise": [
+                "LBW 4",
+                "RE/e, Kl. 4, LB 4, konfessionell – kooperativ"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            },
+            {
+              "text": "Kennen des Sonntags als Erinnerung an Ostern und Tag der Versammlung der christlichen Gemeinde",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erfahrungen von Sonntag und Alltag",
+                "Phantasieerzählung: Wenn es keinen Sonntag gäbe ...",
+                "Feiertag, Ruhetag, Tag des Herrn",
+                "Kinder erzählen von der Bedeutung und der Gestaltung des Sonntags in ihrer Familie"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bedeutung von Sabbat/Sonntag",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Möglichkeiten, den Sonntag als besonderen Tag zu gestalten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Bewegung der Ökumene",
+              "operatoren": [],
+              "empfehlungen": [
+                "vom Engagement für Frieden, Gerechtigkeit und Schöpfungsbewahrung erzählen",
+                "überlegen, was Kinder in der Schule im Sinne der Ökumene gemeinsam verändern können",
+                "einen ökumenischen Gottesdienst vorbereiten und in der Schule feiern mit Vaterunser und Bitte um Gottes Segen für alle Kinder"
+              ],
+              "verweise": [
+                "RE/e, Kl. 4, LB 4, konfessionell – kooperativ"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Erfahrungen mit Zeit",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Erfahrungen mit Zeit, in die Geschichtlichkeit und den religiösen Ursprung von Zeiteinteilungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kalender verschiedener Kulturen, religiös bestimmte Anfänge der Zeitrechnung und Ursprünge der Wocheneinteilung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen von ethischen Aspekten der Zeiteinteilung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begrenzung der Arbeit von Menschen und Tieren, Feierabend, Wochenende, Sonntag"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "eigene Bedürfnisse der Muße und Entspannung",
+                  "empfehlungen": [
+                    "Zeiterfahrungen der Schüler einbeziehen, darstellen und reflektieren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Möglichkeiten eines selbstbestimmten, verantwortlichen Umgangs mit Zeit",
+                  "empfehlungen": [
+                    "Tagesablauf gestalten und eigene Bedürfnisse wahrnehmen",
+                    "sich und anderen Zeit lassen",
+                    "zuhören und selber sprechen",
+                    "gemeinsame Zeit planen, Verabredungen treffen, Zeit gestalten"
+                  ],
+                  "verweise": [
+                    "LB 4"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Begrenztheit von Zeit und eigener Lebenszeit sowie in die christliche Hoffnung auf ein Leben nach dem Tod",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erlebnisse der Schüler mit dem Tod von Menschen und Tieren einbeziehen und über Ewigkeit und ein Leben nach dem Tod nachdenken",
+                "von Beispielen und Riten erzählen, wie Menschen Abschied nehmen und Trost finden"
+              ],
+              "verweise": [
+                "RE/e, Kl. 4, LB 1",
+                "ETH, Kl. 4, LB 4"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Die Feste Allerheiligen und Allerseelen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in den christlichen Hintergrund der Feste Allerheiligen und Allerseelen sowie in das Heiligsein jedes Getauften",
+              "operatoren": [],
+              "empfehlungen": [
+                "Joh 11,25f.; Beziehung zu Ostern und Pfingsten",
+                "Heiligkeit durch Taufe",
+                "Heilige und Namenspatronen als Wegweiser für die eigene Lebensgestaltung",
+                "einen Friedhof erkunden und christliche Symbole entdecken",
+                "Halloween"
+              ],
+              "verweise": [
+                "EN, Kl. 4, LB Around the year"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Der Reformationstag und der Buß- und Bettag",
+          "lernziele": [
+            {
+              "text": "Kennen des Reformationstages und des Buß- und Bettages als Gedenktage der evangelischen Christen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriff Reformation, regionale Bezüge",
+                "Besonderheiten evangelischer Festtradition"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in den geschichtlichen Hintergrund des Reformationstags und das Wirken Martin Luthers",
+              "operatoren": [],
+              "empfehlungen": [
+                "Grundaspekte der Lebensgeschichte Luthers"
+              ],
+              "verweise": [
+                "RE/e, Kl. 4, LB 4",
+                "RE/e, Kl. 4, LBW 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Gestaltung eines Krippenspieles",
+          "lernziele": [
+            {
+              "text": "Gestalten eines Krippenspieles zur Weihnachtszeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "szenisches Gestalten, Hörspiel",
+                "Aufnahme mit Hilfe digitaler Medien"
+              ],
+              "verweise": [
+                "LB 4",
+                "DE, Kl. 4, LB Sprechen und Zuhören"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 5: Legenden",
+          "lernziele": [
+            {
+              "text": "Kennen der Legende als literarische Textsorte",
+              "operatoren": [],
+              "empfehlungen": [
+                "eine Geschichte in zwei Gestalten als Bericht und Legende darbieten",
+                "Elisabeth, Rosenlegende; Martin, Mantelteilung; Franziskus, Kreuzlegende; Christopherus, Christusträgerlegende",
+                "Heilige des Kirchenjahres: Martin, Nikolaus, Bistumspatrone, Pfarreipatrone",
+                "Legenden, die zur Nachfolge anregen und zum Handeln ermutigen"
+              ],
+              "verweise": [
+                "LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Unterscheidung zwischen Bericht und Legende",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Legende als Nachfolgegeschichte",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3383 @@
+{
+  "quelldatei": "80.html",
+  "schulart": "Grundschule",
+  "fach": "Sachunterricht",
+  "lehrplanId": "80",
+  "fassung": "2004/2009/2019",
+  "abschnitte": [
+    {
+      "klassenstufe": "1/2",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit, sich in der sozial und kulturell gestalteten Umwelt zurechtzufinden und diese mitzugestalten",
+          "beschreibung": [
+            "Die Schüler setzen sich mit Bedingungen für das Zusammenleben innerhalb der schulischen Gemeinschaften auseinander und finden Formen für das gemeinsame Lernen.",
+            "Sie sammeln erste Erkenntnisse über Körperhygiene und Ernährung und begreifen, dass sie selbst etwas für ihre Gesundheit tun können. Über die Auseinandersetzung mit der geschlechtlichen Verschiedenheit erfahren sie auch von Gefährdungen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit, sich mit Erscheinungen in der Natur auseinander zu setzen",
+          "beschreibung": [
+            "Die Schüler erwerben durch gezielte Wahrnehmung Vorstellungen von jahreszeitlichen Veränderungen. Sie können ausgewählte Pflanzen und Tiere sicher unterscheiden. Beim Umgang mit Pflanzen und Tieren bedenken sie ihr Verhalten und wirken im Schulgarten bei der Gestaltung von Natur mit.",
+            "Die Schüler verstehen einfache naturwissenschaftliche Zusammenhänge, indem sie Erfahrungen mit Licht und Schatten, mit Eigenschaften der Luft und des Wassers sowie über Wettererscheinungen sammeln."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit, sich in Raum und Zeit zu orientieren",
+          "beschreibung": [
+            "Die Schüler erkunden wesentliche Räume der Schule und wirken an der Bewahrung und Ausgestaltung des schulischen Umfeldes mit.",
+            "Sie können sich in ihrer Schulumgebung und im Heimatort orientieren und erkunden die Geschichte ihres Heimatortes. Sie erkennen Gefahrenzonen im öffentlichen Raum, insbesondere im Straßenverkehr, und können sich darauf einstellen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln sprachlicher Fähigkeiten und fachspezifischer Verfahrensweisen zur Erschließung und Darstellung von Sachverhalten",
+          "beschreibung": [
+            "Die Schüler entwickeln auf der Grundlage bewusster Wahrnehmung Fähigkeiten, episodisch erworbenes Wissen zu strukturieren, neue Erkenntnisse in dieses einzugliedern und sprachlich zu formulieren, indem sie",
+            "genau zuhören, gezielt beobachten, vergleichen, ausprobieren, erkunden und über ihre Erkenntnisse sprechen,",
+            "Vermutungen und Fragen formulieren und damit Probleme bearbeiten,",
+            "Informationen aus kurzen, einfachen Sachtexten, aus gedruckten und elektronischen Nachschlagewerken und anderen traditionellen und digitalen Medien sammeln, auswerten und weitergeben,",
+            "Begriffsinhalte erschließen und die Begriffe im gelernten Zusammenhang sinnvoll benutzen,",
+            "Räume gliedern, Beziehungen herstellen und darüber sprechen,",
+            "von eigenen Begegnungen mit der Umwelt erzählen,",
+            "einfache Skizzen und Tabellen gemeinsam anfertigen.",
+            "Absicht des Experiments gemeinsam formulieren,",
+            "Experiment gemeinsam planen und vorbereiten,",
+            "Vermutungen anstellen,",
+            "Experiment ausführen,",
+            "Beobachtungen festhalten, Ergebnisse zusammenfassen, begründen.",
+            "Um Zusammenhänge in einfachen Sachverhalten zu erschließen und zu überprüfen lernen die Schüler zu experimentieren, indem sie"
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Zusammen leben und lernen",
+          "lernziele": [
+            {
+              "text": "Anwenden von Formen des gemeinsamen und individuellen Lernens",
+              "operatoren": [],
+              "empfehlungen": [
+                "ausgehend von kultureller und sozialer Heterogenität"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Tagesrhythmus",
+                  "empfehlungen": [
+                    "Morgenkreis, Arbeitsruhe und Bewegung, regelmäßige Mahlzeiten, Rituale"
+                  ],
+                  "verweise": [
+                    "ETH, Kl. 1/2, LB 2",
+                    "RE/e, Kl. 1/2, LB 1",
+                    "RE/k, Kl. 1/2, LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Gesundheitserziehung"
+                  ]
+                },
+                {
+                  "text": "voneinander und miteinander lernen",
+                  "empfehlungen": [
+                    "Organisation der Einzel-, Gruppen- und Partnerarbeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "aus Fehlern lernen",
+                      "empfehlungen": [
+                        "Stärkung des Selbstwertgefühls"
+                      ],
+                      "verweise": [],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Sozialkompetenz",
+                        "Methodenkompetenz"
+                      ]
+                    },
+                    {
+                      "text": "individuelle Gedächtnisstützen",
+                      "empfehlungen": [
+                        "verschiedene Lerntypen beachten"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Mitgestalten der Lerngemeinschaft und der -umgebung",
+                  "empfehlungen": [
+                    "Achtung gegenüber dem Eigentum und der Leistung anderer"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Rechte und Pflichten",
+                      "empfehlungen": [
+                        "Konfliktfähigkeit, demokratisches Aushandeln"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Einrichten der Arbeitsumgebung",
+                      "empfehlungen": [
+                        "Umgang mit Arbeitsmitteln",
+                        "Verantwortlichkeiten vereinbaren"
+                      ],
+                      "verweise": [
+                        "LB 5"
+                      ],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Werteorientierung"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in traditionelle und digitale Medien als Informationsquelle",
+              "operatoren": [],
+              "empfehlungen": [
+                "Suchinteressen festlegen",
+                "unter Anleitung in vielfältigen Medien informieren"
+              ],
+              "verweise": [
+                "DE, Kl. 1/2, LB"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Mein Körper und meine Gesundheit",
+          "lernziele": [
+            {
+              "text": "Kennen von wichtigen Verhaltensweisen für die eigene Gesundheit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Stärkung des Selbstwertgefühls, zunehmende Verantwortung für sich selbst erkennen und wahrnehmen",
+                "Suchtprävention"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Zusammenhang zwischen Körperhygiene und Gesundheit",
+                  "empfehlungen": [
+                    "Abhärtung, Ansteckung",
+                    "tägliche Körper- und Zahnpflege"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "zweckmäßige Kleidung",
+                      "empfehlungen": [],
+                      "verweise": [
+                        "LB 4"
+                      ],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Körperhaltung",
+                      "empfehlungen": [
+                        "Sitzhaltung, Bewegung"
+                      ],
+                      "verweise": [
+                        "SPO, Kl. 1/2",
+                        "WE, Kl. 1/2, LBW 3"
+                      ],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Auswählen von Nahrungsmitteln für gesunde Ernährung",
+                  "empfehlungen": [
+                    "über persönliche Vorlieben/Abneigungen und Ausgleichsmöglichkeiten sprechen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Grundnahrungsmittel",
+                      "empfehlungen": [
+                        "Zusammensetzung bedenken",
+                        "Zeitpunkt, Menge, Ort, Tischkultur",
+                        "Formen der Fehlernährung",
+                        "Kinder als Konsumenten",
+                        "Werbung kritisch bewerten"
+                      ],
+                      "verweise": [],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Medienbildung",
+                        "Werteorientierung"
+                      ]
+                    },
+                    {
+                      "text": "tägliches Trinken",
+                      "empfehlungen": [
+                        "ausreichende Flüssigkeitsaufnahme",
+                        "Bedeutung von Trinkwasser"
+                      ],
+                      "verweise": [],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Bildung für nachhaltige Entwicklung"
+                      ]
+                    },
+                    {
+                      "text": "Gewürzkräuter",
+                      "empfehlungen": [
+                        "Vielfalt mehrsinnig erkunden und Wirkung ausprobieren",
+                        "im Schulgarten oder als Topfpflanze anbauen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Zusammenhang zwischen Ernährung, Bewegung und Gesundheit",
+                  "empfehlungen": [
+                    "Nahrungsmittel und deren Bedeutung für Gesundheit und Aktivität",
+                    "Wechsel von Ruhe und Bewegung, ausreichend Schlaf, Freizeitverhalten",
+                    "Verkehrssicherheit"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Gesundheitserziehung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Gestalten eines gesunden Frühstücks",
+              "operatoren": [],
+              "empfehlungen": [
+                "Obst, Gemüse, Kräuter aus eigenem Anbau im Schulgarten verwenden",
+                "Ernährungsgewohnheiten überdenken",
+                "Vielfalt der Obst- und Gemüsearten lokal und global",
+                "Transportwege, fairer Handel"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen der Geschlechtsmerkmale bei Jungen und Mädchen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sprachverhalten reflektieren",
+                "Fachbegriffe nutzen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "äußere Geschlechtsteile",
+                  "empfehlungen": [
+                    "hygienische Gewohnheiten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gefahr des sexuellen Missbrauchs",
+                  "empfehlungen": [
+                    "nein sagen, Abwehrverhalten, Stärkung des Selbstwertgefühls",
+                    "Rollenspiel",
+                    "Beratungsstellen",
+                    "Sorgentelefon"
+                  ],
+                  "verweise": [
+                    "ETH, Kl. 1/2, LB 1"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Erste-Hilfe-Maßnahmen beim Auftreten von Verletzungen im Alltag",
+              "operatoren": [],
+              "empfehlungen": [
+                "Möglichkeiten der Hilfe bei leichten Verbrennungen, Verbrühungen, offenen Wunden, Nasenbluten",
+                "Beachten der Krankheitsübertragung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen von Maßnahmen zur Vermeidung von Unfällen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Beachten von Unfallgefahren",
+                  "empfehlungen": [
+                    "Wahrnehmungsfähigkeit, Sicherheit in Schule, Wohnung, Wohngebiet",
+                    "Rettungskette am Unfallort: Sofortmaßnahmen, Notruf, Erste Hilfe",
+                    "Verkehrssicherheit"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Gesundheitserziehung"
+                  ]
+                },
+                {
+                  "text": "Beseitigen von Unfallquellen",
+                  "empfehlungen": [
+                    "Möglichkeiten des eigenen Handelns, Einbeziehen fremder Hilfe"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Begegnungen mit Pflanzen und Tieren",
+          "lernziele": [
+            {
+              "text": "Kennen jahreszeitlicher Veränderungen in der Natur",
+              "operatoren": [],
+              "empfehlungen": [
+                "durch differenzierte Wahrnehmung die Schönheit der Natur erleben",
+                "Achten der Natur und der Umwelt, Notwendigkeit eines sorgsamen Umgangs"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Beobachten der typischen Erscheinungen in den Jahreszeiten",
+                  "empfehlungen": [
+                    "vom Speziellen auf allgemeine Erscheinungen schließen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lebensweise von Vögeln im Jahreslauf",
+                  "empfehlungen": [
+                    "Vogelzug, Nestbau und Brutpflege beobachten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Veränderungen an Laubbäumen",
+                  "empfehlungen": [
+                    "Langzeitbeobachtungen, mehrsinnig erleben",
+                    "gemeinsam eine pflanzliche Sammlung anlegen",
+                    "Beschriftung",
+                    "Formen, Farben, Fundort benennen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Beherrschen von grundlegendem Wissen über Bäume",
+              "operatoren": [],
+              "empfehlungen": [
+                "Merkmale von Blatt und Frucht zur Unterscheidung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Unterscheiden von fünf Vertretern der Laubbäume",
+                  "empfehlungen": [
+                    "aus regionalem Bestand auswählen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Begriffe: Wurzel, Stamm, Ast, Zweig, Krone, Laubblatt",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Unterscheiden von drei Vertretern der Nadelbäume",
+                  "empfehlungen": [
+                    "Nadeln als besondere Blattform, Zapfen als Träger der Samen",
+                    "Suchen von individuellen Gedächtnisstützen zur Unterscheidung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Unterschied zwischen Laub- und Nadelbaum",
+                  "empfehlungen": [
+                    "Merkmale in den Jahreszeiten dokumentieren und auswerten",
+                    "Alter des Baumes nach Anzahl der Astwirtel, Jahresringe bestimmen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Entwicklungsstadien von Blütenpflanzen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wild-, Garten-, Zimmerpflanzen mehrsinnig wahrnehmen",
+                "Lernort Schulgarten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Unterscheiden von vier Vertretern der Frühblüher",
+                  "empfehlungen": [
+                    "Merkmale benennen",
+                    "auf Allgemeines schließen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedingungen für Keimung - Entwicklung - Wachstum",
+                  "empfehlungen": [
+                    "Problemstellungen bearbeiten"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Begriffe: Wurzel, Stängel, Blatt, Blüte, Frucht, Samen",
+                      "empfehlungen": [
+                        "Keimversuche mit verschiedenem Saatgut, unter verschiedenen Bedingungen protokollieren Wachstumsbedingungen erkennen, Zusammenhänge deuten, Schlussfolgerungen für gärtnerische Arbeiten ableiten"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Ausbildung der Frucht bei Obstgehölzen",
+                      "empfehlungen": [
+                        "Frucht- und Samenbildung beobachten",
+                        "Obstarten unterscheiden, Kern-, Stein- oder Beerenobst",
+                        "Verarbeitung von Früchten"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Anwenden des Wissens über Blütenpflanzen bei gärtnerischen Arbeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schulgarten, Pflanzgefäße"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Säen und Pflanzen",
+                  "empfehlungen": [
+                    "grobkörniges Saatgut, Speisezwiebeln, Gemüsepflanzen und Blumen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schaffen günstiger Wachstumsbedingungen für Pflanzen",
+                  "empfehlungen": [
+                    "Pflegemaßnahmen zur Bodenlockerung, Bodenfeuchtigkeit, Wildkräuterreduzierung",
+                    "Erntezeitpunkt ermitteln, Ernte durchführen",
+                    "Zeigerpflanzen"
+                  ],
+                  "verweise": [
+                    "ETH, Kl. 1/2, LB 4"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umgehen mit geeigneten Arbeitsgeräten",
+                  "empfehlungen": [
+                    "Unfallschutz"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Tieren in ihren unterschiedlichen Lebensräumen",
+              "operatoren": [],
+              "empfehlungen": [
+                "verantwortungsvoller Umgang mit Tieren"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Unterscheiden von vier Vertretern der Vögel",
+                  "empfehlungen": [
+                    "Körperform, Gefiederfärbung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "frei lebende Kleintiere in der Region",
+                  "empfehlungen": [
+                    "Bezeichnung herausfinden",
+                    "Lebensraum, -weise beobachten, dokumentieren",
+                    "Erhalt der Artenvielfalt",
+                    "Nutzen von digitalen Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Pflege von Heimtieren",
+                  "empfehlungen": [
+                    "Erlebnisse mit Heimtieren erzählen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Fütterung",
+                      "empfehlungen": [
+                        "sich über Lebensgewohnheiten informieren,"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Körpersprache",
+                      "empfehlungen": [
+                        "sich auf das Tier einstellen",
+                        "Gefahren der Tierhaltung",
+                        "vielfältige Medien einbeziehen"
+                      ],
+                      "verweise": [
+                        "DE, Kl. 1/2, LB Sprechen und Zuhören"
+                      ],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Haltung von Haustieren",
+                  "empfehlungen": [
+                    "ein Säugetier und einen Vogel auswählen",
+                    "Problemstellungen bearbeiten",
+                    "Bauernhof, Haltung in Großanlagen, Stallung, Weidehaltung",
+                    "unter Anleitung in digitalen Medien informieren"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 1/2, LB Mit diditalen Medien umgehen"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                },
+                {
+                  "text": "Unterscheiden von zwei Vertretern der Haustiere",
+                  "empfehlungen": [
+                    "skizzieren, benennen, vergleichen; nach Merkmalen ordnen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erzeugnisse der Tierhaltung",
+                  "empfehlungen": [
+                    "Lebensmittel, Rohstoffe"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Begegnung mit Phänomenen der unbelebten Natur",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Phänomen Licht",
+              "operatoren": [],
+              "empfehlungen": [
+                "von Beobachtungen zu Licht und Dunkelheit erzählen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wirkung des Sonnenlichts",
+                  "empfehlungen": [
+                    "vielfältige Sinneswahrnehmungen",
+                    "natürliche Licht- und Wärmequelle",
+                    "Schattenbildung, Sonnenuhr",
+                    "Nutzen und Gefahren, Sonnenschutz",
+                    "Sterne und Mond als Lichtquelle/Reflektor"
+                  ],
+                  "verweise": [
+                    "ETH, Kl. 1/2, LB 4"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                },
+                {
+                  "text": "Bedeutung künstlicher Lichtquellen",
+                  "empfehlungen": [
+                    "Fackel, Kerze, Glühlampe, Leuchtstoffröhre"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Untersuchungen mit Licht",
+                  "empfehlungen": [
+                    "Vermutungen, Fragen stellen",
+                    "Untersuchungen durchführen und auswerten"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "lichtdurchlässige, lichtundurchlässige und reflektierende Materialien",
+                      "empfehlungen": [
+                        "Ergebnisse in Tabelle ordnen",
+                        "Verkehrssicherheit"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Beziehungen zwischen Lichtquelle, Gegenstand und Schatten",
+                      "empfehlungen": [
+                        "Schattenspiele, -stab, -figuren",
+                        "Problemstellungen bearbeiten",
+                        "Abhängigkeit der Schattenlage und -form erklären; Schattenform skizzieren",
+                        "Lichtverhältnisse am eigenen Arbeitsplatz prüfen",
+                        "von Schattenform auf Original schließen"
+                      ],
+                      "verweise": [
+                        "KU, Kl. 1/2, LB 3"
+                      ],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Kennen wesentlicher Eigenschaften der Luft durch Probieren und Experimentieren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Versuchsreihen zum Nachweis von Eigenschaften der Luft mit variierenden Bedingungen",
+                "Versuchsreihe als Methode erst ab Kl. 2 einsetzen"
+              ],
+              "verweise": [
+                "WE, Kl. 1/2, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Luft als gasförmiger Stoff",
+                  "empfehlungen": [
+                    "Platzbedarf der Luft bei Luftballon, -pumpe",
+                    "Luftwiderstand bei Fallschirm, Fahrtwind",
+                    "Ausdehnung der Luft bei Erwärmung",
+                    "Sinneserfahrungen mit festen Stoffen zum Vergleich"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Experimentieren als Methode zur gezielten Untersuchung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                },
+                {
+                  "text": "Erzeugen von Geräuschen und Tönen durch bewegte Luft",
+                  "empfehlungen": [
+                    "mit Mund, verschiedenen Materialien, Musikinstrumenten",
+                    "Schallausbreitung in der Luft erleben, Echo, Sprachrohr",
+                    "Blitz und Donner, Orientierung der Fledermäuse"
+                  ],
+                  "verweise": [
+                    "MU, Kl. 1/2, LB 4"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Beobachten des Windes als bewegte Luft",
+                  "empfehlungen": [
+                    "vom Wind bewegte Objekte wahrnehmen",
+                    "windangetriebene Einrichtungen ausprobieren, Windgeräusche aufnehmen, benennen",
+                    "Wirkung des Windes, Nutzen und Gefahren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Wettererscheinungen und Zeichen der Natur",
+              "operatoren": [],
+              "empfehlungen": [
+                "Differenzieren der Wahrnehmungsfähigkeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wetter in den vier Jahreszeiten",
+                  "empfehlungen": [
+                    "über Erlebnisse erzählen, Zusammenhänge deuten"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Kommunikationsfähigkeit"
+                  ]
+                },
+                {
+                  "text": "Dokumentieren der Wetterbeobachtungen",
+                  "empfehlungen": [
+                    "Symbole zum Eintrag in Tabelle absprechen,",
+                    "Ergebnisse der Eintragung werten",
+                    "Wettervorhersage einbeziehen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Temperaturmessung mit Skalenthermometer, Begriffe: Skala, Gefrier- und Schmelzpunkt",
+                  "empfehlungen": [
+                    "Eintragung in Wettertabelle",
+                    "Vergleich zu digitalen Messgeräten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen des Wissens über Wettererscheinungen auf angemessene Verhaltensweisen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kleidung nach Wetterlage",
+                "Sichtverhältnisse bei Nebel, Dunkelheit",
+                "Verkehrssituation bei regennasser Fahrbahn",
+                "Begründungen mit: denn, weil, sonst",
+                "Verkehrssicherheit"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Gesundheitserziehung"
+              ]
+            },
+            {
+              "text": "Kennen wesentlicher Eigenschaften des Wassers durch Experimentieren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Experimentieren als Methode zur gezielten Untersuchung ab Kl. 2 einsetzen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wasser als flüssiger Stoff",
+                  "empfehlungen": [
+                    "vielfältige Sinneswahrnehmungen",
+                    "zum Vergleich mit festen Stoffen experimentieren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wasser als Lösungsmittel",
+                  "empfehlungen": [
+                    "Lösen und Trennen von Feststoffen über verschiedene Problemstellungen erarbeiten Begriffsverständnis"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "wasserlösliche Stoffe",
+                      "empfehlungen": [
+                        "Abhängigkeit von Wassertemperatur und -bewegung"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "wasserunlösliche Stoffe",
+                      "empfehlungen": [
+                        "Kristallbildung durch Verdunsten und Verdampfen; Absetzversuche",
+                        "gesundheitliche Gefahren beachten",
+                        "weitere Experimente zum Mischen und Trennen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Gefahren beim Umgang mit wasserähnlichen Flüssigkeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vorsicht bei ätzenden, giftigen, reizenden, feuergefährlichen Lösungen im Haushalt",
+                "Möglichkeiten und Notwendigkeit der Kennzeichnung, richtige Lagerung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zur Bedeutung des Wassers",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lebensgrundlage, Hygiene",
+                "Wassermangel lokal und global",
+                "Möglichkeit zum ressourcenschonenden Umgang"
+              ],
+              "verweise": [
+                "RE/e, Kl. 1/2, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Begegnung mit Raum und Zeit",
+          "lernziele": [
+            {
+              "text": "Kennen der Lernumgebung und des regionalen Umfeldes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Entwicklung der Wahrnehmungsfähigkeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Orientieren im Schulhaus und Gelände",
+                  "empfehlungen": [
+                    "Lagebeziehungen, Funktion der Räume",
+                    "Räume als gegliedert erfassen, darüber sprechen",
+                    "Klassenraum nach Funktionen gliedern und gestalten",
+                    "Sicherheitserziehung, Unfallschutz, Brandschutz"
+                  ],
+                  "verweise": [
+                    "LB 1",
+                    "MA, Kl. 1/2, LB 1",
+                    "KU, Kl. 1/2, LB 2"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Gesundheitserziehung"
+                  ]
+                },
+                {
+                  "text": "Orientieren am Tagesablauf",
+                  "empfehlungen": [
+                    "über eigenes Erleben beim Wechsel zur Schule sprechen",
+                    "Zeitvorstellungen differenzieren, gestern, vorgestern",
+                    "Uhr, Kalender",
+                    "wechselnde, wiederkehrende Tätigkeiten im Tages-, Wochen-, Jahresverlauf"
+                  ],
+                  "verweise": [
+                    "MA, Kl. 1/2, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "öffentliche Einrichtungen im Schul- und Wohnumfeld",
+                  "empfehlungen": [
+                    "Lagebeziehungen",
+                    "medizinische, soziale, sportliche und kulturelle Einrichtungen",
+                    "Verwaltungseinrichtungen",
+                    "Formulieren offizieller Anfragen",
+                    "Beachten der Kommunikationsregeln",
+                    "Wegskizzen anfertigen, am Ortsplan orientieren",
+                    "sich in traditionellen und digitalen Medien über Freizeitangebote informieren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "kulturelle Höhepunkte",
+                  "empfehlungen": [
+                    "Zeitorientierung mit Kalender",
+                    "wechselnde, wiederkehrende Termine"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Spuren der Vergangenheit",
+                  "empfehlungen": [
+                    "Museen, religiöse Stätten, Straßennamen erkunden",
+                    "Persönlichkeiten befragen",
+                    "Geschichte in Quellen ergründen",
+                    "einen Ortsplan, eine Ortsbeschreibung gestalten",
+                    "vielfältige Medien einbeziehen"
+                  ],
+                  "verweise": [
+                    "WE, Kl. 1/2, LB 3",
+                    "DE, Kl. 1/2, LB"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                },
+                {
+                  "text": "wichtige Verkehrswege im Schul- und Wohnumfeld",
+                  "empfehlungen": [
+                    "öffentlicher Nahverkehr, sichere Verkehrswege",
+                    "mit Luftbild orientieren, einfache Skizzen anfertigen, erklären",
+                    "Verkehrssicherheit"
+                  ],
+                  "verweise": [
+                    "MA, Kl. 1/2, LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu örtlichen Gegebenheiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bilder sammeln, fotografieren",
+                "Auswahl begründen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Anwenden von Regeln zur Verkehrssicherheit auf dem Schulweg",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Überqueren der Straße unter verschiedenen Bedingungen",
+                  "empfehlungen": [
+                    "Links-rechts-Orientierung",
+                    "Wahrnehmungsfähigkeit, Eigenverantwortung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verhalten an Haltestellen, in öffentlichen Verkehrsmitteln",
+                  "empfehlungen": [
+                    "gegenseitige Rücksichtnahme, nicht mit Fremden mitgehen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 6,
+          "titel": "Durch unsere ersten Schuljahre",
+          "lernziele": [
+            {
+              "text": "Übertragen wesentlicher Ereignisse der ersten Schuljahre in eine Dokumentation",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rückschau, Portfolio",
+                "Kalender, Zeitleiste, Jahreskreis",
+                "traditionelle und digitale Medien einbeziehen"
+              ],
+              "verweise": [
+                "ETH, Kl. 1/2, LBW 2",
+                "MA, Kl. 1/2, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Erinnerungen an den ersten Schultag, das erste Zeugnis",
+                  "empfehlungen": [
+                    "Zeitpunkte einordnen, Zeitdauer berechnen",
+                    "erstes Schreiben, Lesen, Rechnen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bewerten gemeinschaftlicher und individueller Höhepunkte",
+                  "empfehlungen": [
+                    "aus unterschiedlicher Sicht, größter Erfolg, besondere Anstrengung",
+                    "Probleme, die gemeistert wurden",
+                    "besonders gelungene Arbeiten vorstellen, dokumentieren; individuelle Materialsammlung",
+                    "Lernkompetenz"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz",
+                    "Sozialkompetenz"
+                  ]
+                },
+                {
+                  "text": "Zusammenstellen persönlich bedeutsamer Pflanzen und Tiere",
+                  "empfehlungen": [
+                    "Lieblingspflanzen, -tiere genau beschreiben",
+                    "Steckbriefe erstellen",
+                    "verschiedene Präsentationsformen verwenden"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 1/2, LB Für sich und andere schreiben"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Organisation offener Unterrichtsformen",
+          "lernziele": [
+            {
+              "text": "Kennen von Regeln zum organisatorischen Ablauf von Freiarbeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vereinbarungen mit den Schülern entwickeln, Materialunterbringung, Auswahl von Zeichen, Benutzung anderer Räume"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Gestalten von Regeln zum Arbeitsverhalten bei Freiarbeit",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Selbstbestimmung und miteinander arbeiten",
+                  "empfehlungen": [
+                    "Zeit planen, Auswahl treffen, erst Pflicht-, dann Wahlbereich; gegenseitige Hilfe und Rücksichtnahme"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Kontrollverfahren",
+                  "empfehlungen": [
+                    "gegenseitige Kontrolle, Selbstkontrolle, Vorstellen von Ergebnissen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Beurteilen der Einhaltung von Regeln",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zweckmäßigkeit erproben, prüfen, korrigieren Umgang mit Regelverstößen",
+                "respektvoller Umgang, Demokratieerziehung"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Umweltproblem Abfall",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Umweltproblem Abfall",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Möglichkeiten der Abfallreduzierung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Abfallvermeidung",
+                      "empfehlungen": [
+                        "Pfandflaschen, langlebige Produkte, Reduzieren der Verpackung, abfallarme Klassenfeste"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Abfalltrennung",
+                      "empfehlungen": [
+                        "getrennte Sammlung im Klassenzimmer, Komposthaufen nutzen, Batterien sammeln, Aufräumaktionen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Abfallverwertung",
+                  "empfehlungen": [
+                    "duales System, sinnvolle Wiederverwertung, Mülldenkmal bauen"
+                  ],
+                  "verweise": [
+                    "WE, Kl. 1/2, LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Unser Schulgarten",
+          "lernziele": [
+            {
+              "text": "Beurteilen des Lernortes Schulgarten nach naturnahen Kriterien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Unterschlupfmöglichkeiten für Tiere, günstige Wachstumsbedingungen für Pflanzen, Beobachtungen von ausgewählten Pflanzen oder Tieren im Jahreslauf"
+              ],
+              "verweise": [
+                "LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Schaffen von Lebensräumen für Tiere",
+                  "empfehlungen": [
+                    "Unterschlupf schaffen, für Vögel, Igel, Regenwürmer, Insekten",
+                    "Nahrungsangebote schaffen, Wildfrüchte, pflanzliche Bodendecke, Blüten für Insekten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schützen von Pflanzen",
+                  "empfehlungen": [
+                    "naturschutzgerechtes Handeln"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Kinder im Straßenverkehr",
+          "lernziele": [
+            {
+              "text": "Anwenden von Regeln zur Verkehrssicherheit",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "unterwegs mit anderen Kindern",
+                  "empfehlungen": [
+                    "Rollenspiele, praktische Übungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Hindernisse auf dem Fußweg",
+                  "empfehlungen": [
+                    "Hinweise lesen, deuten",
+                    "gegenseitige Rücksichtnahme"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Baustellen",
+                  "empfehlungen": [
+                    "Gefahrenstellen erkennen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen von Gefahren beim Spielen in Straßennähe",
+              "operatoren": [],
+              "empfehlungen": [
+                "gefährliche Situationen, Rückschlüsse auf das eigene Verhalten",
+                "Spielen auf Spielplatz/Spielstraße",
+                "Rollerskates, Cityroller, Ballspiele",
+                "Eigenverantwortung, Rücksicht gegenüber älteren Menschen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Gesundheitserziehung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 5: Farben der Natur",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Farbphänomene der Natur",
+              "operatoren": [],
+              "empfehlungen": [
+                "Naturbeobachtungen; Farbeindrücke sammeln, vergleichen, zuordnen;"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Farbveränderungen",
+                  "empfehlungen": [
+                    "Farben im Naturkreislauf"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Funktionen der Farben",
+                  "empfehlungen": [
+                    "Farben als Botschaften; Tarnen, Warnen, Beeindrucken, Werben, Täuschen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            },
+            {
+              "text": "Gestalten mit Naturfarben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Färberpflanzen",
+                "historische Bezüge",
+                "Farbexperimente"
+              ],
+              "verweise": [
+                "KU, Kl. 1/2, LB 1"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 6: Kräfte von Wind und Wasser",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Bedeutung von Wind und Wasser als Naturkräfte",
+              "operatoren": [],
+              "empfehlungen": [
+                "naturgegebene Energie nutzbar gemacht",
+                "Sturmschäden, Jahrhundertflut; Unberechenbarkeit, bedingte Beherrschbarkeit der Natur, Auswirkung menschlicher Eingriffe in die Natur"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "historische Formen der Nutzung von Naturkräften",
+                  "empfehlungen": [
+                    "Segelschiffe, Windmühlen, Wasserrad, -mühle",
+                    "technische Denkmale, wirtschaftliche Bedeutung von Energieträgern in der Region, Veränderung der Lebensbedingungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Herstellen von frei erfundenen Wind- oder Wassermaschinen",
+                  "empfehlungen": [
+                    "technische Problemlösungen in Gruppen entwickeln, erproben, optimieren; Arbeitsweise beschreiben, dokumentieren"
+                  ],
+                  "verweise": [
+                    "WE, Kl. 1/2, LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 7: Steine",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Vielfalt von Steinen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Farben, Formen, Lieblingsstein, Sinneserfahrungen, Steinsteckbriefe"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            },
+            {
+              "text": "Kennen von Steinen der Region",
+              "operatoren": [],
+              "empfehlungen": [
+                "Steinsammlung anlegen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Fundorte in der Natur",
+                  "empfehlungen": [
+                    "Fundort in Pläne eintragen; Formung durch Naturkräfte entdecken"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Steine im häuslichen Gebrauch",
+                  "empfehlungen": [
+                    "Bimsstein, Schiefer, Edelsteine;",
+                    "Vergleich von früher und heute"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Gestalten mit Steinen",
+              "operatoren": [],
+              "empfehlungen": [
+                "eine Trockenmauer bauen, Formen legen, Steine als Rhythmusinstrument gebrauchen, eine Steinmetzwerkstatt besuchen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 8: Fahrpraktische Übungen mit dem Rad",
+          "lernziele": [
+            {
+              "text": "Kennen von Regeln zur Verkehrssicherheit als Radfahrer",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Radwege und Verkehrsschilder in der Wohngegend",
+                  "empfehlungen": [
+                    "Verkehrsbedingungen erkunden, Verkehrsschilder skizzieren, Bedeutung einprägen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gefahrenstellen",
+                  "empfehlungen": [
+                    "Verkehrswirklichkeit beobachten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen des Fahrens mit dem Rad im nichtöffentlichen Verkehrsraum",
+              "operatoren": [],
+              "empfehlungen": [
+                "Helmbenutzung thematisieren"
+              ],
+              "verweise": [
+                "SPO, Kl. 1/2"
+              ],
+              "unterziele": [
+                {
+                  "text": "schieben, anheben, sicher aufsteigen, absteigen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gleichgewicht, gerade Spur halten, Kurven fahren",
+                  "empfehlungen": [
+                    "Blickkontakt mit anderen Verkehrsteilnehmern aufnehmen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Gesundheitserziehung",
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Sich positionieren zu rücksichtsvollem Verhalten beim Radfahren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Eigenverantwortung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "3",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit, sich in der sozial und kulturell gestalteten Umwelt zurechtzufinden und diese mitzugestalten",
+          "beschreibung": [
+            "Die Schüler setzen sich mit Erfahrungen kultureller Verschiedenheit auseinander. An Beispielen erkunden sie die geschichtliche Entwicklung des Lebens auf dem Land.",
+            "Die Schüler erkennen die Bedeutung ihrer Sinnesorgane. Sie erfahren von der schädigenden Wirkung einiger Drogen. Sie bedenken die Einmaligkeit jeder Person."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit, sich mit Erscheinungen in der Natur auseinander zu setzen",
+          "beschreibung": [
+            "Die Schüler erweitern ihre Artenkenntnisse und können Pflanzen und Tiere nach ausgewählten Merkmalen unterscheiden und Beziehungen zum Lebensraum herstellen. Sie lernen den Anbau und die Bedeutung ausgewählter pflanzlicher Grundnahrungsmittel kennen.",
+            "Die Schüler vertiefen durch Experimentieren ihre Vorstellungen zu Eigenschaften des Wassers und stellen Zusammenhänge zum Kreislauf des Wassers in der Natur her."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit, sich in Raum und Zeit zu orientieren",
+          "beschreibung": [
+            "Die Schüler können sich in der heimatlichen Region durch natürliche Richtungsweiser und mit Karte und Kompass orientieren.",
+            "Sie erkunden, wie sich durch kulturelle Veränderungen die Region verändert hat und Menschen für Gegenwärtiges und Zukünftiges Verantwortung tragen.",
+            "Sie üben Verhaltensweisen ein, um sich im öffentlichen Raum als Fußgänger und Radfahrer sicher zu bewegen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln sprachlicher Fähigkeiten und fachspezifischer Verfahrensweisen zur Erschließung und Darstellung von Sachverhalten",
+          "beschreibung": [
+            "Die Schüler entwickeln ihre Fähigkeit weiter, Zusammenhänge zu erkennen, deren Wechselbeziehungen zu verstehen und diese sachgerecht zu formulieren, indem sie",
+            "Phänomene beobachten, analysieren, erklären und darstellen,",
+            "aus gedruckten und elektronischen Nachschlagewerken, dem Internet, aus originalen Quellen sowie Zeitschriften umfangreichere Informationen entnehmen, ordnen, auswerten und dokumentieren,",
+            "ihr Begriffsverständnis erweitern und Begriffe im Sachzusammenhang sinnvoll benutzen,",
+            "Erkundungen durch gezielte Fragen vorbereiten,",
+            "Probleme bearbeiten und Lösungsansätze entwerfen,",
+            "Skizzen anfertigen, einfache Tabellen und Grafiken beschreiben,",
+            "aus verschiedenen Perspektiven erzählen,",
+            "traditionelle und digitale Medien zum Lernen nutzen und bewerten.",
+            "Experimente zunehmend selbstständig vorbereiten, durchführen, auswerten und dabei· die Absicht des Experiments angeben, den Ablauf planen und vorbereiten, Vermutungen anstellen,· das Experiment durch mündliche Beschreibung zutreffend darstellen, die Anordnung skizzieren und Ergebnisse geeignet fixieren,· Messergebnisse mit Vermutung überprüfen,",
+            "mit Materialien und Geräten sachgerecht umgehen,",
+            "mit einfachen Karten umgehen können.",
+            "Die Schüler vertiefen und erweitern die erlernten Arbeitstechniken und Verfahrensweisen, indem sie"
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Zusammen leben und lernen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Lebensweise von Menschen anderer Kulturen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "EN, Kl. 3, LB Let's go on a trip",
+                "MU, Kl. 3, LB 1",
+                "RE/e, Kl. 3, LB 1",
+                "RE/k, Kl. 3, LB 1",
+                "ETH, Kl. 3, LBW 2",
+                "DE, Kl. 3, LB Sprechen und Zuhören"
+              ],
+              "unterziele": [
+                {
+                  "text": "Begegnung mit kultureller Verschiedenheit",
+                  "empfehlungen": [
+                    "im Schul- und Familienalltag, öffentlichen Leben, UrlaubKindern unterschiedlicher Herkunft begegnen",
+                    "das Eigene am Fremden entdecken",
+                    "unterschiedliche Perspektiven einnehmen",
+                    "Globus, Atlas nutzen",
+                    "Fotoprojekt",
+                    "Nutzen von Softwareapplikationen zur Bildbearbeitung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung",
+                    "Bildung für nachhaltige Entwicklung",
+                    "Medienbildung"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Lebensgewohnheiten der Region auf dem Land früher und heute",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gegenstände, historische Quellen und jetzige Gegebenheiten im Vergleich erschließen",
+                "Veränderungen, Lebensformen, Rollenverständnis der Geschlechter, Berufsbilder, Freizeitverhalten"
+              ],
+              "verweise": [
+                "MA, Kl. 3, LBW 1",
+                "WE, Kl. 3, LBW 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Kennen von traditionellen und digitalen Medien als Informationsquelle",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sachbuch, Lexikon, E-Book",
+                "altersgerechte Suchmaschinen, Webseiten, Lernsoftware",
+                "Suchstrategien",
+                "unterschiedliche Nachrichtenformate einbeziehen"
+              ],
+              "verweise": [
+                "DE, Kl. 3, LB Mit digitalen Medien umgehen"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "informatische Vorbildung",
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Mein Körper und meine Gesundheit",
+          "lernziele": [
+            {
+              "text": "Kennen der Sinnesorgane",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bedeutung der Sinnesorgane",
+                  "empfehlungen": [
+                    "differenzierte Wahrnehmungsübungen mit jedem Sinnesorgan; Sinnestäuschung",
+                    "Schädigungen und Kompensationsmöglichkeiten",
+                    "Verständnis und Hilfe für Menschen mit Behinderungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Kommunikationsfähigkeit",
+                    "Sozialkompetenz"
+                  ]
+                },
+                {
+                  "text": "Leistung und Grundaufbau eines Sinnesorganes",
+                  "empfehlungen": [
+                    "Auswahl mit Schülern treffen; einfache Skizze"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen des Wissens zur Gesunderhaltung auf Verhaltensweisen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Schutz der Sinnesorgane",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gefährdung durch Drogen",
+                  "empfehlungen": [
+                    "Rauchen, Medikamente, Alkohol",
+                    "Beeinträchtigung von Sinnesfunktionen",
+                    "Stärkung des Selbstwertgefühls, nein sagen, Standhalten unter Gruppendruck"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Gesundheitserziehung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Begegnungen mit Pflanzen und Tieren",
+          "lernziele": [
+            {
+              "text": "Kennen des Anbaus von Getreide und Kartoffel sowie deren Verwendung als Grundnahrungsmittel",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erkunden des Lebensraumes Feld",
+                "Anbau im Schulgarten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Unterscheiden von drei Getreidearten",
+                  "empfehlungen": [
+                    "alte Kulturpflanze"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Teile der Getreidepflanze",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Begriffe: Ähre, Rispe, Kolben",
+                      "empfehlungen": [
+                        "Blüten- und Fruchtstand, Merkmale zur Unterscheidung"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Verarbeitung von Getreide",
+                  "empfehlungen": [
+                    "Stadien der Verarbeitung vom Korn zum Brot",
+                    "mehrperspektivische Sicht"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Anbau der Kartoffel",
+                  "empfehlungen": [
+                    "Beere als giftige Frucht, Ausläufer mit Knollen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Teile einer Kartoffelpflanze",
+                      "empfehlungen": [
+                        "Pflege-, Erntearbeiten im Schulgarten, Verarbeitung",
+                        "Kartoffelkäfer als Schädling"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Gesundheitserziehung"
+              ]
+            },
+            {
+              "text": "Sich positionieren zum Umgang mit Nahrungsmitteln",
+              "operatoren": [],
+              "empfehlungen": [
+                "traditionelle Bedeutung des Brotes und der Kartoffel, Wertschätzung von Nahrungsmitteln",
+                "Hunger in verschiedenen Teilen der Welt"
+              ],
+              "verweise": [
+                "RE/k, Kl. 3, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Gesundheitserziehung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in den Lebensraum Wiese",
+              "operatoren": [],
+              "empfehlungen": [
+                "eine Wiese mehrsinnig erleben",
+                "Eindrücke dokumentieren, fotografieren, beschreiben"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Beobachten von Kleintieren",
+                  "empfehlungen": [
+                    "Entwicklung eines Kleintieres",
+                    "Leben in verschiedenen Stockwerken der Wiese"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Unterscheiden von Wiesenpflanzen",
+                  "empfehlungen": [
+                    "mindestens zwei Pflanzen nach Merkmalen bestimmen",
+                    "Pflanzen sammeln und herbarisieren",
+                    "Artenschutz"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Begegnung mit Phänomenen der unbelebten Natur",
+          "lernziele": [
+            {
+              "text": "Kennen von Möglichkeiten, sich über Wetter zu informieren",
+              "operatoren": [],
+              "empfehlungen": [
+                "eigene Beobachtungen, Informationen aus digitalen Medien entnehmen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bedeutung der Wettervorhersage",
+                  "empfehlungen": [
+                    "Vorhersage mit Realität vergleichen",
+                    "Bauernregeln",
+                    "phänologische Aspekte in der Natur, Wetterkarten aus Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Suchen von Wetterinformationen im Internet",
+                  "empfehlungen": [
+                    "Softwareapplikationen zur Temperaturentwicklung im Tagesverlauf, Regenwahrscheinlichkeit",
+                    "Suchstrategien",
+                    "Informationen sicher und auffindbar speichern"
+                  ],
+                  "verweise": [
+                    "LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "informatische Vorbildung",
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen einfacher physikalischer Zusammenhänge zwischen Zustandsformen des Wassers",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "unterschiedliche Stofflichkeit des Wassers: fest, flüssig, gasförmig",
+                  "empfehlungen": [
+                    "Beispiele in der Umwelt suchen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Experimente zu den Zustandsänderungen des Wassers",
+                  "empfehlungen": [
+                    "Temperaturabhängigkeit",
+                    "unsichtbarer Wasserdampf, sichtbare Kondenswolke"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Begriffe: gefrieren, schmelzen, verdampfen, verdunsten, kondensieren",
+                      "empfehlungen": [
+                        "weitere Experimente zum Verdampfen, Verdunsten, Kondensieren"
+                      ],
+                      "verweise": [],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Methodenkompetenz"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen des Wissens über Zustandsänderungen des Wassers auf den Kreislauf des Wassers in der Natur",
+              "operatoren": [],
+              "empfehlungen": [
+                "über eine Vielzahl von Problemstellungen erarbeiten",
+                "Sonne als Ursache für die Zustandsänderungen des Wassers",
+                "Beispiele suchen, kausale Zusammenhänge erkennen, verständlich darlegen",
+                "Kreislauf des Wassers in einer Schemaskizze darstellen",
+                "Klimawandel einbeziehen",
+                "Schutz der Wasservorkommen"
+              ],
+              "verweise": [
+                "DE, Kl. 3, LB"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen einfacher Zusammenhänge beim Schwimmen und Sinken von Gegenständen durch Probieren und Experimentieren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Versuchsreihe"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Schwimmfähigkeit verschiedener Materialien",
+                  "empfehlungen": [
+                    "Tabelle zum Festhalten der Ergebnisse entwickeln"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schwimmfähigkeit in Abhängigkeit von Schwere und Form des Gegenstandes",
+                  "empfehlungen": [
+                    "Änderung der Eintauchtiefe durch Formveränderung",
+                    "selbstständig Regelmäßigkeiten herausfinden Eintauchtiefe in Salzwasser"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Begegnung mit Raum und Zeit",
+          "lernziele": [
+            {
+              "text": "Kennen der Raumgliederung im Heimatort",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Haupthimmelsrichtungen",
+                  "empfehlungen": [
+                    "Tagbogen der Sonne, Windrose; einfache Himmelsbeobachtungen; Orientierungsübungen mit Richtungsweisern in der Umgebung",
+                    "Nebenhimmelsrichtungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Orientierung mit Hilfsmitteln",
+                  "empfehlungen": [
+                    "von der Wirklichkeit zum Plan, Grundrisse, Modelle"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Plan des Heimatortes",
+                      "empfehlungen": [
+                        "Karte einnorden, Entfernungen schätzen, bestimmen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Kompass",
+                      "empfehlungen": [],
+                      "verweise": [
+                        "MA, Kl. 3, LB 1",
+                        "MA, Kl. 3, LB 3"
+                      ],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen des Wissens zur Orientierung auf das Umgehen mit verschiedenen Karten zum Landkreis",
+              "operatoren": [],
+              "empfehlungen": [
+                "Nordpfeil, Legende",
+                "Sprachentwicklung: nördlich von ..., grenzt im Süden an ..."
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen des Landkreises",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kartenarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "landschaftlich",
+                  "empfehlungen": [
+                    "Orientierung in der Natur"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Lage",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "ausgewählte Städte und Regionen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "ausgewählte Oberflächenformen und Gewässer",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "wirtschaftlich",
+                  "empfehlungen": [
+                    "typische Industrie"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "politisch",
+                  "empfehlungen": [
+                    "Kreisstadt, kreisfreie Städte",
+                    "Sitz der Kreisverwaltung",
+                    "E-Mails mit Fragen an Persönlichkeiten des öffentlichen Lebens erstellen",
+                    "Umgangs- und Kommunikationsregeln beachten"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 3, LB Mit digitalen Medien umgehen"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "kulturell und historisch",
+                  "empfehlungen": [
+                    "Denkmale; Sitten, Bräuche, Sagen",
+                    "Bewahrung von Traditionen",
+                    "Zeitleiste; Quellen- und Recherchearbeit, traditionelle und digitale Medien einbeziehen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "wichtige Verkehrswege",
+                  "empfehlungen": [
+                    "Verkehrssicherheit"
+                  ],
+                  "verweise": [
+                    "MU, Kl. 3, LB 4",
+                    "WE, Kl. 3, LBW 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung",
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Anwenden von Regeln zur Verkehrssicherheit als Fußgänger und Radfahrer",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vorschriften, Zeichen, Regeln",
+                  "empfehlungen": [
+                    "Vorfahrtsregeln",
+                    "Verkehrsgarten nutzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "verkehrssicheres Fahrrad",
+                  "empfehlungen": [
+                    "Fahrrad-TÜV",
+                    "Eigenverantwortung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "fahrpraktische Fähigkeiten als Radfahrer",
+                  "empfehlungen": [
+                    "verstärkter Bezug zur Verkehrswirklichkeit,Helmbenutzung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Gesundheitserziehung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 6,
+          "titel": "Durch Experimentieren gezielt untersuchen",
+          "lernziele": [
+            {
+              "text": "Kennen eines Experimentes zur Vertiefung des naturwissenschaftlichen Zusammenhangs",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ideen der Schüler aufgreifen",
+                "Teamarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "gezielte Vorgehensweise",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "DE, Kl. 3, LB Für sich und andere schreiben"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                },
+                {
+                  "text": "Ableiten von Erkenntnissen",
+                  "empfehlungen": [
+                    "Vertiefen der Verfahrensweise"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Rückschau auf den Verlauf des Experiments",
+                  "empfehlungen": [
+                    "Erfahrungen beim Hergang, Gelungenes, Probleme, Freude über Selbsterkanntes, evtl. weitere Vorhaben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Vermehrung von Pflanzen",
+          "lernziele": [
+            {
+              "text": "Kennen der Pflanzenvermehrung über Samen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Entwicklung ein-, zwei-, mehrjähriger Pflanzen;",
+                "Samengewinnung",
+                "Verbreitung von Pflanzensamen durch Tiere"
+              ],
+              "verweise": [
+                "LB 3"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in weitere Möglichkeiten der Vermehrung von Garten- oder Zimmerpflanzen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausläufer, Ableger, Pflanzteilung, Blatt- und Kopfstecklinge, Steckhölzer"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Jahrtausendpflanzen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in jahrhundertelange Nutzung ausgewählter Pflanzen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Pflanzen der BibelPflanzen anderer Kulturräume"
+              ],
+              "verweise": [
+                "LB 1",
+                "RE/k, Kl. 3, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Ursprung",
+                  "empfehlungen": [
+                    "Weg der Verbreitung aufspüren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verwendung",
+                  "empfehlungen": [
+                    "Nahrungs-, Gewürz- und Heilmittel, Baumaterial, Tierfutter",
+                    "Vergleich von früher und heute, Symbolwert"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung",
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Steine und steinerne Kultur in der Region",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Geschichte eines steinernen Zeugen",
+              "operatoren": [],
+              "empfehlungen": [
+                "ein geologisch interessantes oder ein vom Menschen geschaffenes Objekt",
+                "Entstehung erkunden, Objekt skizzieren, fotografieren, nachformen",
+                "bedeutsame Stilelemente erkennen",
+                "Denkmal-, Naturschutz"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zur Auswahl des steinernen Zeugen",
+              "operatoren": [],
+              "empfehlungen": [
+                "eine Ausstellung gestalten",
+                "traditionelle und digitale Medien einbeziehen"
+              ],
+              "verweise": [
+                "WE, Kl. 3, LBW 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Mit dem Fahrrad im Straßenverkehr",
+          "lernziele": [
+            {
+              "text": "Beurteilen von Verkehrssituationen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verkehrswirklichkeit beobachten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vorfahrtsregeln",
+                  "empfehlungen": [
+                    "Selbsteinschätzung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schritte zum Linksabbiegen, Überholen",
+                  "empfehlungen": [
+                    "Geschichte des Fahrrades"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Anwenden von Verkehrsregeln in der Fahrpraxis mit dem Fahrrad",
+              "operatoren": [],
+              "empfehlungen": [
+                "verstärkter Bezug zur Verkehrswirklichkeit",
+                "Geschicklichkeitsübungen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Fahren und Bremsen unter erschwerten Bedingungen",
+                  "empfehlungen": [
+                    "Eigenverantwortung, Verantwortung gegenüber anderen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Fahren mit Gegenverkehr",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "SPO, Kl. 3/4"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Überholen auf dem Radweg",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Linksabbiegen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "4",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit, sich in der sozial und kulturell gestalteten Umwelt zurechtzufinden und diese mitzugestalten",
+          "beschreibung": [
+            "Die Schüler gewinnen einen Überblick über ihre eigene schulische Entwicklung. Sie setzen sich mit der Bedeutung und Nutzung von traditionellen und digitalen Medien auseinander und erfassen Medieneinflüsse auf Gefühle, Vorstellungen und Verhaltensweisen. Über das Erkunden von Veränderungen im städtischen Bereich erhalten sie Vorstellungen vom ständigen Wandel der Lebensbedingungen.",
+            "Die Schüler entwickeln eine positive Beziehung zu ihrem eigenen Körper und setzen sich mit der Geschlechtsspezifik auseinander. Sie erkennen körperliche und seelische Gefährdungen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit, sich mit Erscheinungen in der Natur auseinander zu setzen",
+          "beschreibung": [
+            "Die Schüler lernen weitere Pflanzen und Tiere aus den Lebensräumen Wald und Gewässer kennen. Sie setzen sich mit Lebensbedingungen und Angepasstheit ausgewählter Lebewesen auseinander. Dabei entwickeln sie Wertschätzung für die Natur und Interesse für ihre Erhaltung.",
+            "Sie untersuchen Naturphänomene und können ihr Wissen über Wasser, Wärme und Boden in Alltagssituationen nutzen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit, sich in Raum und Zeit zu orientieren",
+          "beschreibung": [
+            "Die Schüler orientieren sich auf der Karte des Freistaates Sachsen und lernen Lagebeziehungen, wesentliche Oberflächenformen und Flüsse kennen. Sie erkunden typisch sächsische Erscheinungen. Die Schüler erfassen, dass gegenwärtiges Handeln die Zukunft beeinflusst und kennen eigene Handlungsmöglichkeiten.",
+            "Die Schüler halten Regeln im Straßenverkehr ein, um sich als Fußgänger und Radfahrer sicher zu bewegen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln sprachlicher Fähigkeiten und fachspezifischer Verfahrensweisen zur Erschließung und Darstellung von Sachverhalten",
+          "beschreibung": [
+            "Die Schüler erfassen und verstehen komplexere Zusammenhänge, können diese beschreiben und Strukturen erkennen, indem sie",
+            "Phänomene beobachten, beschreiben, Vermutungen formulieren und Schlussfolgerungen ziehen,",
+            "Untersuchungsergebnisse sachgerecht beurteilen und darstellen,",
+            "Befragungen vorbereiten, durchführen und auswerten,",
+            "zu Problemen Fragestellungen finden und alternativ denkend nach Antworten suchen,",
+            "Informationen zu Sachverhalten zunehmend eigenständig suchen, aus Sachtexten Teilinformationen unter vorgegebener Aufgabenstellung entnehmen und in Zusammenhänge einordnen, Informationen überprüfen und beurteilen,",
+            "weitere Begriffsinhalte erschließen und die Begriffe in vergleichbaren Bereichen gebrauchen,",
+            "Vorschläge unterbreiten und Entwürfe zu deren Umsetzung darstellen,",
+            "Aussagen und Meinungen werten und begründen,",
+            "Skizzen, Tabellen und Diagramme lesen und erstellen,",
+            "Medien sachbezogen, kritisch und begründet auswählen und kreativ einbeziehen,",
+            "eigene Dokumentationen erstellen.",
+            "Experimente weitestgehend selbstständig ausführen, dabei Vermutungen formulieren und diese kritisch prüfen,",
+            "mit Materialien und Geräten sachgerecht und sicher umgehen,",
+            "einfache Karten lesen,",
+            "Sinneswahrnehmungen und Messverfahren vergleichen,",
+            "Messergebnisse mit sinnvoller Genauigkeit angeben.",
+            "Die Schüler wenden die in den Vorjahren erlernten Arbeitstechniken und Verfahrensweisen zunehmend bewusst an und üben weitere ein, indem sie"
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Zusammen leben und lernen",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu schulischen Bedingungen in früherer Zeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "regionale Besonderheiten, Erkundungen in Schulmuseum, -chronik, Internet",
+                "schulische Gewohnheiten",
+                "schulische Bedingungen in anderen Kulturräumen, Recht auf Bildung, UN-Kinderrechtskonvention"
+              ],
+              "verweise": [
+                "MA, Kl. 4, LB 3",
+                "ETH, Kl. 4, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen von Bildungswegen nach Abschluss der Grundschule",
+              "operatoren": [],
+              "empfehlungen": [
+                "Interessen, Angebote, Bedingungen abwägen",
+                "Selbsteinschätzung, Frustrationstoleranz",
+                "Befragung/Interview vorbereiten, durchführen und auswerten"
+              ],
+              "verweise": [
+                "DE, Kl. 4, LB Sprechen und Zuhören",
+                "ETH, Kl. 4, LBW 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen von Möglichkeiten des Gebrauchs von traditionellen und digitalen Medien",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 1/2, LB 1",
+                "Kl. 3, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Umgang mit traditionellen und digitalen Medien zur Informationsbeschaffung und zum Lernen",
+                  "empfehlungen": [
+                    "Vor- und Nachteile von traditionellen und digitalen Medien, Entstehung und Verbreitung von Nachrichten, Finanzierung von Medienangeboten",
+                    "Informationsquellen beurteilen und bewerten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umgang mit digitalen Medien zur Kommunikation",
+                  "empfehlungen": [
+                    "Vor- und Nachteile von Telefon, E-Mail und weiteren digitalen Kommunikationsmöglichkeiten",
+                    "Umgangs- und Verhaltensregeln"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 4, LB Mit digitalen Medien umgehen"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Grundlagen von Urheber- und Persönlichkeitsrechten",
+                  "empfehlungen": [
+                    "Maßnahmen zum Datenschutz und Selbstschutz"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung",
+                "informatische Vorbildung"
+              ]
+            },
+            {
+              "text": "Beurteilen der Medieneinflüsse auf Gefühle, Vorstellungen und Verhaltensweisen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vielfalt der Medienlandschaft, altersgemäße Medienangebote, eigenes Nutzungsverhalten",
+                "Medieneinflüsse auf Freizeit, Kauf- und Essverhalten"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Kennen von Lebensgewohnheiten früher und heute in einer Stadt der Region",
+              "operatoren": [],
+              "empfehlungen": [
+                "originale Gegenstände, historische Quellen im Vergleich erschließen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Veränderungen im Familienleben",
+                  "empfehlungen": [
+                    "Kinderspiele, Lebensformen, Ess- und Kleidungsgewohnheiten, Freizeitgestaltung",
+                    "Rollenverständnis der einzelnen Mitglieder"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                },
+                {
+                  "text": "Veränderung der Arbeitsbedingungen",
+                  "empfehlungen": [
+                    "regionale Entwicklungsetappen",
+                    "Arbeitsgeräte, Produktionsabläufe, Berufsbilder vergleichen",
+                    "Arbeitslosigkeit, Teilzeitarbeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Veränderungen in der Stadt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zeitraum der letzten 100 Jahre, Technisierung der Arbeitswelt, Bedeutung des innerstädtischen Raumes, Dichte im Straßenverkehr",
+                "Zukunftswerkstatt, eigene Handlungsmöglichkeiten"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Mein Körper und meine Gesundheit",
+          "lernziele": [
+            {
+              "text": "Kennen von Merkmalen der Pubertät",
+              "operatoren": [],
+              "empfehlungen": [
+                "körperliche Entwicklung, Körperhygiene, Abbau von Ängsten und Scham",
+                "Möglichkeiten des Schutzes vor sexueller Gewalt",
+                "Geschlechtsspezifik, gegenseitige Achtung, Wahrung der Intimsphäre"
+              ],
+              "verweise": [
+                "ETH, Kl. 4, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in Atmung und Herzschlag",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bedeutung frischer Luft"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Beobachten der Atemfrequenz",
+                  "empfehlungen": [
+                    "im Ruhen und nach körperlicher Anstrengung",
+                    "Übungen zur An- und Entspannung",
+                    "5 Minuten Fitnessclip für die Pause"
+                  ],
+                  "verweise": [
+                    "SPO, Kl. 3/4, LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Gesundheitserziehung",
+                    "Medienbildung"
+                  ]
+                },
+                {
+                  "text": "Beobachten des Pulsschlages",
+                  "empfehlungen": [
+                    "Pulsschlag ertasten, zwischen Ruhe und Anstrengung unterscheiden"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu gesunder Lebensweise",
+              "operatoren": [],
+              "empfehlungen": [
+                "Angebote von Suchtberatungsstellen nutzen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Ursachen und Wirkung von Suchtverhalten",
+                  "empfehlungen": [
+                    "gesellschaftliche, individuelle Aspekte",
+                    "gesundheitsschädigende Einflüsse durch Suchtverhalten",
+                    "weitere Suchtformen je nach Situation einbeziehen, legale und illegale Drogen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                },
+                {
+                  "text": "Möglichkeiten der Vorbeugung",
+                  "empfehlungen": [
+                    "Ernährung, Bewegung, Körperhygiene, Willensstärke, Standhalten unter Gruppendruck",
+                    "interessante Freizeitgestaltung, Freundschaft, Stärkung des Selbstwertgefühls, gesunde Ernährung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz",
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Begegnungen mit Pflanzen und Tieren",
+          "lernziele": [
+            {
+              "text": "Kennen des Waldes als Lebensgemeinschaft durch Exkursion",
+              "operatoren": [],
+              "empfehlungen": [
+                "Pflanzen und Tiere mehrsinnig erleben, emotionale Erfahrung",
+                "Eindrücke dokumentieren, fotografieren",
+                "verschiedene Präsentationsformen verwenden"
+              ],
+              "verweise": [
+                "RE/k, Kl. 4, LB 2",
+                "DE, Kl. 4, LB Für sich und andere schreiben"
+              ],
+              "unterziele": [
+                {
+                  "text": "Bestimmen ausgewählter Pflanzen am Erscheinungsbild",
+                  "empfehlungen": [
+                    "Licht- und Schattenpflanzen, Artenkenntnis",
+                    "Gefahren beim Sammeln von Wildfrüchten und Pilzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lebensweise ausgewählter Tierarten",
+                  "empfehlungen": [
+                    "regionale Vorkommen",
+                    "Angebote des Zoos/Tierparks nutzen",
+                    "traditionelle und digitale Medien einbeziehen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Unterscheiden des Körperbaus von zwei Vertretern der Säugetiere",
+                      "empfehlungen": [
+                        "Skizzen und Tabellen",
+                        "Unterscheidung nach Allesfresser, Fleisch- oder Pflanzenfresser"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Lebensraum und Fortpflanzung",
+                      "empfehlungen": [
+                        "Spuren, Fährten, Geläufe, Fraßspuren, Losung",
+                        "Tollwutgefahr",
+                        "Säugen der Jungen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Bedeutung des Waldes für Mensch und Tier",
+                  "empfehlungen": [
+                    "Wasserspeicher, Holzlieferant, Erholungsfunktion",
+                    "Schutz des Bodens, Erosionsschutz, Pflanzen zur Luftverbesserung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gefährdung des Waldes",
+                  "empfehlungen": [
+                    "Auswirkungen durch Luftverschmutzung, Abholzen",
+                    "globale Folgen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung",
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Bedeutung des Bodens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sinneserfahrungen mit Böden im Schulgarten Grundwasserbildung, -schutz",
+                "Experimente zur Wasserdurchlässigkeit, - haltefähigkeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Untersuchen des Lebens im Boden",
+                  "empfehlungen": [
+                    "Kleinstlebewesen, Humusbildung, Kompost"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verbessern der Bodenqualität",
+                  "empfehlungen": [
+                    "im Schulgarten mulchen, düngen, lockern, sinnvoll bewässern",
+                    "Topf-, Kübelpflanzen umtopfen, pflegen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen ausgewählter Gewässer als Lebensraum",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Gewässerformen",
+                  "empfehlungen": [
+                    "Exkursion"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "fließendes Gewässer",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "stehendes Gewässer",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Lebewesen im und am Wasser",
+                  "empfehlungen": [
+                    "Ufer- und Wasserzone beobachten, bestimmen, fotografieren, beschreiben"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Unterscheiden ausgewählter Pflanzen und Tiere",
+                      "empfehlungen": [
+                        "Skizzen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Beispiele für Angepasstheit",
+                      "empfehlungen": [
+                        "Teichanlage des Schulgartens pflegen"
+                      ],
+                      "verweise": [],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Werteorientierung"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen von Verhaltensweisen des Menschen in der Natur",
+              "operatoren": [],
+              "empfehlungen": [
+                "Reflektieren des eigenen Verhaltens, Aktionen zum Schutz der Umwelt",
+                "Artenschutz, Klimaschutz, Waldschutz, Gewässerschutz"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Begegnung mit Phänomenen der unbelebten Natur",
+          "lernziele": [
+            {
+              "text": "Kennen des Einflusses von Feuer auf das Leben der Menschen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Nutzen und Gefahren",
+                  "empfehlungen": [
+                    "Licht- und Wärmespender, Schädigungen durch Brände",
+                    "Verhaltensweisen beim Umgang mit Feuer",
+                    "Brandschutzmaßnahmen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung",
+                    "Gesundheitserziehung"
+                  ]
+                },
+                {
+                  "text": "Versuchsreihe zum Brennvorgang bei einer Kerze",
+                  "empfehlungen": [
+                    "kausale Zusammenhänge erklären, wenn – dann, sonst, weil, denn, obwohl, trotz"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Grundbedingungen für das Entstehen eines Feuers",
+                  "empfehlungen": [
+                    "Brennbarkeit verschiedener Materialien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden experimenteller Methoden zum Erkennen guter und schlechter Wärmeleiter",
+              "operatoren": [],
+              "empfehlungen": [
+                "Natur- und Kunststoffe, Wasser, Luft",
+                "Skizzen, Tabellen und Diagramme"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen des Wissens über Wärmeleitung und -dämmung auf technische Einrichtungen im Haushalt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Nutzung schlechter Wärmeleiter zur Isolation, guter Wärmeleiter beim Backen, Kochen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Begegnung mit Raum und Zeit",
+          "lernziele": [
+            {
+              "text": "Anwenden von Orientierungsmöglichkeiten auf der Karte des Freistaates Sachsen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Himmelsrichtungen bestimmen, Karte einnorden, Informationen entnehmen",
+                "Bedeutung der Farben in einer Karte mit Hilfe des Maßstabes aus einer Karte Entfernungen berechnen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen des Freistaates Sachsen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Dialekte, Sagen, Sachsen als Reiseland",
+                "kulturelle Vielfalt"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lage, Größe, Einwohnerzahl",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "MA, Kl. 4, LB 1",
+                    "MA, Kl. 4, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "ausgewählte Oberflächenformen und Gewässer",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "ausgewählte Regionen und Städte",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "landschaftliche Besonderheiten",
+                      "empfehlungen": [
+                        "Wanderkarten, Erzgebirge, Vogtland, Oberlausitz"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "regionale Entwicklungen",
+                      "empfehlungen": [
+                        "vielfältige Medien einbeziehen",
+                        "eigene Medienbeiträge gestalten"
+                      ],
+                      "verweise": [
+                        "DE, Kl. 4, LB Lesen/Mit medein umgehen"
+                      ],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Landeshauptstadt Dresden",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Sitz der Landesregierung",
+                  "empfehlungen": [
+                    "politisches Zentrum"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Kunst und Kultur",
+                  "empfehlungen": [
+                    "Zeitleiste, Kurzvorträge erarbeiten",
+                    "Interaktiver Museumsrundgang",
+                    "durch Befragung/Quellen bekannte Persönlichkeiten aufspüren, an Biografien lernen"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 4, LB Sprechen und Zuhören",
+                    "MU, Kl. 4, LB 4",
+                    "KU, Kl. 4, LB 2"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die sorbische Kultur",
+              "operatoren": [],
+              "empfehlungen": [
+                "regionale Zweisprachigkeit, Lebensweise, Brauchtum, Kulturstätten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden von Regeln zur Verkehrssicherheit als Radfahrer",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vorfahrtsregeln, Linksabbiegen, Überholen"
+              ],
+              "verweise": [
+                "WE, Kl. 4, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Fahrsicherheit",
+                  "empfehlungen": [
+                    "gegenseitige Rücksichtnahme, Verantwortung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                },
+                {
+                  "text": "Abschlusskontrollfahrt",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 6,
+          "titel": "Medien – Informationsbeschaffung und -aufbereitung",
+          "lernziele": [
+            {
+              "text": "Gestalten einer Präsentation zu einem Thema",
+              "operatoren": [],
+              "empfehlungen": [
+                "ein SU-Thema, eine Präsentationsart in Gruppen auswählen, Sichtweisen und Positionen begründen",
+                "Computer oder mobile digitale Endgeräte nutzen"
+              ],
+              "verweise": [
+                "DE, Kl. 4, LB Mit digitalen Medien umgehen"
+              ],
+              "unterziele": [
+                {
+                  "text": "Auswählen und Nutzen verschiedener Informations- und Kommunikationsquellen",
+                  "empfehlungen": [
+                    "Auswahl in traditionellen und digitalen Medien",
+                    "Sensibilisierung für rechtliche Vorgaben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Berücksichtigen von Urheber- und Persönlichkeitsrechten",
+                  "empfehlungen": [
+                    "Maßnahmen zum Datenschutz und Selbstschutz"
+                  ],
+                  "verweise": [
+                    "LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Darstellen von Informationen",
+                  "empfehlungen": [
+                    "Bilder zuordnen, Texte zweckentsprechend aufbereiten",
+                    "einfache technische Bearbeitungswerkzeuge und Gestaltungsmittel nutzen"
+                  ],
+                  "verweise": [
+                    "KU, Kl. 4, LB 1",
+                    "DE, Kl. 4, LB Mit digitalen Medien umgehen"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                },
+                {
+                  "text": "Präsentieren und Auswerten der Ergebnisse",
+                  "empfehlungen": [
+                    "sach- und adressatengerechte Präsentation",
+                    "Beurteilungskriterien entwickeln und anwenden"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Geburt und Säuglingspflege",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Entstehung und Entwicklung neuen Lebens",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "körperliche Merkmale von Frau und Mann",
+                  "empfehlungen": [
+                    "Körperbau, Stimmlage",
+                    "emotionale Erfahrungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zeugung und Schwangerschaft",
+                  "empfehlungen": [
+                    "im Zusammenhang mit menschlichen Beziehungen",
+                    "Entwicklungsstadien innerhalb der neun Monate",
+                    "Einflussnahme auf die gesunde Entwicklung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Geburt und Pflege eines Säuglings",
+                  "empfehlungen": [
+                    "Achtung vor dem Leben"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Der Waldrand als Lebensraum",
+          "lernziele": [
+            {
+              "text": "Kennen ausgewählter Tiere und Pflanzen im Bereich des Waldrandes",
+              "operatoren": [],
+              "empfehlungen": [
+                "regionaler Bezug"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lebensweise von Vögeln und Kleintieren",
+                  "empfehlungen": [
+                    "Unterschlupf, Entwicklung, Brutpflege, Spuren der Tiere",
+                    "Entwicklungsstadien eines Insektes"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Unterscheiden von Gehölzen und krautigen Pflanzen",
+                  "empfehlungen": [
+                    "Festigung und Erweiterung der Artenkenntnis Pflanzen nach Wuchsform, Blatt, Blüte, Frucht unterscheiden",
+                    "Arbeit mit Nachschlagewerken"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zum Schutz der Artenvielfalt des Waldrandes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verhaltensregeln, Aktionen, bedrohte Tiere und Pflanzen, Ursachen der Gefährdung, rote Liste",
+                "einfache Zusammenhänge einer Nahrungskette"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Der Himmelsraum",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Gliederung des Himmelsraumes",
+              "operatoren": [],
+              "empfehlungen": [
+                "einfache Himmelsbeobachtungen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Sonne als Zentrum unseres Erdgeschehens",
+                  "empfehlungen": [
+                    "Sonnenstand zu verschiedenen Tages-, Jahreszeiten",
+                    "Färbung der Sonne, Rotation"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Besonderheit unseres Erdplaneten",
+                  "empfehlungen": [
+                    "Satellitenaufnahmen, Wasser, Lufthülle"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Mond, Sterne und Sternbilder",
+                  "empfehlungen": [
+                    "Landheimaufenthalte nutzen",
+                    "Tag – Nacht, Mondphasen: Vollmond, abnehmender – zunehmender Mond, Neumond",
+                    "Großer Wagen, Kleiner Wagen, Orion, Kassiopeia, Polarstern",
+                    "Symbolik in Sagen erkunden"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen des Wissens über die Orientierung mit Himmelsrichtungen auf den Himmelsraum",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sonnenstand und Himmelsrichtungen in den Jahreszeiten vergleichen",
+                "Nordrichtung mit Polarstern bestimmen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Ein Produkt unseres Landes",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in den Herstellungsprozess eines Produktes an einem Beispiel",
+              "operatoren": [],
+              "empfehlungen": [
+                "einen Betrieb der Region aufsuchen, Prozesse erkunden, nachvollziehen",
+                "einfache Schemaskizze zum Ablauf anfertigen"
+              ],
+              "verweise": [
+                "WE, Kl. 4, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Rohstoff, Zwischen- und Endprodukt",
+                  "empfehlungen": [
+                    "Milch – Quark – Quarkspeise",
+                    "Frucht – Fruchtsaft – Gelee",
+                    "Tonerde – Gefäßform – gebranntes Gefäß"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verhältnis von Material-, Zeit- und Arbeitsaufwand",
+                  "empfehlungen": [
+                    "Wertschätzung der Arbeit, Wirtschaftlichkeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Auswahlkriterien für den Kauf eines Produktes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Nutzen des Produktes, Langlebigkeit, globale Transportwege, Abfallvermeidung",
+                "ökologischer Aspekt, fairer Handel"
+              ],
+              "verweise": [
+                "WE, Kl. 4, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 5: Schlösser, Burgen und Gärten in Sachsen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in historische Anlagen in Sachsen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schlösser, Burgen, Parkanlagen in Karten aufsuchen",
+                "mit Kartenlegende und Lagebeziehungen arbeiten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen einer historischen Anlage der Region",
+              "operatoren": [],
+              "empfehlungen": [
+                "mit Schülern Auswahl treffen und begründen",
+                "Informationen aus traditionellen und digitalen Medien zusammentragen, Kurzvorträge halten, Ausstellung gestalten"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Erhaltung der Schlösser, Burgen und Gärten in der Region",
+              "operatoren": [],
+              "empfehlungen": [
+                "Umwelt- und Denkmalschutz"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 6: Ein Verfahren der Wasserwirtschaft",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in ein technologisches Verfahren der Wasserwirtschaft",
+              "operatoren": [],
+              "empfehlungen": [
+                "Trinkwasserversorgung oder Abwasseraufbereitung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Exkursion zu einer regionalen Anlage",
+                  "empfehlungen": [
+                    "Wasserwerk oder Kläranlage erkunden, Experten befragen, weitere Quellen nutzen, System in einer Schemaskizze darstellen",
+                    "Speicherbecken der Region"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Experimente zur grundlegenden Funktionsweise",
+                  "empfehlungen": [
+                    "Zusammenhänge am System der verbundenen Röhren oder einfache Absetz-, Filtrierversuche"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zum Umgang mit Wasser",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sparsamkeit im Verbrauch, Schutz vor Verschmutzung durch Öl, Spülmittel, chemische Lösungen; Grundwasserschutz",
+                "Wertschätzung der Wasserversorgung bei uns"
+              ],
+              "verweise": [
+                "WE, Kl. 4, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

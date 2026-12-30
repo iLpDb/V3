@@ -1,0 +1,1578 @@
+{
+  "quelldatei": "75.html",
+  "schulart": "Grundschule",
+  "fach": "Musik",
+  "lehrplanId": "75",
+  "fassung": "2004/2009/2019 i. V. m. Lied- und Werkauswahl",
+  "abschnitte": [
+    {
+      "klassenstufe": "1/2",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Musik erfinden, wiedergeben und gestalten mit der Stimme",
+          "lernziele": [
+            {
+              "text": "Musizieren mit der Stimme",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Stimme als Instrument verwenden",
+                  "empfehlungen": [
+                    "Schallereignisse nachahmen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Themen, Texte, Szenen oder Bilder verklanglichen",
+                  "empfehlungen": [
+                    "Tierlaute, Naturgeräusche, mechanische Geräusche, seufzen, stöhnen, lachen"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 1/2, LB Lesen/Mit Medien umgehen"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Grundton einer Musik empfinden",
+                  "empfehlungen": [
+                    "Frage-Antwort-Spiele"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "ausgewählte Melodie-Bausteine verwenden",
+                  "empfehlungen": [
+                    "Melodiebausteine aus Liedern herauslösen und wiedererkennen",
+                    "bekannte Bausteine bei der Erarbeitung von Liedern nutzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Rhythmus und Melodie als Mittel der bewussten Sprachgestaltung verwenden",
+                  "empfehlungen": [
+                    "Vorstellungs- und Begrüßungsspiele",
+                    "Frage-Antwort-Spiele"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 1/2, LB Sprechen und Zuhören"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Kommunikationsfähigkeit"
+                  ]
+                },
+                {
+                  "text": "vorgegebene Texte und eigene Verse nachsprechen, rhythmisieren und stimmlich gestalten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Musizieren von Liedern",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Grundlagen des Singens",
+                  "empfehlungen": [
+                    "Haltung beim Singen im Stehen und Sitzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Haltung",
+                      "empfehlungen": [
+                        "Zwerchfellflankenatmung anbahnen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Atmung",
+                      "empfehlungen": [
+                        "Hochatmung vermeiden"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Ton- und Lautbildung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Singen in angemessenem Tonraum",
+                  "empfehlungen": [
+                    "Tonraum von d' bis e\" anstreben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Stimme in den Klassengesang einbringen",
+                  "empfehlungen": [
+                    "a cappella und mit abwechslungsreicher Begleitung",
+                    "Vorübungen zum zweistimmigen Singen",
+                    "Kanons"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gestaltungsmöglichkeiten erproben",
+                  "empfehlungen": [
+                    "Mimik und Gestik",
+                    "Solo-, Gruppen- und Klassengesang"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Liedrepertoire erarbeiten",
+                  "empfehlungen": [
+                    "6 auswendig zu singende Lieder je Schuljahr anstreben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Musik erfinden, wiedergeben und gestalten mit Instrumenten",
+          "lernziele": [
+            {
+              "text": "Musizieren mit Materialien und Instrumenten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "KU, Kl. 1/2, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Geräusche und Klänge erzeugen",
+                  "empfehlungen": [
+                    "Klangeigenschaften: Lautstärke, Tonhöhe, Tonlänge"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Klangeigenschaften und Beschaffenheit von Materialien und Instrumenten untersuchen",
+                  "empfehlungen": [
+                    "Klangfarben: schrill, dumpf, scheppernd, kratzend, weich"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Themen verklanglichen",
+                  "empfehlungen": [
+                    "Texte, Szenen, Bilder oder Bewegungen",
+                    "Notation mit selbst erdachten grafischen Zeichen",
+                    "Gestaltungsmöglichkeiten miteinander aushandeln"
+                  ],
+                  "verweise": [
+                    "KU, Kl. 1/2, LB 3"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Musizieren zu Gesang, Tanz und Musikstücken",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Grundschlag und Metrum empfinden",
+                  "empfehlungen": [
+                    "Wahrnehmung durch Bewegung im Raum unterstützen"
+                  ],
+                  "verweise": [
+                    "SPO, Kl. 1/2, LB 4"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "ausgewählte Rhythmusbausteine im 2er-Metrum verwenden",
+                  "empfehlungen": [
+                    "Körper- und Rhythmusinstrumente nutzen",
+                    "Klänge unterscheiden, die in Bezug zum Grundschlag gleich, doppelt bzw. halb so lang sind Rhythmusbausteine aneinander reihen",
+                    "Sammeln erster Erfahrungen im Spiel von Melodieinstrumenten: Liedbegleitung mit Ostinato/Bordun"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Musik umsetzen, verbinden und in Beziehung bringen",
+          "lernziele": [
+            {
+              "text": "Musizieren mit dem Körper",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Körper als Ausdrucksmittel erleben",
+                  "empfehlungen": [
+                    "musikalische Verläufe in freier Bewegung umsetzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Musik in körperlicher Bewegung umsetzen",
+                  "empfehlungen": [
+                    "Stimmungen darstellen"
+                  ],
+                  "verweise": [
+                    "SPO, Kl. 1/2, LB 4",
+                    "KU, Kl. 1/2, LB 3",
+                    "RE/k, Kl. 1/2, LB 1",
+                    "RE/e, Kl. 1/2, LB 1",
+                    "ETH, Kl. 1/2, LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                },
+                {
+                  "text": "sich tänzerisch bewegen",
+                  "empfehlungen": [
+                    "Grundschlag, Metrum und rhythmische Besonderheiten aufnehmen und umsetzen",
+                    "freie und tänzerische Bewegungen verbinden"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in einfache Tänze",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "ausgewählte Bewegungsbausteine verwenden",
+                  "empfehlungen": [
+                    "Schritte und Schrittkombinationen erlernen",
+                    "einfach strukturierte Tänze erlernen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "erste Aufstellungen und Fassungen einsetzen",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "SPO, Kl. 1/2, LB 4"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in einfache Möglichkeiten des Umsetzens von Musik",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Musik in bildlicher Darstellung umsetzen",
+                  "empfehlungen": [
+                    "den Zusammenhang zwischen musikalischen Merkmalen und den eigenen bildlichen Darstellungen reflektieren"
+                  ],
+                  "verweise": [
+                    "KU, Kl. 1/2, LB 1"
+                  ],
+                  "unterziele": [
+                    {
+                      "text": "Tempi",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Stimmungen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Musik in Sprache umsetzen",
+                  "empfehlungen": [
+                    "Überschriften finden, Situationen zuordnen, Stimmungen beschreiben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "textgebundene und programmatische Musik mit einfachen Mitteln szenisch darstellen",
+                  "empfehlungen": [
+                    "Geschehnisse, Erlebnisse bzw. Figuren darstellen, Gestik und Mimik einsetzen",
+                    "Handpuppen, Stabpuppen verwenden",
+                    "Schattenspiele, Pantomime"
+                  ],
+                  "verweise": [
+                    "KU, Kl. 1/2, LB 2",
+                    "KU, Kl. 1/2, LB 3"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Musik wahrnehmen, verstehen und deuten",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Erfassen des Ausdruckscharakters von Musikstücken",
+              "operatoren": [],
+              "empfehlungen": [
+                "erleben, dass Musik Stimmungen, Gefühle und gedankliche Bilder auslösen kann",
+                "Bewegen und Malen zur Musik",
+                "Begriffe, die Musik beschreiben, finden und zuordnen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Verwendung ausgewählter Gestaltungsmittel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lautstärke, Tempo",
+                  "empfehlungen": [
+                    "sich bewegen, malen, mitmusizieren, mitsingen;",
+                    "Verfolgen grafischer Verläufe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "einfache musikalische Formen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Instrumente und Gesangsstimmen",
+                  "empfehlungen": [
+                    "Zusammenhang von Material, Bauweise, Tonerzeugung und Spielweise Rhythmusinstrumente, Instrumente des Lehrers, weitere Instrumente Schüler, die das Spielen eines Instrumentes erlernen, verstärkt einbeziehen Männer-, Frauen- und Kinderstimmen; Solo- und Chorgesang"
+                  ],
+                  "verweise": [
+                    "SU, Kl. 1/2, LB 4"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zusammenhang zwischen musikalischer Gestalt und möglicher Aussage",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Kommunikationsfähigkeit"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Bedeutung von Musik im Leben der Menschen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Musik in Schule, Freizeit und Familie",
+                  "empfehlungen": [
+                    "Musizierpraxis im Heimatort Musik der Herkunftsländer von Schülern Musik zu besonderen Anlässen"
+                  ],
+                  "verweise": [
+                    "SU, Kl. 1/2, LB 5"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "ein Medienprodukt für Kinder",
+                  "empfehlungen": [
+                    "Medienerfahrungen kommunizieren",
+                    "vielfältige Medien einbeziehen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in das Leben und Schaffen ausgewählter Komponisten und Kinderliedermacher",
+              "operatoren": [],
+              "empfehlungen": [
+                "Komponisten verschiedener Epochen",
+                "aktuelle und regionale Kinderliedermacher einbeziehen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Thematisches Programm",
+          "lernziele": [
+            {
+              "text": "Thematisches Programm gestalten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lieder, Tänze, Klanggeschichten, Spielstücke, Spielszenen"
+              ],
+              "verweise": [
+                "DE, Kl. 1/2, LB Lesen/Mit Medien umgehen",
+                "SU, Kl. 1/2, LB 4"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Musizieren für die Aufnahme auf einen Tonträger",
+          "lernziele": [
+            {
+              "text": "Aufnahme musikalisch gestalten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lieder, Klanggeschichten, Spielstücke",
+                "Schüler singen und/oder musizieren auf Instrumenten",
+                "außerschulische Möglichkeiten nutzen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Musikalische Gestaltung eines szenischen Spiels",
+          "lernziele": [
+            {
+              "text": "Szenen musikalisch gestalten",
+              "operatoren": [],
+              "empfehlungen": [
+                "mit Musik, Tanz, Klängen begleiten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Singspiel",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Aufführung eines Singspiels",
+              "operatoren": [],
+              "empfehlungen": [
+                "Singspielaufführung besuchen oder ansehen",
+                "Ausschnitte einstudieren und aufführen"
+              ],
+              "verweise": [
+                "DE, Kl. 1/2, LB Sprechen und Zuhören",
+                "KU, Kl. 1/2, LB 3"
+              ],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "3",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Musik erfinden, wiedergeben und gestalten mit der Stimme",
+          "lernziele": [
+            {
+              "text": "Musizieren mit der Stimme",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "einfache Melodie- und Rhythmus-Bausteine verwenden",
+                  "empfehlungen": [
+                    "Melodie-Bausteine singen und wiedererkennen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Musizieren von Liedern",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Grundlagen des Singens vertiefen",
+                  "empfehlungen": [
+                    "Haltungen beim Singen",
+                    "Übungen zu Atmung, Atemeinteilung und Ton- und Lautbildung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Singen in angemessenem Tonraum",
+                  "empfehlungen": [
+                    "Tonraum von c' bis f\" anstreben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Stimme in einen wohlklingenden Klassengesang einbringen",
+                  "empfehlungen": [
+                    "a cappella",
+                    "mit Begleitung durch Lehrer oder Mitschüler",
+                    "mit Begleitung durch Halbplaybacks"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "sich im einfachen solistischen und mehrstimmigen Gesang üben",
+                  "empfehlungen": [
+                    "Kanon und Quodlibet"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gestaltungsmittel einsetzen",
+                  "empfehlungen": [
+                    "Lautstärke",
+                    "Tempo",
+                    "Stimmklang verändern: warm und freundlich, kräftig, verhalten und still, festlich",
+                    "Gebrauch von Fachbegriffen fördern"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Liedrepertoire erweitern",
+                  "empfehlungen": [
+                    "ca. 5 auswendig zu singende Lieder im Schuljahr anstreben"
+                  ],
+                  "verweise": [
+                    "SU, Kl. 3, LB 1"
+                  ],
+                  "unterziele": [
+                    {
+                      "text": "Lieder verschiedener Stilrichtungen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Lieder, die Kinder anderer Länder und Regionen singen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Musik erfinden, wiedergeben und gestalten mit Instrumenten",
+          "lernziele": [
+            {
+              "text": "Musizieren mit vielfältigen Instrumenten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Experimentieren mit Klängen und Geräuschen",
+                  "empfehlungen": [
+                    "Klangfelder, Klangflächen",
+                    "Texte, Szenen, Bilder oder Bewegungen verklanglichen",
+                    "eigene Notation anregen"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 3, LB Lesen/Mit Medien umgehen"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Musizieren zu Gesang, Tanz und Musikstücken",
+              "operatoren": [],
+              "empfehlungen": [
+                "Musik anderer Länder und Regionen berücksichtigen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "vielfältige Rhythmusbausteine im 2er- und 3er-Metrum verwenden",
+                  "empfehlungen": [
+                    "verschiedene Rhythmus-Bausteine aneinanderreihen",
+                    "Unterstützung durch Bewegung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Notation von Rhythmusbausteinen verwenden",
+                  "empfehlungen": [
+                    "verschiedene Notationsformen für die Erarbeitung und Übung einfacher Liedbegleitungen nutzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Musik umsetzen, verbinden und in Beziehung bringen",
+          "lernziele": [
+            {
+              "text": "Musizieren mit dem Körper",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Körper als Ausdrucksmittel einsetzen",
+                  "empfehlungen": [
+                    "musikalische Verläufe, Gestaltungsmittel und -prinzipien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Musik in körperlicher Bewegung umsetzen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "sich tänzerisch bewegen",
+                  "empfehlungen": [
+                    "Spiegeltanzen, Echotanzen",
+                    "musikalische Strukturen in tänzerischer Bewegung umsetzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen von Tänzen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "ausgewählte Bewegungs-Bausteine verwenden",
+                  "empfehlungen": [
+                    "Repertoire an Schritten und Schrittkombinationen erweitern"
+                  ],
+                  "verweise": [
+                    "SPO, Kl. 3/4, LB 4"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Repertoire an Tänzen erarbeiten",
+                  "empfehlungen": [
+                    "Tänze verschiedener Stilrichtungen",
+                    "Tänze, die Kinder anderer Länder und Regionen tanzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung",
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in weitere Möglichkeiten des Umsetzens von Musik",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Musik in bildlicher Darstellung umsetzen",
+                  "empfehlungen": [
+                    "musikalische Besonderheiten wiedergeben"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Stimmungen",
+                      "empfehlungen": [
+                        "verschiedene Farben für verschiedene Klangfarben"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Rhythmus und Melodie",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Formverläufe",
+                      "empfehlungen": [
+                        "den Zusammenhang zwischen Musik und bildlicher Darstellung ergründen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Tempoveränderungen",
+                      "empfehlungen": [],
+                      "verweise": [
+                        "KU, Kl. 3, LB 3"
+                      ],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Musik in Sprache umsetzen",
+                  "empfehlungen": [
+                    "Überschriften finden, zur Musik erzählen, Gedichte zuordnen"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 3, LB Für sich und andere schreiben"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Musik wahrnehmen, verstehen und deuten",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Darstellungsmöglichkeiten musikalischer Eindrücke",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bewegen und Malen zur Musik",
+                "Sprechen zur Musik"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Verwendung von Gestaltungsmitteln",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lautstärke, Tempo, Artikulation, Klangfarben",
+                  "empfehlungen": [
+                    "sich bewegen, malen, mitmusizieren, mitsingen;Verfolgen grafischer Verläufe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Veränderungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Form",
+                  "empfehlungen": [
+                    "Gebrauch von Fachbegriffen fördern"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zusammenhang zwischen Text und Musik bei Liedern",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Instrumente, Stimmen und Ensembles",
+                  "empfehlungen": [
+                    "Instrumentengruppe und Einzelinstrument",
+                    "Zusammenhang zwischen Material, Bauweise, Tonerzeugung und Spielweise erkennen",
+                    "Originalinstrument der medialen Vermittlung vorziehen",
+                    "Schüler, die das Spielen eines Instrumentes erlernen, verstärkt einbeziehen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Bedeutung von Musik im Leben der Menschen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Musik im Freizeitbereich der Schüler",
+                "Musik in der Kirche",
+                "Offenheit und Neugier für unterschiedliche Musikstile",
+                "Begründen und Vertreten der eigenen Meinung"
+              ],
+              "verweise": [
+                "RE/e, Kl. 3, LB 4",
+                "RE/k, Kl. 3, LB 4",
+                "SU, Kl. 3, LB 5"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Entstehung und Entwicklung von Musik",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Leben und Schaffen von Komponisten und Kinderliedermachern",
+                  "empfehlungen": [
+                    "Episoden, Geschichten, szenisches Spiel",
+                    "Einbeziehen traditioneller und digitaler Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                },
+                {
+                  "text": "Musik verschiedener Länder und Regionen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Thematisches Programm",
+          "lernziele": [
+            {
+              "text": "Thematisches Programm gestalten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lieder, Tänze, Klanggeschichte, Spielstücke, Spielszenen"
+              ],
+              "verweise": [
+                "DE, Kl. 3, LB Lesen/Mit Medien umgehen",
+                "SU, Kl. 3, LB 4"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Musizieren für die Aufnahme auf einen Tonträger",
+          "lernziele": [
+            {
+              "text": "Aufnahme musikalisch gestalten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Liederhitparade eines Schuljahres",
+                "Schüler singen und/oder musizieren auf Instrumenten",
+                "außerschulische Möglichkeiten nutzen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Musikalische Gestaltung eines szenischen Spiels",
+          "lernziele": [
+            {
+              "text": "Spielszenen mit einzelnen Musikstücken ergänzen",
+              "operatoren": [],
+              "empfehlungen": [
+                "mit Musik, Tanz, Klängen begleiten"
+              ],
+              "verweise": [
+                "DE, Kl. 3, LB Sprechen und Zuhören"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Hörspiel",
+          "lernziele": [
+            {
+              "text": "Hörspielszenen gestalten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Textvorlage sprachlich umsetzen",
+                "Geräusche zuordnen, Musik auswählen und einfügen",
+                "Einbeziehen traditioneller und digitaler Medien"
+              ],
+              "verweise": [
+                "DE, Kl. 3, LB Lesen/Mit Medien umgehen"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 5: Kindermusical",
+          "lernziele": [
+            {
+              "text": "Szenen aus einem Kindermusical gestalten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sänger, Tänzer, Sprecher, Maskenbildner, Tontechniker"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "4",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Musik erfinden, wiedergeben und gestalten mit der Stimme",
+          "lernziele": [
+            {
+              "text": "Musizieren mit der Stimme",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "vielfältige Melodie- und Rhythmusbausteine beim Erfinden von Musik verwenden",
+                  "empfehlungen": [
+                    "Melodiebausteine singen und wiedererkennen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gestaltungsmittel und -prinzipien nutzen",
+                  "empfehlungen": [
+                    "Notenbild kann zur Verdeutlichung eingesetzt werden",
+                    "zu Rhythmen Melodien erfinden",
+                    "Prozesse und Ergebnisse beschreiben und beurteilen",
+                    "Gebrauch von Fachbegriffen fördern"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Kommunikationsfähigkeit"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Musizieren von Liedern",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Grundlagen des Singens festigen",
+                  "empfehlungen": [
+                    "Haltungen beim Singen",
+                    "Übungen zu Atmung, Atemeinteilung und Ton- und Lautbildung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Singen in angemessenem Tonraum",
+                  "empfehlungen": [
+                    "Tonraum von c' bis f\""
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Stimme bewusst in einen wohlklingenden Klassengesang einbringen",
+                  "empfehlungen": [
+                    "- a cappella",
+                    "- mit Begleitung durch Lehrer oder Mitschüler",
+                    "- mit Begleitung durch Halbplaybacks"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "sich im solistischen und mehrstimmigen Gesang üben",
+                  "empfehlungen": [
+                    "zweistimmige Lieder"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gestaltungsmöglichkeiten differenziert einsetzen",
+                  "empfehlungen": [
+                    "selbstständige sängerische Liedgestaltung anstreben",
+                    "Gebrauch von Fachbegriffen fördern"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Liedrepertoire erweitern",
+                  "empfehlungen": [
+                    "ca. 10 auswendig zu singende Lieder im Schuljahr anstreben"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Lieder verschiedener Stilrichtungen",
+                      "empfehlungen": [
+                        "Lieder mit unterschiedlichem Schwierigkeitsgrad auswählen",
+                        "englischsprachige Lieder einbeziehen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Lieder verschiedener Zeiten und Kulturkreise",
+                      "empfehlungen": [
+                        "sich nicht vertrauter Musik öffnen",
+                        "Offenheit und Neugier für unterschiedliche Musikstile"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Musik erfinden, wiedergeben und gestalten mit Instrumenten",
+          "lernziele": [
+            {
+              "text": "Musizieren mit Instrumenten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Experimentieren mit Klängen und Geräuschen",
+                  "empfehlungen": [
+                    "Improvisieren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Themen verklanglichen",
+                  "empfehlungen": [
+                    "Verwenden bekannter Melodie- und Rhythmusbausteine",
+                    "Collagen"
+                  ],
+                  "verweise": [
+                    "KU, Kl. 4, LBW 3",
+                    "WE, Kl. 4, LBW 2"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Musizieren zu Gesang, Tanz und Musikstücken",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Repertoire an Rhythmusbausteinen im 2er- und 3er-Metrum erweitern",
+                  "empfehlungen": [
+                    "verschiedene Rhythmusbausteine aneinanderreihen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "eigene Rhythmen unter Verwendung vielfältiger Rhythmusbausteine erarbeiten",
+                  "empfehlungen": [
+                    "verschiedene Rhythmusbausteine gleichzeitig spielen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "einfache Lieder mit Melodieinstrumenten begleiten unter Verwendung von Rhythmus- und Melodiebausteinen",
+                  "empfehlungen": [
+                    "eine zweite Stimme spielen",
+                    "Notieren von Rhythmusbausteinen mit Viertel- und Achtelnoten, halben und ganzen Noten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Musik umsetzen, verbinden und in Beziehung bringen",
+          "lernziele": [
+            {
+              "text": "Musizieren mit dem Körper",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Musik in körperlicher Bewegung umsetzen",
+                  "empfehlungen": [
+                    "musikalische Verläufe, Gestaltungsmittel und -prinzipien in freier Bewegung selbstständig umsetzen",
+                    "Schattentanzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                },
+                {
+                  "text": "sich tänzerisch bewegen",
+                  "empfehlungen": [
+                    "musikalische Strukturen differenziert in unterschiedlichen tänzerischen Bewegungen umsetzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Gestalten von Tänzen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "vielfältige Bewegungsbausteine in Tänzen verwenden",
+                  "empfehlungen": [
+                    "Repertoire an Schritten und Schrittkombinationen erweitern",
+                    "Schüler mit außerschulisch erworbenem Können gezielt einbeziehen"
+                  ],
+                  "verweise": [
+                    "SPO, Kl. 3/4, LB 4"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Repertoire an Tänzen erweitern",
+                  "empfehlungen": [
+                    "Tänze verschiedener Stilrichtungen, Zeiten und Kulturkreise"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Anwenden weiterer Möglichkeiten des Umsetzens von Musik",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Musik in bildlicher Darstellung differenziert und ausdrucksvoll umsetzen",
+                  "empfehlungen": [
+                    "Assoziationen",
+                    "den Zusammenhang zwischen Musik und bildlicher Darstellung ergründen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Musik in Sprache umsetzen",
+                  "empfehlungen": [
+                    "Geschichten und Gedichte zur Musik erfinden"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Musik wahrnehmen, verstehen und deuten",
+          "lernziele": [
+            {
+              "text": "Darstellungsmöglichkeiten musikalischer Eindrücke anwenden",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bewegen und Malen zur Musik",
+                "Sprechen zur Musik"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Anwendung vielfältiger Gestaltungsmittel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lautstärke, Tempo, Artikulation, Klangfarben",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Veränderungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "ausgewählte Gattungen",
+                  "empfehlungen": [
+                    "Lied, Suite, Kindermusical, Oper"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "vielfältige Instrumente, Stimmen und Ensembles",
+                  "empfehlungen": [
+                    "ausgewählte Instrumente des Sinfonieorchesters, der Popmusik, der Folklore;",
+                    "Orgel Orchester, Band, Folkloregruppen",
+                    "Computer als Instrument",
+                    "Interaktive Medien",
+                    "verschiedene Chöre",
+                    "Sopran, Alt, Tenor, Bass",
+                    "Gebrauch von Fachbegriffen fördern"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zusammenhang zwischen der Wahl musikalischer Gestaltungsmittel und einer möglichen oder beabsichtigten Aussage",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der Bedeutung von Musik im Leben der Menschen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Sprechen über Musik",
+                  "empfehlungen": [
+                    "Hörerlebnisse reflektieren",
+                    "Informationen unter Nutzung verschiedener Medien einholen und präsentieren"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 4, LB Mit digitalen Medien umgehen",
+                    "DE, Kl. 4, LB Sprechen und Zuhören"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                },
+                {
+                  "text": "Besuch einer Musizierstätte",
+                  "empfehlungen": [
+                    "Musizierstätten in Sachsen",
+                    "Musiktheater, Kirche, Musikschule"
+                  ],
+                  "verweise": [
+                    "SU, Kl. 4, LB 5"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Tonträger, Musik- und Videoplattformen und Wiedergabegeräte",
+                  "empfehlungen": [
+                    "sachgemäßer und kritischer Umgang",
+                    "aktuelle Entwicklungen beachten",
+                    "Sensibilisierung für rechtliche Vorgaben"
+                  ],
+                  "verweise": [
+                    "SU, Kl. 4, LB 1",
+                    "DE, Kl. 4, LB Mit digitalen Medien umgehen"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Entstehung und Entwicklung von Musik in ihrem gesellschaftlichen und historischen Umfeld",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Leben und Schaffen von Komponisten und Kinderliedermachern",
+                  "empfehlungen": [
+                    "Fiktives Interview",
+                    "Präsentationen: Kurzvortrag, Plakat, Ausstellung",
+                    "für Recherche und Präsentation traditionelle und digitale Medien nutzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                },
+                {
+                  "text": "Musik verschiedener Zeiten und Kulturen",
+                  "empfehlungen": [
+                    "Toleranz und Akzeptanz"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Thematisches Programm",
+          "lernziele": [
+            {
+              "text": "Thematisches Programm gestalten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lieder, Tänze, Klanggeschichte, Spielstück, Spielszenen",
+                "eine musikalische Reise durch Sachsen",
+                "Musikalische Besonderheiten sächsischer Regionen: Erzgebirge, Vogtland, Lausitz, sorbische Gebiete",
+                "mundartlicher Gesang"
+              ],
+              "verweise": [
+                "SU, Kl. 4, LB 5"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Musizieren für die Aufnahme auf einen Tonträger",
+          "lernziele": [
+            {
+              "text": "Aufnahmen auf einen Tonträger musikalisch gestalten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Liederhitparade eines Schuljahres",
+                "Schüler singen und/oder musizieren auf Instrumenten",
+                "außerschulische Möglichkeiten nutzen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Musikalische Gestaltung einer Theateraufführung",
+          "lernziele": [
+            {
+              "text": "Theateraufführung musikalisch gestalten",
+              "operatoren": [],
+              "empfehlungen": [
+                "mit Musik, Tanz, Klängen begleiten"
+              ],
+              "verweise": [
+                "KU, Kl. 4, LB 3"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Hörspiel",
+          "lernziele": [
+            {
+              "text": "Hörspiel gestalten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "DE, Kl. 4, LB Lesen/Mit Medien umgehen"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 5: Kindermusical",
+          "lernziele": [
+            {
+              "text": "Aufführung eines Kindermusicals gestalten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "DE, Kl. 4, LB Lesen/Mit Medien umgehen"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 6: Tanzvideo",
+          "lernziele": [
+            {
+              "text": "Videoaufnahme mit Tanz und/oder Tanzfolge gestalten",
+              "operatoren": [],
+              "empfehlungen": [
+                "ggf. zu selbst gesungener/gespielter Musik"
+              ],
+              "verweise": [
+                "SPO, Kl. 3/4, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
