@@ -1,10 +1,12 @@
 name: Lehrpläne laden und importieren
 
 # Lädt die Lehrplanseiten aus dem Schulportal (dort ist Netzwerk verfügbar),
-# importiert sie in das Quellschema und legt die Vergleichsberichte als
-# Artefakt ab. Der Wechsel der Datenquelle in pipeline/build_lehrplaene.py ist
-# bewusst ein eigener Schritt: die App-IDs sind positionsbasiert, ein Wechsel
-# verschiebt Deep-Links (siehe Bericht "verschoben"/"entfallen").
+# importiert sie in das Quellschema und legt die Quellen als Artefakt ab.
+# Der Wechsel der Datenquelle in pipeline/build_lehrplaene.py ist bewusst ein
+# eigener Schritt: die App-IDs sind positionsbasiert, ein Wechsel verschiebt
+# Deep-Links. Der frühere Vergleich HTML<->PDF ist abgeschlossen (die alten
+# PDF-Quellen wurden entfernt); pipeline/vergleich_quellen.py bleibt für
+# künftige Prüfungen zweier Fassungen verfügbar.
 
 on:
   workflow_dispatch:
@@ -111,31 +113,6 @@ jobs:
             --quellen-dir data/quellen \
             ${SCHULART:+--schulart "$SCHULART"} \
             ${IDS:+--nur $IDS}
-
-      - name: Vergleich mit den bisherigen PDF-Quellen
-        env:
-          NUR: ${{ inputs.nur }}
-        run: |
-          mkdir -p berichte
-          vergleiche() {
-            fach="$1"; alt="$2"
-            if [ -n "$NUR" ] && ! echo ",$NUR," | grep -q ",$3,"; then
-              return 0
-            fi
-            if [ -f "data/quellen/${fach}.json" ] && [ -f "data/quellen/${alt}" ]; then
-              python3 pipeline/vergleich_quellen.py \
-                --html-json "data/quellen/${fach}.json" \
-                --pdf-json "data/quellen/${alt}" \
-                --out "berichte/${fach}.md" || true
-              echo "::group::Bericht ${fach}"
-              cat "berichte/${fach}.md"
-              echo "::endgroup::"
-            else
-              echo "Übersprungen: ${fach} (Quelldatei fehlt)"
-            fi
-          }
-          vergleiche deutsch-gs lp_gs_deutsch_2025_final.json 908
-          vergleiche mathematik-gs lp_gs_mathematik_2025.json 912
 
       - name: Geladene Seiten auflisten
         if: always()
