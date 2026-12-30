@@ -94,6 +94,13 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--manifest", required=True, type=Path, help="JSON mit Lehrplan-IDs")
     parser.add_argument("--ziel", default=Path("quellen/html"), type=Path, help="Zielverzeichnis")
     parser.add_argument("--pause", type=float, default=5.0, help="Pause zwischen Abrufen in Sekunden")
+    parser.add_argument("--paket", type=int, default=10, help="Nach so vielen Abrufen eine längere Pause")
+    parser.add_argument(
+        "--pause-paket",
+        type=float,
+        default=60.0,
+        help="Längere Pause nach jedem Paket in Sekunden",
+    )
     parser.add_argument(
         "--wiederholungen",
         type=int,
@@ -145,6 +152,17 @@ def main(argv: list[str] | None = None) -> int:
             index = {}
 
     ok, uebersprungen, fehler = 0, 0, []
+    abrufe = 0
+
+    def takt() -> None:
+        """Nach jedem Paket eine längere Pause: die Drosselung des Portals greift
+        nach einer Anzahl von Anfragen, nicht nach Zeit."""
+        nonlocal abrufe
+        if abrufe and args.paket > 0 and abrufe % args.paket == 0:
+            print(f"  … Pause nach {args.paket} Abrufen: {args.pause_paket:.0f} s")
+            time.sleep(max(0.0, args.pause_paket))
+        else:
+            time.sleep(max(0.0, args.pause) + random.uniform(0.0, 1.5))
 
     for nummer, eintrag in enumerate(eintraege, start=1):
         lehrplan_id = str(eintrag["lehrplanId"])
@@ -177,6 +195,8 @@ def main(argv: list[str] | None = None) -> int:
             }
             if not args.leise:
                 print(f"[{nummer}/{len(eintraege)}] {lehrplan_id}: FEHLER – {meldung}", file=sys.stderr)
+            abrufe += 1
+            takt()
             continue
 
         zieldatei.write_bytes(inhalt)
@@ -194,8 +214,8 @@ def main(argv: list[str] | None = None) -> int:
             print(f"[{nummer}/{len(eintraege)}] {lehrplan_id}: {len(inhalt)} Bytes")
 
         if nummer < len(eintraege):
-            # Streuung, damit die Abrufe nicht im festen Takt erfolgen.
-            time.sleep(max(0.0, args.pause) + random.uniform(0.0, 1.5))
+            abrufe += 1
+            takt()
 
     # Fehlgeschlagene Seiten am Ende erneut versuchen: das Portal sperrt
     # offenbar nach vielen raschen Abrufen zeitweise neue Verbindungen.
@@ -226,7 +246,8 @@ def main(argv: list[str] | None = None) -> int:
                 "fachereich": eintrag.get("fachId"),
             }
             print(f"  {lehrplan_id}: nachgeladen ({len(inhalt)} Bytes)")
-            time.sleep(max(0.0, args.pause) + random.uniform(0.0, 1.5))
+            abrufe += 1
+            takt()
         fehler = noch_offen
 
     index_pfad.write_text(
