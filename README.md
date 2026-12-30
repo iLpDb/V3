@@ -1,61 +1,147 @@
 # Interaktives Curriculum V3
+
 https://ilpDb.github.io/V3/
 
 Statische Web-App (eine `index.html`, Hash-Routing `#/...`, kein Build-Schritt) für sächsische Lehrpläne.
-Fachliche Grundlage: Landesliste der Lehrpläne 2026, Original-Lehrpläne unter
-https://www.schulportal.sachsen.de/lplandb (Direktlink: `https://www.schulportal.sachsen.de/lplandb/lehrplan/{ID}`).
+Fachliche Grundlage: Landesliste der Lehrpläne 2026 (`quellen/lehrplaene.json`, 509 Einträge, Stand 2026-08).
+Original-Lehrpläne: https://www.schulportal.sachsen.de/lplandb · Direktlink: `https://www.schulportal.sachsen.de/lplandb/lehrplan/{ID}`
 
 ## Struktur
 
 | Pfad | Inhalt |
 | --- | --- |
-| `index.html` | Frontend (Layout, Routing, Ansichten) |
-| `data/quellen/` | Quelldaten (JSON), unverändert übernommen |
-| `pipeline/build_lehrplaene.py` | Wandelt die Quelldaten in das App-Modell um |
+| `index.html` | Frontend (Layout, Routing, Ansichten, Fächerliste `FAECHER`) |
+| `quellen/lehrplaene.json` | Landesliste: `fachId`, `fach`, `schulart`, `lehrplanId`, `fassung` je Lehrplan |
+| `data/quellen/` | Quelldaten (JSON) aus dem HTML-Import, unverändert übernommen |
+| `pipeline/lade_lehrplaene.py` | Lädt die Lehrplanseiten aus dem Schulportal (nur in Actions, dort ist Netz) |
+| `pipeline/import_lehrplan_html.py` | Wandelt HTML in das Quellschema |
+| `pipeline/importiere_lehrplaene.py` | Steuert Laden → Import für viele IDs |
+| `pipeline/html_zu_quelle.py` | Einzelne HTML-Datei in das Quellschema wandeln |
+| `pipeline/vergleich_quellen.py` | Vergleicht zwei Quellfassungen (Bericht als Markdown) |
+| `pipeline/build_lehrplaene.py` | Wandelt die Quellen in das App-Modell um |
 | `data/<fachId>.js` | Lehrplandaten je Fach, **generiert** (`window.CURRI_DATA`) |
 | `data/index.js` | ID-Index für Deep-Links, **generiert** (`window.CURRI_ID_INDEX`) |
 | `data/selbsttest/<fachId>.js` | Selbsttests je Fach (optional, `window.CURRI_SELBSTTEST`) |
 
-Die App lädt Fachdaten erst bei Bedarf nach. Dateien mit `.js`-Endung werden über `<script>`-Tags geladen,
-damit die App auch ohne Server funktioniert.
+Die App lädt Fachdaten erst bei Bedarf über `<script>`-Tags nach, damit sie auch ohne Server funktioniert.
+Dateien unter `data/*.js` **nicht von Hand bearbeiten** – sie werden bei jeder Quelländerung überschrieben.
+
+## Ablauf
+
+```
+Schulportal ──(Actions: lehrplaene-import.yml)──▶ data/quellen/<fachId>.json
+                                                        │
+                                    (Actions: build-lehrplaene.yml)
+                                                        ▼
+                                          data/<fachId>.js + data/index.js
+                                                        │
+                                     (Actions: deploy-pages.yml)
+                                                        ▼
+                                              GitHub Pages
+```
+
+Vier Workflows:
+
+| Workflow | Auslöser | Aufgabe |
+| --- | --- | --- |
+| `lehrplaene-import.yml` | manuell | Seiten laden, importieren, optional `data/quellen/` committen; Berichte + Quellen als Artefakt |
+| `build-lehrplaene.yml` | Push auf `data/quellen/**` oder `pipeline/build_lehrplaene.py`, manuell | Quellen → App-Modell, prüft `node --check`, committet `data/*.js` |
+| `deploy-pages.yml` | Push auf `main`, `workflow_run` nach erfolgreichem Build, manuell | veröffentlicht das Repository-Wurzelverzeichnis |
+| `veraltete-dateien-entfernen.yml` | manuell | löscht einzelne Pfade unter `data/` (die API kann nur anlegen/ändern) |
+
+Zwei Eigenheiten, die beim Ändern beachtet werden müssen:
+
+- **Push mit `GITHUB_TOKEN` löst keine `push`-Workflows aus.** Der Build committet die erzeugten Dateien selbst; damit sie veröffentlicht werden, hört `deploy-pages.yml` zusätzlich auf `workflow_run`.
+- **Das Schulportal drosselt.** Der Import pausiert 5 s je Abruf und 60 s nach jedem Paket von 10. Geladene Seiten liegen im Cache und werden nicht erneut abgerufen (`actions/cache/restore` + `save` mit `if: always()`).
 
 ## Lehrplandaten erzeugen
-
-Aus dem Repository-Wurzelverzeichnis:
 
 ```
 python3 pipeline/build_lehrplaene.py
 ```
 
-Das Skript erzeugt `data/<fachId>.js` und `data/index.js` neu. Diese Dateien nicht von Hand bearbeiten.
+Das Skript schreibt `data/<fachId>.js` und `data/index.js` neu und gibt je Fach eine Zeile aus:
+Stufen, Kompetenzen, Lernziele, IDs, Lernbereiche/Wahlbereiche. Danach folgen die Kennzahlen für die
+Fächerkarte (`FAECHER`) als fertige JSON-Zeile je Fach, außerdem eine Aufstellung, auf welche
+Schreibweise der Klassenstufe jede Stufe zurückgeht. Fehlende oder leere Quellen brechen den Lauf
+nicht ab, sondern werden gesammelt gemeldet (Rückgabewert 1).
 
 ## Neues Fach hinzufügen
 
-1. Quell-JSON nach `data/quellen/` legen.
-2. In `FACHQUELLEN` (`pipeline/build_lehrplaene.py`) die Fach-ID und die Lehrplan-ID aus der Landesliste eintragen.
-3. Skript ausführen.
-4. Im Array `FAECHER` in `index.html` den Eintrag des Fachs auf `verfuegbar: true` setzen und `stufen`, `pflicht`, `wahl`, `ziele` und `hatInhalte` ergänzen.
+1. **Quelle beschaffen:** Actions → „Lehrpläne laden und importieren“, `schulart` und `nur` (Lehrplan-IDs,
+   mit Komma getrennt) setzen, `commit` aktivieren. Die IDs stehen in `quellen/lehrplaene.json` – nie raten.
+2. **Quelle eintragen:** in `FACHQUELLEN` (`pipeline/build_lehrplaene.py`) `datei`, `fachId`, `titel`,
+   `lehrplanId` und `lehrplanjahr` (Feld `fassung` der Landesliste) ergänzen.
+   `fachId` muss dem Dateinamen **ohne** `.json` entsprechen.
+3. **Bauen:** Build-Workflow starten (oder lokal ausführen) und die Berichtszeile prüfen.
+4. **Karte freischalten:** in `index.html` im Array `FAECHER` den Eintrag suchen und auf `verfuegbar: true`
+   setzen, dazu `stufen`, `pflicht`, `wahl`, `ziele`, `hatInhalte` aus dem Build-Bericht übernehmen.
+   Die `id` der Karte muss der `fachId` entsprechen.
+5. **Prüfen:** nach dem Deploy Fach öffnen, Klassenstufen durchschalten, Lernziel per Tastatur fokussieren.
 
 ## Aktueller Stand
 
-Alle Fächer gelten für die Grundschule, Klassenstufen 1/2, 3 und 4. Quelle jeweils Landesliste der Lehrpläne 2026.
+15 Grundschul-Fächer sind freigeschaltet (Klassenstufen 1/2, 3, 4 sofern nicht anders vermerkt),
+zusammen 3644 klickbare IDs. „Lernbereiche je Stufe“ = Pflicht / Wahlbereich.
 
-| Fach | Fach-ID | Lehrplan-ID | Lernbereiche | Kompetenzen | Lernziele |
+| Fach | Fach-ID | Lehrplan-ID | Lernbereiche je Stufe | Kompetenzen | Lernziele |
 | --- | --- | --- | --- | --- | --- |
-| Deutsch | `deutsch-gs` | 908 | 5 je Stufe | 15 | 116 |
-| Mathematik | `mathematik-gs` | 912 | 4 je Stufe | 18 | 73 |
+| Deutsch | `deutsch-gs` | 908 | 5 / 0 | 15 | 117 |
+| Mathematik | `mathematik-gs` | 912 | 4 / 0 | 21 | 72 |
+| Ethik | `ethik-gs` | 69 | 4 / 6 | 12 | 60 |
+| Englisch | `englisch-gs` | 91 | 14 / 0 | 6 | 111 |
+| Evangelische Religion | `evangelische-religion-gs` | 72 | 4 / 5 | 0 | 72 |
+| Herkunftssprache im Wahlbereich | `herkunftssprache-im-wahlbereich-gs` | 97 | 4 / 0 | 4 | 24 |
+| Intensives Sprachenlernen | `intensives-sprachenlernen-gs` | 93 | 14 / 4 | 7 | 63 |
+| Intensives Sprachenlernen Sorbisch | `intensives-sprachenlernen-sorbisch-gs` | 92 | 11 / 6 | 7 | 57 |
+| Jüdische Religion | `juedische-religion-gs` | 82 | 5 / 6 | 0 | 43 |
+| Katholische Religion | `katholische-religion-gs` | 87 | 4 / 7 | 3 | 91 |
+| Kunst | `kunst-gs` | 64 | 3 / 4 | 0 | 48 |
+| Musik | `musik-gs` | 75 | 4 / 6 | 0 | 48 |
+| Sachunterricht | `sachunterricht-gs` | 80 | 6 / 8 | 12 | 97 |
+| Sorbisch | `sorbisch-gs` | 90 | 7 / 4 | 0 | 122 |
+| Werken | `werken-gs` | 73 | 3 / 3 | 0 | 35 |
 
-Hinweise zu den Quelldaten:
+Abweichende Stufengliederung: Englisch hat 3/4 (nur Kompetenzbereiche), 3 und 4 · Herkunftssprache
+eine Stufe 1–4 · Intensives Sprachenlernen (beide) 1/2 und 3/4 · Jüdische Religion 1/2 und 3/4.
 
-- **Deutsch:** Die Lernbereiche sind in der Quelle nicht nummeriert. Die Nummer entspricht der Reihenfolge im Dokument.
-- **Mathematik:** Die Lernbereiche sind nummeriert, die Nummern werden übernommen. Die Leitidee „Muster, Strukturen und funktionaler Zusammenhang“ ist laut Quelle kein eigener Lernbereich. Sie wird als Hinweis je Klassenstufe angezeigt.
-- Einleitungstexte (Hinweise, Ziele und Aufgaben des Faches) fehlen in beiden Quellen und sind daher nicht enthalten.
-- Lernziele zeigen Operatoren, Empfehlungen und Verweise. Verweise (z. B. „ETH, Kl. 1/2, LB 2“) sind Kürzel der Quelle und nicht verlinkt.
-- Mathematik-Empfehlungen enthalten LaTeX-Ausdrücke (z. B. `$g \\parallel h$`), die unverändert angezeigt werden.
+### ID-Schema
+
+`<fachId>-<stufe>-lb<n>` Lernbereich · `…-wb<n>` Wahlbereich · `…-lz<n>` Lernziel ·
+`…-uz<n>` Unterziel · `…-uuz<n>` Unter-Unterziel · `<fachId>-<stufe>-k<n>` Kompetenz.
+Die IDs sind positionsbasiert: Ändert sich die Quelle, können sie sich verschieben. Deep-Links
+(`#/ziel/<id>`, `#/kompetenz/<stufe>/<id>`) brechen dann. `pipeline/vergleich_quellen.py` macht
+solche Verschiebungen sichtbar.
+
+## Bekannte Lücken
+
+- **Zwei Quellen sind leer** (`abschnitte: []`): `sport-gs` (Lehrplan-ID 89) und
+  `deutsch-als-zweitsprache-fuer-vorberei-gs` (ID 109). Der HTML-Import findet dort keine Klassenstufe;
+  Ursache ungeklärt. Beide sind bewusst nicht in `FACHQUELLEN`, die Karten stehen auf `verfuegbar: false`.
+- **Sechs Fächer ohne Kompetenzbereiche** (Ev. Religion, Jüdische Religion, Kunst, Musik, Sorbisch, Werken).
+  Entweder haben diese Rahmenpläne keine eigene Kompetenzbereichs-Tabelle oder der Import erfasst sie nicht.
+  Die App blendet den Abschnitt dann aus. Vor einer Vollumstellung gegen die Originale prüfen.
+- **Intensives Sprachenlernen (beide):** Klassenstufe 1/2 ohne Inhalt erfasst. Der Tab erscheint gestrichelt
+  mit „… ist noch nicht erfasst“.
+- **Acht Oberschul-Fächer ohne Daten** (Biologie, Deutsch, Englisch, Geographie, Geschichte, Informatik,
+  Mathematik, Physik): Karten vorhanden, `verfuegbar: false`, keine Datendateien.
+- **`data/index.js` wächst mit jeder Quelle** (derzeit ~200 KB, wird für Deep-Links vollständig geladen).
+  Bei allen 509 Lehrplänen ist das nicht mehr tragfähig; der Index braucht dann eine Aufteilung.
+
+## Hinweise zu den Quelldaten
+
+- Wahlbereiche stehen im HTML als „Wahlbereich 1: Titel“ ohne eigene Nummer. Der Build setzt daraus
+  `wahl: true`, die Nummer aus dem Titel und den Titel ohne Präfix.
+- Die Leitidee in Mathematik ist laut Quelle kein Lernbereich; sie wird als Hinweis je Klassenstufe geführt.
+- Mehrere Abschnitte derselben Klassenstufe werden zu einer Stufe zusammengelegt.
+- Lernziele zeigen Operatoren, Empfehlungen und Verweise. Verweise (z. B. „ETH, Kl. 1/2, LB 2“) sind
+  Kürzel der Quelle und nicht verlinkt. Mathematik-Empfehlungen enthalten LaTeX-Ausdrücke; sie werden
+  unverändert angezeigt.
 
 ## Lernmaterial und Selbsttests (geplant)
 
-- Selbsttests: `data/selbsttest/<fachId>.js` mit `window.CURRI_SELBSTTEST["<fachId>"] = { status, lernziele: { "<lernzielId>": [ ... ] } }`.
-  Fehlt die Datei oder der Eintrag, zeigt die App den Hinweis „Zu diesem Lernziel gibt es noch keinen Selbsttest.“.
-- Lernmaterialien werden über die Materialbereiche der App verknüpft. Die IDs der Lernziele und Unterziele
+- Selbsttests: `data/selbsttest/<fachId>.js` mit
+  `window.CURRI_SELBSTTEST["<fachId>"] = { status, lernziele: { "<lernzielId>": [ ... ] } }`.
+  Fehlt die Datei oder der Eintrag, zeigt die App „Zu diesem Lernziel gibt es noch keinen Selbsttest.“
+- Materialien werden über die Materialbereiche der App verknüpft. Die IDs der Lernziele und Unterziele
   sind über `data/index.js` und die Fachdaten stabil.
