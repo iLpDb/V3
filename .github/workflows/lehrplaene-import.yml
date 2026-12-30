@@ -13,6 +13,10 @@ on:
         description: "Nur diese Schulart laden (leer = alle)"
         required: false
         default: "Grundschule"
+      nur:
+        description: "Nur diese Lehrplan-IDs, mit Komma getrennt (leer = alle)"
+        required: false
+        default: ""
       commit:
         description: "Neue Quelldateien nach data/quellen/ committen"
         type: boolean
@@ -21,7 +25,7 @@ on:
       pause:
         description: "Pause zwischen zwei Abrufen in Sekunden"
         required: false
-        default: "2"
+        default: "5"
 
 permissions:
   contents: write
@@ -43,43 +47,70 @@ jobs:
         with:
           python-version: "3.12"
 
+      # Das Schulportal sperrt nach vielen raschen Abrufen zeitweise neue
+      # Verbindungen. Deshalb: Pause mit Streuung, Nachziehrunde am Ende und
+      # kein Abbruch des Jobs, damit die bereits geladenen Seiten genutzt werden.
       - name: Lehrplanseiten laden
+        id: laden
+        continue-on-error: true
         env:
           SCHULART: ${{ inputs.schulart }}
+          NUR: ${{ inputs.nur }}
           PAUSE: ${{ inputs.pause }}
         run: |
+          IDS=$(echo "$NUR" | tr ',' ' ')
           python3 pipeline/lade_lehrplaene.py \
             --manifest quellen/lehrplaene.json \
             --ziel "$RUNNER_TEMP/html" \
-            --pause "${PAUSE:-2}" \
-            ${SCHULART:+--schulart "$SCHULART"}
+            --pause "${PAUSE:-5}" \
+            ${SCHULART:+--schulart "$SCHULART"} \
+            ${IDS:+--nur $IDS}
 
       - name: Importieren und in das Quellschema wandeln
+        continue-on-error: true
         env:
           SCHULART: ${{ inputs.schulart }}
+          NUR: ${{ inputs.nur }}
         run: |
+          IDS=$(echo "$NUR" | tr ',' ' ')
           python3 pipeline/importiere_lehrplaene.py \
             --manifest quellen/lehrplaene.json \
             --html-dir "$RUNNER_TEMP/html" \
             --quellen-dir data/quellen \
-            ${SCHULART:+--schulart "$SCHULART"}
+            ${SCHULART:+--schulart "$SCHULART"} \
+            ${IDS:+--nur $IDS}
 
       - name: Vergleich mit den bisherigen PDF-Quellen
+        env:
+          NUR: ${{ inputs.nur }}
         run: |
           mkdir -p berichte
           vergleiche() {
             fach="$1"; alt="$2"
+            if [ -n "$NUR" ] && ! echo ",$NUR," | grep -q ",$3,"; then
+              return 0
+            fi
             if [ -f "data/quellen/${fach}.json" ] && [ -f "data/quellen/${alt}" ]; then
               python3 pipeline/vergleich_quellen.py \
                 --html-json "data/quellen/${fach}.json" \
                 --pdf-json "data/quellen/${alt}" \
                 --out "berichte/${fach}.md" || true
+              echo "::group::Bericht ${fach}"
+              cat "berichte/${fach}.md"
+              echo "::endgroup::"
             else
               echo "Übersprungen: ${fach} (Quelldatei fehlt)"
             fi
           }
-          vergleiche deutsch-gs lp_gs_deutsch_2025_final.json
-          vergleiche mathematik-gs lp_gs_mathematik_2025.json
+          vergleiche deutsch-gs lp_gs_deutsch_2025_final.json 908
+          vergleiche mathematik-gs lp_gs_mathematik_2025.json 912
+
+      - name: Geladene Seiten auflisten
+        if: always()
+        run: |
+          if [ -d "$RUNNER_TEMP/html" ]; then
+            ls -la "$RUNNER_TEMP/html"
+          fi
 
       - name: Berichte als Artefakt bereitstellen
         if: always()
@@ -101,3 +132,24 @@ jobs:
             git commit -m "Lehrplanquellen aus dem HTML-Import erneuert"
             git push
           fi
+
+      - name: Vollständigkeit prüfen
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib, sys
+
+          index = pathlib.Path(os.environ["RUNNER_TEMP"]) / "html" / "_index.json"
+          if not index.exists():
+              print("Kein Index vorhanden: es wurde keine Seite geladen.")
+              sys.exit(1)
+          daten = json.loads(index.read_text(encoding="utf-8"))
+          fehler = {k: v for k, v in daten.items() if v.get("status") == "fehler"}
+          print(f"Geladen: {sum(1 for v in daten.values() if v.get('status') == 'geladen')}")
+          print(f"Fehler:  {len(fehler)}")
+          for k, v in fehler.items():
+              print(f"  - {k}: {v.get('meldung')}")
+          if fehler:
+              print("Hinweis: Seiten mit Fehlern können mit dem Eingabefeld 'nur' erneut geladen werden.")
+              sys.exit(1)
+          PY
