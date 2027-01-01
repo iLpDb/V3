@@ -1,0 +1,2317 @@
+{
+  "quelldatei": "120.html",
+  "schulart": "Oberschule",
+  "fach": "Kunst",
+  "lehrplanId": "120",
+  "fassung": "2004/2009/2019",
+  "abschnitte": [
+    {
+      "klassenstufe": "5",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln differenzierter Wahrnehmungs- und künstlerisch-ästhetischer Erlebnisfähigkeiten",
+          "beschreibung": [
+            "Die Schüler lernen, grundlegende gestalterische Problemlösungen als spezifisch künstlerische Formen des Sichmitteilens, des Erlebens, Erkennens und des individuellen Ausdrucks ihrer persönlichen Beziehung zur Welt zu verstehen. Auf der Basis künstlerischen Erlebens verbessern die Schüler ihre individuellen, differenzierten Fähigkeiten des Wahrnehmens. Sie erweitern dabei ihre grundlegenden Fähigkeiten bei der Interpretation von Kunstwerken."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Ausprägen individueller Ausdrucks- und Gestaltungsfähigkeiten",
+          "beschreibung": [
+            "Die Schüler lernen über die künstlerisch-ästhetische Praxis persönliche Interessen, Gefühle, Vorstellungen und Beziehungen sichtbar zu machen. Sie gewinnen Sicherheit im Umgang mit verschiedenen Techniken und Materialien.",
+            "Sie lernen ein künstlerisches Tagebuch zu führen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von Fähigkeiten fachspezifischer Kommunikation und künstlerisch-ästhetischer Urteils- und Kritikfähigkeit",
+          "beschreibung": [
+            "Die Schüler gewinnen Einsichten in das grundsätzlich integrative Zusammenwirken von Kunstproduktion, -rezeption und -reflexion als Wesensmerkmal künstlerischen Wirkens. Sie beurteilen in Ansätzen künstlerisches Handeln und äußern sich kritisch bzw. selbstkritisch. Dabei entwickeln die Schüler Verständnis für Kunst und deren spezifische Sprache."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Gestalten auf der Fläche",
+          "lernziele": [
+            {
+              "text": "Anwenden unterschiedlicher Gestaltungsmittel in Malerei und Grafik",
+              "operatoren": [],
+              "empfehlungen": [
+                "Diagnostik der Lernvoraussetzungen und Sicherung der Termini: Bild und Zeichnung, Malen und Zeichnen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Farbe",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GS, Kl. 4, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Punkt, Linie, Struktur, Hell-Dunkel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                },
+                {
+                  "text": "Materialien und Werkzeuge",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Arbeitstechniken",
+                  "empfehlungen": [
+                    "Zeichnen, Malen, Drucken, Schneiden, Kombinieren, Kopieren, Fotografieren, Collagieren",
+                    "digitales Zeichnen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Form-Inhalt-Beziehung",
+                  "empfehlungen": [
+                    "zeitgenössische Kunst"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "künstlerischer Ausdruck",
+                  "empfehlungen": [
+                    "Giuseppe Arcimboldo, Henri Matisse, Gabriele Münter, Paul Klee, George Braque, Kurt Schwitters, Ernst Wilhelm Nay, Gerhard Richter, Günther Uecker, Wols"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Kommunikationsfähigkeit"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Bildnerisches Problemlösen im spielerischen Umgang mit Farbe",
+              "operatoren": [],
+              "empfehlungen": [
+                "Landschaft, Porträt, Stillleben, Abstraktion"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Systematik der Farben",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GS, Kl. 4, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Farbkontraste",
+                  "empfehlungen": [
+                    "Farbwahl, Farbintensität, Farbkonsistenz, Farbbeschränkung, Farbreichtum",
+                    "Warm-Kalt-Kontrast, Komplementärkontrast, Hell-Dunkel-Kontrast, Intensitätskontrast",
+                    "Einsatz digitaler Bildbearbeitungsprogramme zur Veranschaulichung der Wirkung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in das künstlerische Naturstudium",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "ETH, Kl. 5, LBW 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "studieren",
+                  "empfehlungen": [
+                    "bewusste Wahrnehmung von Natur in ihrer Schönheit und Vielfalt"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "skizzieren",
+                  "empfehlungen": [
+                    "vergleichende Kunstbetrachtung: Albrecht Dürer, Jan Davidsz de Heem, Claude Monet, Max Ernst, Künstlergruppe „Brücke“, Horst Janssen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung: Wertschätzung natürlicher Lebensräume"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in das Fotografieren als spezifische Widerspiegelung der Wirklichkeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Analogfotografie, Digitalfotografie, Polaroidfotografie",
+                "Bilder in sozialen Netzwerken, Persönlichkeitsrechte, Urheberrecht",
+                "Präsentation fotografischer Ergebnisse",
+                "Henri Cartier-Bresson, Karl Blossfeld, Inge Morath, Gisèle Freund, Andreas Gursky"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Anfänge der Kunst",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bildgestaltung mit Naturmaterialien, Herstellung von Farben, Werkzeugen und Untergründen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Höhlenmalerei",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "LB 2",
+                    "LB 3",
+                    "ETH, Kl. 5, LB 2",
+                    "GE, Kl. 5, LB 1",
+                    "GE, Kl. 5, LB 2"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung: kulturelles Erbe"
+                  ]
+                },
+                {
+                  "text": "mit einem Werk der Moderne vergleichen",
+                  "empfehlungen": [
+                    "thematische Entwicklungslinien aufzeigen: Kunst als dynamischer Prozess"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden von Mitteln der Schriftgestaltung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vergleich zwischen traditionellen und modernen Techniken und Medien",
+                "Einsatz digitaler Medien sowie von Text- und Zeichenprogrammen",
+                "in Verbindung mit Bildgestaltung",
+                "Zeichen setzen, Piktogramme, Icons, Clip Art, Comic, Bildgeschichte, Corporate Design",
+                "Analyse von Gestaltungsabsichten in Medien: Beispiele aus der Werbung, Trennung und Vermischung von Information und Werbung",
+                "vergleichende Kunstbetrachtung: Ägyptische Grabmalerei, Henry van de Velde, Raoul Hausmann, HAP Grieshaber"
+              ],
+              "verweise": [
+                "LB 2",
+                "LB 3",
+                "GS, Kl. 4, LB 1",
+                "DE, Kl. 5, LB 5",
+                "GE, Kl. 5, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Kennen der Methode künstlerisches Tagebuch",
+              "operatoren": [],
+              "empfehlungen": [
+                "Leonardo da Vinci, HAP Grieshaber, Charlotte Salomon, Frida Kahlo, Horst Janssen"
+              ],
+              "verweise": [
+                "LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Gestalten von Körper und Raum",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in plastisches Gestalten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Auguste Rodin, Pablo Picasso, Joan Miró, Alberto Giacometti, Niki de Saint Phalle, Sylvie Fleury"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Plastik",
+                  "empfehlungen": [
+                    "regionale Kunst- und Kulturlandschaften"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Skulptur",
+                  "empfehlungen": [
+                    "Exkursion zu regionalen Kunstobjekten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Relief",
+                  "empfehlungen": [
+                    "Dokumentation des Arbeitsprozesses und der Ergebnisse mittels digitaler Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Objekt",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der plastischen Gestaltungsmittel",
+              "operatoren": [],
+              "empfehlungen": [
+                "prähistorische Plastik, afrikanische und ozeanische Plastik, mittelalterliche Bauplastik, barocke Sakralplastik"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Material, Oberfläche",
+                  "empfehlungen": [
+                    "Joan Miró, Christo und Jeanne-Claude, Jean Tinguely, Eduardo Chillida, Magdalena Abakanowicz, Thomas Grünfeld"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Licht, Schatten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Masse, Volumen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ausdehnung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Präsentation",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Bildnerisches Problemlösen im spielerischen Umgang mit unterschiedlichen plastischen Materialien und deren Kombination",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kurt Schwitters, Pablo Picasso, Meret Oppenheim, Claes Oldenburg, George Segal, Joseph Beuys, Günther Ücker, Mo Edoga"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "verfremden",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                },
+                {
+                  "text": "variieren",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Gestalten des Prozesses",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Körpersprache als Möglichkeit künstlerischen Ausdrucks",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sicherung des Ausgangsniveaus, spielerisches Experimentieren: Ausdruck, Haltung, Bewegung",
+                "Realisierung kleinerer spielerischer Übungen: Natur erwacht, Naturgeräusche, Mensch und Tier, Nachahmung von typischen Haltungen und Bewegungen berühmter Persönlichkeiten, Darstellung von Gefühlen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden von Möglichkeiten der spielerischen Auseinandersetzung mit einem Kunstwerk",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kunstwerke verschiedener Epochen: Höhlenmalerei, ägyptische Kunst, klassische Moderne oder Kunst der Gegenwart"
+              ],
+              "verweise": [
+                "LB 1",
+                "GS, Kl. 4, LB 3",
+                "GE, Kl. 5, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Standbilder/“lebende“ Bilder",
+                  "empfehlungen": [
+                    "Untersuchen des Bildaufbaus berühmter Kunstwerke"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "improvisiertes Spiel",
+                  "empfehlungen": [
+                    "von „lebenden Bildern“ abgeleitet",
+                    "pantomimische Darstellung, Einsatz von Geräuschen und Musik: Orff-Instrumentarium",
+                    "Einsatz von Requisiten",
+                    "Dokumentation mittels digitaler Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Übungen zum szenischen Improvisieren",
+                      "empfehlungen": [
+                        "Gruppenarbeit",
+                        "Wirkung: beinahe authentisch, aleatorisch, inszeniert, theatralisch",
+                        "gestalterische Mittel: Körpersprache, Mimik, Sprache, Musik",
+                        "Handlungen variieren, Umgang mit Zeit"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Handlungen erfinden",
+                      "empfehlungen": [
+                        "Bezug zum Kunstwerk",
+                        "Einbeziehen zeitgenössischer künstlerischer Darstellungen: Videokunst, Performances",
+                        "Differenzierung: Szene filmen oder fotografieren und Subjektivität thematisieren: Kameraführung, Motivwahl"
+                      ],
+                      "verweise": [
+                        "MU, Kl. 5, LB 2",
+                        "DE, Kl. 5, LB 6"
+                      ],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Sozialkompetenz",
+                        "Medienbildung"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Spuren in der Natur",
+          "lernziele": [
+            {
+              "text": "Übertragen von Kenntnissen und Erfahrungen aus dem künstlerischen Naturstudium auf eine Gestaltungsaufgabe",
+              "operatoren": [],
+              "empfehlungen": [
+                "Klecksografien, Frottagen, Schattenspiele",
+                "Pablo Picasso, Max Ernst"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Natur und Poesie",
+          "lernziele": [
+            {
+              "text": "Übertragen von Kenntnissen und Erfahrungen auf naturbezogenes farbiges oder grafisches Gestalten in Verbindung mit Lyrik",
+              "operatoren": [],
+              "empfehlungen": [
+                "verschiedene Arten von Illustration thematisieren",
+                "verschiedene Formen des kreativen Schreibens einsetzen",
+                "Paul Klee, Friedensreich Hundertwasser, Günter Grass"
+              ],
+              "verweise": [
+                "DE, Kl. 5, LB 4"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Zeichen und Symbole",
+          "lernziele": [
+            {
+              "text": "Übertragen von Kenntnissen und Erfahrungen zu künstlichen Systemen auf Gestaltungsaufgaben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Alphabete, Hieroglyphen deuten und gestalten, Piktogramme, Bilderrätsel, Stempel oder Siegel erstellen",
+                "Verwendung von Zeichen und Symbolen als künstlerische Mittel",
+                "Einsatz digitaler Schreib- und Zeichenprogramme",
+                "Karl Rössing, Otl Aicher"
+              ],
+              "verweise": [
+                "LB 2",
+                "GE, Kl. 5, LB 2"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Experimentierfeld Natur",
+          "lernziele": [
+            {
+              "text": "Anwenden von Drucktechniken unter Zuhilfenahme von Naturmaterialien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Blätter, Gräser, Blüten, Hölzer Naturmaterialien sammeln, sortieren und arrangieren",
+                "Frottage, Hochdruckverfahren",
+                "verschiedene, auch größere Formate nutzen",
+                "Pablo Picasso, Max Ernst"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "6",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln differenzierter Wahrnehmungs- und künstlerisch-ästhetischer Erlebnisfähigkeiten",
+          "beschreibung": [
+            "Die Schüler setzen Gefühle, Intuitionen und kreative Gedanken innerhalb der künstlerisch-ästhetischen Praxis um. Dies geschieht durch eigenes Probieren, Entdecken und Fantasieren. Die Schüler erweitern ihre Kenntnisse und Erfahrungen in der interpretierenden Auseinandersetzung mit exemplarischen Werken der Kunst- und Kulturgeschichte. Dabei gewinnen sie neue Einsichten in die künstlerischen Bereiche Grafik, Malerei, Architektur und Plastik."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Ausprägen individueller Ausdrucks- und Gestaltungsfähigkeiten",
+          "beschreibung": [
+            "Die Schüler können durch ein bewusstes Anwenden ihrer künstlerischen und handwerklichen Fertigkeiten Gestaltungsprobleme zunehmend selbstständig lösen. Sie verfügen über Grundlagen einer geplanten und bereits durchdachten Bildorganisation und stärken ihr Vertrauen in die Findung eines eigenen künstlerischen Ausdrucks."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von Fähigkeiten fachspezifischer Kommunikation und künstlerisch-ästhetischer Urteils- und Kritikfähigkeit",
+          "beschreibung": [
+            "Die Schüler erlangen weiterführende Kenntnisse zu den grundsätzlichen Mechanismen künstlerischer Tätigkeit und können diese auch fachübergreifend anwenden. Sie sind in der Lage künstlerischästhetische Prozesse altersgerecht zu beschreiben. Durch die Anwendung fachspezifischer Termini in der mündlichen und schriftlichen Kommunikation stärken sie ihre Ausdrucksfähigkeit. In kritischer Auseinandersetzung mit eigenen und fremden Werken erweitern die Schüler ihr Verständnis für die künstlerischen Leistungen anderer."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Gestalten auf der Fläche",
+          "lernziele": [
+            {
+              "text": "Übertragen von Kenntnissen und Erfahrungen zum Umgang mit Farbe",
+              "operatoren": [],
+              "empfehlungen": [
+                "Eigenschaften der Farben, Farbe als visuelles Signal, Farbkontraste, -symbolik, -perspektive"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Gegenstandsfarbe",
+                  "empfehlungen": [
+                    "Landschaft, Vision, Fantasiereisen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Symbolfarbe",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GS, Kl. 3, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erscheinungsfarbe",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "SOR, Kl. 5, LBW 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ausdrucksfarbe",
+                  "empfehlungen": [
+                    "Mittelalterliche Tafelmalerei, holländische Landschaftsmalerei",
+                    "Raffaelo Santi, Albrecht Dürer, Claude Monet, Vincent van Gogh, Franz Marc, Gabriele Münter, Paul Klee"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Bildnerisches Problemlösen zu Ausdruckskraft und Wirkung der Farben",
+              "operatoren": [],
+              "empfehlungen": [
+                "aleatorische Verfahren/Zufallstechniken, ungewöhnliche Malwerkzeuge"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Farbauftrag, Farbmaterial",
+                  "empfehlungen": [
+                    "Klangfarbe – Farbklänge"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "variieren und experimentieren",
+                  "empfehlungen": [
+                    "Zusammenhang Klang – Bewegung – Farbe"
+                  ],
+                  "verweise": [
+                    "MU, Kl. 6, LB 1"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen verschiedener Funktionen des Zeichnens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Michelangelo, Rembrandt, Honoré Daumier, Käthe Kollwitz, M.C. Escher, Hans Hartung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Skizze, Entwurf, Vorzeichnung, gebundene Zeichnung, Studie",
+                  "empfehlungen": [
+                    "grafische Qualitäten in Abhängigkeit von der Funktion"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Gestaltung von traditionellen Druckerzeugnissen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schrift, Bild, Dekor, Farbe",
+                "Gutenberg, Bibelgeschichten, Kalenderblätter"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "typografische Gestaltungsmittel",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GE, Kl. 7, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Farbgestaltung",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "DE, Kl. 6, LB 5"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Layout",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "RE/e, Kl. 5, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einband",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "RE/k, Kl. 6, LB 2"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "informatische Bildung: Vergleich mit heutigen technischen Gestaltungsmitteln"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Gestalten von Körper und Raum",
+          "lernziele": [
+            {
+              "text": "Anwenden der Funktion und Wirkung von Farbe in Plastik, Skulptur und Objekt",
+              "operatoren": [],
+              "empfehlungen": [
+                "polychrom, monochrom",
+                "Bemalung, Färbung, Fassung",
+                "Kunst der Naturvölker, antike und mittelalterliche Plastik",
+                "Gianlorenzo Bernini, Max Klinger, Niki de Saint-Phalle, Daniel Spoerri, Tom Wesselman, Yves Klein, Antonio Gaudí, Pablo Picasso, Alexander Calder, Meret Oppenheim"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in den Wandel von Gebrauchsgegenständen und Mode im Laufe der geschichtlichen Entwicklung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einbezug vielfältiger Kulturkreise und Epochen",
+                "Orientierung an lebensweltbezogenen Gegenständen wie Bekleidung, Schmuck, Frisuren, elektronischen Geräten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Funktionalität",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "Formgebung",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GE, Kl. 6, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "künstlerische Vielfalt",
+                  "empfehlungen": [
+                    "Jugendstil, Bauhaus, Deutsche Werkstätten, Hellerau, Hochschule für Gestaltung Ulm, Memphis Design Group",
+                    "Henry van der Velde, Sonja Delaunay, Vivienne Westwood, Elsa Schiaparelli, Jean-Paul Gaultier"
+                  ],
+                  "verweise": [
+                    "GE, Kl. 6, LB 3"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Gestalten des Prozesses",
+          "lernziele": [
+            {
+              "text": "Anwenden des Gestaltungsmittels Farbe auf prozesshaftes Gestalten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einbeziehung von Skulptur, Plastik, Materialien wie Stoffen, Folien verschiedener Farbigkeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Körperbemalung",
+                  "empfehlungen": [
+                    "Inszenieren der Ergebnisse in Natur, Räumen",
+                    "Hand-, Fuß-, Bauchtheater",
+                    "traditionelle Körperbemalung bei Naturvölkern",
+                    "Vera Lehndorff, Günther Brus, Ana Menieta"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "improvisiertes Spiel",
+                  "empfehlungen": [
+                    "Einsatz von Farben: Licht, Bekleidung, farbigen Masken, Hintergrund, Requisiten, Klangfarben",
+                    "Erprobung verschiedener Tempi: fast motion – slow motion",
+                    "Bewegungsabläufe in Videoclips untersuchen",
+                    "Differenzierung: Szene filmen und Film reflektieren: Einfluss von Licht und Schatten"
+                  ],
+                  "verweise": [
+                    "LB 1",
+                    "GS, Kl. 4, LB 3",
+                    "MU, Kl. 6, LB 1",
+                    "MU, Kl. 6, LB 2",
+                    "SPO, LB Gymnastik/Aerobic/Tanz"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bewusstsein für individuelle Stärken und Schwächen",
+                    "Medienbildung"
+                  ]
+                },
+                {
+                  "text": "Sicht des Publikums und der Akteure",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung: Wertschätzung der Leistungen anderer"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse und Erfahrungen zum Fotografieren auf die inszenierte Fotografie",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verbindung zur Körperbemalung: Körper vor farbigen Lichtflächen, bemalten Flächen inszenieren",
+                "Vergleich traditioneller und digitaler Fotografie",
+                "Marcel Duchamp, Man Ray, Vera Lehndorff und Holger Trülzsch, Cincy Sherman, Bettina Reims, Christiane Seiffert, Christian Boltanski, Katharina Sieverding"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Anwenden von Kenntnissen des prozesshaften Gestaltens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Video, Foto, Texte"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "in der Natur mit Naturmaterialien experimentieren",
+                  "empfehlungen": [
+                    "Aspekte: Spurensuchen und Spurenlegen, Farbe, Form, Material, Vergänglichkeit",
+                    "Differenzierung: sich zu verschiedenen Darstellungsformen äußern und Arbeiten dokumentieren",
+                    "Andy Goldsworthy, Nils-Udo, Wolfgang Laib, Michael Heizer, Robert Smithson, Richard Long"
+                  ],
+                  "verweise": [
+                    "LBW 2"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Farbenchaos und Fraktale",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Gestaltungsprinzipien aleatorischer Verfahren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Untersuchungen zu Chaos und Ordnung",
+                "Actionpainting, Decalcomanie",
+                "Gruppenarbeit oder Arbeit an Stationen",
+                "Max Ernst, Jackson Pollock"
+              ],
+              "verweise": [
+                "LB 1",
+                "LB 3"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Landart",
+          "lernziele": [
+            {
+              "text": "Bildnerisches Problemlösen in Naturräumen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Realisierung von Landart-Projekten, Nutzen von Naturphänomenen wie Wasser, Schnee, Eis, Jahreszeiten",
+                "Video, Foto, Dia",
+                "Einsatz digitaler Medien und Bildbearbeitungsprogramme",
+                "Giuseppe Arcimboldo, Andy Goldsworthy, Nils-Udo, Dorothee von Windheim, Robert Morris",
+                "Dokumentation des Aufbaus und des Zerfallsprozesses des Kunstobjektes"
+              ],
+              "verweise": [
+                "LB 1",
+                "LB 3",
+                "BIO, Kl. 6, LB 1",
+                "BIO, Kl. 6, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Original oder Fälschung?",
+          "lernziele": [
+            {
+              "text": "Kennen von ausgewählten Zusammenhängen zwischen Bildproduktion und Bildrezeption",
+              "operatoren": [],
+              "empfehlungen": [
+                "Aufbau einer Schulgalerie oder Galeriebesuch",
+                "Erstellung von Auswahl- und Ausstellungskriterien unter Beachtung farbiger Aspekte",
+                "im Internet recherchieren: Web-Seiten von Museen und Künstlern",
+                "kritische Reflexion des Einsatzes von Bildern in digitalen Medien",
+                "Gruppenarbeit mit differenzierenden Arbeitsaufträgen"
+              ],
+              "verweise": [
+                "LB 1"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Hexenküche der Farben",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Herstellung von Farben aus natürlichen Materialien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Herstellung von Farben aus Pflanzen, Erde",
+                "selbstständige Gewinnung von Farben, mit Bindemitteln, Latex, Tapetenleim versetzen",
+                "Nutzung der Kenntnisse zur Farblehre im Rahmen einer Gestaltungsaufgabe"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "7",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln differenzierter Wahrnehmungs- und künstlerisch-ästhetischer Erlebnisfähigkeiten",
+          "beschreibung": [
+            "Im Umgang mit den eigenen und fremden Ergebnissen künstlerischer Tätigkeit erfahren die Schüler mehr über sich und die Eigenart, Struktur und den Verlauf von Gestaltungsprozessen. Sie erweitern ihre Kenntnisse und festigen ihre interpretatorischen Fähigkeiten zu exemplarisch ausgewählten Werken der Kunst- und Kulturgeschichte. So setzen sie sich im Bereich der Architektur insbesondere mit der Geschichte des Wohnhauses auseinander."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Ausprägen individueller Ausdrucks- und Gestaltungsfähigkeiten",
+          "beschreibung": [
+            "Die Schüler arbeiten weiter an der Umsetzung von Gesehenem, Erlebtem und Gefühltem in der künstlerisch-ästhetischen Praxis. Sie sind in dieser von Emotionen geprägten Altersstufe aufgeschlossen gegenüber kreativen Problemlösungswegen, verfügen über Sensibilität und Phantasie und erwerben zunehmend handwerkliches Geschick durch experimentelles Arbeiten und lustbetontes Probieren."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von Fähigkeiten fachspezifischer Kommunikation und künstlerisch-ästhetischer Urteils- und Kritikfähigkeit",
+          "beschreibung": [
+            "Die Schüler erkennen die Bedeutung von Kommunikation als integratives Element der künstlerischen Tätigkeit. Sie sind in der Lage, sinnlich-anschauliche Wirkungen von Formen und Farben wahrzunehmen und sich davon berühren und bewegen zu lassen. Die Schüler erlernen das Beschreiben, Analysieren und Strukturieren von künstlerischen Prozessen und Produkten. Sie begreifen ihre natürliche und gestaltete Umwelt als etwas Gewachsenes und sind fähig, regional bedeutsame Kunst bewusster aufzunehmen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Gestalten auf der Fläche",
+          "lernziele": [
+            {
+              "text": "Anwenden grafischer Gestaltungsmittel und des Gestaltungsmittels Farbe",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bildgegenstand, -farbe, -raum, -komposition, -spannung, -einheit, -form, -bewegung",
+                "Frans Hals, Caspar David Friedrich, Wassily Kandinsky, Marc Chagall, Lea Grundig, Werner Tübke, Jan Buck, Dagmar Ranft-Schinke, Michael Morgner, regionale Künstler"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "bekannte Techniken und Ausdrucksmittel nutzen",
+                  "empfehlungen": [
+                    "Textcollagen, Drucktechniken, Fotografie, Werbung, Computergrafik/Vektorgrafik, Plakat"
+                  ],
+                  "verweise": [
+                    "INF, Kl. 7, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "problembezogene Kunstrezeption",
+                  "empfehlungen": [
+                    "Albrecht Dürer, Henri de Toulouse-Lautrec, Max Ernst"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Symbolik bildnerischer Gestaltungsmittel und Bildinhalte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erfahrungswelt der Schüler",
+                "Tafelmalerei des Mittelalters, Heraldik, Werbung, Piktogramme"
+              ],
+              "verweise": [
+                "GE, Kl. 7, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung: Auseinandersetzen mit der eigenen Lebenswelt"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Gestalten von Körper und Raum",
+          "lernziele": [
+            {
+              "text": "Kennen der Entwicklung der Baukunst am Beispiel des Wohnhauses",
+              "operatoren": [],
+              "empfehlungen": [
+                "Visualisierung räumlicher Veränderungsprozesse durch historische Drucke, Fotos, Videos, Modelle",
+                "Nutzen digitaler Medien Einbezug regionaler Besonderheiten und kultureller Erfahrungen der Schüler sowie außerschulischer Partner",
+                "vergleichende Kunstbetrachtung: Pueblos in Amerika, Fachwerkhäuser, Le-Corbusier-Haus in der Weissenhofsiedlung Stuttgart, Kaufmann/Pennsylvania, Heliotrop/Freiburg"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen der Funktion des Gestaltungsmittels Licht",
+              "operatoren": [],
+              "empfehlungen": [
+                "Reliefs, Skulpturen, Plastiken, Objekte"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "von der Fläche in den Raum",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Licht und Schatten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gestaltungsmöglichkeiten",
+                  "empfehlungen": [
+                    "freistehende Plastiken in Nischen der Architektur, flache Reliefs, Positiv-Negativ-Wölbungen, Kartontheater, Pantomime, Schattenspiele"
+                  ],
+                  "verweise": [
+                    "LB 3",
+                    "PH, Kl. 6, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "problembezogene Kunstbetrachtung",
+                  "empfehlungen": [
+                    "Beachtung geschichtlicher Entwicklung und regionaler Bedeutung",
+                    "Fossilien, Masken, Münzen, Kacheln"
+                  ],
+                  "verweise": [
+                    "GE, Kl. 7, LB 1"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Gestalten des Prozesses",
+          "lernziele": [
+            {
+              "text": "Einblick in die Gestaltung von Geräuschcollagen zu Innen- und Außenräumen gewinnen",
+              "operatoren": [],
+              "empfehlungen": [
+                "eigene Körper im Raum, Gegenstände des Raumes, Instrumente, Bewegung nach Rhythmen, Bewegungsspiele in realen Räumen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "mit Geräuschimprovisation oder mit Klängen experimentieren",
+                  "empfehlungen": [
+                    "Geräuschcollage mit assoziativen poetischen Texten und deren Gestaltung kombinieren",
+                    "Haiku, Elfchen"
+                  ],
+                  "verweise": [
+                    "Kl. 6, LB 1",
+                    "MU, Kl. 6, LBW 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "mit Sprache experimentieren",
+                  "empfehlungen": [
+                    "Texte dekonstruieren: verschiedene Akzentuierungen von Sätzen, Wörtern – schreien, flüstern, hauchen, stottern, singen",
+                    "Einsatz traditioneller und digitaler Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Kenntnissen und Erfahrungen zu körpersprachlichen Möglichkeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einzel- und Gruppenarbeit"
+              ],
+              "verweise": [
+                "SPO, LB Gymnastik/Aerobic/Tanz"
+              ],
+              "unterziele": [
+                {
+                  "text": "Bewegungsimprovisation",
+                  "empfehlungen": [
+                    "Erprobung verschiedener Handlungsmuster: sinnvoll, „un“-sinnig, skurril, offen, dadaistisch, futuristisch, surrealistisch"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "körpersprachliche Ausdrucksformen zu vorgegebenen oder selbst gewählten Situationen erkunden",
+                  "empfehlungen": [
+                    "thematisch gebundenes Arbeiten: gut und böse, eingegrenzt und ausgegrenzt, gestern – heute – morgen",
+                    "unterschiedliche Räume einbeziehen, von Beleuchtung – Licht/Schatten und Geräuschen",
+                    "Hugo Ball, Sophie Taeuber-Arp, Max Ernst, Salvador Dalí",
+                    "Làzslo Moholy-Nagy, Muda Mathis",
+                    "Einsatz traditioneller und digitaler Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der erworbenen Kenntnisse auf die Rezeption von Künstleraktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Aktionskunst: Fluxus, Body Art, Performance",
+                "Joseph Beuys, Wolf Vostell, Yves Klein, Nam June Paik, Timm Ulrichs, Black, Market, Rebecca Horn, Boris Nieslony, Marina Abramovic/Ulay, Ulrike Rosenbach"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wirkungen verbalisieren",
+                  "empfehlungen": [
+                    "Bewegung/Handlung, Raum, Licht/Schatten, Sprache, Geräusche/Sprache/Text, Farbe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Aussagequalität bewerten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Kommunikationsfähigkeit"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Collagen",
+          "lernziele": [
+            {
+              "text": "Anwenden von Kenntnissen und Erfahrungen zu Collagen",
+              "operatoren": [],
+              "empfehlungen": [
+                "vielfältige, auch differenzierende Übungsmöglichkeiten, Verwirklichung einer großformatigen Collage als werbewirksame Unterstützung der Neigungskurse",
+                "Georges Braque, Kurt Schwitters, Max Ernst"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Bildgeschichte und Comic",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Geschichte und Darstellungsmittel des Comics und der Bildgeschichte",
+              "operatoren": [],
+              "empfehlungen": [
+                "steinzeitliche Höhlenzeichnungen, römische Reliefbänder, politische Karikaturen, Mangas",
+                "Bildsprache – Wortsprache",
+                "Teppich von Bayeux",
+                "Wilhelm Busch, Roy Lichtenstein, Walt Disney, e.o.plauen, Art Spiegelman, Scott McCloud",
+                "vielfältige Gestaltungsmöglichkeiten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Druckwerkstatt",
+          "lernziele": [
+            {
+              "text": "Übertragen grafischer Gestaltungsprinzipien auf die Drucktechnik",
+              "operatoren": [],
+              "empfehlungen": [
+                "in Gruppen experimentieren mit Hoch- und Tiefdruckverfahren sowie Durchdruckzeichnungen",
+                "Kartondruck, Materialdruck, Linolschnitt, Holzschnitt, Radierung, Monotypie, Siebdruck",
+                "Francisco de Goya, Franz Marc, Frans Masereel, Robert Rauschenberg, Andy Warhol, Siegfried Otto Hüttengrund, Michael Hofmann",
+                "regionale Künstler"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Design",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in den Zusammenhang von Form, Funktion und Zeitgeist bei der Gestaltung von Gegenständen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vergleich von Design- und Alltagsobjekten",
+                "mediale Präsentation, Werbung"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 5: Lichtinstallation",
+          "lernziele": [
+            {
+              "text": "Anwenden der Kenntnisse zur Wirkung von Licht und Schatten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Innen- und Außenräume"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Installation",
+                  "empfehlungen": [
+                    "Höhle, Tempel, Kathedrale",
+                    "Kunst im Kasten",
+                    "Antonio Gaudí, Le Corbusier, Ludwig HirschfeldMack, Mario Merz, Dan Flavin, James Turell, Jenny Holzer, Tania Bruguera"
+                  ],
+                  "verweise": [
+                    "Kl. 6, LB 2",
+                    "Kl. 7, LB 3"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "8",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln differenzierter Wahrnehmungs- und künstlerisch-ästhetischer Erlebnisfähigkeiten",
+          "beschreibung": [
+            "Die Schüler gewinnen größere Sicherheit bei ganzheitlichen Aneignungsweisen und erarbeiten sich ein ausgeprägteres Bewusstsein für ihre individuelle Wahrnehmung. Sie erleben Sinnzusammenhänge intensiver und entwickeln ihre emotional-sinnliche Beziehungsfähigkeit zu künstlerischen Werken weiter. Die Schüler interpretieren zunehmend selbstständig Kunstwerke. Am Beispiel des Expressionismus erwerben sie ein überfachliches Epochenverständnis."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Ausprägen individueller Ausdrucks- und Gestaltungsfähigkeiten",
+          "beschreibung": [
+            "Die Schüler festigen die Fähigkeit zur Bildorganisation durch bewussten Einsatz künstlerischer Mittel entsprechend der Gestaltungsabsicht. Besonderen Wert legen sie auf eigenes experimentelles Arbeiten und lustbetontes Probieren."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von Fähigkeiten fachspezifischer Kommunikation und künstlerisch-ästhetischer Urteils- und Kritikfähigkeit",
+          "beschreibung": [
+            "Die Schüler erlangen durch mündliche und schriftliche Formen der Kommunikation Sicherheit im Umgang mit der Fachsprache. Sie erweitern ihre Fähigkeit Bildwerke kritisch zu reflektieren."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Gestalten auf der Fläche",
+          "lernziele": [
+            {
+              "text": "Anwenden von Kenntnissen und Erfahrungen zu bildnerischen Gestaltungsprinzipien:",
+              "operatoren": [],
+              "empfehlungen": [
+                "Raffael, Piet Mondrian, Lyonel Feininger, Salvador Dalí"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bildausschnitt",
+                  "empfehlungen": [
+                    "Rudolf Arnheim: Die Macht der Mitte"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bildkomposition",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Form-Format-Beziehung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bildspannung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Bildnerisches Problemlösen zu einer Situation aus dem Bereich der zwischenmenschlichen Beziehungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Symbole, Zeichen, Gesten, Wort und Bild"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Sozialkompetenz: Perspektivwechsel"
+              ]
+            },
+            {
+              "text": "Sich positionieren zu künstlerischen Reaktionen auf die Zeit um den Ersten Weltkrieg",
+              "operatoren": [],
+              "empfehlungen": [
+                "Nutzung vielfältiger, zur Epoche gehörender Sachverhalte, wie Künstlergemeinschaften, Strömungen und Einzelpersönlichkeiten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "problembezogene Kunstrezeption",
+                  "empfehlungen": [
+                    "„Der Blaue Reiter“, „Die Brücke“"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "überfachliches Epochenverständnis",
+                  "empfehlungen": [
+                    "exemplarische Erarbeitung, regionale Bedeutsamkeit",
+                    "zu realisieren in Verbindung mit den Fächern DE, GE und MU"
+                  ],
+                  "verweise": [
+                    "GE, Kl. 8, LB 1",
+                    "MU, Kl. 8, LB 2",
+                    "DE HS, Kl. 8, LB 6",
+                    "DE RS, Kl. 8, LB 6"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Mehrperspektivität"
+                  ]
+                },
+                {
+                  "text": "Ausdrucksformen des Expressionismus",
+                  "empfehlungen": [
+                    "Bedeutung, wichtige Vertreter",
+                    "bildnerisch praktische Auseinandersetzung",
+                    "Vortrag"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Parallelen zu anderen Strömungen der Klassischen Moderne",
+                  "empfehlungen": [
+                    "Besuch von Galerien und Museen, Recherche im Internet"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Dadaismus",
+                      "empfehlungen": [
+                        "Hugo Ball, Kurt Schwitters, Marcel Duchamp, Hannah Höch, Sophie Taeuber-Arp, Pablo Picasso, Georges Braque"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Kubismus",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Bildnerisches Problemlösen unter Nutzung des Mittels der Verfremdung bzw. Deformation",
+              "operatoren": [],
+              "empfehlungen": [
+                "Pablo Picasso, Max Ernst, Wols, Robert Rauschenberg, Joseph Beuys, Jean Dubuffet, Jackson Pollock, Arnulf Rainer, Wolfgang Laib, Alberto Burri, Willem de Kooning"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Gestalten von Körper und Raum",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in sakrale und profane Architektur durch die Begegnung mit Stadtgestaltung und gebauter Umwelt",
+              "operatoren": [],
+              "empfehlungen": [
+                "zu regionalen Besonderheiten in Beziehung setzen: Kirchen, Schulen, Fabriken, Wohn- und Mischgebiete"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Gebäude und deren Einbindung in das Umfeld",
+                  "empfehlungen": [
+                    "Kooperation mit Architekten, Wettbewerbsbeteiligungen, Lernortwechsel, Pilotprojekte nutzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gebäudeensemble",
+                  "empfehlungen": [
+                    "Tag des offenen Denkmals"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Siedlungsstrukturen",
+                  "empfehlungen": [
+                    "Schrotholzhäuser der Sorben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "kulturelles Erbe und gegenwärtige Baukultur",
+                  "empfehlungen": [
+                    "Klosterruine Altzella, Stiftskirche Gernrode, Freiberger Dom, Residenz Würzburg, Frauenkirche Dresden, Festung Königstein, Albrechtsburg Meißen, Einsteinturm Potsdam, Olympiastadion München, Reichstag Berlin, Ufa-Kristallpalast Dresden, Neue Messe Leipzig, Neue Synagoge Dresden",
+                    "in Zusammenarbeit mit RE/e/k und GE"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Bildnerisches Problemlösen in der Komplexität der Gestaltung von Innen- und Außenräumen",
+              "operatoren": [],
+              "empfehlungen": [
+                "von der Skizze bis zum Modell",
+                "Einbeziehen von Aspekten zur nachhaltigen Entwicklung",
+                "Lebensraum der Zukunft"
+              ],
+              "verweise": [
+                "WTH, Kl. 9, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Gestalten des Prozesses",
+          "lernziele": [
+            {
+              "text": "Anwenden körpersprachlicher Möglichkeiten auf selbstinszenierte kleine Performances",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einzel- und Gruppenperformances, Themenvorgabe oder frei gewähltes Thema, Aktion – Reaktion, Gruppen reagieren aufeinander",
+                "Musik einbeziehen: Rock, Pop, Klassik, Jazz, selbst produzierte Musik"
+              ],
+              "verweise": [
+                "MU, Kl. 8, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen von Kenntnissen und Erfahrungen zu medialer Gestaltung und zu prozesshaften Gestaltungsmitteln",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "auf die Gestaltung von Videokunst",
+                  "empfehlungen": [
+                    "Vergleich von Künstlervideos: Marina Abramovic/Ulay, Ulrike Rosenbach, Valie Export, Shirin Neshat, Bill Viola, Marcel Odenbach, Garry Hill, Douglas Gordon, Stan Douglas, Tony Oursler"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "auf die Rezeption von Musik- und Werbeclips",
+                  "empfehlungen": [
+                    "Wirkung von medialen Räumen",
+                    "Filmschnitt, Kameraführung, Kamerabewegung, Blickwinkel, Rhythmus, Geschwindigkeit, Plotts",
+                    "Analyse unter dem Aspekt der Inszenierung von männlichen und weiblichen Körpern"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Aussagequalität bewerten",
+                  "empfehlungen": [
+                    "Einsatz und Wirkung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "mediale Mittel untersuchen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung: Analyse von Gestaltungsabsichten"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Assemblage/Objektkunst",
+          "lernziele": [
+            {
+              "text": "Bildnerisches Problemlösen unter Verwendung von Fragmenten aus Kunst und Umwelt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Anlehnung an kunsthistorische Vorbilder, Verwendung persönlich bedeutsamer Objekte und Objektteile",
+                "Kurt Schwitters, Meret Oppenheim, Joseph Beuys, Daniel Spoerri, Eva Hesse"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Graffiti",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in eine spezifisch künstlerische Form der Kommunikation unter Betrachtung ihrer Möglichkeiten und Grenzen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vorschläge zur Gestaltung von Freiflächen im unmittelbaren Lernumfeld der Schüler schaffen",
+                "spezifische Kommunikation – Sprache, Mode, Musik",
+                "Harald Naegeli, Keith Haring"
+              ],
+              "verweise": [
+                "EN HS, Kl. 7 bis 9, LB Media and arts",
+                "EN RS, Kl. 7/8, LB Media and arts"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung: Werteorientierung: Umgang mit Eigentum anderer"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Licht, Farbe und Bewegung im Impressionismus",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Gestaltungsprinzipien der Impressionisten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Freilichtmalerei, Lernortwechsel",
+                "Edgar Degas, Eduard Monet, Auguste Renoir, Georges Seurat, Max Liebermann"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Landschaftsarchitektur",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Planung und Gestaltung von Außenräumen",
+              "operatoren": [],
+              "empfehlungen": [
+                "kulturelles Erbe: Fürst-Pückler-Park Bad Muskau, Schloss und Park Pillnitz, Großsedlitz",
+                "Landesgartenschauen",
+                "Lernortwechsel, Recherchen, Beteiligung an öffentlichen Diskussionen, Wettbewerben und Workshops, Kooperation mit Künstlern",
+                "regionaler Besonderheiten, Gestaltungskonzepte für die Neugestaltung von Bergbaufolgelandschaften: Henri Bava, Jackie Brookner, Jan Goots, Jaroslaw Kozakiewicz, Nils Udo"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "9",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln differenzierter Wahrnehmungs- und künstlerisch-ästhetischer Erlebnisfähigkeit",
+          "beschreibung": [
+            "Die Schüler nehmen bewusst die vielfältig auf sie einwirkenden Reize und Einflüsse ihrer Umwelt wahr und erkennen daraus erwachsende Potenziale für ihr eigenes künstlerisch-ästhetisches Empfinden und Erleben. Sie vermögen genauer, differenzierter und in größeren Zusammenhängen die Wirklichkeit zu erfassen. Die Schüler vertiefen ihre grundlegenden Kenntnisse zu Stilepochen, Werken und deren Bildsprache. Zunehmend selbstständiger und systematischer gehen sie an Rezeptionsprozesse heran."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Ausprägen individueller Ausdrucks- und Gestaltungsfähigkeiten",
+          "beschreibung": [
+            "Durch originelle, flexible und kompetente Nutzung erlernter Techniken und künstlerischer Verfahrensweisen entwickeln die Schüler Lösungen von Gestaltungsproblemen. Aufgrund des Einbeziehens persönlicher Erfahrungen, unterschiedlicher Bedürfnisse und altersspezifischer Artikulationsformen gelangen sie zu ersten Ansätzen eines individuell geformten künstlerischen Ausdrucks."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von Fähigkeiten fachspezifischer Kommunikation und künstlerisch-ästhetischer Urteils- und Kritikfähigkeit",
+          "beschreibung": [
+            "Die Schüler äußern sich innerhalb partnerschaftlicher künstlerischer Tätigkeit zu persönlichen Arbeitsergebnissen. Sie sind in der Lage, auf der Basis eines erweiterten Fundus’ von Fachtermini zu kommunizieren. Sie hinterfragen selbstkritisch das eigene Tun und können angemessen Kritik üben."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Gestalten auf der Fläche",
+          "lernziele": [
+            {
+              "text": "Kennen von Möglichkeiten, Bildraum auf der Fläche zu erzeugen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Überschneidungen/Verdeckungen, Größenunterschiede, Hell-Dunkel/Schatten, Perspektive, Farbe"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Mittel und Methoden der Darstellung von Körper und Raum auf der Fläche",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden grafischer Gestaltungsmittel sowie des Gestaltungsmittels Farbe im Spannungsfeld von Fläche und Raum",
+              "operatoren": [],
+              "empfehlungen": [
+                "Nutzen geeigneter Beispiele aus der Kunstgeschichte",
+                "Einsatz digitaler Zeichenprogramme",
+                "ägyptische Kunst, mittelalterliche Kunst, Renaissance, barocke Illusionsmalerei, Kubismus, Op Art",
+                "Canaletto (Bernardo Belotto), M.C. Escher, Victor Vasarély, Ben Willikens",
+                "Giovanni Piranesi, Hercules Seghers, Lyonel Feininger, Hans Theo Richter, Werner Tübke"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in Gesetze der visuellen Wahrnehmung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rudolf Arnheim: Anschauliches Denken"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Darstellungsmöglichkeiten der menschlichen Figur",
+              "operatoren": [],
+              "empfehlungen": [
+                "Proportionslehre, Figur und Format, Figur und Raum",
+                "Abstraktion, Verfremdung",
+                "vergleichende Kunstbetrachtung: Leonardo da Vinci, Gottfried Bammes, Käthe Kollwitz, Willi Sitte, Wolfgang Mattheuer, Cindy Sherman, Thomas Ruff"
+              ],
+              "verweise": [
+                "LB 2",
+                "LB 3"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Gestalten von Körper und Raum",
+          "lernziele": [
+            {
+              "text": "Kennen architektonischer Bedingungsgefüge",
+              "operatoren": [],
+              "empfehlungen": [
+                "soziale, technische, geographische, historische und soziologische Bedingungen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "problembezogene Kunstrezeption",
+                  "empfehlungen": [
+                    "moderne Architektur: Schulbauten, Oper von Sydney, Bauhaus Dessau, Olympiastadion München, Dresdner Synagoge, Wiener Hundertwasserhaus, Gebäude auf Weltausstellungen, Jüdisches Museum, Peter-Eisenman-Denkmal und Potsdamer Platz in Berlin"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Simulationen",
+                  "empfehlungen": [
+                    "Modellbau, Collage, Verfremdung",
+                    "Präsentationssoftware",
+                    "Skizzen, Studien, schriftliche Texte, Kurzvorträge, Recherchen im Internet, Fotoreihen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Mehrperspektivität"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Anwenden vielfältiger plastischer Gestaltungsmittel",
+              "operatoren": [],
+              "empfehlungen": [
+                "Experimente mit verschiedenen Materialien und Gegenständen und Technologien",
+                "Dokumentation des Entstehungsprozesses: künstlerisches Tagebuch",
+                "Denkmal, Freiplastik, Plätze",
+                "Barockplastik",
+                "Michelangelo, Ernst Rietschel, Auguste Rodin, Henry Moore, Joseph Beuys, Christo und Jeanne Claude, Niki de Saint-Phalle, Eduardo Chillida, Dani Karavan"
+              ],
+              "verweise": [
+                "Kl. 8, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Gestalten des Prozesses",
+          "lernziele": [
+            {
+              "text": "Anwenden der Kenntnisse und Erfahrungen zur Durchführung einer Performance",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Konzept zu performativer Handlung erarbeiten",
+                  "empfehlungen": [
+                    "persönliche, schulische, familiäre oder gesellschaftliche Themen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "prozesshafte Gestaltungsmittel einsetzen",
+                  "empfehlungen": [
+                    "Körpersprache/Mimik, Bewegung, Sprache, Geräusche, Handlung, Licht/Schatten, Materialien/Gegenstände, Raum, Zeit"
+                  ],
+                  "verweise": [
+                    "PH, Kl. 9, LBW 3",
+                    "PH, Kl. 9, LBW 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Medien einsetzen als künstlerisches Mittel und zur Dokumentation",
+                  "empfehlungen": [
+                    "Lichteffekte, Repros, Bilder, Dias, Fotoapparat, Digitalkamera, Videokamera"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sicht der Akteure und des Publikums",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung: Wertschätzung der Leistungen anderer"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Einblick in die Spezifik von Aktionskunst gewinnen",
+              "operatoren": [],
+              "empfehlungen": [
+                "„Kunst ohne Werk“, Überlegungen zur künstlerischen Idee, zur Rolle von spontan Mitwirkenden als „Vollender“ des Werkes, zur Rolle des Zufalls",
+                "Wolf Vostell, Alan Kaprow, Carolee Schneemann"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "mit anderen Formen performativen Handelns vergleichen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "theoretische Kenntnisse mit einer kleinen praktischen Aufgabe verbinden",
+                  "empfehlungen": [
+                    "Einbeziehung verschiedener Materialien, Räume: Akteure einwickeln – in Beziehung zum Raum stellen, Akteur-Raum-Beziehung Kombination von Bodypainting, Musik und Tanz, Ereigniscollagen",
+                    "Fotos, Musik, Reaktionen analysieren"
+                  ],
+                  "verweise": [
+                    "LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse und Erfahrungen zu zeitgenössischen künstlerischen Strategien auf ästhetische Feldforschung",
+              "operatoren": [],
+              "empfehlungen": [
+                "zu einer wirklich erforschten oder fiktiv erstellten Biografie, zu einem spezifisch persönlichen oder öffentlichen Ort",
+                "Inszenierung von menschlichen Körpern, Gegenständen, Fotos, Objekten, protokollarischen oder poetischen Dokumenten, in verschiedenen Räumen",
+                "Fotos, Dias, Filme",
+                "digitale Fotografie, Nutzung des Scanners, Bildbearbeitung: Retusche, Filter",
+                "Einzel- und Gruppenarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Illusionen",
+          "lernziele": [
+            {
+              "text": "Bildnerisches Problemlösen zum perspektivischen Gestalten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Realisierung einer Gestaltungsaufgabe",
+                "Treppen, Brücken, Gebäude, Innenräume, Fassaden",
+                "El Greco, William Hogarth, Giorgio de Chirico, René Magritte, M. C. Escher"
+              ],
+              "verweise": [
+                "LB 1"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Porträt",
+          "lernziele": [
+            {
+              "text": "Bildnerisches Problemlösen zu den Möglichkeiten der Porträtgestaltung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Realisierung einer Gestaltungsaufgabe",
+                "Porträtaufbau, Arten des Porträts, verschiedene gestalterische Möglichkeiten",
+                "Hans Holbein, Peter Paul Rubens, Vincent van Gogh, Käthe Kollwitz, Pablo Picasso, Egon Schiele"
+              ],
+              "verweise": [
+                "LB 1"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Adaptionen",
+          "lernziele": [
+            {
+              "text": "Bildnerisches Problemlösen im spielerischen Umgang mit einem ausgewählten Kunstwerk",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bildwerke aufgreifen, variieren, verändern, transformieren, verfremden",
+                "Max Ernst, Francis Bacon, Pablo Picasso, Andreas Thieme",
+                "Filmkunst"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Von der Fläche in den Raum",
+          "lernziele": [
+            {
+              "text": "Bildnerisches Problemlösen beim Übergang von zwei- zu dreidimensionalen Werken",
+              "operatoren": [],
+              "empfehlungen": [
+                "bildkompositorische Übungen",
+                "flächige Bilddetails hervorheben, herauslösen, unterlegen und in räumliche Gefüge zusammensetzen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "10",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln differenzierter Wahrnehmungs- und künstlerisch-ästhetischer Erlebnisfähigkeit",
+          "beschreibung": [
+            "Die Schüler setzen bewusst das Erproben und Experimentieren als Möglichkeit des künstlerischen Gestaltens ein. Sie vertiefen ihre Kenntnisse und interpretatorischen Fähigkeiten zu ausgewählten Künstlern, Kunststilen, Epochen und Kulturen unter besonderer Berücksichtigung aktueller und regionaler Bezüge. Sie dokumentieren und reflektieren ihre Schaffensprozesse verleihen dadurch ihrer künstlerischen Arbeit Nachhaltigkeit und Bestand."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Ausprägen individueller Ausdrucks- und Gestaltungsfähigkeiten",
+          "beschreibung": [
+            "Die Schüler arbeiten an einer komplexen Gestaltungsaufgabe. Sie sind in der Lage, bildnerische Probleme selbstständig zu lösen. Die Schüler sind flexibel in der Wahl der Techniken und suchen diese individuell entsprechend dem Thema aus. Sie unternehmen den Versuch, ihren eigenen künstlerischen Ausdruck zu finden. Die Schüler nutzen konzeptionell ihre Fähigkeiten zur aktiven Gestaltung ihres Umfeldes."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von Fähigkeiten fachspezifischer Kommunikation und künstlerisch-ästhetischer Urteils- und Kritikfähigkeit",
+          "beschreibung": [
+            "Die Schüler sind fähig, sich komplex zu Werken anderer zu äußern, begründete Wertungen vorzunehmen und eigene Standpunkte darzulegen. Dabei gehen sie sicher mit der Fachsprache um. Sie gewinnen Einsichten in die Mechanismen des Kunstmarktes im Spannungsfeld von Zeitgeist, Geschmack, Rolle der Medien und Konsumverhalten der Menschen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Gestalten auf der Fläche",
+          "lernziele": [
+            {
+              "text": "Anwenden der Methode des künstlerischen Tagebuchs auf die Dokumentation der komplexen Gestaltungsaufgabe",
+              "operatoren": [],
+              "empfehlungen": [
+                "grafische, malerische, schriftliche, collagierende Elemente, individuelle Gestaltung von Einband und Einzelseiten"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Vielfalt künstlerischer Strategien zeitgenössischer Künstler",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gerhard Richter, Pipilotti Rist, Nam June Paik, Sophie Calle",
+                "Recherchen in Kunstsammlungen, im Internet, Kontaktaufnahme zu Künstlern, schriftliche und mündliche Äußerungen, Dokumentationen und Präsentationen, Austausch von Ergebnissen oder Kooperation von Schulen"
+              ],
+              "verweise": [
+                "DE, Kl. 10, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität",
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Anwenden von Kenntnissen der Ikonografie und Symbolik auf die Kunstrezeption",
+              "operatoren": [],
+              "empfehlungen": [
+                "Symbolismus, Surrealismus",
+                "Uhren, Spiegel, Taube, Muschel, Ölzweig",
+                "Traum und Traumsymbole, Selbstinszenierung",
+                "Hieronymus Bosch, Arnold Böcklin, Odilon Redon, René Magritte, Joan Miró, Marc Chagall, Pablo Picasso, Yves Tanguy, Salvador Dalí, Meret Oppenheim, Dorethea Tanning, Frieda Kahlo, Georgia O’Keeffe"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Bildnerisches Problemlösen unter Nutzung digitaler Medien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Retusche, Übermalung oder Verformung von Bildern, Objektmontage, Animation, Perspektive",
+                "Porträts, Altarbilder, Fotos",
+                "Logo, Briefbogen, Visitenkarte, Webdesign",
+                "Urheber und Persönlichkeitsrechte"
+              ],
+              "verweise": [
+                "GE, Kl. 10, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "informatische Bildung",
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Gestalten von Körper und Raum",
+          "lernziele": [
+            {
+              "text": "Anwenden von Kenntnissen und Erfahrungen aus dem Bereich des plastischen Gestaltens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Skulpturen, Plastiken, Objekt und Objektzusammenhänge",
+                "Alberto Giacometti, Hans Arp, Joseph Beuys, Niki de Saint-Phalle, Christo & Jeanne-Claude, Georg Baselitz, Katharina Fritsch, Magdalena Abakanowicz"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Spannungsfeld Plastik-Architektur-Freiraum",
+                  "empfehlungen": [
+                    "Plastiken und Objekte in Sakral- und Profanbauten sowie in der Landschaftsgestaltung und im Städtebau, Beachtung regionaler Besonderheiten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Nutzung der Medienvielfalt zur Recherche und zu unterschiedlichen Präsentationsformen",
+                  "empfehlungen": [
+                    "traditionelle und zeitgenössische Beispiele",
+                    "Lernortwechsel",
+                    "von der Skizze bis zum Gestaltungsvorschlag"
+                  ],
+                  "verweise": [
+                    "Kl. 9, LB 2",
+                    "DE, Kl. 10, LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Gestalten des Prozesses",
+          "lernziele": [
+            {
+              "text": "Anwenden der Kenntnisse und Erfahrungen zur handlungsbezogenen Kunst",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gruppenarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "selbstgewählte Thematik",
+                  "empfehlungen": [
+                    "Ökologie, Lernumfeld, Arbeitswelt, Energie"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Konzept zu körper- und handlungsbezogener Arbeit erstellen",
+                  "empfehlungen": [
+                    "Skizzen, Architektur- und Zeichenprogramme, Workshops mit Außenpartnern: Architekten, Künstlern, Soziologen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Durchführung und Veröffentlichung unter Einbeziehung eines Publikums",
+                  "empfehlungen": [
+                    "Texte, Dias, Fotos, Filme, Interviews in der Öffentlichkeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich zu eigenen und anderen Aktionen positionieren",
+              "operatoren": [],
+              "empfehlungen": [
+                "unter Aspekten: Anliegen, Thematik, Mittel"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Kunstrezeption im Spannungsfeld zwischen „Offenheit“ und „Geschlossenheit“ der Handlung",
+                  "empfehlungen": [
+                    "Joseph Beuys, Esther Ferrer, Muda Mathis, Lynn Hershman, Sophie Calle, Gruppe Black Market, John Cage, Roman Signer, Marina Abramovic, Ulrike Rosenbach, Pipilotti Rist, Marie-Jo Lafontaine"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Rolle des Betrachters",
+                  "empfehlungen": [
+                    "bei Einbeziehung des Internets und interaktiver Installationen: Betrachter als Nutzer/Anwender",
+                    "Einbeziehen von Aspekten der nachhaltigen Entwicklung",
+                    "Land Art, Spurensicherung, Performance, Videokunst, Site specific, inszenierte und konzeptuelle Fotografie, soziale Plastik, Netzkunst"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung: Wertschätzung der Leistungen anderer",
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Komplexe Gestaltungsaufgabe als Verbindung aller LB",
+          "lernziele": [
+            {
+              "text": "Anwenden von Kenntnissen und Erfahrungen zur Anfertigung einer Abschlussarbeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begleitung und Hilfestellung durch den Lehrer und die Schüler"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Thematik, Strategie, Arbeitstechnik wählen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                },
+                {
+                  "text": "Ergebnisse präsentieren",
+                  "empfehlungen": [
+                    "Verteidigung der Arbeit im Forum, Nutzung des künstlerischen Tagebuches"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 10, LB 1"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Dialog mit meiner Umgebung",
+          "lernziele": [
+            {
+              "text": "Anwenden künstlerischer Kenntnisse und Erfahrungen auf die Umgestaltung des Lernortes Schule",
+              "operatoren": [],
+              "empfehlungen": [
+                "Workshops mit außerschulischen Partnern, Modellbau in Zusammenarbeit mit Architekten",
+                "Plastiken und Objekte im Schulgelände"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Illustration",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse und Erfahrungen aus allen Lernbereichen auf eine Gedichtillustration",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gedichttitel von Tucholsky, Bildmotive der modernen Kunst, Malerei, Grafik, Fotos, Videoclips",
+                "Großstadtlyrik und Großstadtbilder des Expressionismus",
+                "Max Ernst, Joan Miró"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: In meinen Bildern liegt Musik",
+          "lernziele": [
+            {
+              "text": "Übertragen von Musikkenntnissen und Musikerfahrungen in bildkünstlerische Bereiche",
+              "operatoren": [],
+              "empfehlungen": [
+                "Nutzung der kreativen musikalischen Möglichkeiten der Schüler sowie Verwendung von Tonträgern aller Art, Synästhesie Farbenklavier, Farblichtmusik, Farbenhören",
+                "Wassily Kandinsky, Paul Klee, Franz Liszt, Modest Mussorgski, Robert Delaunay, Arnold Schönberg, Alexander Laszlo, Chohreh Feyzdjou, Marina Abramovic"
+              ],
+              "verweise": [
+                "MU, Kl. 9, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Konzeptkunst",
+          "lernziele": [
+            {
+              "text": "Bildnerisches Problemlösen zur Konzeptkunst",
+              "operatoren": [],
+              "empfehlungen": [
+                "ästhetisches Forschen auf der Grundlage von Künstlerkonzepten",
+                "Verbindung von Wort – Text – Bild",
+                "Joseph Kosuth, Sol LeWitt, On Kawara, Hanne Darboven"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz",
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 5: Selbstinszenierung",
+          "lernziele": [
+            {
+              "text": "Bildkünstlerisches Problemlösen zur Selbstinszenierung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Selbstporträt, Malerei, Grafik, körperhaft-räumliches Gestalten, Foto, Film, Tanz, Bodypainting",
+                "Selbstinszenierung in digitalen Welten",
+                "Arnold Böcklin, Max Beckmann, Hanna Frenzel, Arnulf Rainer, Vera Lehndorff/ Holger Trülzsch, Gottfried Helnwein, Franz Erhard Walther"
+              ],
+              "verweise": [
+                "Kl. 9, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz",
+                "Medienbildung",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

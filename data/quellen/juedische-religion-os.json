@@ -1,0 +1,2068 @@
+{
+  "quelldatei": "455.html",
+  "schulart": "Oberschule",
+  "fach": "Jüdische Religion",
+  "lehrplanId": "455",
+  "fassung": "2020",
+  "abschnitte": [
+    {
+      "klassenstufe": "5/6",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler erweitern ihr Wissen über den Glauben und die jüdische Geschichte von der Eroberung Kena’ans bis zum Malchut Dawid auf der Grundlage des TaNa“Chs."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler erweitern ihr Wissen über das jüdische Zeitverständnis, indem sie sich mit dem Jahreszyklus der Chagim als identitätsstiftend auseinandersetzen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler wenden ritualbezogen religiöse Ausdrucksweisen sowohl in Deutsch als auch in Hebräisch angemessen an."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler entwickeln ihr Verständnis für die Rolle der Tefilla in Synagoge und Alltag unter Berücksichtigung des TaNa“Chs und rabbinischer Schriften weiter."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler setzen sich mit den Mizwot als grundlegend für die kollektive und individuelle jüdische Identität auseinander und werden für die jüdische Haltung Zeniut als Weg für ein gelingendes Miteinander sensibilisiert. Dabei gewinnen sie Einblick in die Bedeutung der eigenen Verantwortung."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Quellen des Judentums",
+          "lernziele": [
+            {
+              "text": "Kennen der Struktur des TaNa“Chs",
+              "operatoren": [],
+              "empfehlungen": [
+                "Akronym, Mikra",
+                "Dreiteilung: Tora/Chumasch, Newi’im – Rischonim/Acharonim, Ketuwim",
+                "Einteilung: Sefer, Perek, Passuk, Tora, Parascha Alija, Haftara",
+                "inhaltliche Logik der Schriften: Jehoschu’a als Nachfolger des Mosche",
+                "schriftliche und mündliche Tora",
+                "Zahlenwert der hebräischen Buchstaben",
+                "TaNa“CH in bTBB 14-15a",
+                "Unterschiede zur christlichen Bibel"
+              ],
+              "verweise": [
+                "RE/e, Kl. 5, LB 1",
+                "RE/k, Kl. 5, LB 2",
+                "GE, Kl. 5, LB 1",
+                "KU, Kl. 6, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Lernkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen ausgewählter Texte des",
+              "operatoren": [],
+              "empfehlungen": [
+                "Hebräisch lesen ausgewählter Pessukim",
+                "Texte angeleitet zusammenfassen"
+              ],
+              "verweise": [
+                "DE, Kl. 5, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Sefer Jehoschu’a hinsichtlich der Bedeutung von Jehoschu’a und seiner Aufgaben",
+                  "empfehlungen": [
+                    "Mischna Awot 1,1",
+                    "Jehoschu’a 3-4;13,24: Inbesitznahme und Aufteilung des Landes Kena’an",
+                    "Jehoschu’a 6: Der Fall der Mauern von Jericho",
+                    "Jehoschu’a 24: Abschiedsrede",
+                    "Kartenarbeit, Puzzle"
+                  ],
+                  "verweise": [
+                    "RE/e, Kl. 5, LB 1",
+                    "GE, Kl. 6, LB 5",
+                    "GEO, Kl. 5, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sefer Schofetim als Ära des Ams Jissra’el zwischen Treue und Abkehr",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Dewora",
+                      "empfehlungen": [
+                        "Richterin und Prophetin",
+                        "Schofetim 4-5: toragemäßer Umgang mit der Macht"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Schimschon",
+                      "empfehlungen": [
+                        "Umgang mit den Mizwot, Schofe tim 13-16: Schwäche"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Sefer Schemu’el I unter dem Aspekt des Vertrauens in persönlichen Krisenzeiten",
+                  "empfehlungen": [
+                    "Bezug zum Glauben, Kraft des Tefilla von Channa, bTBer 31",
+                    "Krise: Bereschit 16; 21; 25,1; 29,31; Schemu’el I 1: Kinderlosigkeit",
+                    "Haftara zu Rosch haSchana",
+                    "Nacherzählen",
+                    "Rollenspiel"
+                  ],
+                  "verweise": [
+                    "GS, Kl. 1/2, LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung",
+                    "Sozialkompetenz",
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Jüdischer Jahreszyklus",
+          "lernziele": [
+            {
+              "text": "Kennen der Bedeutung des Neumonds für den Lu’ach",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rosch Chodesch als Halbfeiertag, Fest für Frauen Kiddusch Lewana"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen der Monatsnamen des Lu’achs und ihrer Zuordnung zu den Chagim",
+              "operatoren": [],
+              "empfehlungen": [
+                "Jom Tov Scheni Schel Galujot, Chol haMo’ed, 6 Fastentage",
+                "hebräische Monatsnamen",
+                "Puzzle"
+              ],
+              "verweise": [
+                "GS, Kl. 1/2, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen des Ablaufs des Schabbattages in der Synagoge und im Alltag",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kerzenanzünden, Kiddusch, Netilat Jadajim",
+                "geheiligte Zeit zwischen Kabbalat Schabbat und Hawdala",
+                "Berachot und Pijutim",
+                "Lieder: Lecha Dodi, Wescham’ru, Jedid Nefesch",
+                "Gestaltung eines Ablaufes"
+              ],
+              "verweise": [
+                "GS, Kl. 1/2, LB 4",
+                "LB 5",
+                "RE/k, Kl. 5, LB 3"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Bedeutung der Festtage anhand der Einschaltungen in der Amida und dem Birkat haMason",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rosch Chodesch, Schabbat, Purim, Chanukka und der Schalosch Regalim, Chol haMo’ed, Issru Chag"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu Bat Mizwa/Bar Mizwa im jüdischen Lebenszyklus",
+              "operatoren": [],
+              "empfehlungen": [
+                "Berit Mila im Lebenszyklus",
+                "Tora, Parascha, Haftara-Lesung",
+                "unterschiedliche Aufgaben von Mädchen und Jungen",
+                "Unterschiede im liberalen und orthodoxen Ritus",
+                "Erwachsenwerden, persönliche gesellschaftliche Verantwortungsübernahme",
+                "Vergleich mit Firmung, Konfirmation, Jugendweihe",
+                "Darstellung in den traditionellen und digitalen Medien",
+                "Internetrecherche"
+              ],
+              "verweise": [
+                "LB 5"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Gedenktage des Judentums",
+              "operatoren": [],
+              "empfehlungen": [
+                "9. November, Pogromnacht, 27. Januar, Internationaler Holocaustgedenktag, 8. Mai, Befreiung und Kriegsende",
+                "Jom haScho’a, Jom haSikaron, Jom ha’Azma’ut, Jom Jeruschalajim",
+                "unterschiedliches Gedenken in Deutschland und Israel",
+                "Teilnahme oder Mitwirken an Gedenkveranstaltungen in der eigenen Stadt oder Kehilla",
+                "kinderbiografische Erzählungen mit lokalen oder regionalen Bezügen, Kinderliteratur",
+                "Judith Kerr: Als Hitler das Rosa-Kaninchen stahl",
+                "Stolpersteine"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Verantwortliches Handeln",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu der Bedeutung der Mizwot für die jüdische Identität",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriffsklärung",
+                "Einteilung der Mizwot nach dem Verhältnis G-tt und Mensch, Mensch und Mitmensch, Mensch und Welt"
+              ],
+              "verweise": [
+                "GS, Kl. 1/2, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Einhalten der Mizwot",
+                  "empfehlungen": [
+                    "Wajikra 26,3-13",
+                    "613 Mizwot vom Sinai, 248 Gebote und 365 Verbote"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Elternehrung",
+                      "empfehlungen": [
+                        "Schemot 20,12; 21,15; Wajikra 20,9; Dewarim 21,18-21; 27,16: Fünfte Mizwa der Asseret haDibrot; Schemu’el II 16: Awschaloms Rebellion",
+                        "zwischen Gehorsam und Auflehnung"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Familie",
+                      "empfehlungen": [
+                        "Bereschit 24: Brautsuche für Jizchak, Riwkas Entscheidung",
+                        "Generationenfolge, Weitergabe der Tradition, Schelom Bajit"
+                      ],
+                      "verweise": [
+                        "RE/k, Kl. 7, LB 1"
+                      ],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Freundschaft",
+                      "empfehlungen": [
+                        "Wajikra 19,18; Mischna Joma 8,9; Awot 5,16: Bedeutung von Freundschaft, wahre und falsche Freundschaft, Umgang mit Konflikten in der Freundschaft"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Ernährung",
+                      "empfehlungen": [
+                        "Dewarim 20,19; Kaschrutliste im Alltag",
+                        "zwischen Annahme und Rebellion"
+                      ],
+                      "verweise": [
+                        "GS, Kl. 3/4, LB 1"
+                      ],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Bildung für nachhaltige Entwicklung"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Anwenden ihrer Kenntnisse über die Awot we’Imahot auf den persönlichen Umgang mit Zeniut",
+              "operatoren": [],
+              "empfehlungen": [
+                "Micha 6,8: Zeniut, Mischle 31,10ff.; Tehilim 45,14: Eschet Chajil",
+                "Liste von der Schönheit der Frauen und Männer: Sara, Riwka, Rachel, Esther;",
+                "Jossef, Dawid, Awschalom",
+                "Begriffsklärung: äußere und innere Schönheit",
+                "Wem gehört der Körper?",
+                "Schönheits- und Körperkult, Schönheitswahn",
+                "Mode, Beauty, Wellness",
+                "Bodystyling, Piercing, Tattoo, Operation",
+                "Streitgespräch",
+                "Erstellen eines Ratgebers, Nutzen digitaler Medien"
+              ],
+              "verweise": [
+                "RE/k, Kl. 7, LB 1",
+                "BIO, Kl. 7, LB 1",
+                "DE HS, Kl. 7, LB 3",
+                "DE RS, Kl. 7, LB 3",
+                "TC, Kl. 5, LB 2",
+                "WTH, Kl. 7, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "informatische Bildung"
+              ]
+            },
+            {
+              "text": "Sich positionieren zum Umgang mit Zeniut in den Medien",
+              "operatoren": [],
+              "empfehlungen": [
+                "ethische Maßstäbe",
+                "Dewarim 4,15",
+                "Schemirat haGuf",
+                "Prinzip der eigenen Verantwortung",
+                "Schönheit in Werbung, Zeitschriften, Internet und sozialen Netzwerken",
+                "Idole, Influencer",
+                "Präsentation mit digitalen Medien für interessierte Schüler"
+              ],
+              "verweise": [
+                "DE, Kl. 6, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung",
+                "Werteorientierung",
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Jüdische Geschichte",
+          "lernziele": [
+            {
+              "text": "Kennen der Landnahme Kena’ans",
+              "operatoren": [],
+              "empfehlungen": [
+                "Jehoschu’a 1; 12; 24"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "geografisch",
+                  "empfehlungen": [
+                    "Jericho, Kartenarbeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "politisch und sozial",
+                  "empfehlungen": [
+                    "Aufteilung unter den Stämmen",
+                    "Schemot 32,26-29; Bemidbar 1,50-51; 3,11-12; 17,17-24: Bedeutung des Stammes Levi; Bemidbar 27; 36: weibliches Erbrecht"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "religiös",
+                  "empfehlungen": [
+                    "Heiligkeit des Landes, Überwindung des Götzendienstes"
+                  ],
+                  "verweise": [
+                    "RE/e, Kl. 5, LB 1",
+                    "GE, Kl. 6, LB 5"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Richterzeit als Zeit der religiösen und politischen Wirren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schofetim 3,12-31: Ehud, Schofetim 6-8: Gideon",
+                "Richter, Kenner des Gesetzes, Volksführer in Krisenzeiten",
+                "Berufung",
+                "Aufgaben: Sicherung des Glaubens, Rechtsprechung",
+                "Verteidigung gegen politische und religiöse Feinde",
+                "Kartenarbeit"
+              ],
+              "verweise": [
+                "LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Malchut am Beispiel von Scha’ul",
+              "operatoren": [],
+              "empfehlungen": [
+                "Dewarim 17,14-15; Schemu’eI I 10-12,5"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Entstehung",
+                  "empfehlungen": [
+                    "Ablösung der Richterzeit, Schemu’el I 8-10",
+                    "Verhältnis von G-ttesherrschaft und Menschenherrschaft"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Merkmale",
+                  "empfehlungen": [
+                    "Merkmale guter und schlechter Malchut",
+                    "Schemu’el I 15: Umgang mit dem Amalekiterkönig",
+                    "Schemu’el I 17: Dawid und Goliath"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse von der Malchut auf den Umgang mit aktuellen gesellschaftlichen Herausforderungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gemeinwohlverständnis, Machtmissbrauch, Korruption",
+                "Diskussion um Kinderrechte und Jugendschutz"
+              ],
+              "verweise": [
+                "ETH, Kl. 5, LB 3",
+                "RE/e, Kl. 5, LB 4",
+                "RE/k, Kl. 6, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Tefilla und Ritus",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Struktur und Begrifflichkeiten des Siddur",
+              "operatoren": [],
+              "empfehlungen": [
+                "Hebräisch als Gebetssprache, Kult- und Kultursprache",
+                "Vergleich Siddur und Machsor",
+                "Textstellen unter Anleitung suchen",
+                "hebräische Fachbegriffe verwenden"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse des Schema Jissra’el auf die Prinzipien von Lohn und Strafe",
+              "operatoren": [],
+              "empfehlungen": [
+                "Dewarim 6,4-9; 11,13-21",
+                "Mesusa, Tefilin",
+                "Hebräisch lesen"
+              ],
+              "verweise": [
+                "GS, Kl. 3/4, LB 4"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen des Betens und der Struktur der Schabbat-Amida",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schemu’el I 1, bTBer 31: Channa als Vorbild der treuen Beterin"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Mussaf",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen des Pijuts Adon Olam als Ausdruck der jüdischen G-ttesvorstellung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriffsklärung: Pijut, echad",
+                "Herausarbeiten der G-ttesvorstellung",
+                "Visualisierung: die Zwei Gesetzestafeln als Form dieses Pijuts",
+                "Hebräisch singen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen der ersten Beracha von Birkat haMason",
+              "operatoren": [],
+              "empfehlungen": [
+                "Birkat haMason nach Brotgenuss als Symbol der Dankbarkeit für die Nahrung und das Gemeinschaftserlebnis",
+                "Rituale: Netilat Jadajim",
+                "Besuch einer Synagoge"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Megillat Ruth – Dein Am ist mein Am",
+          "lernziele": [
+            {
+              "text": "Übertragen der Erfahrungen von Ruth als Nichtjüdin auf die gegenwärtige Situation in der jüdischen Gemeinschaft",
+              "operatoren": [],
+              "empfehlungen": [
+                "Megillat Ruth",
+                "Die Gijoret und der Segen: Ruth, Ur-Ur-Großmutter von König Dawid",
+                "„Vater-Kind“ als Alltagserfahrung vieler Migranten",
+                "Möglichkeiten und Grenzen der Vaterjudenschaft der Gijur und die Akzeptanz"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Der Jahreszyklus",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse vom jüdischen Jahreszyklus auf das Erstellen eines jüdisch-christlichen Kalenders",
+              "operatoren": [],
+              "empfehlungen": [
+                "zyklisch",
+                "jüdische und christliche Monatsnamen",
+                "jüdischer Ursprung christlicher Feiertage Gemeinsamkeiten und Unterschiede",
+                "religiöser und weltlicher Kalender: Jahresbeginn Nissan, 1. Monat; Rosch haSchana, 7. Monat",
+                "1. Advent/1. Januar",
+                "religiöse und weltliche Feiertage, Gedenktage",
+                "Nutzen von traditionellen und digitalen Medien"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz",
+                "Mehrperspektivität"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Koscheres Essen",
+          "lernziele": [
+            {
+              "text": "Kennen des Anspruchs an Essen als koscher und lecker",
+              "operatoren": [],
+              "empfehlungen": [
+                "typische Speisen: Challa, gefilte Fisch, Tscholent, „rosa Kaviar“, Hühnersuppe",
+                "Merkmale des Erlaubten und Verbotenen: Trennung von Milch und Fleisch, zeitlicher Abstand, Parwe",
+                "Farbstoffe und Haltbarmacher",
+                "Prinzip: selbst und frisch zubereitet",
+                "persönliche Koscherliste erstellen",
+                "Recherche erlaubter Produkte im Lebensmittelhandel",
+                "Menü entwerfen"
+              ],
+              "verweise": [
+                "GS, Kl. 3/4, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Umweltschutz",
+          "lernziele": [
+            {
+              "text": "Kennen rabbinischer Auslegungen zum toragemäßen Umweltschutz",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kohelet Rabba 7,1",
+                "Landwirtschaft: Überdüngung, Monokulturen Schemot 23,10.11; Wajikra 25,2-7: Schemitta",
+                "Erhalt der Biodiversität",
+                "Konsumverhalten: Verpackung, Plastikvermeidung, Produktqualität",
+                "Spannung zwischen Konsumwahn und Genügsamkeit",
+                "eigene Verantwortung: Gedankenlosigkeit vs. Dankbarkeit"
+              ],
+              "verweise": [
+                "GS, Kl. 3/4, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 5: Kiddusch Lewana – Dank für die Schöpfung",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in den Brauch des Kiddusch Lewana",
+              "operatoren": [],
+              "empfehlungen": [
+                "Aussehen der Mondphasen wahrnehmen und beschreiben",
+                "Schöpfer der „beiden großen Lichter“",
+                "Zeit der Tefilla: vom Neumond bis zum Vollmond, vorzugsweise am Schabbat",
+                "Birkat haChodesch",
+                "Schabbat Chol haMo’ed, Schabbat der Pessach- und Sukkot-Zeit",
+                "Schabbat Rosch Chodesch, 2 Tora-Rollen Schabbat R”CH Nissan",
+                "ein Teil des Pijut Kel Adon al kol haMa’assim aus dem Schacharit schel Schabbat im Kiddusch Lewana",
+                "Einschaltungen des Schabbats Chol haMo’ed"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 6,
+          "titel": "Jüdische Lieder",
+          "lernziele": [
+            {
+              "text": "Beherrschen von Liedern",
+              "operatoren": [],
+              "empfehlungen": [
+                "Hebräisch singen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "des Kabbalat Schabbat",
+                  "empfehlungen": [
+                    "Jedid Nefesch, HaSchem Malach (Tehilim 93), Lecha Dodi"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "des Ma’ariw von Schabbat",
+                  "empfehlungen": [
+                    "Wescham’ru, Wajechulu"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "der Chagim",
+                  "empfehlungen": [
+                    "Chanukka: MaOs Zur, Jewanim nikbezu",
+                    "Pessach-Seder: Echad Mi Jode’a, Wehi Sche’amda, Dajenu, Chassal Siddur"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "7/8",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler erweitern ihr Wissen über prophetische Erzählungen und anhand der Mizwot der Tora über Kaschrut. Sie reflektieren Kaschrut unter dem Aspekt des Fastens und der Askese in anderen Religionen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler durchdringen die jüdische Zeitrechnung und setzen sich mit der mehrdimensionalen Bedeutung der Jamim Nora’im sowie Chanukka auseinander."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler erweitern ihre religiöse Sprachfähigkeit durch die sichere Verwendung von Begriffen der Religionslehre und des Tefilla. Die Schüler können diese deuten und verstehen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler lernen die Zeit und die Bedeutung der Bet haMikdasch I/II für das Judentum kennen. Sie erkennen die Bedeutung Jissra’els für das Judentum in Deutschland."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler erkennen anhand der Bedeutung der Kehilla in ihrer Vielfalt der Einrichtungen das Selbstverständnis des Judentums. Sie gewinnen Einblick in Struktur und Aufbau christlicher und muslimischer Gemeinden."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler setzen sich durch die Beschäftigung mit einzelnen Aspekten der Amida mit den Fragen des eigenen Willens und der persönlichen Verantwortung vor G-tt und Mensch auseinander."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Quellen des Judentums",
+          "lernziele": [
+            {
+              "text": "Kennen der Entstehungsgeschichte des TaNa“Chs",
+              "operatoren": [],
+              "empfehlungen": [
+                "Die Versammlung der Ansche Knesset haGedola PA I 1; Kanonisierung",
+                "Anordnung der Schriften verstehen",
+                "Textstellen im Siddur und TaNa“Ch mit Anleitung recherchieren"
+              ],
+              "verweise": [
+                "GS, Kl. 3/4, LB 1",
+                "RE/e, Kl. 5, LB 1",
+                "RE/k, Kl. 5, LB 2",
+                "GE, Kl. 5, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen ausgewählter Texte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Hebräisch lesen ausgewählter Pessukim",
+                "Texte mit Anleitung erschließen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Sefer Schemu’el I-II hinsichtlich der Konsolidierung der Malchut Dawid und der Sichtweisen zu Dawid",
+                  "empfehlungen": [
+                    "Schemu’el I 16: Auserwählung und Salbung Dawids",
+                    "militärische Ausdehnung und friedliche Einigung des Reiches, Errichtung einer Verwaltung und eines Zentralheiligtums in Jeruschalajim"
+                  ],
+                  "verweise": [
+                    "RE/e, Kl. 7, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sefer Melachim I hinsichtlich des Baus und der Bedeutung des Bet haMikdasch unter Schelomo haMelech",
+                  "empfehlungen": [
+                    "Melachim I 6-8",
+                    "Bau und Struktur, Verhältnis von Architektur und religiöser Bedeutung, Form und Inhalt",
+                    "Kadosch: Menora, Lechem haPanim, Misbach haKetoret",
+                    "Kodesch hakodaschim: Mischkan",
+                    "Ohel – Bet haMikdasch – Bet Knesset",
+                    "vom Opfer zum Gebet",
+                    "3D-Animation"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Diwre haJamim II",
+                  "empfehlungen": [
+                    "Kap. 1-7: Herrschaftsantritt Schelomos, Bauvorhaben, Bautätigkeit und Einweihung des Tempels"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Sich positionieren zu den Menschenbildern in den prophetischen Erzählungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schemu’el II 12,1-12: Natans Vergleich",
+                "Melachim I 3: Schelomos kluges Urteil",
+                "Vergleich mit eigenen Vorstellungen vom Menschen",
+                "Erzählungen über Wesen des Menschen, Glauben, Begabung und Schwäche",
+                "eigene Sicht auf menschliche Wesensmerkmale und Tugenden",
+                "Textanalyse",
+                "Rollenspiel"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Anwenden der Mizwot zu Kaschrut auf das eigene Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wajikra 11: erlaubte Tierarten und ihre Merkmale",
+                "Bereschit, 9,4; Wajikra 17,10-14;19, 26; Dewarim 12,23: Schechita, Verbot Blut zu essen und zu trinken, Schächten und Tierschutz",
+                "Schemot 23,19; 34,26; Dewarim 14,21: Verbot der Vermischung von Milch und Fleisch",
+                "Kascher-Terefa-Parwe",
+                "Einkauf von Lebensmitteln: Kriterien für koscheres Warensortiment",
+                "koschere Zubereitung der Mahlzeiten",
+                "Vorschriften für Pessach",
+                "die Werte Achtsamkeit und Verzicht im Zusammenhang von Kaschrut diskutieren"
+              ],
+              "verweise": [
+                "GS, Kl. 3/4, LB 1",
+                "ETH, Kl. 6, LB 2",
+                "GE, Kl. 6, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Kennen der Bedeutung des Fastens im Christentum und Islam",
+              "operatoren": [],
+              "empfehlungen": [
+                "Mt 4,2; 9,14-15 par",
+                "Sure 2:183-185,187",
+                "Fastenaktionen der christlichen Kirchen",
+                "Vergleich von Ramadan und Fastenzeit",
+                "Zusammenhang von Fasten, Kaschrut, Halal, Diät und Verzicht",
+                "Stationenlernen",
+                "Pro und Kontra-Diskussion",
+                "Erstellen eines Podcasts"
+              ],
+              "verweise": [
+                "RE/e, Kl. 6, LB 3",
+                "RE/e, Kl. 7, LB 2",
+                "RE/k, Kl. 7, LB 3",
+                "ETH, Kl. 8, LB 2",
+                "GE, Kl. 6, LB 4",
+                "BIO, Kl. 7, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Mehrperspektivität"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Jüdischer Jahreszyklus",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zur Bedeutung der Chagim des Monats Tischre",
+              "operatoren": [],
+              "empfehlungen": [
+                "Quellen des TaNa“Chs, Berachot, Machsor, Pijutim: Awinu Malkenu, Kol nidre, Unetane Tokef",
+                "Bedeutung der Symbole",
+                "hebräische Begriffe anwenden"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Rosch haSchana",
+                  "empfehlungen": [
+                    "Jamim Nora’im, Teschuwa, Schofar",
+                    "Sünde und Gericht, ständige Möglichkeit des Neuanfangs",
+                    "auf eigene Erfahrungen übertragen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Jom Kippur",
+                  "empfehlungen": [
+                    "Selicha, Ne’ila",
+                    "Versöhnung der Menschen untereinander vor der Versöhnung mit G-tt",
+                    "Beten für die Einheit des Ams",
+                    "Bedeutung für aktuelle gesellschaftliche und politische Beziehungen reflektieren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sukkot",
+                  "empfehlungen": [
+                    "Gastfreundschaft und ihre Formen: Uschpisin, Lulaw",
+                    "Leben als Wanderschaft, Flucht und Migration"
+                  ],
+                  "verweise": [
+                    "GS, Kl. 1/2, LB 2",
+                    "GS, Kl. 3/4, LB 2",
+                    "RE/k, Kl. 5, LB 3"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Bedeutung von Chanukka",
+              "operatoren": [],
+              "empfehlungen": [
+                "historische Einordnung, Rolle der Makkabäer",
+                "Brauchtum: Chanukkija-Zünden im Fenster",
+                "Bedeutung des Symbols Licht",
+                "hellenistische Herrschaft und Kultur als Bedrohung der Identität und der Religionsfreiheit",
+                "Bedeutung für die Gegenwart reflektieren: Spannungsverhältnis zwischen Assimilation und Integration"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Kennen des Jahresbeginns und der dazugehörigen Bräuche im Christentum, im Islam und in anderen Kulturen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Advents- und Weihnachtskreis, 1. Januar",
+                "Unterschied Sonnen- und Mondjahr",
+                "islamisches Neujahr: Gedenken an Hidschra 622 n.d.Z, Bräuche: Begrüßung mit traditionellen Blasinstrumenten, Festessen aus sieben Teilen mit symbolischer Bedeutung",
+                "verschiedene Traditionen in den muslimischen Ländern",
+                "Newroz/Nouruz, 20./21. März Frühlingsanfang",
+                "China: Chunjie – Neujahrsfest",
+                "Japan: Sakura – Kirschblütenfest",
+                "Stationenlernen",
+                "Expertenbefragung",
+                "Internetrecherche",
+                "Erklärvideo erstellen"
+              ],
+              "verweise": [
+                "RE/e, Kl. 5, LB 3",
+                "RE/k, Kl. 5, LB 4",
+                "EN, Kl. 5/6, LB Me and others",
+                "KU, Kl. 5, LB 1",
+                "MU, Kl. 5, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Verantwortliches Handeln",
+          "lernziele": [
+            {
+              "text": "Anwenden der Kenntnisse zu Zedek auf das persönliche und gesellschaftliche Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schemot 23,8; Wajikra 19,34; 25,17; Dewarim 10,19; 16,18ff.",
+                "RaMBaM: 8 Stufen der Gerechtigkeit",
+                "bTSchabb 104b: Prinzip „nicht beschämen durch Spende“",
+                "bTBB 9b: Wohltätigkeit bringt Segen",
+                "Begriffsklärung, Gleichheit vor dem Gesetz, soziale Gerechtigkeit, Fairness",
+                "Spannung zwischen Individuum und Gesellschaft, eigenem Willen und Allgemeinwohl",
+                "gesellschaftliches und politisches Engagement in den Kehillot, Vereinen und Jugendorganisationen",
+                "Gerechtigkeit durch Rechtsprechung?",
+                "Rollenspiel: Gerichtsverhandlung"
+              ],
+              "verweise": [
+                "GS, Kl. 3/4, LB 3",
+                "RE/e, Kl. 6, LB 4",
+                "RE/k, Kl. 6, LB 1",
+                "GK, Kl. 7, LB 2",
+                "GK, Kl. 8, LB 2",
+                "Modul 1, Umgang mit Wahrheit und Wahrnehmung"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            },
+            {
+              "text": "Übertragen des Spannungsverhältnisses von Laschon haRa und Schalom auf die eigene Lebenswelt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wajikra 19,16; Tehilim 12,3; 34,14-15; 52,4-6; 122; Pirke Awot 1,12, Hillel und Aharon",
+                "Lüge und Wahrheit, Notlüge",
+                "Grenzen von Meinungsfreiheit, Art. 5 GG",
+                "Schalom: Anspruch in Vollkommenheit zu leben, Verwirklichung, wenn jeder seinen Anteil erfüllt: Friedfertigkeit, Wohlwollen, soziales Miteinander, Dewarim 30,15-20: eigene und gegenseitige Verantwortung",
+                "Cybermobbing, Hate Speech, Fake News in digitalen Medien",
+                "Erstellen ethischer Verhaltensregeln im digitalen Raum",
+                "Vertrauensspiel, kreatives Schreiben, Streitgespräch",
+                "Rollenspiel: Frag den Rabbiner oder die Rabbinerin"
+              ],
+              "verweise": [
+                "GS, Kl. 3/4, LB 3",
+                "RE/e, Kl. 6, LB 4",
+                "RE/k, Kl. 8, LB 1",
+                "ETH, Kl. 6, LB 1",
+                "ETH, Kl. 7, LB 1",
+                "DE, Kl. 6, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bewusstsein für individuelle Stärken und Schwächen",
+                "Sozialkompetenz",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Jüdische Geschichte",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in den Zerfall des Malchut als Folge der Untreue des Volkes",
+              "operatoren": [],
+              "empfehlungen": [
+                "babylonischer Götzendienst, Galut Bawel",
+                "Melachim I 11, Diwre haJamim II 10"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Zeit und Bedeutung von Bet haMikdasch haScheni",
+              "operatoren": [],
+              "empfehlungen": [
+                "Esra 1-3, Nechemja 1-6",
+                "Rückkehr nach Jeruschalajim und Wiederaufbau"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen der Bedeutung von Jissra’el auf die eigene Lebenswelt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriffsklärung: Jissra’el, „kol Jissra’el“",
+                "Theodor Herzl, Ben Gurion",
+                "vom Traum zur Wirklichkeit",
+                "Heimstätte des jüdischen Volkes, Sammlung der Zerstreuten",
+                "Staatwerdung 1947 UN-Resolution 181 (II) Zwei-Staaten-Lösung",
+                "4. Mai 1948, Unabhängigkeitserklärung",
+                "Bedeutung von Jeruschalajim für die drei Religionen",
+                "Nahost-Konflikt: Sicherheit, Friedensprozess, Anerkennung",
+                "Berührungspunkte der Schüler mit dem Leben in Jissra’el: eigene Erfahrungen und Reisen, Kontakte zu dort lebenden Verwandten und Freunden",
+                "Gestalten eines digitalen Dialoges mit israelischen Schülern"
+              ],
+              "verweise": [
+                "GS, Kl. 3/4, LB 1",
+                "GE, Kl. 6, LB 4",
+                "GK, Kl. 7, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Tefilla und Ritus",
+          "lernziele": [
+            {
+              "text": "Kennen der Tehilim Dawids als Ausdruck des jüdischen G-ttesglaubens und der Antwort des Menschen auf G-tt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wirken G-ttes in der Geschichte, Antwort des Menschen, den Willen G-ttes tun und danken"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Schir haMa’alot Tehilim 126",
+                  "empfehlungen": [
+                    "Dank für die Rückkehr aus Galut Bawel am Schabbat und Chagim"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Aschre Tehilim 145",
+                  "empfehlungen": [
+                    "Dank für die Fürsorge G-ttes"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Amida unter den Aspekten eigener jüdischer Identität",
+              "operatoren": [],
+              "empfehlungen": [
+                "Dreigliederung: Lob, Anliegen – Schabbat oder Alltag, Dank Begriffsklärung: Identität, Wille und Verantwortung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "in der Tradition der Generationen",
+                  "empfehlungen": [
+                    "in der Nachfolge der Väter, Vergangenheit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Jeruschalajim",
+                  "empfehlungen": [
+                    "Schabbat, Gegenwart"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Hoffnung auf Schalom",
+                  "empfehlungen": [
+                    "messianische Hoffnung, Beziehung zum Medinat Jissra’el, Zukunft"
+                  ],
+                  "verweise": [
+                    "Kl. 5/6, LB 3"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Struktur der Kehilla als ein religiös motiviertes sozial-kulturelles Gemeinwesen",
+              "operatoren": [],
+              "empfehlungen": [
+                "der Rabbiner als Richter und Berater",
+                "Sozialabteilung: Arbeit mit Senioren und Bedürftigen",
+                "Bikur Cholim, Chewrat-Kadischa",
+                "Kulturabteilung: Planung und Organisation von Kulturveranstaltungen, Fahrten und Gedenkveranstaltungen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in Struktur und Aufbau christlicher Kirchengemeinden und muslimischer Gemeinden",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriffsklärung: Kirchengemeinde, muslimische Gemeinde",
+                "Apg 2: Pfingstereignis, 1Kor 12, 4-11: ein Geist und viele Gaben",
+                "Gemeinschaft der Heiligen",
+                "Sure 3:110: Umma, Bedeutung der Gemeinschaft",
+                "Konfessionen: evangelisch-lutherisch, römisch-katholisch",
+                "Sunniten, Schiiten, Ahmadiyya Muslim Jamaat, Aleviten",
+                "Aufgaben der Gemeinden und ihrer Amtsträger",
+                "christlich: Gottesdienst/Messe, Taufe, Abendmahl/ Eucharistie, Caritas/Diakonie",
+                "muslimisch: Gebet, Feste, Erziehungs- und Sozialberatung, kulturelle Veranstaltungen",
+                "Gemeinsamkeiten und Unterschiede",
+                "Schaubild",
+                "Recherche vor Ort"
+              ],
+              "verweise": [
+                "RE/e, Kl. 5, LB 3",
+                "RE/e, Kl. 7, LB 3",
+                "RE/k, Kl. 5, LB 4",
+                "RE/k, Kl. 6, LB 4",
+                "ETH, Kl. 7, LB 2",
+                "GE, Kl. 7, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Jüdische Helden",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zum Ideal des Heldentums",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erfüllung der Gebote durch großen, mutigen Einsatz",
+                "Kriterien des Heldentums",
+                "Stärken und Schwächen des Helden",
+                "Diskussion: Der moderne Held im Alltag – Mut zum Anderssein"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Makkabäer",
+                  "empfehlungen": [
+                    "Rettung des Judentums durch Widerstand gegen die Assimilation"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Rabban Jochanan ben Sakkai",
+                  "empfehlungen": [
+                    "Retter des Judentums durch Neuorganisation des Ritus"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Koscher im Alltag",
+          "lernziele": [
+            {
+              "text": "Anwenden der Struktur des Bereichs Kaschrut im eigenen Alltag",
+              "operatoren": [],
+              "empfehlungen": [
+                "von der Theorie bis zur Praxis: koscher vom Einkaufszettel bis zur Kücheneinrichtung",
+                "„zwei Küchen“: milchig und fleischig",
+                "„Wartezeiten“: von Fleisch zu Milch",
+                "Wozu Pessachputz?",
+                "Koscher kaufen über das Internet",
+                "Vergleich mit Vegetarismus, Veganismus",
+                "Diskussion: Kaschrut – ewiger und unliebsamer Verzicht?"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Kehila Kedoscha",
+          "lernziele": [
+            {
+              "text": "Gestalten eines eigenen Kulturprogramms vor dem Hintergrund der Kenntnisse des Lebens der Kehilla",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wahl eines der Chagim: Rosch haSchana, Purim, Chanukka oder Jom Jeruschalajim",
+                "Planung und Durchführung einer Veranstaltung",
+                "Einüben selbst zusammengestellter Texte und bekannter Chagim- oder Jeruschalajim-Lieder",
+                "Präsentation in der Kehilla oder in der Synagoge",
+                "Grußkarten erstellen und an Senioren versenden",
+                "Nutzen traditioneller und digitaler Medien"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Alte und neue Lieder Jissra’els",
+          "lernziele": [
+            {
+              "text": "Beherrschen ausgewählter traditioneller und populärer Lieder Jissra’els",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lieder und Gebete von Rabbi Schlomo Carlebach für das Kabbalat Schabbat-Tefilla, Essa Ejnaj, Weha’er Ejnenu",
+                "populäre Lieder: Kol haOlam kulo, Wihuda leOlam teschew, Sissu et Jeruschalajim, Kol Dodi, Mi ha Isch (Tehilim 34), BaSchana haba’a"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "als Identifikation mit dem Am Jissra’el",
+                  "empfehlungen": [
+                    "Liedtextanalyse hinsichtlich eines komplexen Menschenbildes"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Horatänze als Ausdruck der lebensfrohen Kultur des Judentums",
+                  "empfehlungen": [
+                    "Tanz untersuchen",
+                    "einfache Tanzschritte üben"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 5: Leben im Kibbuz – Pflege des Erbes der Väter",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zum Kibbuz als Form des Zusammenlebens in jüdischen Kehillot in Deutschland",
+              "operatoren": [],
+              "empfehlungen": [
+                "historische Wurzel der Kibbuzbewegung",
+                "Arten des Kibbuz",
+                "Leben im Kibbuz in Vergangenheit und Gegenwart",
+                "Kontaktknüpfen zu Kibbuzniks in Jissra’el Gestaltung eines Beitrags auf der Website der Kehilla"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 6:  Jüdische Projekte für Nachhaltigkeit",
+          "lernziele": [
+            {
+              "text": "Gestalten eines Jugendprojektes für Nachhaltigkeit in der Kehilla",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenhang von Zedek, Bal Taschchit, Schalom",
+                "Tikun olam",
+                "Keren Kajemat LeJissra’el (KKL): Aufforstung, Wassermanagement, Infrastruktur",
+                "Green Sabbath Project",
+                "Projekt: Pflanzen von Bäumen vor der eigenen Kehilla",
+                "Ausstellung, Hilfsaktion, Sozialprojekt",
+                "Präsentation in der Kehilla",
+                "Nutzen traditioneller und digitaler Medien"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Sozialkompetenz"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "9/10",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler erwerben Wissen über die mündliche Lehre vom Sinai und die Entwicklung des Talmud und gewinnen Einblick in den interreligiösen Dialog."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler vertiefen ihre Kenntnisse zu der Beziehung zwischen den Megillot und den jüdischen Chagim und entwickeln ihre Wertvorstellungen hinsichtlich der Toleranz gegenüber anderen weiter."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler kennen die jüdische Geschichte in der Spannung zwischen Privilegierung und Verfolgung sowie zwischen Scho’a und Tekuma."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler erweitern ihre religiöse Sprachfähigkeit im Umgang mit dem Siddur und durch die sprachlich angemessene Wiedergabe religiöser Sachverhalte."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler vertiefen ihre Kenntnisse zu den Halachot des Schabbats sowie deren Umsetzung in ihrem Alltag und setzen sich mit der Aktualität von Tefilla auseinander. Sie kennen verschiedene Richtungen im Judentum sowie deren Möglichkeiten und Grenzen des Miteinanders."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler reflektieren auf der Grundlage des TaNa“Chs sowie rabbinischer Texte den Umgang mit Arbeit und Leistung und diskutieren diesen als Maßstab für die Berufsfindung und den Aufbau einer menschenwürdigen Gesellschaft. Sie reflektieren Liebe, Sexualität und Freiheit im Alltagsbezug sowie ihre Darstellung in den Medien auf der Basis jüdischer Vorstellungen von einem geglückten Leben und entwickeln eigene Lebensentwürfe."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Quellen des Judentums",
+          "lernziele": [
+            {
+              "text": "Kennen des Talmud",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriffsklärung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Entstehung",
+                  "empfehlungen": [
+                    "Talmud Bawli und Talmud Jeruschalmi",
+                    "doppelte Lehre: schriflich-Tora, mündlich-Mischna"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Aufbau",
+                  "empfehlungen": [
+                    "Mischna, Gemara"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Inhalt",
+                  "empfehlungen": [
+                    "Halacha, Aggada"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedeutung",
+                  "empfehlungen": [
+                    "Grundlage der heutigen Halacha, Verhältnis von Staat und Religion, Dina deMalchuta Dina, Religionsfreiheit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Quellen zu Erez Jissra’el",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schemot 33 und 34: Versprechen des Ewigen, Mosche nah zu sein, zweite Gesetzestafeln am Jom Kippur",
+                "bTBer 5a: Glaube und Leid",
+                "bTSota 14a: Fülle der Gebote",
+                "bTKet 112a: Gazellenvergleich Jissra’els",
+                "Mechilta V, 20,2: Diskussion der Forderung HaSchem, König des Volkes zu sein"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in den interreligiösen Dialog",
+              "operatoren": [],
+              "empfehlungen": [
+                "Entstehung",
+                "Grundsätze des interreligiösen Dialogs, Bereiche der Zusammenarbeit",
+                "jüdisch-christlicher Dialog, Leo Baeck",
+                "jüdisch-islamischer Dialog",
+                "Weltparlament der Religionen, Projekt Weltethos",
+                "Woche der Brüderlichkeit, regionaler Bezug: Dresdner Wort der Religionen (2016)",
+                "Organisationen: Deutscher Koordinierungsrat der Gesellschaften für Christlich-Jüdische Zusammenarbeit, Koordinierungsrat des Christlich-Islamischen Dialogs",
+                "Likrat-Jugend im Dialog",
+                "aktuelle Projekte des Zentralrates der Juden",
+                "Möglichkeiten und Grenzen",
+                "Besuch interkultureller Wochen"
+              ],
+              "verweise": [
+                "LB 3",
+                "RE/e, Kl. 10, LB 2",
+                "RE/k, Kl. 10, LB 4",
+                "ETH, Kl. 10, LB 2",
+                "DE, Kl. 10, LB 2",
+                "GE, Kl. 10, LB 2",
+                "GK, Kl. 10, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Mehrperspektivität"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Jüdischer Jahreszyklus",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu Bedeutung des Lebens im Galut als Herausforderung an das Leben als jüdischer Jugendlicher",
+              "operatoren": [],
+              "empfehlungen": [
+                "Megillat Esther",
+                "zwischen Assimilation, Integration und Eigenständigkeit",
+                "Herausforderungen: Aushalten der Diskrepanz zwischen religiösen und säkularen Lebensformen der Mehrheitsgesellschaft,",
+                "„zu Hause im Dazwischen“",
+                "Spannungsfelder: Heimat – Kosmopolit, Migration und Judesein, Opfer und Agierender",
+                "Lebensmodell: Tora als tragbarer Ort des Judentums und Bildung",
+                "Lebensbilder und Erfahrungsberichte von Jugendlichen",
+                "jüdische Jugendbewegung: Vom Lagerfeuer zur Jewrovision, „safe space“ Machanot, Jugendkongresse, Schabbaton"
+              ],
+              "verweise": [
+                "ETH, Kl. 8, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Mehrperspektivität"
+              ]
+            },
+            {
+              "text": "Kennen der Haltung zu Nichtjuden und den Fremden",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Noachidische Gesetze",
+                  "empfehlungen": [
+                    "Perspektive des Fremden: Das Erste Gesetz – Die Herrschaft/das Gesetz im Lande zu achten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Pessach",
+                  "empfehlungen": [
+                    "Perspektive auf den Umgang mit Fremden: Midrasch Schmot Rabba 23,7: Ma’asse jadai tove im bajam",
+                    "Migration, Flucht und Asyl, Rechte und Pflichten von Asylsuchenden"
+                  ],
+                  "verweise": [
+                    "Kl. 7/8, LB 2"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Mehrperspektivität"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu den Gedenktagen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erinnerungs- und Gedenkkultur untersuchen",
+                "Vergleich von offiziellen und gemeindlichen Veranstaltungen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "9. November 1938",
+                  "empfehlungen": [
+                    "Pogromnacht",
+                    "Namenslesung „Jeder Mensch hat einen Namen“",
+                    "Antisemitismuserfahrungen heute"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "27. Januar 1945",
+                  "empfehlungen": [
+                    "Internationaler Tag zur Befreiung des KZ Auschwitz",
+                    "Jad waSchem",
+                    "Darstellung in den Medien",
+                    "Podiumsdiskussion",
+                    "Besuch der Orte und von Veranstaltungen"
+                  ],
+                  "verweise": [
+                    "Kl. 5/6, LB 2",
+                    "GE, Kl. 8, LB 2"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Verantwortliches Handeln",
+          "lernziele": [
+            {
+              "text": "Kennen ethischer Positionen zu aktuellen gesellschaftlichen Problemen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bereschit 1,28",
+                "Schwangerschaftsabbruch, Pränataldiagnostik, Stammzellenforschung, Sterbehilfe",
+                "rabbinisches Urteil zu den Fragen",
+                "Zeitungskommentare aus der jüdischen Presse",
+                "untersuchen Planspiel",
+                "Ethikrat",
+                "Pro und Kontra-Diskussion"
+              ],
+              "verweise": [
+                "ETH, Kl. 10, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu Vorstellungen von geglücktem Leben hinsichtlich eigener Lebensentwürfe",
+              "operatoren": [],
+              "empfehlungen": [
+                "Pirke Awot 2,2; letzte Mischna 3,17",
+                "Kriterien für geglücktes Leben"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Stellenwert von Liebe und Sexualität",
+                  "empfehlungen": [
+                    "Begriffsklärung: Liebe und Sexualität",
+                    "jüdische Tradition: Bereschit 4,1; 24,67;",
+                    "Bereschit 38,1-11: Schwagerehe",
+                    "RaMBaM: Mischne Tora, Sefer Keduscha, Hilchot Issure Bi’a 21,8",
+                    "Liebe: Freundschaftsliebe, erotische Liebe, Nächstenliebe",
+                    "Umgang mit dem eigenen Körper",
+                    "Wajikra 24,17-22: Körperverletzung, Schmerzensgeld",
+                    "Schemirat haGuf",
+                    "Sucht, Tattoos, Piercing, Schönheitsoperation",
+                    "Sexualität: Heterosexualität, Wajikra 18,22: Homosexualität, Intersexualität",
+                    "Missbrauch, Cybergrooming",
+                    "Frauenhäuser und Mädchenberatung",
+                    "Darstellung in den Medien"
+                  ],
+                  "verweise": [
+                    "RE/e, Kl. 9, LB 4",
+                    "RE/k, Kl. 7, LB 1",
+                    "ETH, Kl. 9, LB 1",
+                    "EN, Kl. 7 bis 9, LB Media and arts",
+                    "EN, Kl. 9/10, LB Media and arts"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Stellenwert von Arbeit und Leistung",
+                  "empfehlungen": [
+                    "Schemot 20,10; 31,13-17; Dewarim 5,12-15: Arbeitsverständnis",
+                    "Wajikra 24,1-9: Arbeit für den Tempel",
+                    "Mischna Schabbat VII,2 39: Arten der verbotenen Arbeit am Schabbat",
+                    "bT Kidduschin 29a: Berufsausbildung",
+                    "RaMBaM: Mischne Tora 9,8: Umgang mit Sklaven",
+                    "Arbeit und Menschenwürde",
+                    "prekäre Arbeitsverhältnisse",
+                    "Mindestlohn oder bedingungsloses Grundeinkommen",
+                    "Diskussion um die Beibehaltung des Sonntags als Ruhetag",
+                    "Zukunft der Arbeit in der digitalisierten Welt",
+                    "Verantwortung für Umweltschutz und nachhaltiges Wirtschaften"
+                  ],
+                  "verweise": [
+                    "ETH, Kl. 7, LB 1",
+                    "EN, Kl. 7 bis 9, LB Education and work",
+                    "EN, Kl. 7/8, LB Education and work"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "Stellenwert von Freiheit",
+                  "empfehlungen": [
+                    "Schemot 20,2; Bereschit 4,7",
+                    "Freier Wille, Determination, Entscheidungsfreiheit, Meinungsfreiheit",
+                    "Spannungsfeld von Freiheit und Verantwortung",
+                    "Videoclips, Filme und Popsongs untersuchen"
+                  ],
+                  "verweise": [
+                    "RE/e, Kl. 10, LB 3",
+                    "ETH, Kl. 10, LB 1",
+                    "EN, Kl. 9/10, LB \"My world\"",
+                    "GE, Kl. 10, LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu einer eigenen Zukunftsvision von einer menschenwürdigen Gesellschaft",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriffsklärung: Menschenwürde",
+                "Zusammenhang von Zedek und Schalom",
+                "Lösungsansätze zur Bekämpfung der Armut, der Ausbeutung und des menschengemachten Klimawandels",
+                "Gestalten einer dialogischen oder trialogischen Gesprächsrunde",
+                "Inselspiel"
+              ],
+              "verweise": [
+                "LB 1",
+                "ETH, Kl. 10, LB 2",
+                "DE, Kl. 10, LB 2",
+                "GE, Kl. 10, LB 2",
+                "GK, Kl. 10, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Jüdische Geschichte",
+          "lernziele": [
+            {
+              "text": "Kennen der Geschichte der Juden im Mittelalter zwischen Duldung, Ausgrenzung und Vertreibung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Duldung: Kaiserliche Privilegien",
+                "Ziel der Kirche: Konversion aller Juden",
+                "Ausgrenzung: 1215 Viertes Laterankonzil, Ghettoisierung, Kleiderordnung, Berufsverbote",
+                "Vertreibung und Mord: Kreuzzüge und Pogrome, Vorwurf des Ritualmords, der Hostienschändung, 1242 Pariser Talmudverbrennung, 1348/49 Schwarzer Tod",
+                "Bedeutung der Sch-U-“M-Gemeinden"
+              ],
+              "verweise": [
+                "RE/e, Kl. 8, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der jüdischen Geschichte vom Ende des 19. Jahrhunderts bis 1945",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Zionismus",
+                  "empfehlungen": [
+                    "Dreyfuss-Affäre",
+                    "Theodor Herzl: Der Judenstaat"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Scho’a",
+                  "empfehlungen": [
+                    "Holocaust, Antisemitismus",
+                    "von der Ausgrenzung zur Vernichtung",
+                    "30. Januar 1933 Machtübernahme, 1935 Nürnberger Rassengesetze, 1942 Wannseekonferenz",
+                    "1938/39 Kindertransporte nach England",
+                    "Gerechter unter den Völkern: Oskar Schindler, Corrie ten Boom, Raoul Wallenberg",
+                    "Tagebuch der Anne Frank",
+                    "digitale Zeitzeugenbefragung, Zeitzeugenapp"
+                  ],
+                  "verweise": [
+                    "RE/e, Kl. 10, LB 3",
+                    "GE, Kl. 8, LB 5"
+                  ],
+                  "unterziele": [
+                    {
+                      "text": "Hitkomemut Jehudit baScho’a",
+                      "empfehlungen": [
+                        "Widerstandsgruppen in Ost und West",
+                        "1943 Widerstand im Getto Warschau, Partisanenbewegungen in der Sowjetunion, jüdische Kämpfer in der Royal Air-Force in Großbritannien",
+                        "Vergleich mit deutschem Widerstand",
+                        "Bekennende Kirche: Dietrich Bonhoeffer, Martin Niemöller",
+                        "Vertreter der römisch-katholischen Kirche: Pater Alfred Delp, Pater Maximilian Kolbe",
+                        "Weiße Rose",
+                        "Attentat vom 20. Juli 1944"
+                      ],
+                      "verweise": [
+                        "RE/e, Kl. 8, LB 2"
+                      ],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Werteorientierung"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zum Medinat Jissra’el vor dem Hintergrund ausgewählter gesellschaftlicher Herausforderungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verankerung der demokratischen und freiheitlichen jüdischen Gesellschaft",
+                "ein Land zwei Völker als Herausforderung religiöser und kultureller Vielfalt",
+                "politische Strömungen und Parteien",
+                "Medienlandschaft und Kultur",
+                "2018 Nationalstaatsgesetz",
+                "Jüdisch und demokratisch? - Verhältnis StaatReligion, Rolle jüdischer Kehillot",
+                "Religionsfreiheit",
+                "Vielfalt der Kulturen Jissra’els",
+                "Rolle der Frauen alternative, queere Lebens- und Familienformen"
+              ],
+              "verweise": [
+                "Kl. 7/8, LB 4",
+                "GE, Kl. 8, LB 5",
+                "GK, Kl. 8, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Tefilla und Ritus",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse über die Halachot des Schabbats auf die eigene Lebenswirklichkeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Entfernung von der Synagoge, Musik, Medien und Sport am Schabbat",
+                "Verständnis für die Mizwa der Ruhe",
+                "Freizeit kontra Mizwa",
+                "Interesse an Tefilla, die Wichtigkeit der Teilhabe am G-ttesdienst in der Kehilla"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Kennen des Alenu Leschabe’ach als Ausdruck des Glaubensbekenntnisses in Zeiten der Gefahr",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vergleich mit der gegenwärtigen Situation der Juden",
+                "Hebräisch lesen und singen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der von der Kehilla gesungenen Elemente des Birkat haMason",
+              "operatoren": [],
+              "empfehlungen": [
+                "Integration in die Kehilla vor Ort und weltweit durch Befähigung zur Teilnahme"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die christlichen Konfessionen und den ökumenischen Dialog",
+              "operatoren": [],
+              "empfehlungen": [
+                "Joh 17, 20-21",
+                "Einheit und Vielfalt der christlichen Kirchen",
+                "römisch-katholisch, russisch-orthodox, Protestantismus: Evangelisch-lutherisch, reformiert",
+                "Gemeinsamkeiten: Glaubensbekenntnis, Taufe, Heilige Schrift",
+                "Unterschiede: Amtsverständnis, Papsttum, Abendmahlsverständnis",
+                "Ökumene Modelle: Einheit in Vielfalt, Einheit in versöhnter Verschiedenheit",
+                "ökumenische Bewegung: Kommunität von Taizé"
+              ],
+              "verweise": [
+                "RE/e, Kl. 9, LB 4",
+                "RE/k, Kl. 10, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Die Fünf Megillot im Jahreszyklus",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zur persönlichen Bedeutung der sogenannten Fünf Megillot als Lektüre an besonderen Tagen des Jahres",
+              "operatoren": [],
+              "empfehlungen": [
+                "Besonderheit an den drei Pilgerfesten",
+                "Lektüre während des G-ttesdienstes: Schir haSchirim (Pessach), Ruth (Schawu’ot) und Kohelet (Schemini Azeret)",
+                "Arbeit mit den Machsorim: Texte finden und auszugsweise Hebräisch lesen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Lebendige Tradition in allen Zeiten",
+          "lernziele": [
+            {
+              "text": "Beherrschen von liturgischen Handlungen sowie Texten von zentraler Bedeutung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Haggada-Übung",
+                "Abfolge der Texte, Lieder, Handlungen und Segensprüche sowie Essen ritueller Speisen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Texte und Lieder aus der Pessach Haggada",
+                  "empfehlungen": [
+                    "wichtigste Elemente der Teilhabe am Seder-Abend: HaLachma Anja, Ma Nischtana, Awadim hajinu, Wehi Scheamda Asseret Makot Mizraji Rabban Gamli’el II: Pessach-Maza-Maror Dajenu, Bechol DorwaDor, Chassal Siddur Pessach, Echad Mi Jode’a"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Erinnerungskultur in den Kehillot in Sachsen",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zur Bedeutung des Gedenktages 8. Mai 1945 für die Kehillot in Sachsen",
+              "operatoren": [],
+              "empfehlungen": [
+                "siegreiches Kriegsende",
+                "Gedenktag insbesondere für jüdische Migranten aus der Sowjetunion/GUS",
+                "Untersuchung der Altersstruktur der Gedenkfeier in Sachsen",
+                "biographisches Arbeiten",
+                "Spurensuche",
+                "Beteiligung an Gedenkveranstaltungen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4:  Moses Mendelssohn – Vater des modernen Judentums",
+          "lernziele": [
+            {
+              "text": "Beurteilen der Bedeutung von Moses Mendelsohn als „Vater des modernen Judentums“",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriffsklärung: modernes Judentum, Hasskala",
+                "Übersetzung der Tora ins Deutsche",
+                "Integration durch das Erlernen der deutschen Sprache",
+                "Emanzipation der Juden",
+                "Zusammenhang von Gesetz, Glaube und Religion reflektieren"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 5: Religiöse Strömungen",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zur Gestaltung des Zusammenlebens verschiedener Bevölkerungsgruppen im Medinat Jissra’el",
+              "operatoren": [],
+              "empfehlungen": [
+                "differenzieren zwischen unterschiedlichen Lebensauffassungen und Interessensgruppen im Medinat Jissra’el und der Galut",
+                "Siedlerbewegung",
+                "Charedi, Dati, Masortim, Chiloni",
+                "Darstellungen in traditionellen und digitalen Medien"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Sozialkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 6: Hannah Szenes – Widerstandskämpferin",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu Hannah Szenes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Diskussion: Vorbildrolle, Stellenwert von Zivilcourage heute",
+                "Gedichtinterpretationen",
+                "Lied: Eli, Eli",
+                "Theaterstück von Aharon Megged, szenische Lesung",
+                "Recherche in traditionellen und digitalen Medien"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1457 @@
+{
+  "quelldatei": "108.html",
+  "schulart": "Oberschule",
+  "fach": "Herkunftssprache",
+  "lehrplanId": "108",
+  "fassung": "2014/2019 Ersatz für die 2. Fremdsprache",
+  "abschnitte": [
+    {
+      "klassenstufe": "6/7",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln interkultureller Handlungsfähigkeit",
+          "beschreibung": [
+            "Die Schüler",
+            "reflektieren kulturelle Vielfalt im Kontext ihrer Migrationssituation sowie verschiedene Normen, Werte, Verhaltensweisen und Formen des Zusammenlebens,",
+            "erweitern ihr Wissen über historische und kulturelle Hintergründe sowie Traditionen ihres Herkunftslandes,",
+            "erkennen, dass kommunikativer Erfolg in unterschiedlichen sprachlich-kulturellen Kontexten von unterschiedlichen partner- und situationsbezogenen Regeln abhängt."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit zur Anwendung fachbezogener Strategien zum Erwerb und Gebrauch der Herkunftssprache",
+          "beschreibung": [
+            "Die Schüler",
+            "wenden bereits erworbene Strategien der Herkunftssprache und der 1. Fremdsprache Englisch an,",
+            "nutzen verschiedene Varianten der Wortschatzerschließung wie bildliche Darstellungen oder Sprachvergleich,",
+            "kennen verschiedene Möglichkeiten der Wortschatzsicherung und nutzen zunehmend selbstständig die für sie geeignete Form,",
+            "können Wortschatz nach verschiedenen Aspekten umwälzen und durch Methoden wie Mind-Mapping, Hierarchisierungen oder Wortfelder neu strukturieren,",
+            "können herkunftssprachliche Nachschlagewerke nutzen,",
+            "wenden einfache Strategien zum globalen oder detaillierten Erfassen von Textinhalten an,",
+            "gewinnen Sicherheit beim Anwenden von Strategien zur Überwindung von Verstehens- und Ausdrucksproblemen,",
+            "wechseln zunehmend bewusster und situativ angemessen zwischen der deutschen Sprache und der Herkunftssprache."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Familie und Freunde",
+          "lernziele": [
+            {
+              "text": "Beherrschen sprachlichen Wissens zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Begrüßung, Befindlichkeit, Vorstellung, Verabschiedung",
+                  "empfehlungen": [
+                    "im Kontakt mit Personen im öffentlichen Leben Varianten von Höflichkeits- und Anredeformen in verschiedenen Ländern vergleichen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen elementaren sprachlichen Wissens zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einholen und Weitergeben von Informationen zu(r) eigenen Person/Familie/Freunden",
+                  "empfehlungen": [
+                    "Name, Alter, Herkunft, Geschlecht, Eigenschaften",
+                    "Familienmitglieder, Verwandte, Nachbarn",
+                    "Generationen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Bezeichnungen für",
+              "operatoren": [],
+              "empfehlungen": [
+                "regionale Varianten zulassen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lebensmittel",
+                  "empfehlungen": [
+                    "Obst, Gemüse, Backwaren, Getränke"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Kleidungsstücke, Farben",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Körperteile",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "gesundheitliche Probleme",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Zahlwörter",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zahlungsmittel, Preise"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen elementaren sprachlichen Wissens auf",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "das Führen einfacher Einkaufsgespräche",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "die Orientierung im Supermarkt",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen einer Schrift*",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Wohnen",
+          "lernziele": [
+            {
+              "text": "Übertragen elementaren sprachlichen Wissens zum Thema „Wohnen“",
+              "operatoren": [],
+              "empfehlungen": [
+                "Raumbezeichnungen, typische Beschäftigungen der Familienmitglieder"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Angabe des Wohnortes und der Adresse",
+                  "empfehlungen": [
+                    "Land, Stadt, Dorf, Straße"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Beschreibung der eigenen Wohnung",
+                  "empfehlungen": [
+                    "Einrichtungs- und Gebrauchsgegenstände, Attribute zur Beschreibung, Besitzangabe, Präpositionen*"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Beschreibung des eigenen Zimmers",
+                  "empfehlungen": [
+                    "Beschreiben als Textsorte"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Wohnsituation",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Beschreibung eines Wunschzimmers",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Beschreibung des Wohnortes",
+                  "empfehlungen": [
+                    "Lage von Gebäuden, Einrichtungen, Straßen, Plätzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "ästhetisches Empfinden"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Freizeit",
+          "lernziele": [
+            {
+              "text": "Übertragen elementaren sprachlichen Wissens zum Thema „Freizeit“",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Aussagen zu Neigungen und Abneigungen, Interessen und Hobbys sowie gemeinsamen Unternehmungen in der Familie/mit Freunden",
+                  "empfehlungen": [
+                    "Aktivitäten in den Bereichen Sport, Musik, Film, Literatur, Natur"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorstellung eines Tieres",
+                  "empfehlungen": [
+                    "Haus- und Wildtiere im Herkunftsland Art, Name, Alter, Farbe, Größe, Nahrung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sportarten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorstellung einer Sportart",
+                  "empfehlungen": [
+                    "typische Sportarten des Herkunftslandes einbeziehen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Formen der Freizeitgestaltung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen typischer Freizeitmöglichkeiten im Herkunftsland",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Lern- und Arbeitswelt",
+          "lernziele": [
+            {
+              "text": "Übertragen elementaren sprachlichen Wissens zum Thema „Tagesablauf“",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Schule",
+                  "empfehlungen": [
+                    "Name, Schulart, Größe, Lage"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Unterrichtsfächer, Stundenplan, ausgewählte Arbeitsmaterialien",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Personen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "typische schulische Tätigkeiten",
+                  "empfehlungen": [
+                    "Vorlieben und Abneigungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Uhrzeit, Tagesabschnitte, Wochentage, Monate, Jahreszeiten, Datum",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorstellung eines Schulalltages oder der Schule",
+                  "empfehlungen": [
+                    "Schulleben und Regeln"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Reisen",
+          "lernziele": [
+            {
+              "text": "Kennen ausgewählter Aspekte des Reiselandes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verwandtenbesuche, touristische Reisen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Hauptstadt und Sehenswürdigkeiten",
+                  "empfehlungen": [
+                    "Einbeziehen authentischen Materials: Broschüren, Flyer"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "andere bedeutende Städte, Regionen, Gebirge, Flüsse",
+                  "empfehlungen": [
+                    "Internetrecherche"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wetter, Zeitzonen",
+                  "empfehlungen": [
+                    "Präsentation des Herkunftslandes"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zahlungsmittel, Verkehrsmittel",
+                  "empfehlungen": [
+                    "Schreiben kleiner Reiseberichte, Postkarten"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "informatische Bildung",
+                    "Methodenkompetenz"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 6,
+          "titel": "Feste und Feiertage",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Traditionen ausgewählter Festtage im Herkunftsland",
+              "operatoren": [],
+              "empfehlungen": [
+                "authentische Medien einbeziehen",
+                "Lieder, Gedichte, Rätsel, Reime, Symbole, landestypische Figuren"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Wie ich mich sehe",
+          "lernziele": [
+            {
+              "text": "Beherrschen sprachlichen Wissens zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "sich vorstellen",
+                  "empfehlungen": [
+                    "monologisches und dialogisches Sprechen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "sich selbst beschreiben",
+                  "empfehlungen": [
+                    "Aussehen, Eigenschaften"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Hobbys und Interessen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Pflanzen- und Tierwelt im Herkunftsland",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Pflanzen- und Tierwelt des Herkunftslandes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bezeichnungen typischer Pflanzen und Tiere im Herkunftsland",
+                "regionale Varianten einbeziehen",
+                "Besuch im Zoo, botanischen Garten",
+                "Bilder, Lieder, Tiergeräusche, Fabeln"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Bedeutende Persönlichkeiten des Herkunftslandes",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Leben und Schaffen bedeutender Persönlichkeiten der Vergangenheit und Gegenwart",
+              "operatoren": [],
+              "empfehlungen": [
+                "Politiker, Sportler, Künstler, Schriftsteller, Erfinder, Entdecker",
+                "Empathie",
+                "Informationen sammeln",
+                "Plakat, Präsentation"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Szenisches Gestalten",
+          "lernziele": [
+            {
+              "text": "Übertragen sprachlichen Wissens auf die Gestaltung von Theaterszenen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Anlass festlegen, sich mit dem Inhalt auseinandersetzen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vorbereiten",
+                  "empfehlungen": [
+                    "Spielidee entwickeln, Auswahl bzw. Gestaltung von Requisiten, Kostümen und Bühnenbild"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Aufführen",
+                  "empfehlungen": [
+                    "sprachliche Ausdrucksmöglichkeiten der Vorlage anwenden",
+                    "Mimik und Gestik bewusst einsetzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Reflektieren",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "8/9",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln interkultureller Handlungsfähigkeit",
+          "beschreibung": [
+            "Die Schüler",
+            "positionieren sich zu kultureller Vielfalt sowie zu verschiedenen Normen, Werten, Verhaltensweisen und Formen des Zusammenlebens und sind zunehmend bereit, einen Perspektivwechsel zu vollziehen,",
+            "erweitern ihr Wissen über historische und kulturelle Hintergründe sowie Traditionen in ihrem Herkunftsland und dem jeweiligen Sprachraum,",
+            "entwickeln ihre Fähigkeit, in unterschiedlichen sprachlich-kulturellen Kontexten unterschiedliche partner- und situationsbezogene Regeln anzuwenden."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit zur Anwendung fachbezogener Strategien zum Erwerb und Gebrauch der Herkunftssprache",
+          "beschreibung": [
+            "Die Schüler",
+            "nutzen selbstständig verschiedene Verfahren der Bedeutungserschließung bei der Aneignung von Wortschatz,",
+            "wenden die Strukturierung des Wortschatzes nach Wortfamilien, Synonymen, Antonymen, Wortfeldern an,",
+            "kennen einige Verfahren der Wortbildung* und wenden sie zur Erschließung unbekannter Lexik an,",
+            "nutzen Strategien zur Überwindung von Verstehens- und Ausdrucksproblemen,",
+            "wechseln bewusst und situativ angemessen zwischen der deutschen Sprache und der Herkunftssprache,",
+            "nutzen selbstständig verschiedene Nachschlagewerke,",
+            "beherrschen Strategien des globalen oder detaillierten Erfassens von Textinhalten."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Familie und Freunde",
+          "lernziele": [
+            {
+              "text": "Übertragen sprachlichen Wissens zur Realisierung der Sprachfunktionen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Tätigkeiten im Alltag einer Familie",
+                  "empfehlungen": [
+                    "Arbeitsteilung in der Familie"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorstellen der eigenen Familie",
+                  "empfehlungen": [
+                    "über Vergangenes berichten",
+                    "kurze Erzählungen und Geschichten",
+                    "Auswirkung der Migration auf die Familiensituation"
+                  ],
+                  "verweise": [
+                    "WTH, Kl. 9, LB 4"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Freunde",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Tagesablauf",
+                  "empfehlungen": [
+                    "Erweiterung der Kenntnisse zu Uhrzeit und anderen Zeitangaben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Mahlzeiten",
+                  "empfehlungen": [
+                    "Esskultur, besondere Gerichte im Herkunftsland"
+                  ],
+                  "verweise": [
+                    "EN RS, Kl. 7/8, LB Healthy life"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einkaufen - Mengen und Preise",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "WTH, Kl. 8, LB 3"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zum Alltag im Herkunftsland",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Wohnen",
+          "lernziele": [
+            {
+              "text": "Übertragen sprachlichen Wissens zum Thema „Wohnen“",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wohnen in einer Wohnung, in einem Haus bzw. in der Stadt oder auf dem Lande",
+                  "empfehlungen": [
+                    "Schulweg",
+                    "Vorstellungen zu Wohnmöglichkeiten",
+                    "räumliche Lage und Zugehörigkeit beschreiben",
+                    "Beschreibung von Bildern und Fotos",
+                    "Gefallen ausdrücken"
+                  ],
+                  "verweise": [
+                    "WTH, Kl. 9, LB 3"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "ästhetisches Empfinden"
+                  ]
+                },
+                {
+                  "text": "Beschreibung des eigenen Wohnortes und dessen unmittelbarer Umgebung",
+                  "empfehlungen": [
+                    "Lage, Sehenswürdigkeiten, Besonderheiten der Region",
+                    "Anfertigen einer Collage"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zum Leben in der Stadt/auf dem Lande",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Freizeit",
+          "lernziele": [
+            {
+              "text": "Übertragen sprachlichen Wissens zum Thema „Freizeitgestaltung“",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Treffen von Verabredungen per Telefon, E-Mail, SMS",
+                  "empfehlungen": [
+                    "Zeitangaben, Ortsangaben, Schreiben einer Einladung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "gemeinsame Unternehmungen mit Freunden",
+                  "empfehlungen": [
+                    "sportliche und andere Freizeitaktivitäten",
+                    "Mitteilen, was man gerade tut/getan hat",
+                    "Gefühle ausdrücken",
+                    "Kurzgeschichten, Auszüge aus längeren Texten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wetter",
+                  "empfehlungen": [
+                    "Wetterbericht",
+                    "Himmelsrichtungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einkaufsbummel",
+                  "empfehlungen": [
+                    "Geschäfte, Erweiterung der Kenntnisse zu Kleidungsstücken in Farbe und Form sowie Lebensmitteln"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorbereitung und Durchführung eines Festes oder einer privaten Feier",
+                  "empfehlungen": [
+                    "typische Feste im Herkunftsland"
+                  ],
+                  "verweise": [
+                    "WTH, Kl. 9, LB 4"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Teilnahme an Diskussionen zur Freizeitgestaltung",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "DE, Kl. 9, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "über Pläne sprechen",
+                  "empfehlungen": [
+                    "Ausdrücken zukünftiger Vorhaben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu unterschiedlichen Freizeitaktivitäten",
+              "operatoren": [],
+              "empfehlungen": [
+                "für oder gegen etwas sein, seine Meinung sagen und begründen, nach einem Grund fragen und darauf antworten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Lern- und Arbeitswelt",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Schulsysteme des Herkunftslandes sowie Übertragen sprachlichen Wissens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schularten/-formen und Bildungsgänge",
+                "Perspektiven nach Absolvierung der Schulzeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zum Schulsystem in Deutschland",
+                  "empfehlungen": [
+                    "Bewertungs-/Notensystem"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zum Schulsystem des Herkunftslandes",
+                  "empfehlungen": [
+                    "Ablauf des Schultages"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "auf den Vergleich beider Schulsysteme",
+                  "empfehlungen": [
+                    "Stundenplan und Hausaufgaben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu schulischen Gegebenheiten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Reisen",
+          "lernziele": [
+            {
+              "text": "Übertragen herkunftssprachlichen Wissens auf die Lösung von Problemen während einer Reise",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Verkehrsmittel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Orientierung auf Bahnhöfen und Flughäfen",
+                  "empfehlungen": [
+                    "Verstehen von Durchsagen, Umgang mit Fahrplänen, Einholen von Informationen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Orientierung in einer Stadt",
+                  "empfehlungen": [
+                    "Wegerkundung und -beschreibung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Beschaffung einer Unterkunft",
+                  "empfehlungen": [
+                    "Telefonieren, Schreiben eines offiziellen Briefes, einer E-Mail"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Anzeigen eines Vorkommnisses",
+                  "empfehlungen": [
+                    "Arztbesuch, Unfall, Diebstahl",
+                    "Ausfüllen eines Formulars",
+                    "Angabe persönlicher Daten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Reisen in das Herkunftsland",
+                  "empfehlungen": [
+                    "Planung und Vorbereitung einer Reise"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 6,
+          "titel": "Feste und Feiertage",
+          "lernziele": [
+            {
+              "text": "Kennen elementaren sprachlichen Wissens zum Thema „Traditionen“",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "ausgewählte Festtage im Herkunftsland",
+                  "empfehlungen": [
+                    "Festessen, Geschenke und Bräuche, Lieder",
+                    "Äußern von Wünschen",
+                    "Gefallen/Nichtgefallen ausdrücken"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "politische Feiertage",
+                  "empfehlungen": [
+                    "historische Hintergründe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Traditionen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Wie ich meine Zukunft sehe",
+          "lernziele": [
+            {
+              "text": "Übertragen sprachlichen Wissens zum Thema „Zukunft“",
+              "operatoren": [],
+              "empfehlungen": [
+                "Collage, Präsentation, Poster"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lebensperspektiven",
+                  "empfehlungen": [
+                    "Familie, Beruf, Wohnort"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedürfnisse",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wünsche und Träume",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu eigenen Zukunftsperspektiven",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Lebensquelle Wasser",
+          "lernziele": [
+            {
+              "text": "Kennen der Wassersituation im Herkunftsland",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wasserquellen",
+                  "empfehlungen": [
+                    "Gewässerschutz, Wiederaufbereitung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wasserbedarf",
+                  "empfehlungen": [
+                    "Trinkwasser, Industrie, Landwirtschaft"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu aktuellen Entwicklungstendenzen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kommerzialisierung, Umweltschutz"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Lebensbedingungen im Herkunftsland gestern und heute",
+          "lernziele": [
+            {
+              "text": "Übertragen sprachlichen Wissens zum Thema „Lebensbedingungen“",
+              "operatoren": [],
+              "empfehlungen": [
+                "Internetrecherche, Interview, Reportage"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bildungssituation",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Arbeitsmarkt",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lebensstandard",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu aktuellen Entwicklungstendenzen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Musik im Herkunftsland",
+          "lernziele": [
+            {
+              "text": "Kennen von Musikrichtungen und Interpreten",
+              "operatoren": [],
+              "empfehlungen": [
+                "traditionelle, klassische und moderne Musik",
+                "Präsentieren von Musikbeispielen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu verschiedenen Musikrichtungen und Interpreten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schülervortrag"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "10",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln mündlicher und schriftlicher Kommunikationsfähigkeit",
+          "beschreibung": [],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln interkultureller Handlungsfähigkeit",
+          "beschreibung": [
+            "Die Schüler",
+            "können mit kultureller Vielfalt sowie verschiedenen Normen, Werten, Verhaltensweisen und Formen des Zusammenlebens umgehen und sind in der Lage, selbstständig einen Perspektivwechsel zu vollziehen,",
+            "reflektieren auf der Basis ihres interkulturellen Wissens selbstständig und differenziert gesellschaftliche Fragen und positionieren sich dazu,",
+            "können in unterschiedlichen sprachlich-kulturellen Kontexten unterschiedliche partner- und situationsbezogene Regeln sicher anwenden."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit zur Anwendung fachbezogener Strategien zum Erwerb und Gebrauch der Herkunftssprache",
+          "beschreibung": [
+            "Die Schüler",
+            "nutzen sicher die verschiedenen Verfahren der Bedeutungserschließung bei der Aneignung von Wortschatz,",
+            "beherrschen verschiedene Möglichkeiten der Wortschatzsicherung,",
+            "wechseln sicher und situativ angemessen zwischen der deutschen Sprache und der Herkunftssprache,",
+            "nutzen selbstständig verschiedene Nachschlagewerke,",
+            "organisieren eigenständiges und teamorientiertes Lernen,",
+            "beherrschen Strategien des globalen und detaillierten Erfassens von Textinhalten."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Familie und Freunde",
+          "lernziele": [
+            {
+              "text": "Anwenden von sprachlichem Wissen zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Beziehungen zwischen Jugendlichen und Erwachsenen",
+                  "empfehlungen": [
+                    "äußere Merkmale, Wertvorstellungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zusammenleben, Konflikten",
+                  "empfehlungen": [
+                    "Auswirkung der Migration auf das Verhältnis der Generationen und Geschlechter, familiäre und persönliche Bewältigungsformen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Mehrperspektivität"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Aspekten im Alltagsleben der Jugend",
+              "operatoren": [],
+              "empfehlungen": [
+                "zwischenmenschliche Beziehungen, Freizeitgestaltung",
+                "Religion",
+                "Drogen, Kriminalität",
+                "Erfahrungen in der Migrationssituation, Brüche in den Lebensbiografien",
+                "Umgang mit widersprüchlichen Anforderungen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Freizeit",
+          "lernziele": [
+            {
+              "text": "Anwenden von sprachlichem Wissen zum Thema „Freizeit“",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "gemeinsame Unternehmungen mit Freunden",
+                  "empfehlungen": [
+                    "Präsentation zur eigenen Freizeitgestaltung",
+                    "Kurzgeschichten, Textauszüge"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Persönlichkeiten aus Kunst, Kultur, Politik und Sport",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Freizeitaktivitäten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Lern- und Arbeitswelt",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Möglichkeiten der schulischen Ausbildung und weitere Bildungswege im Herkunftsland",
+                  "empfehlungen": [
+                    "schulische Ausbildung und weitere Bildungswege in Deutschland"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "berufliche Entwicklungsmöglichkeiten",
+                  "empfehlungen": [
+                    "individuelle Stärken und Schwächen bewusst machen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "die Arbeitswelt von Deutschland und des Herkunftslandes",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen von sprachlichem Wissen zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "eigenen beruflichen Perspektiven und Plänen",
+                  "empfehlungen": [
+                    "Bildungswege",
+                    "Auswirkungen auf den Familien- und Freundeskreis"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Berufsbildern",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bewerbung und Lebenslauf",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu beruflichen Möglichkeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Portfolioarbeit"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Reisen",
+          "lernziele": [
+            {
+              "text": "Gestalten eines Projektes zum Thema „Reisen“",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verwandtschaftsbesuche, touristische Reisen",
+                "Reisereportagen einbeziehen",
+                "Planen einer Reise",
+                "Reisebericht schreiben, ggf. fiktiv",
+                "Erstellen eines Reiseprospekts"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Feste und Feiertage",
+          "lernziele": [
+            {
+              "text": "Übertragen sprachlichen Wissens zum Thema „Traditionen“",
+              "operatoren": [],
+              "empfehlungen": [
+                "Hintergründe und historischer Wandel"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "politische Feiertage",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Gedenk- und Feiertagen im Herkunftsland",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zur Bedeutung von Traditionen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "gesellschaftlich",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "individuell",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Wer ich bin",
+          "lernziele": [
+            {
+              "text": "Beherrschen komplexen sprachlichen Wissens zur Vorstellung der eigenen Person",
+              "operatoren": [],
+              "empfehlungen": [
+                "Biografie, Charakter",
+                "Erfahrungen, Erlebnisse, Einflüsse, Veränderungen",
+                "Mehrfachzugehörigkeit, Migrationssituation"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zur eigenen Entwicklung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gestalten einer Präsentation",
+                "Poster, Videoclip",
+                "Berufswahlpass"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Umweltschutz im Herkunftsland",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu Fragen des Umweltschutzes im Herkunftsland",
+              "operatoren": [],
+              "empfehlungen": [
+                "Präsentation"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Verhältnis Mensch - Umwelt",
+                  "empfehlungen": [
+                    "regionales und globales Klima, Klimawandel, Ressourcenverbrauch, Recycling"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "individueller Beitrag zum Schutz der Umwelt",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Vorurteile und Stereotype",
+          "lernziele": [
+            {
+              "text": "Übertragen sprachlicher Mittel zu Charaktereigenschaften, Wertvorstellungen und Verhaltensmustern",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Vorurteilen und Stereotypen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Auseinandersetzung mit eigenen Erfahrungen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Sprache in der modernen Konsum- und Medienwelt",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Rolle der Herkunftssprache in der Konsum- und Medienwelt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sprachwandel im Herkunftsland",
+                "Information, Manipulation, Werbung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen sprachlichen Wissens auf den medialen Wandel im Herkunftsland",
+              "operatoren": [],
+              "empfehlungen": [
+                "Veränderungen im Sprachgebrauch durch neue Medien"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2223 @@
+{
+  "quelldatei": "148.html",
+  "schulart": "Oberschule",
+  "fach": "Musik",
+  "lehrplanId": "148",
+  "fassung": "2004/2009/2019",
+  "abschnitte": [
+    {
+      "klassenstufe": "5",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erwerben musikpraktischer Fertigkeiten und selbstbestimmtes Umgehen mit Musik",
+          "beschreibung": [
+            "Die Schüler erwerben ein vielfältiges Liedrepertoire und singen eine Auswahl an Liedern auswendig. Sie singen stimmphysiologisch richtig und melodisch genau. Sie festigen grundlegende Gestaltungsmittel. Die Schüler entwickeln ihre Spielfertigkeit auf Melodie- und Rhythmusinstrumenten weiter. Sie können einfache Rhythmen mit Körper- und Perkussionsinstrumenten umsetzen. Bei der Ausführung verschiedener Tänze wiederholen und festigen sie ihr Repertoire an Bewegungsbausteinen und tänzerischen Elementen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Auseinandersetzen mit Musik und musikbezogenen Sachverhalten",
+          "beschreibung": [
+            "Die Schüler entdecken Musik verschiedener Zeiten. Sie sind in der Lage, Musik alltagssprachlich und mit grundlegenden Fachbegriffen zu beschreiben sowie sich über eigenes Musikerleben und die Musik in den Medien zu äußern. Sie setzen Musik in Tanz sowie Bild, Sprache oder Szene um."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Musikalisch Sprechen",
+          "lernziele": [
+            {
+              "text": "Musizieren mit der Stimme",
+              "operatoren": [],
+              "empfehlungen": [
+                "Aufgreifen der Erfahrungen aus der GS"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "stimmphysiologisch richtiges und melodisch genaues Singen",
+                  "empfehlungen": [
+                    "Atmung, Körperhaltung, Stimmsitz"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "einstimmiger und einfacher mehrstimmiger Gesang",
+                  "empfehlungen": [
+                    "Live-Arrangements"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Solo, Gruppen- und Klassengesang",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "vielfältiges Liedrepertoire",
+                  "empfehlungen": [
+                    "Jahreszeitenlieder, Tanzlieder, Lieder zu besonderen Anlässen",
+                    "Lieder aus Herkunftsländern der Schüler, deren Herkunftssprache nicht oder nicht ausschließlich Deutsch ist, einbeziehen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Musizieren mit Melodie- und Rhythmusinstrumenten nach Gehör und Notation",
+              "operatoren": [],
+              "empfehlungen": [
+                "Aufgreifen der Erfahrungen aus der GS",
+                "Hörfähigkeiten entwickeln Übetechniken"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "einfache Stücke aus Vergangenheit und Gegenwart",
+                  "empfehlungen": [
+                    "Klassenmusizieren",
+                    "Band-, Keyboard-, Streicher-, Percussion-, Bläserklassen",
+                    "praxisbezogene Instrumentenkunde, Instrumentalisten einbeziehen",
+                    "Halbe-, Viertel- und Achtelnotenwerte und - pausen",
+                    "Nutzen von Softwareapplikationen zum Lernen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Liedbegleitung mit Begleitpattern",
+                  "empfehlungen": [
+                    "Rhythmus-, Körper- und Melodieinstrumente",
+                    "Beat, Backbeat, Son-Clave",
+                    "Begleitung mit Harmoniegrundtönen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Liedbegleitung mit Begleitpattern",
+                  "empfehlungen": [
+                    "Rhythmus-, Körper- und Melodieinstrumente",
+                    "Beat, Backbeat, Son-Clave",
+                    "Begleitung mit Harmoniegrundtönen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "einfache Improvisationen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "ästhetisches Empfinden"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in das Musizieren mit dem Computer und mobilen digitalen Endgeräten",
+              "operatoren": [],
+              "empfehlungen": [
+                "geeignete Notations- und Audioprogramme"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen von Tanz- und Bewegungsbausteinen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bewegungsimprovisation",
+                  "empfehlungen": [
+                    "Bewegungsbausteine aus der GS verwenden"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Widerspieglung tänzerischer Strukturen im Tanz",
+                  "empfehlungen": [
+                    "verschiedene Figuren und Fassungen"
+                  ],
+                  "verweise": [
+                    "SPO, LB Gymnastik, Aerobic, Tanz"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "einfache Tänze aus Vergangenheit und Gegenwart",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen grundlegender Gestaltungsmittel bei der Darbietung von Liedern und Musikstücken",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gebrauch von Fachbegriffen fördern"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Tempo, Dynamik, Artikulation",
+                  "empfehlungen": [
+                    "Piano, Mezzoforte, Forte Crescendo, Decrescendo",
+                    "Legato, Staccato"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "klassische und populäre Phrasierung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Körpersprache",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Beziehungen von Musik zu anderen Künsten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "DE, Kl. 5, LB 6",
+                "KU, Kl. 5, LB 1",
+                "KU, Kl. 5, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Bild",
+                  "empfehlungen": [
+                    "Musiktheater, Musik und Programm"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sprache",
+                  "empfehlungen": [
+                    "Vertonung von Texten, Szenen mit Musik und Geräuschen unterlegen, Bilder und Musik"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Szene",
+                  "empfehlungen": [
+                    "Nutzen des Computers und mobiler digitaler Endgeräte"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Kulturell Leben",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Besonderheiten und Vielfalt der Musik",
+              "operatoren": [],
+              "empfehlungen": [
+                "Besuch einer Inszenierung, Schülerkonzert"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "verschiedene Regionen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "verschiedene Zeiten",
+                  "empfehlungen": [
+                    "Mittelalter, Barock, klassische Periode",
+                    "Wirkungen erfahren",
+                    "Reise aus der Gegenwart in die Vergangenheit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "verschiedene Aufführungsmöglichkeiten",
+                  "empfehlungen": [
+                    "Musiktheater, Kirche, mobile Bühne, Konzertraum, Musik in den Massenmedien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "verschiedene Ensembleformen",
+                  "empfehlungen": [
+                    "Chor, Orchester, Band",
+                    "Stimm- und Instrumentengruppen"
+                  ],
+                  "verweise": [
+                    "KU, Kl. 5, LB 3"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in rechtliche Grundlagen im Umgang mit Musik",
+              "operatoren": [],
+              "empfehlungen": [
+                "Umgang mit Streaming-Diensten, Musik- und Videoplattformen",
+                "Bedeutung von Urheberrecht und Datenschutz"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen formbildender Prinzipien",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wiederholung",
+                  "empfehlungen": [
+                    "Echo, Ruf-Antwort, Imitation, Strophe-Refrain"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Kontrast, Veränderung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen von Musik",
+              "operatoren": [],
+              "empfehlungen": [
+                "erlebnisbezogenes Sprechen über Musik",
+                "Aufgreifen der Erfahrungen aus der GS"
+              ],
+              "verweise": [
+                "DE, Kl. 5, LB 5",
+                "DE, Kl. 5, LB 6"
+              ],
+              "unterziele": [
+                {
+                  "text": "Bedeutung im Leben der Schüler, der Familie, des Freundeskreises",
+                  "empfehlungen": [
+                    "Auswahlkriterien für Konsumtion, Reproduktion, Produktion",
+                    "Funktionen von Musik",
+                    "Klassenhitparade, Lieblingssong singen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Musikalisches Programm",
+          "lernziele": [
+            {
+              "text": "Gestalten eines Programms oder Programmteils",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lieder, Tänze, Klanggeschichten, Instrumentalstücke, Spielszenen verschiedener Kulturen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Musik und Humor",
+          "lernziele": [
+            {
+              "text": "Kennen eines Zusammenhangs von Musik und Humor",
+              "operatoren": [],
+              "empfehlungen": [
+                "witzige Lieder singen und erfinden, Humor in der Musik erkennen, szenische Umsetzung, Klanggeschichten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Musik mit dem Computer und mobilen digitalen Endgeräten",
+          "lernziele": [
+            {
+              "text": "Kennen der Möglichkeiten des Computers und mobiler digitaler Endgeräte zur Gestaltung von Musikstücken",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bilder, Bildfolgen und Szenen mit Musik und Geräuschen unterlegen",
+                "Texte vertonen"
+              ],
+              "verweise": [
+                "LB 1",
+                "KU, Kl. 5, LB 1",
+                "KU, Kl. 5, LB 3"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Aktuelle musikalische Entwicklungen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in aktuelle musikalische Entwicklungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Musikstile, Medienereignisse, Jahrestage, Trends",
+                "Aufgreifen von Schülerinteressen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "6",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erwerben musikpraktischer Fertigkeiten und selbstbestimmtes Umgehen mit Musik",
+          "beschreibung": [
+            "Die Schüler erweitern ihr vielfältiges Liedrepertoire und singen eine Auswahl an Liedern auswendig. Sie können ihre Gesangsstimme vielfältig einsetzen, erweitern ihren Vorrat an Gestaltungsmitteln und nutzen diesen zunehmend selbstständig. Die Schüler festigen ihre Spielfertigkeit auf Melodie- und Rhythmusinstrumenten. Sie können einfache und kombinierte Rhythmen mit Körper- und Perkussionsinstrumenten umsetzen, melodisch-rhythmische Stimmen auf Instrumenten spielen und einfache Instrumentalarrangements musizieren. Beim Tanz nach einfachen Choreografien erweitern die Schüler ihr Repertoire an Bewegungsbausteinen und tänzerischen Elementen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Auseinandersetzen mit Musik und musikbezogenen Sachverhalten",
+          "beschreibung": [
+            "Die Schüler untersuchen Musik verschiedener Zeiten. Sie sind in der Lage, Musik und ihre Wirkung zu beschreiben sowie sich über eigenes Musikerleben und die Darstellung von Musik in den Medien zu äußern. Sie setzen Musik tänzerisch, szenisch oder bildhaft um und können außermusikalische Ereignisse verklanglichen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Musikalisch Sprechen",
+          "lernziele": [
+            {
+              "text": "Musizieren mit der Stimme",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "bewusster Gebrauch der Sing- und Sprechstimme",
+                  "empfehlungen": [
+                    "Umgang mit der Stimme während des Stimmwechsels, Bauchatmung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "einstimmiger Gesang und einfacher mehrstimmiger Gesang",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Solo-, Gruppen- und Klassengesang",
+                  "empfehlungen": [
+                    "homogener Klassengesang"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "vielfältiges Liedgut",
+                  "empfehlungen": [
+                    "Volkslieder, geistliche Lieder, Spirituals, populäres Liedgut",
+                    "Lieder der Herkunftsländer",
+                    "Liedbegleitung auch durch Schüler"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Musizieren mit Melodie- und Rhythmusinstrumenten nach Gehör und Notation",
+              "operatoren": [],
+              "empfehlungen": [
+                "insbesondere aufeinander hören, die Leistung anderer werten und achten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "einfache Stücke aus Vergangenheit und Gegenwart",
+                  "empfehlungen": [
+                    "Fortführung des Klassenmusizierens aus Klasse 5",
+                    "Übetechniken",
+                    "Nutzen von Softwareapplikationen zum Lernen"
+                  ],
+                  "verweise": [
+                    "KU, Kl. 6, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Liedbegleitung mit Pattern",
+                  "empfehlungen": [
+                    "geeignete Notationsmöglichkeiten,"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "rhythmisch und harmonisch",
+                      "empfehlungen": [
+                        "Beat und Backbeat, Rumba-Clave"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Lied-/Songstruktur",
+                      "empfehlungen": [
+                        "Intro, Vers, Chorus, Bridge"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Leadsheet",
+                      "empfehlungen": [
+                        "Akkordsymbole"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "einfache Improvisation von melodischen und rhythmischen Motiven",
+                  "empfehlungen": [
+                    "Frage – Antwort, Live-Arrangement"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in das Musizieren mit dem Computer und mobilen digitalen Endgeräten",
+              "operatoren": [],
+              "empfehlungen": [
+                "geeignete Notations- und Audioprogramme"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden von Gestaltungsmitteln bei der Darbietung von Liedern und Musikstücken",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wort – Ton – Beziehung",
+                "Gebrauch von Fachbegriffen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Tempo, Dynamik, Artikulation",
+                  "empfehlungen": [
+                    "Accelerando, Ritardando"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "klassische und populäre Phrasierung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Körpersprache",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Tanz- und Bewegungsbausteinen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausdrucks-, Jazz,-, Pop-, Gesellschafts-, Volkstanz"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bewegungsimprovisation",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "KU, Kl. 6, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Widerspieglung musikalischer Strukturen im Tanz",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "SPO, LB Gymnastik/Aerobic/Tanz",
+                    "SPO, LB Fitness"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "einfache Choreografien",
+                  "empfehlungen": [
+                    "Binnendifferenzierung, Gruppenarbeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Kulturell Leben",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Besonderheiten und Vielfalt der Musik",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "deutschsprachiger Raum und europäische Nachbarn",
+                  "empfehlungen": [
+                    "L. v. Beethoven, E. Grieg, M. Mussorgski, B. Smetana, C. Saint-Saëns, M. Theodorakis",
+                    "Ausdruckscharakter und Gestaltungsmittel von Instrumentalmusik, Vokalmusik, Musiktheater und populärer Musik"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Funktionen und Wirkung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Besonderheiten des Musiklebens im eigenen Wohnort/in der eigenen Region",
+              "operatoren": [],
+              "empfehlungen": [
+                "projektorientiertes Arbeiten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vielschichtigkeit erfassen",
+                  "empfehlungen": [
+                    "Musizierstätten, Radio- und Fernsehsender, Vereine, Musik- und Tanzschulen, Klangkörper, Musikmarkt",
+                    "verschiedene digitale und traditionelle Informationsquellen nutzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen von Musik",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "musikalische Darbietungen nach vorgegebenen Kriterien einschätzen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in rechtliche Grundlagen im Umgang mit Musik",
+              "operatoren": [],
+              "empfehlungen": [
+                "Umgang mit Streaming-Diensten, Musik- und Videoplattformen",
+                "Bedeutung von Urheberrecht und Datenschutz"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Musiktraditionen eines Landes oder einer Kultur",
+          "lernziele": [
+            {
+              "text": "Musizieren von Liedern und Musikstücken eines Landes oder einer Kultur",
+              "operatoren": [],
+              "empfehlungen": [
+                "Musizieren von heute – gestern, nationales Kolorit und Verknüpfungen zu Musikstücken",
+                "Musik der Herkunftsländer der Schüler, deren Herkunftssprache nicht oder nicht ausschließlich Deutsch ist, einbeziehen und Musikstücken eines Landes oder einer Kultur"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Schreiben von Liedtexten",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Schreiben von Liedtexten",
+              "operatoren": [],
+              "empfehlungen": [
+                "in Zusammenarbeit mit DE",
+                "Liedtexte auf bekannte Melodien"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Eine Klangcollage der Heimatstadt/-region",
+          "lernziele": [
+            {
+              "text": "Gestalten einer Klangcollage der Heimatstadt/-region",
+              "operatoren": [],
+              "empfehlungen": [
+                "musikalischer Stadtrundgang",
+                "akustische und audiovisuelle Speichermöglichkeiten einbeziehen",
+                "Nutzen des Computers und mobiler digitaler Endgeräte"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Aktuelle musikalische Entwicklungen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in aktuelle musikalische Entwicklungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Musikstile, Medienereignisse, Jahrestage, Trends",
+                "Aufgreifen von Schülerinteressen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "7",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erwerben musikpraktischer Fertigkeiten und selbstbestimmtes Umgehen mit Musik",
+          "beschreibung": [
+            "Die Schüler eignen sich ein vielfältiges vokales Repertoire an und singen eine Auswahl an Liedern auswendig. Sie setzen ihre Stimme bewusst für die Gestaltung von ein- und mehrstimmigen Liedern ein. Sie können Rhythmen und einfache Melodien im Klassenverband, in der Gruppe und allein musizieren und erfinden. Gestaltungsaufgaben setzen sie zunehmend selbstständig um. Die Schüler nutzen und erweitern ihr Repertoire an Bewegungsbausteinen und tänzerischen Elementen zur eigenen Tanzgestaltung."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Auseinandersetzen mit Musik und musikbezogenen Sachverhalten",
+          "beschreibung": [
+            "Die Schüler können Musik nach ausgewählten historischen, kulturellen und formalen Gesichtspunkten unterscheiden. Sie beschreiben Musik sowie ihre Funktion und Wirkung und sind in der Lage, unterschiedliche Medien zu nutzen. Sie können inhaltliche Aspekte von Musik in Sprache, Bild und Bewegung umsetzen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Musikalisch Sprechen",
+          "lernziele": [
+            {
+              "text": "Musizieren mit der Stimme",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gestaltungsmittel festigen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "vielfältiges Repertoire",
+                  "empfehlungen": [
+                    "populäres Liedgut"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "einstimmiger und mehrstimmiger Gesang",
+                  "empfehlungen": [
+                    "verschiedene Präsentationsformen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "bewusster Gebrauch der Sing- und Sprechstimme",
+                  "empfehlungen": [
+                    "behutsamer Umgang mit der Stimme",
+                    "Improvisation"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bewusstsein für individuelle Stärken und Schwächen"
+              ]
+            },
+            {
+              "text": "Musizieren mit Melodie- und Rhythmusinstrumenten nach Gehör und Notation",
+              "operatoren": [],
+              "empfehlungen": [
+                "aktuelle und historische Vielfalt, Gestaltungsmittel festigen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Stücke aus Vergangenheit und Gegenwart",
+                  "empfehlungen": [
+                    "zunehmende Sicherheit",
+                    "Nutzen von Softwareapplikationen zum Lernen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ensemblespiel",
+                  "empfehlungen": [
+                    "Oktavraum"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "selbstständiges Üben",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "eine Stimme im Ensemble",
+                      "empfehlungen": [
+                        "punktierte Viertel- und Achtelnoten"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Liedbegleitung mit Pattern",
+                  "empfehlungen": [
+                    "ternäre und binäre Rhythmen, Bossa-Clave"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "rhythmisch und harmonisch",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "einfache Begleitfiguren erfinden",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Komponieren und Improvisieren",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Beantworten von melodischen und rhythmischen Motiven",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "eigene Grooves",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "situationsbezogenes Improvisieren",
+                      "empfehlungen": [
+                        "Grooveschichtung"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ],
+                  "verweiseKompetenz": [
+                    "ästhetisches Empfinden"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Musizieren mit dem Computer und mobilen digitalen Endgeräten",
+              "operatoren": [],
+              "empfehlungen": [
+                "geeignete Notations- und Audioprogramme"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen stilistischer Besonderheiten von Musik verschiedener Zeiten auf Instrumentalstücke und Lieder",
+              "operatoren": [],
+              "empfehlungen": [
+                "akustische/elektronische Instrumente, Stimme, Computer und mobile digitale Endgeräte",
+                "17. – 19. Jahrhundert, Vorformen des Jazz"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Gestaltungsmittel festigen",
+                  "empfehlungen": [
+                    "Tempo, Dynamik, Artikulation"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "motivisch-thematische Arbeit",
+                  "empfehlungen": [
+                    "Motiv- und Themenkontraste, Echoprinzip, call and response"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Anwenden von Möglichkeiten Musik und andere Künste unter inhaltlichen Aspekten in Beziehung zu bringen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Idee, Gedanke, Stimmung, Handlung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bild",
+                  "empfehlungen": [
+                    "Musiktheater, Filmmusik, Musik in der Werbung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sprache",
+                  "empfehlungen": [
+                    "Szenisches Spiel, Vertonung von Texten,"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Szene",
+                  "empfehlungen": [
+                    "Szenen mit Musik und Geräuschen unterlegen, Bilder und Musik",
+                    "Nutzen des Computers und mobiler digitaler Endgeräte"
+                  ],
+                  "verweise": [
+                    "DE HS, Kl. 7, LB 6",
+                    "DE RS, Kl. 7, LB 6",
+                    "RE/k, Kl. 7, LB 2"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Tanzbausteinen auf die eigene Tanzgestaltung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bewegungsimprovisation",
+                  "empfehlungen": [
+                    "vorgegebene und eigene Bewegungsmuster kombinieren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Tanzbausteine weiterentwickeln",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "eigene Choreografien entwickeln",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "SPO, LB Gymnastik/Aerobic/Tanz"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Kulturell Leben",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Besonderheiten und Vielfalt der Musik",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "außereuropäische Sprachräume und Kulturkreise",
+              "operatoren": [],
+              "empfehlungen": [
+                "Fremdes und Vertrautes",
+                "Motive und Themen",
+                "Funktionen von Musik",
+                "in Zusammenarbeit mit ETH"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Schaffensbedingungen von Musikern / Komponisten",
+              "operatoren": [],
+              "empfehlungen": [
+                "in Zusammenarbeit mit GE"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "historischer Wandel",
+                  "empfehlungen": [
+                    "Hof-/ Kirchenmusiker im 17./18. Jahrhundert: H. Schütz , J. S. Bach",
+                    "freischaffend: L. v. Beethoven, F. Schubert",
+                    "Virtuosentum: F. Chopin, C. Schumann",
+                    "Starkult gestern und heute",
+                    "Bedeutung der Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Selbstverwirklichung und Zeitgeist",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Mehrperspektivität"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Kennen von rechtlichen Grundlagen im Umgang mit Musik im Internet",
+              "operatoren": [],
+              "empfehlungen": [
+                "Umgang mit Streaming-Diensten, Musik- und Videoplattformen",
+                "Bedeutung von Urheberrecht und Datenschutz"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Erstellung eines Hörspiels oder einer Videovertonung",
+          "lernziele": [
+            {
+              "text": "Anwenden musikalischer Fertigkeiten bei der Erstellung eines Hörspiels oder einer Videovertonung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Nutzen des Computers und mobiler digitaler Endgeräte",
+                "in Zusammenarbeit mit EN"
+              ],
+              "verweise": [
+                "DE, Kl. 7, LBW 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Stars und Sternchen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Wirkmechanismen der Musikindustrie",
+              "operatoren": [],
+              "empfehlungen": [
+                "Castingshows, Starphänomen",
+                "Diskussion von Beurteilungskriterien"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vermarktungsstrategien",
+                  "empfehlungen": [
+                    "Merchandising"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umgang mit Persönlichkeitsrechten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Das Phänomen Lärm",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Phänomen Lärm",
+              "operatoren": [],
+              "empfehlungen": [
+                "Recherche in traditionellen und digitalen Medien, Studien",
+                "in Zusammenarbeit mit PH"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lärmquellen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lärmbelästigung und Gesundheitsschäden",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Aktuelle musikalische Entwicklungen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in aktuelle musikalische Entwicklungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Musikvideo: Story, Rollenverständnis",
+                "Musikstile, Medienereignisse, Jahrestage, Trends",
+                "Aufgreifen von Schülerinteressen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "8",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erwerben musikpraktischer Fertigkeiten und selbstbestimmtes Umgehen mit Musik",
+          "beschreibung": [
+            "Die Schüler erweitern ihr vielfältiges vokales Repertoire und singen eine Auswahl an Liedern auswendig. Sie setzen ihre Stimme bewusst für die kreative Gestaltung von ein- und mehrstimmigen Liedern ein. Sie können Rhythmen und einfache Melodien im Klassenverband, in der Gruppe und allein musizieren, erfinden und in Arrangements einfügen. Gestaltungs- und Improvisationsaufgaben setzen sie zunehmend selbstständig um. Die Schüler tanzen nach eigenen und vorgegebenen Choreografien zu Musik unterschiedlicher Zeiten."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Auseinandersetzen mit Musik und musikbezogenen Sachverhalten",
+          "beschreibung": [
+            "Die Schüler können Musik nach historischen, kulturellen und formalen Gesichtspunkten unterscheiden. Sie nehmen zu Musik und musikbezogenen Sachverhalten Stellung und sind in der Lage, unterschiedliche Medien kreativ zu nutzen. Sie können inhaltliche Aspekte von Musik wechselseitig in Sprache, Bild und Bewegung umsetzen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Musikalisch Sprechen",
+          "lernziele": [
+            {
+              "text": "Musizieren mit der Stimme",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gestaltungsmittel festigen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "bewusster Gebrauch der Sing- und Sprechstimme",
+                  "empfehlungen": [
+                    "behutsamer Umgang mit der Stimme",
+                    "Improvisation"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "einstimmiger und mehrstimmiger Gesang",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "verschiedene Präsentationsformen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "vielfältiges Repertoire nationales und internationales Liedgut",
+                  "empfehlungen": [
+                    "Musicalsongs, Lieder von Liedermachern",
+                    "Volkslied, Mundartenlied, populäres Lied"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bewusstsein für individuelle Stärken und Schwächen"
+              ]
+            },
+            {
+              "text": "Musizieren mit Melodie- und Rhythmusinstrumenten nach Gehör und Notation",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Stücke aus Vergangenheit und Gegenwart",
+                  "empfehlungen": [
+                    "Gestaltungsmittel festigen"
+                  ],
+                  "verweise": [
+                    "KU, Kl. 8, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ensemblespiel",
+                  "empfehlungen": [
+                    "Arrangement, Live-Arrangement"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Liedbegleitung mit Pattern",
+                  "empfehlungen": [
+                    "stiltypisch, Leadsheet"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Improvisation",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "melodische und rhythmische Motive fortspinnen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "auf der Basis eines Harmoniemodells",
+                      "empfehlungen": [
+                        "Bluesschema",
+                        "Nutzen von Softwareapplikationen zum Lernen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Musizieren mit dem Computer und mobilen digitalen Endgeräten",
+              "operatoren": [],
+              "empfehlungen": [
+                "geeignete Notations- und Audioprogramme"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen stilistischer Besonderheiten von Musik verschiedener Zeiten auf Instrumentalarrangements und Lieder",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Gestaltungsmittel festigen",
+                  "empfehlungen": [
+                    "Tempo, Dynamik, Artikulation"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Tonmalerei oder Klangflächen",
+                  "empfehlungen": [
+                    "auch mit dem Computer und mobilen digitalen Endgeräten",
+                    "impressionistischer Stil: C. Debussy"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden von Möglichkeiten Musik und andere Künste in Beziehung zu bringen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Idee, Gedanke, Stimmung, Handlung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Gedicht vertonen oder Bild/Bewegung verklanglichen",
+                  "empfehlungen": [
+                    "in Zusammenarbeit mit DE und KU"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "wechselseitige Beziehungen im Musiktheater erschließen",
+                  "empfehlungen": [
+                    "Musiktheaterformen: Oper, Musical",
+                    "Musiktheaterbesuch vorbereiten und durchführen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen der Ausführung einfacher Choreografien",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "ausdruckstänzerische Elemente",
+                  "empfehlungen": [
+                    "Improvisation"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Tanzbausteine weiterentwickeln",
+                  "empfehlungen": [
+                    "Beispiel aus Welttanzprogramm"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "eigene Choreografien entwickeln",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "SPO, LB Gymnastik/Aerobic, Tanz",
+                    "KU, Kl. 8, LB 3"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Kulturell Leben",
+          "lernziele": [
+            {
+              "text": "Kennen von Besonderheiten und Vielfalt der Musik",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lieder, Tänze, Mitspielsätze, Hörbeispiele"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Musik verschiedener Lebensbereiche",
+                  "empfehlungen": [
+                    "Familie, Arbeit, Kirche, Staat",
+                    "Funktionen von Musik, Beeinflussung durch Musik",
+                    "Worksong, Choral, Hymne",
+                    "historisches Umfeld erkunden",
+                    "in Zusammenarbeit mit ETH, RE/k"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                },
+                {
+                  "text": "ausgewählte Gattungen/Formen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Musik aus der Zeit um den Ersten Weltkrieg",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "GE, Kl. 8, LB 1",
+                "KU, Kl. 8, LB 1",
+                "DE HS, Kl. 8, LB 6",
+                "DE RS, Kl. 8, LB 6"
+              ],
+              "unterziele": [
+                {
+                  "text": "überfachliches Epochenverständnis",
+                  "empfehlungen": [
+                    "Problematik des Epochenbegriffs in der Musik",
+                    "in Zusammenarbeit mit den Fächern DE, GE, KU",
+                    "exemplarische Erarbeitung, Projekt"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Mehrperspektivität"
+                  ]
+                },
+                {
+                  "text": "stilistische Besonderheiten der Musik dieser Zeit",
+                  "empfehlungen": [
+                    "Expressionismus Experimentieren mit Tönen und Klängen: Zwölftonmusik, Montage, Collage, Cluster",
+                    "I. Strawinsky, C. Yves, E. Satie, A. Schönberg",
+                    "Nutzen des Computers und mobiler digitaler Endgeräte, akustische Instrumente, elektronische Instrumente, Stimme"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedeutung dieser Musik im Alltag der Menschen",
+                  "empfehlungen": [
+                    "Tanzmusik, Schlager, Stile des Jazz"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Medienbeiträge produzieren",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Produktion eines Medienbeitrages",
+              "operatoren": [],
+              "empfehlungen": [
+                "akustische Beiträge, Podcast, Erklärvideo"
+              ],
+              "verweise": [
+                "INF, Kl. 8, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Mein Geschmack - Dein Geschmack",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu individuellen, musikalischen Vorlieben",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "EN RS, Kl. 7/8, LB Me and others"
+              ],
+              "unterziele": [
+                {
+                  "text": "Musik",
+                  "empfehlungen": [
+                    "Beeinflussung durch Musik",
+                    "Sub-, Randkulturen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Liedtexte",
+                  "empfehlungen": [
+                    "Outfit und Präsentation in der Öffentlichkeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung",
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Szenische Interpretation",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die szenische Interpretation eines Musiktheaterausschnittes",
+              "operatoren": [],
+              "empfehlungen": [
+                "praktische Tätigkeit"
+              ],
+              "verweise": [
+                "DE HS, Kl. 8, LB 6",
+                "DE RS, Kl. 8, LB 6",
+                "KU, Kl. 8, LB 3"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Musik in der Werbung",
+          "lernziele": [
+            {
+              "text": "Kennen der physischen und psychischen Wirkungsweisen von Musik",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kaufhausmusik, Musik in Werbespots"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "9",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erwerben musikpraktischer Fertigkeiten und selbstbestimmtes Umgehen mit Musik",
+          "beschreibung": [
+            "Die Schüler erwerben ein aktives und abwechslungsreiches vokales Repertoire und singen eine Auswahl an Liedern auswendig. Sie sind in der Lage, sicher zu intonieren, zu artikulieren und stimmliche Gestaltungsmöglichkeiten gezielt einzusetzen. Sie können ihr Musizieren in der Klasse, in der Gruppe und allein planen, gestalten und präsentieren. Tänze können die Schüler genre- und zeitgerecht umsetzen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Auseinandersetzen mit Musik und musikbezogenen Sachverhalten",
+          "beschreibung": [
+            "Die Schüler können differenziert zu Musik und musikbezogenen Sachverhalten unter historischen, funktionalen, subjektiven und ästhetischen Gesichtspunkten Stellung nehmen. Sie präsentieren eigene Medienbeiträge in Hinblick auf eine sachgerechte, kritische und kreative Nutzung. Die Schüler können Beziehungen zwischen Musik und anderen Künsten erkennen, bewerten und für die eigene künstlerische Praxis nutzbar machen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Musikalisch Sprechen",
+          "lernziele": [
+            {
+              "text": "Musizieren mit Stimme und Instrumenten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "vielfältiges deutsches und internationales Liedgut",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "ein- und mehrstimmiger Gesang",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ensemblespiel",
+                  "empfehlungen": [
+                    "Liedbegleitung, Arrangement"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Komponieren und Improvisieren",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "eigene Beiträge präsentieren",
+                  "empfehlungen": [
+                    "Planen, Organisieren, Durchführen und Beurteilen musikalischer Aktionen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gestaltungsmittel in die Interpretation einbeziehen",
+                  "empfehlungen": [
+                    "Solo, Partner, Gruppe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Gestalten eines Beitrags zur Verdeutlichung von Beziehungen zwischen Musik und anderen Künsten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Arbeit in Kleingruppen oder Partnerarbeit"
+              ],
+              "verweise": [
+                "DE, Kl. 9, LBW 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "musikkünstlerische Darstellung in Verbindung mit Literatur oder Malerei oder darstellender Kunst",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "KU, Kl. 9, LB 3",
+                "DE HS, Kl. 9, LB 5",
+                "DE RS, Kl. 9, LB 5"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden von Möglichkeiten der Tanzgestaltung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "ausdruckstänzerische Elemente",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "SPO, LB Gymnastik/Aerobic/Tanz"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bewegungsimprovisation",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "eigene Choreografie erstellen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Musizieren mit dem Computer und mobilen digitalen Endgeräten",
+              "operatoren": [],
+              "empfehlungen": [
+                "geeignete Notations- und Audioprogramme"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Kulturell Leben",
+          "lernziele": [
+            {
+              "text": "Kennen von Besonderheiten und Vielfalt der Musik",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lieder, Tänze, Mitspielsätze, Hörbeispiele"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "musikhistorischer Überblick",
+                  "empfehlungen": [
+                    "bedeutende Komponisten des 17. – 20. Jahrhunderts",
+                    "Pop- und Rockmusik",
+                    "überfachliches Epochenverständnis"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zeittypische Stilelemente",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Kompetenzen im Umgang mit digitalen Medien auf die Erstellung eines medialen Produkts",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bezug zu Themen des Lernbereichs",
+                "Präsentation, Film- oder Audiobeitrag, Erklärvideo",
+                "Rezension, Interview"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Im Studio",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Arbeit einer Funk-/Fernsehanstalt oder eines Tonstudios",
+              "operatoren": [],
+              "empfehlungen": [
+                "Stippvisite, Interview",
+                "Gestalten eines eigenen Produkts"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Klanglabor",
+          "lernziele": [
+            {
+              "text": "Übertragen von Erfahrungen und Fertigkeiten im Musizieren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Collage"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Experimentieren mit Klängen",
+                  "empfehlungen": [
+                    "stil-/gattungsfrei oder -gebunden, Jahreszeiten, Stimmungen, Gefühle, Gedanken"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "„Klanglabor“",
+                  "empfehlungen": [
+                    "Nutzung des Computers und mobiler digitaler Endgeräte zur Produktion und Dokumentation"
+                  ],
+                  "verweise": [
+                    "KU, Kl. 9, LB 3"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Lieder, die provozieren",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu Liedern mit provozierenden Inhalten aus Geschichte und Gegenwart",
+              "operatoren": [],
+              "empfehlungen": [
+                "Auseinandersetzung mit Liedtexten und musikalischen Gestaltungsmitteln"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Aktuelle musikalische Entwicklungen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in aktuelle musikalische Entwicklungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einfluss von Medien auf den eigenen Musikgeschmack",
+                "Musikstile, Medienereignisse, Jahrestage, Trends",
+                "Aufgreifen von Schülerinteressen"
+              ],
+              "verweise": [
+                "ETH, Kl. 9, LB 3"
+              ],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "10",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erwerben musikpraktischer Fertigkeiten und selbstbestimmtes Umgehen mit Musik",
+          "beschreibung": [
+            "Die Schüler erweitern ihr Repertoire um anspruchsvollere Lieder, Songs und Sprechstücke, die sie teilweise auswendig singen. Sie können Interpretationsvarianten erarbeiten und präsentieren. Die Schüler festigen ihr Musizieren in der Klasse, in der Gruppe und allein sowie ihre Kenntnisse zur Planung, Gestaltung und Präsentation. Tanzchoreografien können sie selbstständig umsetzen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Auseinandersetzen mit Musik und musikbezogenen Sachverhalten",
+          "beschreibung": [
+            "Die Schüler entwickeln Verständnis für die Bedingungen des Produktions- und Rezeptionsprozesses von Musik und können gewonnene Erkenntnisse sprachlich angemessen wiedergeben. Mediale und künstlerische Gestaltungsaufgaben bewältigen sie unter Zuhilfenahme von Kenntnissen über Beziehungen zwischen den verschiedenen Künsten."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Musikalisch Sprechen",
+          "lernziele": [
+            {
+              "text": "Musizieren mit Stimme und Instrumenten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "ein- und mehrstimmiger Gesang",
+                  "empfehlungen": [
+                    "Lied, Song, Chanson, Kunstlied"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Liedbegleitung, Improvisation, Arrangement",
+                  "empfehlungen": [
+                    "Ideen entwickeln und umsetzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Repertoirepflege: regional, national, international",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "verschiedene Interpretationen erschließen und darbieten",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "DE, Kl. 10, LB 2"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            },
+            {
+              "text": "Musizieren mit dem Computer und mobilen digitalen Endgeräten",
+              "operatoren": [],
+              "empfehlungen": [
+                "geeignete Notations- und Audioprogramme"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Gestalten eigener situationsbezogener künstlerischer Beiträge",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Singen",
+                  "empfehlungen": [
+                    "Gruppenarbeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Tanzen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Musizieren",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden von Möglichkeiten der Tanzgestaltung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Choreografie",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "SPO, LB Gymnastik/Aerobic/Tanz"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ausdruckstanz oder Tanzimprovisation",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Kulturell Leben",
+          "lernziele": [
+            {
+              "text": "Kennen von Besonderheiten und Vielfalt der Musik",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zwischen Tradition und Experiment",
+                  "empfehlungen": [
+                    "historische und gegenwärtige Werke im Kontext der Entstehung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zwischen Form und Freiheit",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Funktionen und Wirkung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Musik",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Qualität musikalischer Darbietungen",
+                  "empfehlungen": [
+                    "Aufstellen und Diskutieren von Bewertungskriterien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Darstellung von Musiker-Persönlichkeiten in verschiedenen Medien",
+                  "empfehlungen": [
+                    "Strategien zur Vermarktung von Musik",
+                    "Starkult, Zusammenhang zwischen medialer Vermittlung und Realität",
+                    "Umgang mit Persönlichkeitsrechten"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung",
+                    "Bewusstsein für individuelle Stärken und Schwächen"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Gestalten eines Medienbeitrags",
+              "operatoren": [],
+              "empfehlungen": [
+                "Film- oder Audiobeitrag"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Grundlagen von Urheberrecht und Datenschutz",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rezension, Interview",
+                "in Zusammenarbeit mit DE"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Komplexe Gestaltungsaufgabe",
+          "lernziele": [
+            {
+              "text": "Anwenden von Fertigkeiten, Kenntnissen und Erfahrungen bei der Vorbereitung, Erarbeitung, Präsentation und Dokumentation eines musikkünstlerischen Beitrags",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einzel-, Partner-, Kleingruppenarbeit",
+                "Begleitung und Hilfestellung durch den Lehrer",
+                "anlassbezogene Themen, Wahlmöglichkeiten",
+                "Nutzen des Computers und mobiler digitaler Endgeräte für Audio- und Videoaufnahmen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu Prozess und Ergebnis eines eigenen Beitrages",
+              "operatoren": [],
+              "empfehlungen": [
+                "im Forum, Erfahrungsaustausch"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Erstellung eines Arrangements",
+          "lernziele": [
+            {
+              "text": "Übertragen musizierpraktischer Fertigkeiten auf die Erstellung eines Arrangements",
+              "operatoren": [],
+              "empfehlungen": [
+                "vom Leadsheet zum Gruppenarrangement"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Musik als Medium der Beeinflussung",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu verschiedenen Beispielen aus Geschichte und Gegenwart",
+              "operatoren": [],
+              "empfehlungen": [
+                "religiöse Musik",
+                "politische Musik",
+                "meditative Musik"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Akustik",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in den Zusammenhang von Tonerzeugung und Klang",
+              "operatoren": [],
+              "empfehlungen": [
+                "in Zusammenarbeit mit PH"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Elektroakustik",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "elektronische Klangerzeuger",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Aktuelle musikalische Entwicklungen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in aktuelle musikalische Entwicklungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Musik des fortschreitenden 21. Jahrhunderts",
+                "Musikstile, Medienereignisse, Jahrestage, Trends",
+                "Aufgreifen von Schülerinteressen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

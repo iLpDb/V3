@@ -1,0 +1,1030 @@
+{
+  "quelldatei": "123.html",
+  "schulart": "Oberschule",
+  "fach": "Technik/Computer",
+  "lehrplanId": "123",
+  "fassung": "2004/2009/2019",
+  "abschnitte": [
+    {
+      "klassenstufe": "5",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erwerben technikbezogener Fähigkeiten und Fertigkeiten",
+          "beschreibung": [
+            "Die Schüler untersuchen verschiedene Werkstoffe unter technisch-funktionalem Aspekt und erkennen die Beziehung zwischen Werkstoff, notwendigen Werkzeugen und geeigneten Fertigungsverfahren. Sie entwickeln Fertigkeiten beim Analysieren von Fertigungsaufgaben, beim Planen technischer Produkte und der Realisierung der Fertigung. Die Schüler verhalten sich verantwortungsbewusst bei der Einhaltung des Arbeitsschutzes.",
+            "Die Schüler erweitern ihre Fähigkeiten im Umgang mit digitaler Technik und Softwareapplikationen. Zur Beschaffung von Informationen nutzen die Schüler einfach strukturierte Informationsquellen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Verstehen technischer Sachverhalte",
+          "beschreibung": [
+            "Die Schüler erweitern und systematisieren ihr Wissen zu Fertigungsverfahren. Sie lernen weitere Werkstoffe, deren Eigenschaften und Verwendungsmöglichkeiten im technologischen Prozess kennen. Die Schüler kennen die Schrittfolge zur Lösung technischer Probleme im Fertigungsprozess sowie den Werdegang eines Produktes von der Idee bis zur Entsorgung.",
+            "Sie lernen an Beispielen erste informatische Prinzipien sowie Begriffe kennen, die sie sachbezogen verwenden."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Bewerten von Nutzen und Qualität technischer Mittel und Verfahren",
+          "beschreibung": [
+            "Die Schüler diskutieren ökonomische und ökologische Auswirkungen ihres Handelns. Sie beurteilen den Einsatz von Technik hinsichtlich ihrer eigenen Tätigkeit und deren Auswirkungen auf das Leben der Menschen, auf die Umwelt und die Wirtschaft.",
+            "Sie werden sich der Notwendigkeit einer kritischen Betrachtung von recherchierten Informationen bewusst."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Fertigen technischer Objekte",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse zu technologischen Prozessen auf eine Fertigungsaufgabe",
+              "operatoren": [],
+              "empfehlungen": [
+                "Selbstständigkeit bei Analyse, Vorbereitung, Realisierung und Wertung fördern"
+              ],
+              "verweise": [
+                "GS, WE, Kl. 4, LB 2",
+                "WTH, Kl. 7, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Fertigungsauftrag",
+                  "empfehlungen": [
+                    "Differenzierungsmöglichkeit bei der Vorgabe des herzustellenden Gegenstandes"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Fertigungskonzeption",
+                  "empfehlungen": [
+                    "Ermitteln und Festhalten von Rahmenbedingungen (zeitlich, materiell, finanziell)",
+                    "Varianten bei der Ideenfindung, Auswahl von Werkstoffen und Fertigungsverfahren"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 5, LB 1"
+                  ],
+                  "unterziele": [
+                    {
+                      "text": "Aufwand-Nutzen-Relation",
+                      "empfehlungen": [
+                        "einfache Kostenbetrachtungen",
+                        "Globalisierung von Fertigungsprozessen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Fertigungsunterlagen",
+                      "empfehlungen": [
+                        "technische Dokumentationen nutzen: Stückliste, Arbeitsschrittfolge, Zeichnung",
+                        "Einsatz von digitalen Werkzeugen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ],
+                  "verweiseKompetenz": [
+                    "Kommunikationsfähigkeit: Einhaltung von Diskussionsregeln"
+                  ]
+                },
+                {
+                  "text": "Fertigungsvorbereitung und -ausführung",
+                  "empfehlungen": [
+                    "Einrichten des Arbeitsplatzes",
+                    "produktabhängige Erweiterung der Kenntnisse zum Gebrauch von Fertigungsverfahren und Werkzeugen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Messen, Prüfen und Anreißen mit Bezugskante",
+                      "empfehlungen": [
+                        "Maßbezugssystem"
+                      ],
+                      "verweise": [
+                        "MA, Kl. 5, LB 2"
+                      ],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Maschineneinsatz",
+                      "empfehlungen": [
+                        "Akkuschrauber, Dekupiersäge, Nähmaschine, Tischbohrmaschine",
+                        "Einhaltung der Arbeitsschutzbestimmungen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                },
+                {
+                  "text": "Auswertung",
+                  "empfehlungen": [
+                    "Funktionsfähigkeit, Sicherheit, Qualität"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Selbstbewertung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Bewusstsein für individuelle Stärken und Schwächen"
+                      ]
+                    },
+                    {
+                      "text": "Ressourcennutzung unter Beachtung von Aspekten einer nachhaltigen Entwicklung",
+                      "empfehlungen": [
+                        "Abfallproblematik, Recycling",
+                        "Schutz natürlicher Ressourcen",
+                        "ökologische Urteilsfähigkeit"
+                      ],
+                      "verweise": [],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Bildung für nachhaltige Entwicklung"
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz: Schrittfolge im Fertigungsprozess"
+              ]
+            },
+            {
+              "text": "Kennen des technischen Experiments zur Untersuchung von Werkstoffen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Fragestellung, Hypothesenbildung, Planung der Versuchsanordnung, Durchführung, Auswertung"
+              ],
+              "verweise": [
+                "GS, WE, Kl. 4, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Werkstoffeigenschaften",
+                  "empfehlungen": [
+                    "Urformbarkeit, Umformbarkeit, Trennbarkeit von Metallen, Nichtmetallen, Verbundwerkstoffen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verwendung von Werkstoffen in Abhängigkeit von ihrem Einsatzzweck",
+                  "empfehlungen": [
+                    "Artefakte aus der Erlebniswelt der Schüler nutzen",
+                    "interessendifferenzierende Gruppenarbeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz: Schrittfolge beim Experimentieren"
+              ]
+            },
+            {
+              "text": "Übertragen von Kenntnissen über den Zusammenhang von Werkstoff-Werkzeug-Fertigungsverfahren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Produktanalyse zur Darstellung dieses Verhältnisses"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Herstellung einfacher Werkstücke nach Planungsvorgaben und unter Verwendung bekannter bzw. neuer Fertigungsverfahren",
+                  "empfehlungen": [
+                    "Schutzbacken: Kunststoff-Abkantschiene- Abkanten (Umformen)",
+                    "Zinnfigur: Metall – Kokille – Gießen (Urformen)",
+                    "Kissenhülle: Textilien – Nadel – Nähen (Fügen)",
+                    "Leuchter: Holz – Bohrer – Bohren (Trennen)"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einordnung in die Hauptgruppen",
+                  "empfehlungen": [
+                    "allgemeine Merkmale der Hauptgruppen, vgl. DIN 8580"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die computergestützte Fertigung im Vergleich zum eigenen Herstellungsprozess",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bedeutung von informationsverarbeitenden Systeme im Rahmen handwerklicher und industrieller Fertigung",
+                "regionale Gegebenheiten nutzen",
+                "Globalisierung von Fertigungsprozessen",
+                "Erkundung zu Technik und Technologien gestern und heute"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beurteilen von Werkzeugen, Geräten und Maschinen für den Fertigungsprozess",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Arbeitsmitteleinsatz bei der eigenen Fertigung",
+                  "empfehlungen": [
+                    "Arbeitserleichterung, Zeiteinsparung, Zweck-Mittel-Beziehung, Sicherheits- und Arbeitsschutzvorschriften"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erkundungen zu Technik und Technologien gestern und heute",
+                  "empfehlungen": [
+                    "Chancen und Gefahren des technisch/technologischen Fortschritts",
+                    "interessendifferenzierende Aufgabenstellungen"
+                  ],
+                  "verweise": [
+                    "GE, Kl. 5, LB 2"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung: individuelle Wert- und Normenvorstellungen"
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Vermeidung und Entsorgung von Abfall- und Wertstoffen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bezug zu aktuellen Aspekten einer nachhaltigen Entwicklung",
+                "Bezug zu eigenen Fertigungsprozessen",
+                "Ressourcennutzung, Wiederverwendung, Umweltgefahren",
+                "Partner- und Gruppengespräch, Expertengespräch"
+              ],
+              "verweise": [
+                "DE, Kl. 5, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Informationsbeschaffung mit digitalen Medien",
+          "lernziele": [
+            {
+              "text": "Beherrschen der digitalen Arbeitsumgebungen der Schule",
+              "operatoren": [],
+              "empfehlungen": [
+                "Arbeitstechniken immer in Bezug auf die schulischen Bedingungen als Handlungsfolgen erarbeiten und festigen",
+                "Nutzung des pädagogischen Netzwerkes der Schule"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Herstellen der Systembereitschaft",
+                  "empfehlungen": [
+                    "Anmelden, Abmelden, Starten und Beenden von Programmen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedienen der Benutzungsoberfläche",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Eingeben und Bearbeiten von Daten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Speichern und Öffnen von Dateien",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Bestandteile des Computerarbeitsplatzes und deren Zusammenwirken",
+              "operatoren": [],
+              "empfehlungen": [
+                "Eingabegeräte, Grundgerät, Ausgabegeräte, Speichermedien",
+                "Nutzung eines einfachen Modells: E-V-A",
+                "Differenzierung: Zentraleinheit gesunde Sitzhaltung, Ausgleichsgymnastik"
+              ],
+              "verweise": [
+                "SPO, LB Fitness"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen von Begriffen für die Arbeit mit dem Computer",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Eingabe, Verarbeitung, Ausgabe",
+                  "empfehlungen": [
+                    "an ausgewählten Beispielen wie Getränkeautomat, Fahrkartenautomat, Handy"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Datei, Ordner/Verzeichnis",
+                  "empfehlungen": [
+                    "Dateiarten",
+                    "Programmdatei, Textdatei, Grafikdatei"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Hardware, Software",
+                  "empfehlungen": [
+                    "Systemsoftware, Anwendersoftware"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Benutzungsoberfläche",
+                  "empfehlungen": [
+                    "Schaltflächen, Symbole, Fenster, Menüs"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in das Darstellen von Informationen mit einer Textverarbeitungssoftware",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in Hilfesysteme",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wahrnehmen und angemessenes Reagieren auf Meldungen des Systems",
+                  "empfehlungen": [
+                    "Beachten der Informationen in der Statusleiste, Lesen von Fehlermeldungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Nutzen von Hilfesystemen",
+                  "empfehlungen": [
+                    "Navigieren in einer Hilfestruktur, Eingeben von Suchbegriffen in eine Maske"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Möglichkeiten der Informationsbeschaffung mit digitalen Medien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vergleichen von Printmedien und digitalen Medien",
+                "Chancen, Herausforderungen und Gefahren bei der Nutzung digitaler Medien"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Merkmale digitaler Medien",
+                  "empfehlungen": [
+                    "Erweiterbarkeit, Interaktivität, Verfügbarkeit, Aktualität"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Nutzen des Internets als Informationsquelle",
+                  "empfehlungen": [
+                    "Arbeit mit dem gewählten Browser",
+                    "Strategien zur effektiven Suche",
+                    "elementare Regeln für das Beachten von geistigem Eigentum und Urheberrecht",
+                    "einfache Quellenangaben"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 5, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "kritisches Betrachten der Informationen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Transport und Verkehr",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Verkehrsmittel und Transportmöglichkeiten der Region",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kooperation mit Verkehrsvereinen, Sensibilisierung für Berufe",
+                "Chancen und Risiken der Verkehrsentwicklung mit Fokus auf eine nachhaltige Entwicklung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einteilen von Verkehrsmitteln",
+                  "empfehlungen": [
+                    "Art: Straßen-, Schienen-, Luftverkehr, Schifffahrt",
+                    "Zweck: Personen-, Gütertransport",
+                    "Betrachtungen zu Entwicklungstrends"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Fahrplanauskunft und Routenplanung mit dem Computer",
+                  "empfehlungen": [
+                    "Planen einer Exkursion, Informationen sammeln, ordnen, präsentieren"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 5, LB 3"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Traditionelles Handwerk",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die historische Entwicklung eines Handwerksberufes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gießer, Weber, Schneider"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Betrachten typischer Tätigkeiten",
+                  "empfehlungen": [
+                    "regionaler Bezug",
+                    "Museen, Bauten, Straßennamen",
+                    "Perspektiven des Berufes in der Zukunft"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Herstellen eines einfachen Gegenstandes",
+                  "empfehlungen": [
+                    "Gießen von Seife, Kerzen, Kunstharz, Zinn",
+                    "Weben einfacher Flächen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zusammenstellen von Informationen mit einem digitalen Werkzeug",
+                  "empfehlungen": [
+                    "Ergebnisse von Experimenten in Protokollen oder Bericht von einer Exkursion"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 5, LB 5"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Entsorgung von Werkstoffen und Geräten",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Problem der Entsorgung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bezug zu behandelten Werkstoffeigenschaften",
+                "Bezug zu Auswirkungen in der Region",
+                "globale Folgen von Müll und dessen Entsorgung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vergleichen von Werkstoffen hinsichtlich ihrer Entsorgung",
+                  "empfehlungen": [
+                    "Holz, Holzwerkstoffe, Kunststoffe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "umweltgerechte Entsorgung von elektronischen Geräten",
+                  "empfehlungen": [
+                    "wiederverwendbare Teile, Baukastenprinzip, Schadstoffe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Nachrichten übertragen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Entwicklung der Nachrichtenübermittlung",
+              "operatoren": [],
+              "empfehlungen": [
+                "allgemeine Entwicklungstrends unter Einbeziehung digitaler Kommunikation"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Betrachten von Möglichkeiten der Nachrichtenübertragung",
+                  "empfehlungen": [
+                    "Beispiele aus der Geschichte und Gegenwart",
+                    "Rauchzeichen, Flügeltelegraf, Morsegerät",
+                    "Telefon, E-Mail, SMS"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Realisieren einer einfachen Signalübertragung",
+                  "empfehlungen": [
+                    "einfache Morseschaltung, Klingelschaltung",
+                    "einfacher Stromkreis"
+                  ],
+                  "verweise": [
+                    "GS, WE, Kl. 3, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Übertragen einer Nachricht",
+                  "empfehlungen": [
+                    "Morsealphabet, Fackeltelegraf"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "6",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erwerben technikbezogener Fähigkeiten und Fertigkeiten",
+          "beschreibung": [
+            "Die Schüler finden eigene Lösungen für einfache technische Probleme, konstruieren sie und erproben sie nach der Herstellung. Dabei wenden die Schüler fachspezifische Verfahren zunehmend selbstständig an. Sie sind in der Lage gefundene Lösungen zielgerichtet zu verbessern. Bei der Einhaltung des Arbeitsschutzes verhalten sich die Schüler verantwortungsbewusst.",
+            "Die Schüler festigen den zielgerichteten Umgang mit digitaler Technik und Anwendersoftware. Sie tauschen Informationen mit einfachen Werkzeugen der elektronischen Kommunikation aus."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Verstehen technischer Sachverhalte",
+          "beschreibung": [
+            "Die Schüler analysieren das funktionale Zusammenwirken wesentlicher Bauteile ausgewählter Baugruppen und können diese darstellen. Sie erfassen und vergleichen Aufbau und Funktionsweise von Modell und Original.",
+            "Die Schüler kennen den prinzipiellen Aufbau von Maschinen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Bewerten von Nutzen und Qualität technischer Mittel und Verfahren",
+          "beschreibung": [
+            "Die Schüler bewerten technische Objekte unter technisch-funktionalem und technisch-konstruktivem Aspekt. Sie beurteilen technische Entwicklungen ihrer Lebenswelt.",
+            "Sie diskutieren Auswirkungen moderner Kommunikationsmittel auf Arbeitsabläufe."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Konstruieren technischer Objekte",
+          "lernziele": [
+            {
+              "text": "Gestalten einer Konstruktionsaufgabe zur Übertragung von Bewegungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bohrmaschine, Mixer, Kran, Greifarm, Nähmaschine, Schrottpresse, Fahrzeug, Roboter",
+                "Einbeziehen von Modellbaukästen und digitalen Werkzeugen",
+                "Partner- und Gruppenarbeit"
+              ],
+              "verweise": [
+                "PH, Kl. 6, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Problemstellung und -analyse",
+                  "empfehlungen": [
+                    "Nutzung von Bausätzen",
+                    "Black-Box, Variationsmethode"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erfindungsprozess",
+                  "empfehlungen": [
+                    "gemeinsames Entwickeln von Ideen",
+                    "Beschaffen von Informationen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bewusstsein für individuelle Stärken und Schwächen"
+                  ]
+                },
+                {
+                  "text": "Entwurf",
+                  "empfehlungen": [
+                    "Ideenskizze, Fertigungsunterlagen"
+                  ],
+                  "verweise": [
+                    "GS, WE, Kl. 4, LB 2",
+                    "GS, MA, Kl. 4, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Konstruktion",
+                  "empfehlungen": [
+                    "Einsatz altersgerechter Softwaretools"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erprobung und Beurteilung",
+                  "empfehlungen": [
+                    "ggf. Optimierung der Ergebnisse",
+                    "Vergleich mit industriellen Lösungen",
+                    "Einbeziehen von Aspekten nachhaltiger Entwicklung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Selbst- und Fremdbewertung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in den Aufbau und die Wirkungsweise einer Maschine",
+              "operatoren": [],
+              "empfehlungen": [
+                "interessendifferenzierende Arbeit mit Originalen aus der Erfahrungswelt der Schüler"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Funktionselemente",
+                  "empfehlungen": [
+                    "Antriebs-, Übertragungs-, Arbeits-, Steuer-, Trägerelemente"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wirkungsweise von Übertragungselementen",
+                  "empfehlungen": [
+                    "modellhaftes Umsetzen",
+                    "Zugmittelgetriebe, Rädergetriebe, Getriebe zur Bewegungsumformung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schematische Darstellung ausgewählter Übertragungselemente",
+                  "empfehlungen": [
+                    "Sinnbilder"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in computergestützte Konstruktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Simulationssoftware",
+                "Erfahrungswelt der Schüler",
+                "regionale Gegebenheiten nutzen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu Aspekten des Maschineneinsatzes",
+              "operatoren": [],
+              "empfehlungen": [
+                "politische, ökonomische und ökologische Aspekte einbeziehen",
+                "Chancen und Risiken des technologischen Fortschritts",
+                "Diskussion"
+              ],
+              "verweise": [
+                "DE, Kl. 6, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Ziele des Einsatzes von Maschinen",
+                  "empfehlungen": [
+                    "Qualität, Effektivität, Arbeitserleichterung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "historische Entwicklung",
+                  "empfehlungen": [
+                    "Entwicklung von Maschinen in Bezug zu den damit hergestellten Produkten",
+                    "Maschinen aus der Erlebniswelt der Schüler",
+                    "Gruppenarbeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verhältnis Mensch – Maschine – Umwelt",
+                  "empfehlungen": [
+                    "Energieverbrauch",
+                    "Aspekte der Globalisierung",
+                    "Umweltverschmutzung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung",
+                    "Medienbildung"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Informationsaustausch mit digitalen Medien",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse auf die Erstellung eines Dokuments mit digitalen Werkzeugen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Untersetzung mit Beispielen aus dem Bereich Technik",
+                "Stückliste, Arbeitsblatt, Kostenaufstellung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in weitere Gestaltungsmöglichkeiten von Dokumenten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Arbeiten mit Tabellen, einfache Kalkulationen"
+              ],
+              "verweise": [
+                "PH, Kl. 6, LB 2",
+                "DE, Kl. 6, LB 1",
+                "KU, Kl. 6, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden einer Form der elektronischen Kommunikation zum gemeinsamen Arbeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Austausch von Arbeitsständen beim Erstellen von Dokumenten",
+                "Einsatz pädagogischer Online-Plattformen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Identifizieren",
+                  "empfehlungen": [
+                    "E-Mail-Adresse, Nutzername"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Nutzen der Grundfunktionen",
+                  "empfehlungen": [
+                    "Schreiben, Lesen, Beantworten, Weiterleiten, Anhänge"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einhalten der Umgangsformen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung: individuelle Wert- und Normenvorstellungen"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Transport und Verkehr",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Wirkungsweise eines Funktionselementes einer Transportmaschine",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Betrachten des Wirkprinzips",
+                  "empfehlungen": [
+                    "Kardanwelle, schaltbares Getriebe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Simulation des Wirkprinzips am Modell",
+                  "empfehlungen": [
+                    "Nutzen von Simulationssoftware"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Modernes Handwerk",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Entwicklung eines Handwerksberufes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Globalisierung von Wirtschaft und Arbeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Diskutieren beruflicher Perspektiven von Handwerksberufen",
+                  "empfehlungen": [
+                    "aktuelle Berufe",
+                    "veränderte Anforderungen durch Einsatz von Digitaltechnik im Handwerk"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Recherche und Darstellung mit dem Computer",
+                  "empfehlungen": [
+                    "Schülervortrag, Flyer"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Anlagen zur Nutzung alternativer Energien",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Nutzung alternativer Energiequellen",
+              "operatoren": [],
+              "empfehlungen": [
+                "privat und kommerziell"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Erklären einer Anlage",
+                  "empfehlungen": [
+                    "regionale Besonderheiten beachten",
+                    "Windkraftanlage, Wasserrad"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Aufbereiten von Informationen zu alternativen Energiequellen mit dem Computer",
+                  "empfehlungen": [
+                    "Recherche, Simulation"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Signale nutzen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in den Aufbau einfacher Signalanlagen",
+              "operatoren": [],
+              "empfehlungen": [
+                "analoge und digitale Signale"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Erkennen des Aufbaus einfacher elektrischer Schaltungen zur Signalerzeugung",
+                  "empfehlungen": [
+                    "Klingelanlage, Alarmanlage"
+                  ],
+                  "verweise": [
+                    "PH, Kl. 6, LB 4"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Realisieren einer einfachen Signalübertragung",
+                  "empfehlungen": [
+                    "Signalumwandlungen",
+                    "Vergleich mit technischen Lösungen aus Geschichte und Gegenwart"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

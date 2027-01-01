@@ -1,0 +1,1789 @@
+{
+  "quelldatei": "112.html",
+  "schulart": "Oberschule",
+  "fach": "Wirtschaft-Technik-Haushalt/Soziales",
+  "lehrplanId": "112",
+  "fassung": "2004/2009/2019",
+  "abschnitte": [
+    {
+      "klassenstufe": "7",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erkennen komplexer Zusammenhänge der Lebens- und Arbeitswelt in übergreifender ökonomischer Betrachtungsweise",
+          "beschreibung": [
+            "Die Schüler verstehen Bedürfnisse als Grundlage des Handelns. Aus der Wechselwirkung von Präferenzen und Restriktionen erkennen sie die Notwendigkeit ökonomischen Handelns. Die Schüler eignen sich Wissen über grundlegende ökonomische und technische Voraussetzungen der Herstellung sowie des Erwerbs materieller Güter an. Im Prozess der Berufsorientierung erweitern die Schüler ihr Wissen zu ausgewählten Berufsbildern."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Lösen realitätsbezogener Aufgaben- und Problemstellungen durch sach- und fachgerechtes Umgehen mit Artefakten, Verfahren und Informationen",
+          "beschreibung": [
+            "Die Schüler entwickeln Ansätze für das Lösen von Problemen. Sie realisieren und bewerten diese unter Verwendung werkstoffspezifischer Arbeitsverfahren und technischer Dokumentationen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Kooperatives und partnerschaftliches Lernen und Arbeiten unter besonderer Berücksichtigung von Selbst- und Fremdbewertung",
+          "beschreibung": [
+            "Die Schüler lernen durch individuelles und gemeinschaftliches Handeln, Lernergebnisse zu präsentieren und zu bewerten. Bei der Werkstückfertigung sind sie gefordert, die Auswirkungen ihres individuellen Handelns zu beurteilen. Im sorgsamen Umgang mit materiellen Ressourcen und in Auseinandersetzung mit erbrachten Leistungen entwickeln sie eigene Wertvorstellungen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Bedürfnisse und knappe Mittel",
+          "lernziele": [
+            {
+              "text": "Kennen grundlegender Bedürfnisse als Basis menschlichen Denkens und Handelns",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bewusstmachen der Bedeutung für die Lebensgestaltung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Arten von Bedürfnissen aus verschiedenen Lebensbereichen",
+                  "empfehlungen": [
+                    "Grundbedürfnisse und Wahlbedürfnisse",
+                    "Bedürfnispyramide"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einflussfaktoren auf Bedürfnisse",
+                  "empfehlungen": [
+                    "Alter, Geschlecht, Entwicklungstrends"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der Zusammenhänge zwischen Bedürfnissen, Bedarf und Gütern",
+              "operatoren": [],
+              "empfehlungen": [
+                "Waren aus aller Welt: Produktion, Handel und Konsum",
+                "Armut und soziale Sicherheit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "aktuelle Entwicklungstrends",
+                  "empfehlungen": [
+                    "Beispiele aus den Bereichen Unternehmen, Haushalt und Freizeit",
+                    "regionale Gegebenheiten nutzen (Unternehmen, Museen)"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wirtschaften",
+                  "empfehlungen": [
+                    "ökonomisches Prinzip",
+                    "Globalisierung von Wirtschaft",
+                    "Denken zwischen Präferenzen (Ziele/Wünsche) und Restriktionen (Beschränkungen/Möglichkeiten)"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Mehrperspektivität",
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Fertigung materieller Güter",
+          "lernziele": [
+            {
+              "text": "Kennen der Einteilung von Gütern und ihrer Gebrauchseigenschaften",
+              "operatoren": [],
+              "empfehlungen": [
+                "freie und wirtschaftliche Güter",
+                "Funktionalität, Zuverlässigkeit, Umweltverhalten, Design"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen der Kenntnisse auf die Auswahl eines zu fertigenden Werkstückes",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bedarfsanalyse",
+                  "empfehlungen": [
+                    "Durchführung und Auswertung einer Befragung unter Verwendung von geeigneter Software"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wahl von Werkstück und Werkstoff/en",
+                  "empfehlungen": [
+                    "textile Werkstoffe, Holz und Holzwerkstoffe, Kunststoffe, Metalle",
+                    "Werkstoffeigenschaften durch experimentelle Ermittlung",
+                    "Werkstoffe einzeln oder kombiniert"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Materialkostenerfassung",
+                  "empfehlungen": [
+                    "Nutzung einer Tabellenkalkulationssoftware"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Gestalten des Fertigungsprozesses",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenarbeit mit Schülerfirmen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Fertigungsplanung und Nutzung von Planungsunterlagen",
+                  "empfehlungen": [
+                    "Nutzung digitaler Werkzeuge zur Erstellung der Unterlagen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "technische Darstellung",
+                      "empfehlungen": [],
+                      "verweise": [
+                        "MA, Kl. 5, LB 3"
+                      ],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Stückliste",
+                      "empfehlungen": [],
+                      "verweise": [
+                        "TC, Kl. 5, LB 1"
+                      ],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Arbeitsplan",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Methodenkompetenz: Planungsschritte"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "text": "Durchführung der Fertigung unter sachgerechtem Einsatz relevanter Verfahren",
+                  "empfehlungen": [
+                    "Arbeitssicherheit, Arbeitsschutz",
+                    "ausgewählte Berufsbilder"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Kriterien zur Bewertung des Fertigungsprozesses",
+                  "empfehlungen": [
+                    "Arbeitsorganisation, Arbeitsweise, Arbeitssicherheit, Werkstoff- und Werkzeugeinsatz"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vergleich von selbstgefertigten mit industriell gefertigten Produkten unter Beachtung der Nachhaltigkeit",
+                  "empfehlungen": [
+                    "Industrie 4.0, Robotereinsatz"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der Arbeitsergebnisse unter Bezugnahme auf Bedarfsanalyse, Gebrauchseigenschaften und Qualität",
+              "operatoren": [],
+              "empfehlungen": [
+                "Präsentation mit Fremd- und Selbstbewertung, einzeln oder in Gruppen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Umgang mit Gütern und Geld",
+          "lernziele": [
+            {
+              "text": "Kennen der Merkmale von Textilien",
+              "operatoren": [],
+              "empfehlungen": [
+                "exemplarisch für Güter"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Faserarten",
+                  "empfehlungen": [
+                    "Natur- und Chemiefasern"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verarbeitung",
+                  "empfehlungen": [
+                    "Garn, Fläche, Schnitt",
+                    "typische Berufsbilder"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ausrüstung",
+                  "empfehlungen": [
+                    "pflegeleicht, wasserabweisend, wasseraufnehmend, fleckgeschützt",
+                    "ökologische und gesundheitliche Aspekte"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zum verantwortungsvollen Umgang mit Textilien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Smart Clothes"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Kaufentscheidung",
+                  "empfehlungen": [
+                    "Fallbeispiel",
+                    "Preis, Materialwahl, Funktionalität, Qualität, Wiederverwendbarkeit, psychosoziale Aspekte"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Mehrperspektivität"
+                  ]
+                },
+                {
+                  "text": "Textilkennzeichnung",
+                  "empfehlungen": [
+                    "Textilkennzeichnungsgesetz, Pflegesymbole"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gebrauchswerterhaltung",
+                  "empfehlungen": [
+                    "Instandhaltung, Reparatur, Upcycling",
+                    "Berufsbilder im Dienstleistungsbereich"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "textile Kette",
+                  "empfehlungen": [
+                    "geschlossener Stoffkreislauf, Weg der Kleidung in einer globalisierten Welt",
+                    "ökologische und soziale Aspekte"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung",
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Rolle des Geldes als Mittel zur Realisierung der Kaufentscheidung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kauf von Textilien",
+                "Vor- und Nachteile von Online-Shopping"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Funktionen des Geldes",
+                  "empfehlungen": [
+                    "Geld als gesetzliches Zahlungsmittel, anerkanntes Tauschmittel, Wertmaßstab, Wertaufbewahrungsmittel, Wertübertragungsmittel"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zahlungsverkehr",
+                  "empfehlungen": [
+                    "Formen des Zahlungsverkehrs",
+                    "Fallbeispiel",
+                    "Pro- und Kontra-Diskussion zu digitalen Zahlungsmitteln, Jugendkonten, Giralgeld"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 7, LB 1",
+                    "DE, Kl. 7, LB 1"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Betriebserkundung",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in einen Betrieb als Ort der Gütererstellung",
+              "operatoren": [],
+              "empfehlungen": [
+                "regionale Partner",
+                "Einbeziehen des Landesarbeitskreises SCHULEWIRTSCHAFT"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen regionaler Ausbildungsmöglichkeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Informationen der Agentur für Arbeit, der Industrie- und Handelskammer und der Handwerkskammer"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Vielfalt der Werkstoffe",
+          "lernziele": [
+            {
+              "text": "Kennen weiterer Werkstoffe und ihrer Verwendungsmöglichkeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Metalle, Textilien, Ton, Verbundwerkstoffe",
+                "technisches Experiment"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick in die Perspektiven der Werkstoffentwicklung gewinnen",
+              "operatoren": [],
+              "empfehlungen": [
+                "spezifische Be- und Verarbeitungsmöglichkeiten",
+                "produktorientierte Werkstoffentwicklung",
+                "gesellschaftliche Relevanz mit Fokus auf nachhaltige Entwicklung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Ohne Werbung kein Verkauf",
+          "lernziele": [
+            {
+              "text": "Beurteilen von Werbung als Mittel der Vermarktung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gestaltungsmittel digitaler Medienangebote"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Informations- und Motivationsfunktion",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "kritische Reflexion von Werbung",
+                  "empfehlungen": [
+                    "ökonomische und ökologische Urteilsfähigkeit",
+                    "Werbemittel und Werbeträger"
+                  ],
+                  "verweise": [
+                    "RE/e, Kl. 7, LBW 3",
+                    "RE/k, Kl. 7, LBW 3",
+                    "DE, Kl. 7, LBW 2",
+                    "DE, Kl. 7, LBW 2"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "8",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erkennen komplexer Zusammenhänge der Lebens- und Arbeitswelt in übergreifender ökonomischer Betrachtungsweise",
+          "beschreibung": [
+            "Die Schüler lernen den Markt aus dem Blickwinkel von Produzenten und Konsumenten kennen. Sie eignen sich Wissen zu unterschiedlichen Marktsituationen und zur Funktion des Wettbewerbs an. Im Zusammenhang mit Erkundungen und eigenen Erfahrungen erleben sie Unternehmen und Haushalte in ihrer ökonomischen Spezifik. Die Schüler erkennen eigene Stärken und Schwächen als persönliche Voraussetzung ihrer beruflichen Zukunft."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Lösen realitätsbezogener Aufgaben- und Problemstellungen durch sach- und fachgerechtes Umgehen mit Artefakten, Verfahren und Informationen",
+          "beschreibung": [
+            "In Auseinandersetzung mit der Produktion im Unternehmen und mit Fragen gesunder Lebensführung lösen die Schüler komplexere Aufgaben- und Problemstellungen weitgehend selbstständig. Sie erlernen den sachgerechten Umgang mit Haushaltsgeräten und lernen Möglichkeiten effizienter betrieblicher Arbeitsorganisation kennen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Kooperatives und partnerschaftliches Lernen und Arbeiten unter besonderer Berücksichtigung von Selbst- und Fremdbewertung",
+          "beschreibung": [
+            "Problemlösungsprozesse bei der Produktion und Konsumtion materieller Güter gestalten die Schüler unter Verwendung kooperativer Lern- und Arbeitsformen sowie digitaler Kommunikationsmöglichkeiten. Dabei sind sie in der Lage, eigenes und fremdes Handeln zu bewerten. Sie beurteilen fachspezifische Sachverhalte zunehmend sicherer und festigen eigene Wertvorstellungen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Berufsorientierung I",
+          "lernziele": [
+            {
+              "text": "Kennen von Bedingungen der globalisierten Arbeitswelt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einbeziehen des Landesarbeitskreises SCHULEWIRTSCHAFT",
+                "Handreichung „Gestaltung von Berufsorientierung“",
+                "Expertenbefragung, Berufsinformationstage"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "sich ändernde Anforderungen",
+                  "empfehlungen": [
+                    "Flexibilität, Mobilität, Qualifikation, veränderte Erwerbsformen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "äußere Arbeitsbedingungen",
+                  "empfehlungen": [
+                    "Wirtschaftssektoren, Wirtschaftsbereiche regionale Bezüge, europäischer Arbeitsmarkt"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "innere Arbeitsbedingungen",
+                  "empfehlungen": [
+                    "Voraussetzungen beim Arbeitnehmer, Forderungen der Arbeitgeber"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Rechte und Pflichten von Arbeitnehmern und Arbeitgebern",
+                  "empfehlungen": [
+                    "gesetzliche Regelungen",
+                    "Jugendarbeitsschutzbestimmungen, Mitbestimmung"
+                  ],
+                  "verweise": [
+                    "GK, Kl. 8, LB 2"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Gestalten der Vorbereitung auf die Berufswahl",
+              "operatoren": [],
+              "empfehlungen": [
+                "Handreichung „Betriebspraktikum“",
+                "erstes Schülerbetriebspraktikum"
+              ],
+              "verweise": [
+                "DE HS, Kl. 8, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Einteilung der Berufe in Berufsbereiche",
+                  "empfehlungen": [
+                    "Informations- und Beratungsmöglichkeiten der Schule, der Agentur für Arbeit, des Internets"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Analyse persönlicher Voraussetzungen",
+                  "empfehlungen": [
+                    "traditionelle und digitale Unterstützungsmaterialien der Bundesagentur und örtlichen Agentur für Arbeit",
+                    "Eignungstests, Potenzialanalyse"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bewusstsein für individuelle Stärken und Schwächen"
+                  ]
+                },
+                {
+                  "text": "Dokumentation",
+                  "empfehlungen": [
+                    "Berufswahlpass, Lebensordner"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Produktion von Gütern im Unternehmen",
+          "lernziele": [
+            {
+              "text": "Anwenden technisch-konstruktiver Handlungsweisen in Anlehnung an betriebliche Prozesse",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "technisch-konstruktiver Prozess",
+                  "empfehlungen": [
+                    "Schrittfolge des Problemlösungsprozesses, Festlegung von Bewertungskriterien"
+                  ],
+                  "verweise": [
+                    "TC, Kl. 6, LB 1"
+                  ],
+                  "unterziele": [
+                    {
+                      "text": "Erstellung von Konstruktionsunterlagen",
+                      "empfehlungen": [
+                        "technische Darstellung, digitale Erstellung von Dokumentationen: Arbeitsablauf, Stückliste"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Fertigung eines Produktes",
+                      "empfehlungen": [
+                        "Entwicklung, Erprobung und Bewertung der Arbeitsabläufe"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Bewertung des Produktes",
+                      "empfehlungen": [
+                        "Selbstbewertung, Fremdbewertung"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Betrachtung von Aspekten der Nachhaltigkeit",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Kalkulation des Preises",
+                  "empfehlungen": [
+                    "Selbstkosten, Gewinn, Mehrwertsteuer, Rabatt, Skonto",
+                    "Einsatz einer Kalkulationssoftware"
+                  ],
+                  "verweise": [
+                    "MA HS, Kl. 8, LB 1"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in betriebliche Fertigungsprozesse",
+              "operatoren": [],
+              "empfehlungen": [
+                "Fallanalyse vom eigenen Produkt ausgehend"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Fertigungspläne",
+                  "empfehlungen": [
+                    "Erstellung von Arbeits- und Montageplänen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Fertigungsprinzip",
+                  "empfehlungen": [
+                    "Werkstatt- und Erzeugnisprinzip"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Fertigungsarten",
+                  "empfehlungen": [
+                    "Einzel- und Mehrfachfertigung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Zielen und Möglichkeiten betrieblicher Rationalisierung durch Mechanisierung und Automatisierung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Effektivierung von betrieblichen Prozessen, Gewinnerzielung, soziale und ökologische Aspekte"
+              ],
+              "verweise": [
+                "TC, Kl. 6, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "prinzipieller Aufbau von Maschinen",
+                  "empfehlungen": [
+                    "Antriebs-, Übertragungs-, Arbeits-, Steuer-, Trä-"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Funktionselemente",
+                      "empfehlungen": [
+                        "gerelement"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Stoff-, Energie- und Informationsfluss",
+                      "empfehlungen": [
+                        "Wirkungsweise ausgewählter Elemente"
+                      ],
+                      "verweise": [
+                        "PH HS, Kl. 8, LB 3",
+                        "PH RS, Kl. 8, LB 3"
+                      ],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Maschinenarten",
+                  "empfehlungen": [
+                    "Arbeits-, Transport-, Energie-, Informationsmaschinen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Entwicklung der Maschinen",
+                  "empfehlungen": [
+                    "Hantieren – Mechanisieren – Automatisieren",
+                    "Ziele des Maschineneinsatzes",
+                    "Industrie 4.0"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen grundlegender Merkmale von Unternehmen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Betriebserkundung, Betriebspraktikum Zusammenarbeit mit Schülerfirmen",
+                "Projekt zur Entwicklung einer Geschäftsidee mit den Schwerpunkten Produkt, Vertrieb, Preisgestaltung, Kommunikation und Werbung"
+              ],
+              "verweise": [
+                "LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Unternehmensziele",
+                  "empfehlungen": [
+                    "Entwicklung eines Zielkonzeptes als Aufgabe des Managements"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "betriebliche Grundfunktionen",
+                  "empfehlungen": [
+                    "Beschaffung, Fertigung, Absatz, Finanzierung, Kostenrechnung",
+                    "Bezug auf typische Berufsbilder"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "ausgewählte Rechtsformen",
+                  "empfehlungen": [
+                    "Einzelunternehmen, Personengesellschaften, Kapitalgesellschaften"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Produktionsfaktoren aus volkswirtschaftlicher Sicht",
+                  "empfehlungen": [
+                    "Arbeit, Boden, Kapital",
+                    "wachsende Bedeutung von Wissen und Information"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "ökonomische Herausforderungen der Globalisierung",
+                  "empfehlungen": [
+                    "Globalisierung und nachhaltige Entwicklung",
+                    "Unternehmen und deren Weltmarktanbindung",
+                    "Wahrnehmung der sozialen Verantwortung und Wahrung eines ökologischen Gleichgewichts versus Sicherung der wirtschaftlichen Leistungsfähigkeit eines Unternehmens"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Konsumtion und Produktion im privaten Haushalt",
+          "lernziele": [
+            {
+              "text": "Anwenden von ernährungsphysiologischen Kenntnissen bei der Lebensmittelauswahl",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "BIO, Kl. 7, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Lebensmittel als Nährstoffträger",
+                  "empfehlungen": [
+                    "Klassifizierung der Lebensmittel, Nährwerttabelle"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lebensmittelauswahl und Lebensmitteleinkauf",
+                  "empfehlungen": [
+                    "Landwirtschaft und Ernährung in der globalisierten Welt",
+                    "Gesundheits- und Verbraucherbewusstsein",
+                    "Saisonangebote, Convenience-Food, Preisvergleich, Lebensmittelkennzeichnung",
+                    "Rechte und Pflichten von Käufer und Verkäufer"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "Verbraucherschutz",
+                  "empfehlungen": [
+                    "Gesetze und Verordnungen",
+                    "Institutionen des Verbraucherschutzes und der Lebensmittelsicherheit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Gestalten von vielseitigen und ausgewogenen Mahlzeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verweis auf typische Berufsbilder"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Grundtechniken der Nahrungszubereitung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Arbeitsbereich Küche",
+                      "empfehlungen": [
+                        "Unfallverhütung, Hygieneregeln"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Arbeitsplanung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "nährstoffschonende Lebensmittelverarbeitung",
+                      "empfehlungen": [
+                        "Putzen, Waschen, Schälen, Zerkleinern"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "ausgewählte Garverfahren",
+                      "empfehlungen": [
+                        "Dünsten, Braten, Kochen, Backen, Dämpfen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Rationalisierung von Arbeitsabläufen",
+                  "empfehlungen": [
+                    "Nutzung von Haushaltgeräten",
+                    "verzehrfertige Lebensmittel",
+                    "Kostenkalkulation"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ess- und Tischkultur",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz",
+                    "ästhetisches Empfinden"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen eigener Ernährungsgewohnheiten im Vergleich mit vollwertiger und nachhaltiger Ernährung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ernährungstrends, Hunger und Sättigung, Lebensmittelunverträglichkeiten",
+                "Nährstoff- und Energiebedarf, 10 Regeln der Deutsche Gesellschaft für Ernährung, Aufstellen von Tagesspeiseplänen",
+                "Dimensionen und Grundsätze nachhaltiger Ernährung"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Produzenten und Konsumenten am Markt",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in den Markt aus Sicht von Produzenten und Konsumenten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Waren aus aller Welt, Onlineshops"
+              ],
+              "verweise": [
+                "LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Begriff des Marktes",
+                  "empfehlungen": [
+                    "Markt als Treffpunkt von Angebot und Nachfrage",
+                    "Ort des Wettbewerbs"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Funktionen des Marktes",
+                  "empfehlungen": [
+                    "Preisbildung: Anbieter-, Nachfragerkurve, Markt-gleichgewicht",
+                    "Preisentwicklung und Kaufkraft",
+                    "Lenkung der Güterverteilung",
+                    "Rückmeldefunktion"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einteilung der Märkte",
+                  "empfehlungen": [
+                    "regionale und überregionale Märkte",
+                    "wachsende Bedeutung weltweiter Märkte",
+                    "Aspekte der Globalisierung der Wirtschaft: Warenverkehr, Arbeits- und Bildungsmigration, Transport- und Personenverkehr, Kommunikation und Internet",
+                    "Markterkundung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Formen der Märkte",
+                  "empfehlungen": [
+                    "Polypol, Oligopol, Monopol",
+                    "Wettbewerbsbeschränkungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in verkaufsfördernde Maßnahmen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Marketing: Marktforschung, Preispolitik",
+                "Funktionen und Wirkung der Werbung",
+                "Verbraucherschutz, Umweltschutz"
+              ],
+              "verweise": [
+                "LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Arbeits- und Gesundheitsschutz",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Maßnahmen zum Schutz der Gesundheit von Arbeitnehmern",
+              "operatoren": [],
+              "empfehlungen": [
+                "Fallbeispiel",
+                "typische Berufsbilder"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "gesetzliche Grundlagen",
+                  "empfehlungen": [
+                    "Jugendarbeitsschutz",
+                    "Arbeits- und Sozialgesetze"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Arbeitsschutzmaßnahmen",
+                  "empfehlungen": [
+                    "Schutzkleidung, Sicherheitseinrichtungen, Symbole und Kennzeichen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verhalten bei Unfällen",
+                  "empfehlungen": [
+                    "Algorithmus zur Hilfeleistung, Notrufnummern"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Verkehr und Umwelt",
+          "lernziele": [
+            {
+              "text": "Beurteilen von Tendenzen der Verkehrsentwicklung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "ökonomische Bedeutung der Transportmittel und der Verkehrsinfrastruktur",
+                  "empfehlungen": [
+                    "Waren-, Personentransport",
+                    "Mobilität, Stadt/Land, regionale Entwicklungen",
+                    "Chancen und Risiken des autonomen Fahrens",
+                    "Stellenwert der Fahrzeugindustrie",
+                    "Analyse von Statistiken"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "ökologische Aspekte",
+                  "empfehlungen": [
+                    "Verkehrsnetz, bauliche Veränderungen, Erkundung von Umweltschutzmaßnahmen",
+                    "Aspekte nachhaltiger Transportmittel"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Essstörungen verstehen und bewältigen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Formen von Essstörungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ess-Brechsucht, Binge-Eating, Magersucht, gesundheitsgefährdendes Übergewicht"
+              ],
+              "verweise": [
+                "BIO, Kl. 7, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Ursachen und Folgen",
+                  "empfehlungen": [
+                    "physisch und psychisch"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Hilfsangebote",
+                  "empfehlungen": [
+                    "Internetrecherche",
+                    "Deutsche Gesellschaft für Ernährung, Bundeszentrale für gesundheitliche Aufklärung, ANAD – Bundesfachverband Essstörungen e. V."
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "9",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erkennen komplexer Zusammenhänge der Lebens- und Arbeitswelt in übergreifender ökonomischer Betrachtungsweise",
+          "beschreibung": [
+            "Die Schüler erwerben Wissen über die Führung privater Haushalte als kleinste ökonomische und soziale Einheit einer Gesellschaft. Sie erkennen dabei die Bedeutung von Technik im Wohnumfeld und beurteilen deren Zweckmäßigkeit. Sie lernen das System der Berufsausbildung kennen und entwickeln eigene Vorstellungen zur beruflichen Zukunft."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Lösen realitätsbezogener Aufgaben- und Problemstellungen durch sach- und fachgerechtes Umgehen mit Artefakten, Verfahren und Informationen",
+          "beschreibung": [
+            "Die Schüler organisieren Problemlösungsprozesse im Zusammenhang mit der Führung privater Haushalte weitgehend eigenverantwortlich. Sie sind in der Lage eigene Lösungsstrategien auf andere fachinhaltliche Aufgaben- und Problemstellungen zu transferieren."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Kooperatives und partnerschaftliches Lernen und Arbeiten unter besonderer Berücksichtigung von Selbst- und Fremdbewertung",
+          "beschreibung": [
+            "Bei der gemeinschaftlichen Lösung fachinhaltlicher Problemstellungen stärken die Schüler ihre Teamfähigkeit. Sie reflektieren eigene Wertvorstellungen zu sozialem Handeln. Die Schüler lernen, wirtschaftliche Entscheidungen verantwortungsbewusst zu treffen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Berufsorientierung II",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in bundesweite Grundzüge der Berufsausbildung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "berufsqualifizierende Bildungsgänge",
+                  "empfehlungen": [
+                    "Bildungswege in Sachsen",
+                    "Berufsausbildung im dualen System sowie an der Berufsfachschule",
+                    "Berufsvorbereitungs- und Berufsgrundbildungsjahr",
+                    "Bildungseinrichtungen in öffentlicher und privater Trägerschaft"
+                  ],
+                  "verweise": [
+                    "DE RS, Kl. 9, LB 1",
+                    "ETH, Kl. 8, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ausbildung in anderen Bundesländern und Staaten",
+                  "empfehlungen": [
+                    "Auswirkungen der Globalisierung von Wirtschaft",
+                    "Arbeit 4.0",
+                    "Onlinebewerbung in Zusammenarbeit mit DE"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Gestalten des Berufsorientierungsprozesses",
+              "operatoren": [],
+              "empfehlungen": [
+                "zweites Schülerbetriebspraktikum",
+                "Berufsinformationszentrum der Agentur für Arbeit",
+                "Berufsinformationstage"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Berufswunsch und Alternativen",
+                  "empfehlungen": [
+                    "Reflexion der Betriebspraktika, Berufswahlpass"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zeitplanung",
+                  "empfehlungen": [
+                    "Checkliste"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Möglichkeiten der Ausbildungsplatzsuche",
+                  "empfehlungen": [
+                    "Onlinebörsen, Agentur für Arbeit, regionale Möglichkeiten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Berufsausbildungsvertrag",
+                  "empfehlungen": [
+                    "Inhalte, insbesondere Rechte und Pflichten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Vertragsrechtliche Grundlagen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Grundlagen von Vertragsabschlüssen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Rechts- und Geschäftsfähigkeit",
+                  "empfehlungen": [
+                    "§§ 1, 104, 110, 113, 516 BGB",
+                    "Stufen der Geschäftsfähigkeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Willenserklärung",
+                  "empfehlungen": [
+                    "Zustandekommen von Rechtsgeschäften"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen allgemeiner Vertragsmerkmale",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kauf-, Miet- und Finanzierungsvertrag"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Zustandekommen",
+                  "empfehlungen": [
+                    "mündlich, schlüssiges Handeln, schriftlich, notariell",
+                    "Allgemeine Geschäftsbedingungen",
+                    "Vertragsformulare"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Inhalte",
+                  "empfehlungen": [
+                    "Art und Menge/Größe, Preise, Fristen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erfüllung",
+                  "empfehlungen": [
+                    "Übergabe/Übertragung, Zahlung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Störungen bei der Erfüllung",
+                  "empfehlungen": [
+                    "Mängelarten, Mängelrüge",
+                    "Verbraucherorganisationen",
+                    "Verbraucherschutz, Verbraucherinformationen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Wohnen und Wohnumfeld",
+          "lernziele": [
+            {
+              "text": "Einblicke gewinnen in Wohnbedürfnisse und Wohnumfelder",
+              "operatoren": [],
+              "empfehlungen": [
+                "ausgewählte Berufsbilder"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wohnbedürfnisse und Wohnkulturen",
+                  "empfehlungen": [
+                    "geographische Bedingungen",
+                    "Personenanzahl, Wohnungslage, Wohnungsgröße, Angebote",
+                    "(Wohnung, Einfamilien-, Mehrfamilienhaus)"
+                  ],
+                  "verweise": [
+                    "KU, Kl. 8, LB 2"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung: Interkulturalität"
+                  ]
+                },
+                {
+                  "text": "Wohnungsmarkt",
+                  "empfehlungen": [
+                    "regionale Bezüge",
+                    "Miete oder Kauf, Mietspiegel, Mieterschutz",
+                    "Recherche zu Immobilienanzeigen im Internet und in regionalen Zeitungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Pläne im Bauwesen",
+                  "empfehlungen": [
+                    "Flächennutzungsplan, Lageplan, Bebauungsplan, Grundriss, Einrichtungsplan",
+                    "Nutzung von branchentypischer Software unter Beachtung der Altersspezifik",
+                    "Experteninterview mit Kommunalpolitikern"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ver- und Entsorgung",
+                  "empfehlungen": [
+                    "Medienanschlüsse: Strom, Gas, Wasser, Abwasser, Kommunikation",
+                    "(fixe und variable Kosten",
+                    "Umweltverhalten: Müll und Recycling)"
+                  ],
+                  "verweise": [
+                    "CH HS, Kl. 8, LB 1",
+                    "CH RS, Kl. 8, LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Kenntnissen zur Elektrotechnik auf den Wohnbereich",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "PH HS, Kl. 7, LB 3",
+                "PH RS, Kl. 7, LB 3",
+                "PH HS, Kl. 8, LB 1",
+                "PH RS, Kl. 8, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Schaltpläne: Bauschaltplan, Stromlaufplan",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Grundschaltungen der Beleuchtungstechnik",
+                  "empfehlungen": [
+                    "Ausschaltung, Serienschaltung, Wechselschaltung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schutzmaßnahmen",
+                  "empfehlungen": [
+                    "Schutzleiter, FI-Schalter, Schutzkleinspannung",
+                    "Sicherheitsbestimmungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden von Kenntnissen zu Informations- und Kommunikationstechnologien im Wohnbereich",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "PH, Kl. 10, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Geräte der Informations- und Kommunikationstechnik im Wohnumfeld",
+                  "empfehlungen": [
+                    "Entwicklungslinien ausgewählter Artefakte",
+                    "Smart Home"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Informationen und Signale",
+                  "empfehlungen": [
+                    "Begriffsklärung"
+                  ],
+                  "verweise": [
+                    "PH HS, Kl. 9, LB 1",
+                    "PH RS, Kl. 9, LB 1"
+                  ],
+                  "unterziele": [
+                    {
+                      "text": "Signalerzeugung",
+                      "empfehlungen": [
+                        "Sensoren zur Signalerfassung",
+                        "Signalarten"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Signalverarbeitung",
+                      "empfehlungen": [
+                        "Schalter, Transistor, Relais, IC",
+                        "logische Grundfunktionen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Signalausgabe",
+                      "empfehlungen": [
+                        "Verstärker, Wandler"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Transistorschaltung im Wohnbereich",
+                  "empfehlungen": [
+                    "Alarmanlagen zum Diebstahlsschutz",
+                    "Überwachungsanlagen für Feuer, Wasser, Luft"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Entwicklung und Realisierung mittels Lötverbindungen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Bewertung der eigenen Ergebnisse",
+                      "empfehlungen": [
+                        "Kriterienermittlung für die Selbst- und Fremdbewertung",
+                        "Vergleich mit industriell realisierten Lösungen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "informatische Bildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Leben im privaten Haushalt",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in den privaten Haushalt als kleinste Wirtschaftseinheit",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Arbeitsorganisation",
+                  "empfehlungen": [
+                    "Haushaltspläne, Betriebsmittel, Selbstversorgerhaushalt, Dienstleistungshaushalt, Vergabehaushalt"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einnahmen und Ausgaben",
+                  "empfehlungen": [
+                    "Einkommensarten, Brutto-Netto-Einkommen, Lebenshaltungskosten, Haushaltsbuch, Spar- und Anlageformen, Vermögensaufbau, Kredite, Ver- und Entschuldung, private Vorsorge",
+                    "Nutzung digitaler Werkzeuge"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Möglichkeiten zur Betreuung und Versorgung von Haushaltsmitgliedern",
+              "operatoren": [],
+              "empfehlungen": [
+                "Berufsbilder im sozialen und hauswirtschaftlichen Bereich"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Familie und Kinder",
+                  "empfehlungen": [
+                    "Betreuungseinrichtungen",
+                    "Erziehung",
+                    "Spielen und Spielzeug, Vor- und Nachteile digitaler Spiele",
+                    "Haustier",
+                    "Ernährung von Kindern",
+                    "Vorsorgeuntersuchungen, Kinderkrankheiten, Impfschutz"
+                  ],
+                  "verweise": [
+                    "ETH, Kl. 9, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorratswirtschaft",
+                  "empfehlungen": [
+                    "Lebensmittelverderb, Tiefkühlkette, Vorratslagerung, Konservierungsarten",
+                    "Lebensmittelverschwendung",
+                    "Grundsätze nachhaltiger Ernährung"
+                  ],
+                  "verweise": [
+                    "CH HS, Kl. 9, LB 1",
+                    "CH RS, Kl. 9, LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "institutionelle Hilfen für Menschen in Not-/ Konfliktsituationen",
+                  "empfehlungen": [
+                    "Familien- und Erziehungsberatungsstellen, Kinder- und Jugendnotdienste",
+                    "Expertenbefragung, Internetrecherche"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "private Vorsorge",
+                  "empfehlungen": [
+                    "Versicherungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Gestalten eines gemeinschaftsbildenden Anlasses",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kinderfest, Schulfest, Veranstaltungen mit Senioren",
+                "(Projekt)"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Planung",
+                  "empfehlungen": [
+                    "Einladung, Programm, Kalkulation, Dekoration, Einkauf, Zubereitung von Speisen und Getränken",
+                    "Nutzung digitaler Werkzeuge"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Durchführung",
+                  "empfehlungen": [
+                    "Nutzung schulischer oder außerschulischer Einrichtungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Auswertung",
+                  "empfehlungen": [
+                    "Dokumentation digital erstellen",
+                    "prozessorientierte Selbst- und Fremdbewertung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bewusstsein für individuelle Stärken und Schwächen"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Finanzierungsverträge",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Vielfalt von Finanzierungsverträgen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ratenkredite, Bausparverträge, Kapitalversicherungen, Vorsorgeaufwendungen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Probleme von Finanzierungsverträgen",
+                  "empfehlungen": [
+                    "Liquiditätsengpässe, Überschuldung",
+                    "Schuldnerberatungsstellen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Möglichkeiten der staatlichen Förderung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vermögenswirksame Leistungen, Wohnungsbauprämie, Altersvorsorge"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Jugend und Freizeit",
+          "lernziele": [
+            {
+              "text": "Beurteilen von Möglichkeiten der Freizeitgestaltung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Funktionen der Freizeit",
+                  "empfehlungen": [
+                    "Regeneration, Vergnügen, Selbstverwirklichung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vielfalt der Möglichkeiten",
+                  "empfehlungen": [
+                    "Freizeitangebote der Region",
+                    "ehrenamtliche Tätigkeiten",
+                    "Umfrage"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Beurteilungskriterien",
+                  "empfehlungen": [
+                    "eigene Zeiteinteilung, Inhalt, Kosten",
+                    "Pro- und Kontra-Diskussion zur Nutzung von Smartphones, Spielekonsolen und elektronischen Spielen in der Freizeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Energieversorgung",
+          "lernziele": [
+            {
+              "text": "Kennen des Prinzips der Erzeugung und Verteilung von Elektroenergie",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Energieumwandlungskette",
+                  "empfehlungen": [
+                    "Primär-, Sekundär-, Nutzenergie"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Grundlast-, Spitzenlastkraftwerke",
+                  "empfehlungen": [
+                    "Energieversorgungsunternehmen"
+                  ],
+                  "verweise": [
+                    "PH HS, Kl. 9, LB 2",
+                    "PH RS, Kl. 9, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Energieverbundnetz",
+                  "empfehlungen": [
+                    "regionale, überregionale und globale Verbundnetze"
+                  ],
+                  "verweise": [
+                    "GEO, Kl. 6, LB 1"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Möglichkeiten der Nutzung alternativer Energiequellen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Solar-, Windenergie, Biomasse, Erdwärme"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Aufwand- und Nutzenrelation",
+                  "empfehlungen": [
+                    "geografische Bedingungen, technische Parameter, Kosten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Entwicklungstendenzen",
+                  "empfehlungen": [
+                    "alternative Energieträger"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1503 @@
+{
+  "quelldatei": "514.html",
+  "schulart": "Oberschule",
+  "fach": "Informatik",
+  "lehrplanId": "514",
+  "fassung": "2022",
+  "abschnitte": [
+    {
+      "klassenstufe": "7",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Modellieren und Implementieren",
+          "beschreibung": [
+            "Die Schüler erkennen einfache informatische Zusammenhänge aus dem täglichen Leben und übertragen diese in Modelle. Darauf aufbauend entwickeln sie selbstständig einfache Modelle von Datenstrukturen und informationsverarbeitenden Systemen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Begründen und Bewerten",
+          "beschreibung": [
+            "Die Schüler kennen historische und aktuelle Möglichkeiten sowie Trends, um informatische Sachverhalte zu beschreiben und für unterschiedliche Interessen nutzbar zu machen. Sie beachten die grundlegenden Regeln und Möglichkeiten bei der Nutzung von aktuellen Informatiksystemen in ihrem Umfeld."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Strukturieren und Vernetzen",
+          "beschreibung": [
+            "Die Schüler erkennen Strukturen und Zusammenhänge anhand einfacher Beispiele und bilden diese in ihnen bekannten Informatiksystemen ab. Dabei erkennen sie die grundlegenden Schrittfolgen beim Analysieren und Darstellen von Sachverhalten und Hierarchien und wenden diese an. Sie orientieren sich in den vorgegebenen informatischen Strukturen und können diese interpretieren."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Kommunizieren und Kooperieren",
+          "beschreibung": [
+            "Die Schüler lösen informatische Probleme und Sachverhalte mit ihnen bekannten informatischen Mitteln zunehmend eigenständig und stellen diese in fachgerechter Form mündlich und schriftlich dar. Dabei verwenden sie zunehmend korrekte Fachtermini. Neben Standardsoftware nutzen sie Lernplattformen als zentrales Kommunikationsmittel."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Darstellen und Interpretieren",
+          "beschreibung": [
+            "Die Schüler stellen einfache informatische Sachverhalte in geeigneter Form und mit standardisierten Methoden dar. Sie wählen computergestützte Werkzeuge aus und beherrschen deren Handhabung im dazu erforderlichen Umfang.",
+            "Die Schüler interpretieren vorgegebene Darstellungen informatischer Sachverhalte und geben diese mit eigenen Worten wieder."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Informatik im Alltag",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Entwicklung der Informatik als Wissenschaft",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "grundlegende Entwicklungstendenzen informationsverarbeitender Systeme",
+                  "empfehlungen": [
+                    "Digitalisierung, Automatisierung und Vernetzung in vielen Lebensbereichen",
+                    "mobile Endgeräte, soziale Netzwerke und Cloud-Dienste, Smarthome und Internet der Dinge, browsergestütztes Arbeiten",
+                    "Datenschutz und Nachhaltigkeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "Informatik als Wissenschaft",
+                  "empfehlungen": [
+                    "bedeutende Persönlichkeiten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "historische Entwicklung der Rechentechnik",
+                  "empfehlungen": [
+                    "mechanische Rechentechnik",
+                    "elektronische Rechentechnik"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen des allgemeinen Aufbaus eines Informatiksystems",
+              "operatoren": [],
+              "empfehlungen": [
+                "EVA-Prinzip"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Begriffe",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Hardware und Software",
+                      "empfehlungen": [
+                        "Zusammenwirken von Hard- und Software: Anwendersoftware, Tools, Betriebssysteme",
+                        "Mikroprozessor",
+                        "technische Bezeichnungen, Angaben und Kennziffern von Hardwarekomponenten"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Lizenzformen",
+                      "empfehlungen": [
+                        "kostenpflichtige und freie Software, Proprietäre Software und Open Source Software"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Speicher",
+                  "empfehlungen": [
+                    "wesentliche, den Einsatz bestimmende Eigenschaften: Zugriffsart, Zugriffszeit, Zuverlässigkeit, Bauformen und -größen, flüchtige und nichtflüchtige Speicher"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Speicherarten",
+                      "empfehlungen": [
+                        "lokale Speicher, Netzwerkspeicher und Wechseldatenträger",
+                        "physikalische Wirkprinzipien",
+                        "optische, magnetische und Halbleiterspeicher, RAM, ROM, Festplatten, Speichersticks, Speicherkarten",
+                        "NAS-Systeme im privaten Netzwerk, externe Cloudspeicher"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Anwendungsgebiete",
+                      "empfehlungen": [
+                        "kurzzeitiges Speichern, Speichern zur gemeinsamen Bearbeitung von Datenbeständen, Backup-Systeme"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "binäre Darstellung von Zuständen und Maßeinheiten der Speichergröße",
+                  "empfehlungen": [
+                    "Vorstellung von Datenmengen vermitteln",
+                    "Zusammenhang Bit-Byte, Bildung von Vielfachen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Blockschaltbild des prinzipiellen Aufbaus von Informatiksystemen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen des EVA-Prinzips auf Informatiksysteme im Alltag",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bedienen technischer Geräte und Systeme"
+              ],
+              "verweise": [
+                "TC, Kl. 5, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen der grundlegenden Handlungsweisen bei der Nutzung von Informatiksystemen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "TC, Kl. 5, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Herstellen der Systembereitschaft",
+                  "empfehlungen": [
+                    "Anmelden im Schulnetzwerk und in einer Online-Plattform"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Begriffe: Datei, Dateityp, Ordner, Pfad",
+                  "empfehlungen": [
+                    "grundlegende Regeln für Datei- und Ordnernamen",
+                    "Pfade in lokalen Laufwerken und in Netzlaufwerken"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zusammenhang zwischen Dateityp und Anwendung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Planen und Anlegen von Ordnerstrukturen",
+                  "empfehlungen": [
+                    "Darstellungsvarianten von Datei- und Ordnerangaben auf dem Desktop wie dargestellte Werte und Sichtbarkeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz: Strukturieren"
+                  ]
+                },
+                {
+                  "text": "Methoden von Ordner und Datei",
+                  "empfehlungen": [
+                    "Erzeugen, Kopieren, Verschieben, Umbenennen und Löschen",
+                    "Bedeutung von und Reaktion auf Hinweise und Fehlermeldungen des Betriebssystems",
+                    "Unterschiede zwischen lokalen und vernetzten Computern"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Arbeit mit Ordnerstrukturen auf verschiedenen Informatiksystemen",
+                  "empfehlungen": [
+                    "lokale und webbasierte Speicher, mobile Endgeräte, verschiedene Betriebssysteme"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Repräsentation von Daten",
+          "lernziele": [
+            {
+              "text": "Kennen der Begriffe Informationen und Daten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Unterscheidung der Begriffe",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vielfalt der Darstellungsformen von Informationen im Alltag",
+                  "empfehlungen": [
+                    "Pixel- und Vektorgrafik, Audio und Video, Text, Tabelle, Multimedia"
+                  ],
+                  "verweise": [
+                    "MA, Kl. 5, LB 2",
+                    "MA, Kl. 6, LB 2",
+                    "MA, Kl. 7, LB 2",
+                    "MA RS, Kl. 7, LB 2",
+                    "MU, Kl. 8, LB 1",
+                    "KU, Kl. 7, LB 1"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen informatischer Konzepte auf die Erstellung digitaler Medien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Nutzung einer Anwendungssoftware"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Darstellung von Informationen als Daten",
+                  "empfehlungen": [
+                    "Text, Grafik, Animation, Video"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Objektorientierung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Begriffe: Klasse, Objekt, Attribut, Attributwert, Methode",
+                      "empfehlungen": [
+                        "Unterschied zwischen Aktionen zum Verwalten, Erstellen, Löschen von Objekten sowie Operationen zum Ändern von Attributwerten"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Bildung von Klassen von Objekten",
+                      "empfehlungen": [
+                        "Klassen von Objekten in der genutzten Anwendersoftware oder bei browsergestützten Apps"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Zuordnung von konkreten Klassen und Objekten zum Modell Klasse – Objekt – Attribut – Attributwert",
+                      "empfehlungen": [],
+                      "verweise": [
+                        "MA HS, Kl. 7, LB 2",
+                        "MA RS, Kl. 7, LB 1",
+                        "KU, Kl. 6, LB 1"
+                      ],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Methoden zur Änderung von Attributwerten",
+                  "empfehlungen": [
+                    "unterschiedliche Vorgehensweisen für identische Ziele",
+                    "Menüleiste, Kontextmenü"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Darstellung von Klassen und Objekten",
+                  "empfehlungen": [
+                    "Auswahl einer vereinfachten Darstellungsform"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Trennung von Inhalt und Design",
+                  "empfehlungen": [
+                    "Formatierung von Texten, Layout von Präsentationen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Automatisierung bei der Informationsverarbeitung",
+                  "empfehlungen": [
+                    "Tabellenkalkulation",
+                    "Rechtschreibprüfung, Farbanpassung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "problembezogene Auswahl von Anwendersoftware",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Kennen einer weiteren Anwendungssoftware zur Erstellung digitaler Medien",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zum sensiblen Umgang mit Daten und Informationen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Urheber- und Persönlichkeitsrechte",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "TC, Kl. 5, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Quellenangaben",
+                  "empfehlungen": [
+                    "Zitatrecht, Plagiat"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 7, LB 5",
+                    "DE RS, Kl. 7, LB 5"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "schützenswerte Daten",
+                  "empfehlungen": [
+                    "Datenschutz und Datensicherheit, Inhaltsdaten und Metadaten, Schutz von Dokumenten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erstellung, Manipulation und Verbreitung von Informationen und Medien durch Menschen und Automaten",
+                  "empfehlungen": [
+                    "Fotomontagen, Kombination von multimedialen Elementen, Morphing, Identitätsdiebstahl"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Künstliche Intelligenz",
+          "lernziele": [
+            {
+              "text": "Kennen der Grundlagen Künstlicher Intelligenz",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "ETH, Kl. 10, LBW 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Erscheinungsformen",
+                  "empfehlungen": [
+                    "autonomes Fahren, Schachcomputer, Roboter, Gesichts- und Spracherkennung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "gesellschaftliche Auswirkungen",
+                  "empfehlungen": [
+                    "Entwicklung der Künstlichen Intelligenz",
+                    "Darstellung in Film und Literatur, Science Fiction"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Mobile Endgeräte",
+          "lernziele": [
+            {
+              "text": "Anwenden des Wissens über Hard- und Software auf mobile Endgeräte",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Zuordnung der Eigenschaften und Kennwerte",
+                  "empfehlungen": [
+                    "EVA Prinzip, Betriebssysteme, Datei- und Ordnersystem, Klassen und Objekte"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Nutzung von mobilen Endgeräten mit Blick auf Gesundheit und Achtsamkeit",
+                  "empfehlungen": [
+                    "Nutzungsdauer, Netiquette, Vielfalt der Nutzung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Computergrafik",
+          "lernziele": [
+            {
+              "text": "Anwenden der Objektorientierung auf die Bildbearbeitung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gestaltung von Stundenplänen, Einladungen",
+                "Digitalisieren von Fotos"
+              ],
+              "verweise": [
+                "LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Unterscheidung von Vektor- und Pixelgrafik",
+                  "empfehlungen": [
+                    "Pixel, Bildschirmauflösung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erstellung einfacher Vektor- und Pixelgrafiken",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "8",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Modellieren und Implementieren",
+          "beschreibung": [
+            "Die Schüler erkennen Algorithmen anhand ihrer Eigenschaften. An Beispielen erfassen sie die Grenzen der Algorithmierbarkeit und Berechenbarkeit.",
+            "Die Schüler modellieren Lösungen zu einfachen Problemen mit Hilfe von verschiedenen Darstellungen eines Algorithmus und implementieren diese in einer didaktisch reduzierten Programmierumgebung. Dabei nutzen sie die Phasen des Problemlöseprozesses.",
+            "Die Schüler modellieren einfache Netzwerke."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Begründen und Bewerten",
+          "beschreibung": [
+            "Die Schüler analysieren ihre entwickelten Modelle bezüglich Realisierbarkeit. Sie gehen zielgerichtet mit Fehlermeldungen des Systems um.",
+            "Die Schüler begründen die Funktionsfähigkeit von Netzwerken und bewerten deren Bedeutung für die gegenwärtige und zukünftige Gesellschaft."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Strukturieren und Vernetzen",
+          "beschreibung": [
+            "Die Schüler übertragen ihr Wissen zu algorithmischen Grundstrukturen auf die Lösung einfacher Probleme in didaktisch reduzierten Programmierumgebungen.",
+            "Sie kennen den Aufbau und die Struktur einfacher technischer Datennetzwerke."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Kommunizieren und Kooperieren",
+          "beschreibung": [
+            "Die Schüler arbeiten während des Problemlöseprozesses kooperativ zusammen. Sie erkennen, wie die Nutzung von Informatiksystemen das gesellschaftliche Umfeld verändert und beziehen dabei ökologische, ökonomische und soziale Aspekte ein."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Darstellen und Interpretieren",
+          "beschreibung": [
+            "Die Schüler nutzen bei der Beschreibung eines Algorithmus verschiedene Darstellungsformen. Sie präsentieren die Ergebnisse ihrer implementierten Lösung unter Nutzung geeigneter informatischer Werkzeuge.",
+            "Sie simulieren den Aufbau eines einfachen Netzwerkes."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Algorithmen und Programme",
+          "lernziele": [
+            {
+              "text": "Kennen des Begriffes Algorithmus",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 7, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Definition",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Eigenschaften",
+                  "empfehlungen": [
+                    "Ausführbarkeit, Eindeutigkeit, Allgemeingültigkeit, Endlichkeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Beherrschen des Umgangs mit Fehlermeldungen von Informatiksystemen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von algorithmischen Grundstrukturen aus der Erfahrungswelt der Schüler",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verarbeitung von Daten nach Vorgaben",
+                "Alltagsalgorithmen",
+                "Beschreibung in der Umgangssprache und in der Programmiersprache, Flussdiagramm und Struktogramm"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Sequenz",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wiederholung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verzweigung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen des Wissens zu Algorithmen auf die Lösung einfacher lebenspraktischer Problemstellungen mit Informatiksystemen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Strategien zur Problemlösung",
+                "Blocksprachen, visuelle Programmierumgebungen, Makroprogrammierung",
+                "Robotik, Einplatinenrechner, CNC, Simulationssysteme",
+                "Generierung von Eingabedaten durch Sensoren"
+              ],
+              "verweise": [
+                "TC, Kl. 6, LB 1",
+                "WTH, Kl. 8, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen des Umgangs mit Fehlermeldungen von Informatiksystemen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Grenzen der Berechenbarkeit von Algorithmen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Problem des Handlungsreisenden, Einwegfunktionen (RSA), Turm von Hanoi, Fibonacci-Zahlen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zur Bedeutung von Algorithmen im gesellschaftlichen Kontext",
+              "operatoren": [],
+              "empfehlungen": [
+                "Werbung, soziale Medien, Big Data, Filterblasen, Chatbots, Künstliche Intelligenz, Manipulation von Bedürfnissen"
+              ],
+              "verweise": [
+                "WTH, Kl. 7"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung: Handlung und Urteilsfähigkeit"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Netzwerke in der Informatik",
+          "lernziele": [
+            {
+              "text": "Kennen des Aufbaus und der Struktur von Netzwerken",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Möglichkeiten der Datenübertragung",
+                  "empfehlungen": [
+                    "Betrachtung aus Sicht der Entwicklung der Datenübertragung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedeutung von Netzwerken im privaten Haushalt und im Arbeitsleben",
+                  "empfehlungen": [
+                    "Vernetzung von Menschen, Prozessen, Daten und Dingen",
+                    "Internet der Dinge"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Netzwerkarchitekturen",
+                  "empfehlungen": [
+                    "Ausbreitung von Netzwerken, Datenübertragungswege vom lokalen Netzwerk zum Internet",
+                    "LAN, WLAN, Intranet, Internet"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse zu Netzwerken auf Möglichkeiten der Einbindung verschiedener Endgeräte in ein Netzwerk",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Aufbau eines einfachen Netzwerks",
+                  "empfehlungen": [
+                    "Server, Client, Router, Switch, Accesspoint, Simulationssoftware",
+                    "IP-Adressen, DNS"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Übertragungsmedien",
+                  "empfehlungen": [
+                    "Kupferkabel, Lichtwellenleiter, Funk",
+                    "Datenströme und Einheiten"
+                  ],
+                  "verweise": [
+                    "PH, Kl. 8, LB 1",
+                    "PH, Kl. 10, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Netzwerkprotokolle",
+                  "empfehlungen": [
+                    "FTP, http, Mail-Protokolle"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Dienste",
+                  "empfehlungen": [
+                    "WWW, Mail, grafisches Traceroute"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Grundlagen der Kryptografie und Verschlüsselung im historischen Kontext",
+              "operatoren": [],
+              "empfehlungen": [
+                "Skytale, Freimauerchiffre, Caesar"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Begriff Kryptografie",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Klartext, Geheimtext und Schlüssel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "einfache symmetrische Verschlüsselungsverfahren",
+                  "empfehlungen": [
+                    "Substitution"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden von Kryptografie und Verschlüsselung in der Gegenwart",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verschlüsselung von Passwörtern, Einwegfunktion",
+                "PGP"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Steuern und Regeln",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse zur Programmierung auf die Steuerung von Endgeräten mit Hilfe von Sensoren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Robotik, CNC, Heizungssystem, Ampel, Messanlagen zur Geschwindigkeitsüberwachung"
+              ],
+              "verweise": [
+                "LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Steuerungen und Regelungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sensoren und Aktoren",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "Kl. 7, LB 1"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Mobile Endgeräte",
+          "lernziele": [
+            {
+              "text": "Kennen von Anwendungsmöglichkeiten der Kopplung mobiler Endgeräte mit technischen Geräten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bezug zur Lebenswelt der Schüler, Nutzung von privaten Geräten der Schüler"
+              ],
+              "verweise": [
+                "LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Smarthome",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bluethooth, WLAN, NFC",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Computergrafik",
+          "lernziele": [
+            {
+              "text": "Anwenden der Kenntnisse zur Programmierung auf die Erstellung von Vektorgrafiken",
+              "operatoren": [],
+              "empfehlungen": [
+                "Nutzung einfacher Programmierumgebungen oder Vektorgrafikprogramme"
+              ],
+              "verweise": [
+                "KU, Kl. 8, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "9",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Modellieren und Implementieren",
+          "beschreibung": [
+            "Die Schüler erstellen für überschaubare Realitätsausschnitte Modelle einer Datenbank in einem ausgewählten Datenbanksystem. Sie implementieren diese Modelle in einem Datenbanksystem zur Verarbeitung großer Datenmengen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Begründen und Bewerten",
+          "beschreibung": [
+            "Die Schüler bewerten ihre Lösungen und Entscheidungen. Sie beurteilen Informationen und Daten in Bezug auf ihre gesellschaftliche Relevanz. Die Ergebnisse von Abfragen aus Datenbanksystemen bewerten sie kritisch.",
+            "Die Schüler beziehen gesellschaftliche Zusammenhänge in die Erfassung, Verarbeitung und Manipulation großer Datenmengen ein, insbesondere in Bezug auf soziale Medien. Sie bewerten in diesem Zusammenhang Chancen und Risiken für sich, die Gesellschaft und die Demokratie."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Strukturieren und Vernetzen",
+          "beschreibung": [
+            "Die Schüler wenden das Grundprinzip der Objektorientierung bei der Nutzung von Datenbanksystemen an. Sie nutzen digitale Werkzeuge zum Verwalten von großen Datenmengen und stellen Daten in den Strukturen einer Datenbank dar.",
+            "Sie nutzen die Möglichkeiten der Vernetzung zur kollaborativen Arbeit."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Kommunizieren und Kooperieren",
+          "beschreibung": [
+            "Die Schüler nutzen gemeinsame Ressourcen zum Verwalten von Daten. Sie nehmen ihr Recht auf informationelle Selbstbestimmung wahr.",
+            "Sie kommunizieren und kooperieren bei der gemeinsamen Lösung von Aufgaben unter Beachtung der Netiquette."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Darstellen und Interpretieren",
+          "beschreibung": [
+            "Die Schüler stellen Informationen und Daten in einem Datenbankmanagementsystem dar und interpretieren Ergebnisse von Datenbankabfragen. Sie kennen Modelle von Datenbanken zu Alltagsproblemen.",
+            "Sie präsentieren die Ergebnisse ihrer Projektarbeit in geeigneter Form."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Informationen und Daten",
+          "lernziele": [
+            {
+              "text": "Kennen großer Datensammlungen und deren Nutzung im Alltag",
+              "operatoren": [],
+              "empfehlungen": [
+                "Beispiele aus dem Erfahrungsbereich der Schüler",
+                "Big Data",
+                "automatisierte Datenbeschaffung – Künstliche Intelligenz",
+                "Datenbanksystem als Einheit von Datenbankmanagementsystem und Datenbasis"
+              ],
+              "verweise": [
+                "TC, Kl. 5, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen des allgemeinen Aufbaus von Datenbanksystemen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Nutzen eines Datenbankmanagementsystems zum Speichern von Daten",
+                  "empfehlungen": [
+                    "Nutzung einfacher Anwendungen lokal oder in Online-Angeboten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Entwerfen einfacher Datenmodelle und Umsetzung von Datenbankstrukturen",
+                  "empfehlungen": [
+                    "Planen einer Datenbasis mit Hilfe einfacher Entwurfsmodelle",
+                    "Klassen und Objekte in der Datenbank",
+                    "Tabelle, Datensatz, Datenfeld"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Auseinandersetzung mit unterschiedlichen Felddatentypen",
+                  "empfehlungen": [
+                    "Text, Zahlentyp, Datum, Währung, Wahrheitswert"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen des Umgangs mit Datenbanken zur problemadäquaten Beschaffung von Informationen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Operationen auf Datenbanken",
+                  "empfehlungen": [
+                    "Einfügen, Sortieren, Filtern, Auswerten und Zusammenfassen",
+                    "Nutzung grafischer Oberflächen oder einer Abfragesprache"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Interpretation der Ergebnisse",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der Chancen und Risiken bei der automatisierten Verarbeitung von Daten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Künstliche Intelligenz zur Erfassung von Daten und Sammlung von Informationen",
+                "Browserverläufe, Standortdaten und statistische Daten",
+                "Industrie 4.0, Internet der Dinge, Big Data",
+                "gesellschaftliches Interesse an Datenbeständen, Nutzen und Missbrauch von Daten, Datenschutz, Persönlichkeitsrechte, gesetzliche Grundlagen"
+              ],
+              "verweise": [
+                "Kl. 7, LB 2",
+                "GK, Kl. 9, LB 2",
+                "DE, Kl. 9, LB 1",
+                "DE, Kl. 9, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Komplexaufgabe zur Algorithmierung",
+          "lernziele": [
+            {
+              "text": "Kennen der Phasen der Projektarbeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Partner- oder Teamarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Definition Projekt",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Planung des Projektablaufes",
+                  "empfehlungen": [
+                    "Teambildung",
+                    "Initiierung, Durchführung und Abschluss eines Projektes unter Beachtung des Qualitätskreislaufes"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Gestalten eines Projektes zur Lösung einer einfachen Problemstellung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Computerspiele, Simulationen, Robotik, Grafik",
+                "Partner- oder Teamarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Strategien zur Problemlösung",
+                  "empfehlungen": [
+                    "Problemanalyse, Lösungsentwurf, Umsetzung, Test, Dokumentation und Präsentation"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einsatz von Kommunikations- und Kooperationstools",
+                  "empfehlungen": [
+                    "webbasierte E-Learning-Plattform"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Informatik und Automatisierung",
+          "lernziele": [
+            {
+              "text": "Beurteilen der Möglichkeiten und Grenzen automatisierter Prozesse",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bots, soziale Netzwerke, Steuerung von Windenergieanlagen, Einsatz von Drohnen, Beeinflussung von Wahlen, Smarthome, Sprachassistenten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Datenschutz und Datensicherheit",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "politische Meinungsbildung",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GK, Kl. 9, LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Mobile Endgeräte",
+          "lernziele": [
+            {
+              "text": "Kennen der Möglichkeiten und Grenzen des mobilen Endgerätes",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "GK, Kl. 8, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Datenschutz und Datensicherheit",
+                  "empfehlungen": [
+                    "Urheber- und Persönlichkeitsrechte, Cookies, Werbeeinstellungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Netiquette",
+                  "empfehlungen": [
+                    "Verhalten in Chatgruppen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Computergrafik",
+          "lernziele": [
+            {
+              "text": "Kennen der Möglichkeiten der Manipulation digitaler Bilder",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bildbearbeitungssoftware"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Interpretation von Fotos in Bezug auf Authentizität",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GE, Kl. 7, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wirkung auf die Gesellschaft",
+                  "empfehlungen": [
+                    "Fake News"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "10",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Modellieren und Implementieren",
+          "beschreibung": [
+            "Die Schüler erstellen selbstständig Modelle aus ihrer Erfahrungswelt zur Lösung einer komplexen Aufgabenstellung unter Nutzung problemadäquater digitaler Werkzeuge."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Begründen und Bewerten",
+          "beschreibung": [
+            "Die Schüler kennen die grundsätzlichen Eigenschaften moderner Kommunikationsmethoden. Sie beurteilen Maßnahmen bezüglich Datenschutz und Datensicherheit.",
+            "Die Schüler schätzen soziale Netzwerke hinsichtlich der Chancen und Risiken für Demokratie und Gesellschaft kritisch ein. Aus ihrem Wissen zur Erzeugung und Nutzung zentralisierter Datenbestände leiten sie persönliche Schlussfolgerungen für ihren Umgang mit personenbezogenen und weiteren von ihnen generierten und genutzten Daten ab."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Strukturieren und Vernetzen",
+          "beschreibung": [
+            "Die Schüler erkennen informatische Strukturen und Zusammenhänge in Technik und Gesellschaft. Sie nutzen grundlegende Schrittfolgen beim Analysieren und Darstellen von Sachverhalten und Hierarchien. Sie nutzen technische und soziale Netzwerke zielgerichtet und problemadäquat."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Kommunizieren und Kooperieren",
+          "beschreibung": [
+            "Die Schüler arbeiten kooperativ und kollaborativ mit anderen Schülern zusammen. Sie diskutieren aktuelle Tendenzen der Entwicklung von Informatiksystemen sowie deren Einfluss auf die Gesellschaft. Die Schüler nehmen ihr Recht auf informationelle Selbstbestimmung wahr."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Darstellen und Interpretieren",
+          "beschreibung": [
+            "Die Schüler stellen informatische Sachverhalte und Zusammenhänge mit geeigneten Mitteln und Methoden dar. Sie nutzen Informatiksysteme zur Darstellung von Informationen, zur Dokumentation von Arbeitsprozessen sowie zum Wissenserwerb und interpretieren die Ergebnisse hinsichtlich ihrer Plausibilität und Bedeutung im jeweiligen Kontext der Aufgabenstellung."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Webbasierte Anwendungen",
+          "lernziele": [
+            {
+              "text": "Anwenden der informatischen Konzepte zur Erstellung digitaler Medien auf eine webbasierte Anwendung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Hypertexteditoren, Multimedia-Programmierung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Gemeinsamkeiten und Unterschiede zwischen lokalen und webbasierten Anwendungen gleichen Typs",
+                  "empfehlungen": [
+                    "Client, Server, Netzwerkprotokolle",
+                    "Zugriffsrechte"
+                  ],
+                  "verweise": [
+                    "Kl. 8, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erkennen von Klassen und Objekten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "ausgewählte Methoden zur Änderung der Attribute von Objekten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Datensicherheit im Internet",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bezahlsysteme, Cyberkriminalität, Gläserner Mensch, Mobbing",
+                "Standortdaten, Cookies, Passwortsicherheit, Backupstrategien"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Unterscheidung von privatem und öffentlichem Bereich",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "soziale Netzwerke",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von asymmetrischen Verschlüsselungsverfahren als Einwegfunktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "öffentlicher und privater Schlüssel, Grenzen der Rechenleistung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Komplexes Informatikprojekt",
+          "lernziele": [
+            {
+              "text": "Gestalten eines Projektes zur Lösung einer Problemstellung mit informatischen Werkzeugen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kryptografie, Netzwerke, Geschichte der Informatik, Informatiksysteme, Computergrafik, Informatik und Gesellschaft, Datenschutz und Datensicherheit, Programmieraufgabe",
+                "Arbeit in mehreren kleinen gemischten Gruppen an Teilaufgaben des Gesamtthemas"
+              ],
+              "verweise": [
+                "Kl. 9, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Analyse und Planung",
+                  "empfehlungen": [
+                    "Definition von Schnittstellen zwischen den Arbeitsgruppen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Arbeit mit kollaborativen Werkzeugen und Anwendersoftware nach Vorgaben",
+                  "empfehlungen": [
+                    "cloudbasiertes Arbeiten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zusammenführen von Einzelergebnissen zu einem Endergebnis",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Dokumentation des Projektverlaufes",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Auswertung und Reflexion",
+                  "empfehlungen": [
+                    "Präsentation mit digitalen Werkzeugen und kontinuierliche Sicherung der Arbeitsergebnisse"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Sicherheit in der Informationsverarbeitung",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu Auswirkungen der automatisierten Generierung und Verarbeitung von Daten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Datensammlungen als Ware"
+              ],
+              "verweise": [
+                "Kl. 9, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Gläserner Mensch",
+                  "empfehlungen": [
+                    "Zustimmung zur Datenspeicherung im Web",
+                    "Schutz persönlicher Daten durch sichere Passwörter"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Digitaler Fußabdruck",
+                  "empfehlungen": [
+                    "Standortdaten, Cookies, soziale Medien",
+                    "Möglichkeiten zur Minimierung oder Vermeidung von Datensammlungen im Alltag"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Mobile Endgeräte",
+          "lernziele": [
+            {
+              "text": "Beurteilen von mobilen digitalen Bezahldiensten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Arten, Funktionsweise, Sicherheitsmechanismen und Anwendungsgebiete"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Funktionsweise digitaler Bezahlsysteme",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Chancen und Risiken bei der Nutzung",
+                  "empfehlungen": [
+                    "Übersicht über Finanzen, Alternative zur Banküberweisung",
+                    "Cyberkriminalität, Gläserner Mensch"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Computergrafik",
+          "lernziele": [
+            {
+              "text": "Kennen der historischen Entwicklung von Computergrafiken",
+              "operatoren": [],
+              "empfehlungen": [
+                "Computerspiele der 80er Jahre",
+                "Pixelgrafik, Multimedia, Streaming, Computeranimation"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einfluss von Rechenleistung und Speicherkapazität von Computern auf die Qualität von Grafiken",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Geschwindigkeit des Datenaustausches im System und zwischen Systemen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

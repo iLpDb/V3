@@ -1,0 +1,3681 @@
+{
+  "quelldatei": "126.html",
+  "schulart": "Oberschule",
+  "fach": "Chemie",
+  "lehrplanId": "126",
+  "fassung": "2004/2009/2019/",
+  "abschnitte": [
+    {
+      "klassenstufe": "8",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Auseinandersetzen mit Stoffen und chemischen Reaktionen als Beitrag zur Erschließung der Lebenswelt der Schüler",
+          "beschreibung": [
+            "Die Schüler lernen, ausgewählte Stoffe aus ihrem Erfahrungsbereich zu untersuchen, deren Eigenschaften zu erkunden und auf deren Verwendung zu schließen. Dabei wird ihnen die Bedeutung der Chemie im täglichen Leben bewusst. Wissen zu Metallen, Nichtmetallen und deren Oxiden nutzen sie zur Unterscheidung von Stoffen nach ihren Eigenschaften. Für die Stoffgruppe der Metalle entdecken sie charakteristische gemeinsame Eigenschaften und können daraus Verwendungen ableiten.",
+            "Die Schüler erwerben erste Voraussetzungen, um die Notwendigkeit der Reinhaltung von Luft und Wasser als lebensnotwendige Stoffe erörtern zu können und eigene Schlüsse für umweltbewusstes Handeln abzuleiten.",
+            "Ausgehend von beobachtbaren Anzeichen für stoffliche Veränderungen erkennen die Schüler chemische Reaktionen als Vorgänge, bei denen sich Stoffe umwandeln."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erarbeiten von Aspekten naturwissenschaftlichen Denkens unter Nutzung von Experimenten und Modellen zur Erklärung chemischer Erscheinungen im Alltag",
+          "beschreibung": [
+            "Die Schüler erschließen sich das chemische Experiment als Mittel zum Erkenntnisgewinn. Sie nutzen erworbene Fähigkeiten im Beobachten, Vergleichen, Beschreiben und Interpretieren von Experimentergebnissen. Ihre Selbstständigkeit beim Durchführen und Auswerten von Experimenten entwickeln sie insbesondere im Lernbereich 2. Sie gewinnen erste Einblicke in die digitale Messwerterfassung. Sie erlernen den sachgerechten Umgang mit Chemikalien und Geräten und beachten geltende Bestimmungen des Gesundheits-, Arbeits- und Brandschutzes beim experimentellen Arbeiten."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Sprachliches Darstellen chemischer Sachverhalte unter Verwendung der Fachsprache",
+          "beschreibung": [
+            "Die Schüler entwickeln sprachliche Fähigkeiten, indem sie lernen, chemische Erscheinungen zu beschreiben und erste Fachbegriffe verständig zu gebrauchen.",
+            "Sie lernen die Symbole der Elemente kennen und nutzen das Periodensystem der Elemente als wichtiges Arbeitsmittel und Ordnungsprinzip. Die Schüler verwenden das Tafelwerk, um die Formeln chemischer Verbindungen aufzusuchen und sich weitere Informationen über die Stoffe zu beschaffen. Sie stellen einfache Wortgleichungen unter Anleitung auf."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Stoffe, die uns umgeben",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Bedeutung der Chemie im alltäglichen Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Haushaltchemikalien, Kosmetik, Farben, Lebensmittel, Medikamente, Verpackungen",
+                "Nutzung regionaler Besonderheiten",
+                "Diskussion zu Möglichkeiten und Problemen bei der Anwendung der Chemie",
+                "Nutzung digitaler Medien",
+                "Softwareapplikationen, Videosequenzen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen des sachgerechten Umgangs mit Geräten und Chemikalien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Beachtung des Gesundheits- und Arbeitsschutzes sowie des Brandschutzes"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Umgang mit einem Brenner",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Eigenschaften der Stoffe",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Stoff",
+                  "empfehlungen": [
+                    "Vorkommen als Roh-, Nähr-, Schad-, Gefahrstoffe, Stoffe als Energieträger"
+                  ],
+                  "verweise": [
+                    "BIO, Kl. 7, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Aggregatzustände",
+                  "empfehlungen": [
+                    "Einfluss äußerer Bedingungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "experimentelles Untersuchen und Beschreiben von Eigenschaften",
+                  "empfehlungen": [
+                    "Auswählen charakteristischer Eigenschaften, Steckbrief, Arbeit mit Tabellen- und Formelsammlungen",
+                    "Nutzung digitaler Werkzeuge zur Messwerterfassung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Reinstoffe – Stoffgemische",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "experimentelles Trennen eines Stoffgemisches",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Dekantieren, Filtrieren, Eindampfen",
+                      "empfehlungen": [
+                        "Auslesen, Sieben, Destillieren"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Zusammenhang von Eigenschaften und Verwendung der Stoffe",
+                  "empfehlungen": [
+                    "Gefahrstoffe, Stoffe als Energieträger, Kosmetika"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen des Zusammenhangs von Eigenschaften und Verwendung auf die Stoffgruppe der Metalle und auf ausgewählte Nichtmetalle",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "LBW 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Metalle und Nichtmetalle",
+                  "empfehlungen": [
+                    "Legierungen",
+                    "Wasserstoff, Kohlenstoff, Schwefel, Sauerstoff"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Edelmetalle und unedle Metalle",
+                      "empfehlungen": [
+                        "Schwermetalle und Leichtmetalle"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "chemisches Element",
+                  "empfehlungen": [
+                    "Stoff, der aus einer Atomart besteht"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "experimentelles Untersuchen charakteristischer Eigenschaften der Metalle",
+                  "empfehlungen": [
+                    "Löslichkeit, Härte",
+                    "LDE zur Strom- und Wärmeleitfähigkeit",
+                    "Stromstärke-Sensor",
+                    "Nutzung digitaler Werkzeuge zur Messwerterfassung"
+                  ],
+                  "verweise": [
+                    "PH, Kl. 8, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "experimentelles Untersuchen der Eigenschaften von Wasserstoff, Kohlenstoff und Schwefel",
+                  "empfehlungen": [
+                    "Stromstärke-Sensor",
+                    "Nutzung digitaler Werkzeuge zur Messwerterfassung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Herstellen des Zusammenhangs von Eigenschaften und Verwendung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Modellvorstellung zum Teilchenaufbau der Stoffe auf das Kern-Hülle-Modell des Atoms",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "PH, Kl. 6, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Atom und Molekül",
+                  "empfehlungen": [
+                    "Moleküle als aus Atomen zusammengesetzte Teilchen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Symbol und Formel",
+                  "empfehlungen": [
+                    "Kennzeichnung von chemischen Elementen durch Symbole"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "PSE als Arbeitsmittel und Ordnungsprinzip der Chemie",
+                  "empfehlungen": [
+                    "historischer Bezug Aufsuchen von Metallen und Nichtmetallen",
+                    "interessendifferenzierende Aufgabenstellungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Zusammensetzung der Luft",
+              "operatoren": [],
+              "empfehlungen": [
+                "Veranschaulichung durch grafische Darstellung"
+              ],
+              "verweise": [
+                "PH, Kl. 9, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "experimentelles Bestimmen des Sauerstoffanteils",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Sauerstoff",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Darstellung und Nachweis",
+                  "empfehlungen": [
+                    "Spanprobe, SE"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Eigenschaften und Verwendung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bau aus Molekülen, Formel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden der Kenntnisse über Wasser als lebensnotwendigen Stoff",
+              "operatoren": [],
+              "empfehlungen": [
+                "Recherchen in digitalen und traditionellen Medien",
+                "Wasservorräte, Einsatz im Haushalt, Sparmaßnahmen",
+                "Löse- und Transportmittel"
+              ],
+              "verweise": [
+                "LBW 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Trinkwasser",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GEO, Kl. 7, LB 5"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Abwasser",
+                  "empfehlungen": [
+                    "Wirkung von Wasserschadstoffen anhand von Beispielen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wasser als chemische Verbindung",
+                  "empfehlungen": [
+                    "chemische Verbindung als Stoff, der aus mindestens zwei verschiedenen Elementen zusammengesetzt ist"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Bau aus Molekülen, Formel",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Untersuchen von Stoffen",
+          "lernziele": [
+            {
+              "text": "Beherrschen experimenteller Tätigkeiten zum Untersuchen von Stoffeigenschaften – Prüfen und Zuordnen unbekannter Stoffproben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kohlenstoff, Schwefel, Eisen, Aluminium, Zink, Kupfer",
+                "Steckbrief"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Beherrschen von Verfahren zur Trennung von Stoffgemischen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenhang Eigenschaften – Trennverfahren",
+                "Papierchromatographie"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Gemische fester Stoffe",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lösungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Löslichkeit",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "gesättigte und ungesättigte Lösungen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Methoden zur Sicherung experimenteller Arbeitsergebnisse",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erstellen von Experimentprotokollen",
+                "Zusammenarbeit der naturwissenschaftlichen Fächer",
+                "Nutzung von traditionellen und digitalen Medien"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Stoffe wandeln sich um",
+          "lernziele": [
+            {
+              "text": "Kennen der chemischen Reaktion als Stoffumwandlung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Ausgangsstoffe, Reaktionsprodukte, energetische Begleiterscheinungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "SE zum Feststellen der Bildung neuer Stoffe",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse über chemische Reaktionen auf die Oxidation von Metallen und Nichtmetallen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Oxidation der Metalle und Nichtmetalle an ausgewählten Beispielen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "experimentelles Untersuchen von Oxidationen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Metalloxide",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Nichtmetalloxide",
+                      "empfehlungen": [
+                        "Wasser, Kohlenstoff- und Schwefeldioxid"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Oxidation",
+                      "empfehlungen": [
+                        "Sauerstoffaufnahme"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Wortgleichung",
+                      "empfehlungen": [
+                        "Differenzierung: Reaktionsgleichung"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Oxide als chemische Verbindungen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Bedeutung einiger Metalloxide in Haushalt, Technik und Umwelt",
+                  "empfehlungen": [
+                    "Recherchen in digitalen und traditionellen Medien",
+                    "Korrosion",
+                    "Auswerten von statistischem Material"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Gestalten einer Präsentation zu Möglichkeiten der Luft- und Wasserreinhaltung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Smog, Ozon und saurer Regen",
+                "Nutzung von traditionellen und digitalen Medien für Recherche und die Erstellung des Lernprodukts"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse zu Redoxreaktionen auf die Herstellung von Metallen aus Metalloxiden",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "experimentelles Untersuchen von Redoxreaktionen",
+                  "empfehlungen": [
+                    "Wortgleichung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "SE: Reaktion von Kupfer(II)-oxid mit Kohlenstoff",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Reduktion",
+                  "empfehlungen": [
+                    "Sauerstoffabgabe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Redoxreaktion",
+                  "empfehlungen": [
+                    "gleichzeitiger Ablauf von Oxidation und Reduktion"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Redoxreaktionen in der Technik, auch unter Nutzung geeigneter Lernsoftware",
+                  "empfehlungen": [
+                    "Nutzung digitaler Medien, Softwareapplikationen, Videokanäle",
+                    "Thermitverfahren, Hochofenprozess",
+                    "Zusammenarbeit mit INF"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Brände",
+          "lernziele": [
+            {
+              "text": "Kennen der Bedingungen eines Brandes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ableiten mithilfe von Experimenten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden der Kenntnisse zum Löschen von Bränden",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Löschmittel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Löschmethoden",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Brandschutzmaßnahmen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Besuch einer Feuerwache"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Wasser",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Arbeit eines Klärwerkes oder Wasserwerkes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Besuch von Kläranlage oder Wasserwerk"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen der Reinigungsstufen eines Klärwerkes",
+              "operatoren": [],
+              "empfehlungen": [
+                "mechanische, biologische und chemische Reinigungsstufe",
+                "Herstellen eines Filtersystems zum Reinigen von Schmutzwasser"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Das Element Gold",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Geschichte des Goldes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Aberglaube, WissenschaftGoldwaschenGold in der Weltwirtschaft"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Übertragen des Zusammenhangs zwischen Eigenschaften und Verwendung auf Gold",
+              "operatoren": [],
+              "empfehlungen": [
+                "Steckbrief"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Gold als Edelmetall",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gold in Legierungen",
+                  "empfehlungen": [
+                    "Feingoldanteil"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Falschgold",
+                  "empfehlungen": [
+                    "Vergolden einer Kupfermünze"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "9",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Auseinandersetzen mit Stoffen und chemischen Reaktionen als Beitrag zur Erschließung der Lebenswelt der Schüler",
+          "beschreibung": [
+            "Die Schüler lernen chemische Verbindungen des alltäglichen Lebens an ausgewählten Beispielen salzartiger Stoffe, Säuren und Verbindungen der organischen Chemie kennen und an ihren Eigenschaften und Verwendungsmöglichkeiten zu unterscheiden. Sie erfassen die Bedeutung organischer Stoffgemische als Energieträger und Rohstoffe. Sie gewinnen Einblicke in die Nutzung von Werkstoffen und deren Stellenwert im Alltag.",
+            "Die Schüler gewinnen die Einsicht, dass ein verantwortungsbewusster Umgang mit chemischen Verbindungen dem Erhalt der Umwelt und der eigenen Gesundheit dient."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erarbeiten von Aspekten naturwissenschaftlichen Denkens unter Nutzung von Experimenten und Modellen zur Erklärung chemischer Erscheinungen im Alltag",
+          "beschreibung": [
+            "Die Schüler nutzen das Experiment als Mittel zum Erkenntnisgewinn. Dabei übertragen sie die Kenntnisse zum fachspezifischen Beobachten und Auswerten chemischer Sachverhalte auf das Reaktionsverhalten ausgewählter anorganischer und organischer Verbindungen. Sie verwenden auch digitale Werkzeuge zur Messwerterfassung und -auswertung beim Experimentieren.",
+            "Die Schüler lernen das Hydroxid-Ion und das Wasserstoff-Ion als Bestandteile von basischen bzw. sauren Lösungen kennen und nachzuweisen. Sie nutzen diese Kenntnisse zum experimentellen Unterscheiden chemischer Verbindungen.",
+            "Im Lernbereich 3 entwickeln die Schüler eine zunehmende Selbstständigkeit und Sicherheit beim experimentellen Arbeiten."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Sprachliches Darstellen chemischer Sachverhalte unter Verwendung der Fachsprache",
+          "beschreibung": [
+            "Die Schüler entwickeln ihre sprachlichen Fähigkeiten weiter, indem sie chemische Erscheinungen unter Verwendung von Fachbegriffen beschreiben. Sie erweitern ihren Fachwortschatz, einschließlich des Kennenlernens wichtiger Trivialnamen.",
+            "Die Schüler stellen zunehmend schwierigere Wortgleichungen chemischer Reaktionen unter Anleitung auf."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Chemische Verbindungen im Alltag",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Vielfalt der chemischen Verbindungen im Alltag",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vorstellen handelsüblicher Haushaltchemikalien und deren Verwendung als Rohrreiniger, Konservierungsstoffe und Düngemittel",
+                "kritisches Werten von Medienbeiträgen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Kennen salzartiger Stoffe",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Natriumchlorid ein Salz unter vielen",
+                  "empfehlungen": [
+                    "Kochsalz, Chloride",
+                    "außerschulische Lernorte nutzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Eigenschaften und Verwendung",
+                      "empfehlungen": [
+                        "experimentelles Ermitteln, Steckbrief"
+                      ],
+                      "verweise": [],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Methodenkompetenz"
+                      ]
+                    },
+                    {
+                      "text": "Vorkommen und Gewinnung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Bildung für nachhaltige Entwicklung"
+                      ]
+                    },
+                    {
+                      "text": "experimentelles Prüfen der elektrischen Leitfähigkeit",
+                      "empfehlungen": [
+                        "Festsubstanz, Lösung",
+                        "Stromstärke-Sensor",
+                        "Nutzung digitaler Werkzeuge zur Messwerterfassung"
+                      ],
+                      "verweise": [
+                        "PH, Kl. 8, LB 1"
+                      ],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Aufbau aus Ionen, Formel",
+                      "empfehlungen": [
+                        "Differenzierung: Ionen als weitere Teilchenart, Ionenbindung"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Metallhydroxide und deren Lösungen am Beispiel von Natrium- und Calciumhydroxid",
+                  "empfehlungen": [
+                    "Rohrreiniger, Löschkalk"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Eigenschaften und Verwendung",
+                      "empfehlungen": [
+                        "Nutzung digitaler Werkzeuge zur Messwerterfassung"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Formel",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Hydroxidion, basische Lösung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "experimentelles Nachweisen basischer Lösungen mit Indikator",
+                      "empfehlungen": [
+                        "UniversalindikatorReiniger, Waschmittel, Seifen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen einiger im Haushalt vorkommender saurer Lösungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gefahrstoffe, Lebensmittel, Reinigungs- und Konservierungsmittel",
+                "Umgang und Entsorgung",
+                "Phosphorsäure, Kohlensäure, Ameisensäure"
+              ],
+              "verweise": [
+                "WTH, Kl. 9, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Säuren am Beispiel der Essigsäure, Salzsäure und Schwefelsäure",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Eigenschaften und Verwendung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Formel",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Wasserstoffion, saure Lösung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "experimentelles Nachweisen saurer Lösungen",
+                  "empfehlungen": [
+                    "UniversalindikatorReiniger, Früchte, Getränke",
+                    "Nutzung digitaler Werkzeuge zur Messwerterfassung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Mehrperspektivität",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Anwenden der Kenntnisse zur chemischen Reaktion auf die Reaktionen saurer Lösungen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "experimentelles Untersuchen der Reaktion von Säuren mit unedlen Metallen",
+                  "empfehlungen": [
+                    "Knallgasprobe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "experimentelles Untersuchen der Reaktion von sauren mit basischen Lösungen",
+                  "empfehlungen": [
+                    "Bildung neutraler LösungenpH-Wert-Skala",
+                    "Temperatur-Sensor",
+                    "Nutzung digitaler Werkzeuge zur Messwerterfassung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der praktischen Bedeutung der Neutralisationsreaktion",
+              "operatoren": [],
+              "empfehlungen": [
+                "Abwasserreinigung, Bodenverbesserung"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen von Ethanol",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Eigenschaften und Verwendung",
+                  "empfehlungen": [
+                    "wirtschaftliche Bedeutung als Lösemittel, Brennspiritus, Kraftstoff, Trinkalkohol",
+                    "Vor-und Nachteile von Ethanol als Kraftstoffzusatz"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bau aus Molekülen, Formel",
+                  "empfehlungen": [
+                    "Hydroxylgruppe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "alkoholische Gärung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu den Gefahren des Alkoholmissbrauches",
+              "operatoren": [],
+              "empfehlungen": [
+                "individueller Umgang mit Alkohol",
+                "Einfluss von Medien auf das eigene Verhalten und das von anderen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Chemische Verbindungen als Rohstoffe und Energieträger",
+          "lernziele": [
+            {
+              "text": "Kennen organischer Stoffgemische als Rohstoffe und Energieträger",
+              "operatoren": [],
+              "empfehlungen": [
+                "Organische Chemie"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bedeutung von Erdgas und Erdöl als begrenzt verfügbare Ressourcen",
+                  "empfehlungen": [
+                    "Kohle, Biogas"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "fraktionierte Destillation als Trennverfahren für Erdöl",
+                  "empfehlungen": [
+                    "Experiment",
+                    "Verwendung der verschiedenen Fraktionen zur Herstellung wichtiger Produkte des Alltags"
+                  ],
+                  "verweise": [
+                    "LBW 2"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Vielfalt der Kohlenwasserstoffe",
+              "operatoren": [],
+              "empfehlungen": [
+                "gasförmige, flüssige, feste Kohlenwasserstoffe"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen ausgewählter gesättigter und ungesättigter Vertreter der Kohlenwasserstoffe",
+              "operatoren": [],
+              "empfehlungen": [
+                "Methan, Ethan, Propan, Butan, Ethen, Ethin"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Eigenschaften und Verwendung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bau aus Molekülen",
+                  "empfehlungen": [
+                    "Differenzierung: Atombindung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Summenformel",
+                  "empfehlungen": [
+                    "Strukturformel"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "FCKW",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Verwendung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Wirkung als Schadstoffe",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse über chemische Reaktionen auf Oxidationsreaktionen der Kohlenwasserstoffe zur Energiebereitstellung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Treibhauseffektalternative EnergieträgerWasserstoff",
+                "Nutzung von Simulationssoftware"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "experimentelles Untersuchen der vollständigen Oxidation",
+                  "empfehlungen": [
+                    "Kohlenstoffdioxidnachweisunvollständige Oxidation als Gefahrenquelle"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Experimentelles Unterscheiden von Stoffen",
+          "lernziele": [
+            {
+              "text": "Beherrschen experimenteller Tätigkeiten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "beim Unterscheiden von wässrigen Lösungen",
+                  "empfehlungen": [
+                    "basische, saure, neutrale Lösungennatürliche Indikatoren: Blaukrautsaft"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "pH-Wert mithilfe der Farbskala",
+                      "empfehlungen": [
+                        "Einbezug von Haushaltchemikalien",
+                        "Nutzung digitaler Werkzeuge zur Messwerterfassung, pH-Wert-Sensor"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "bei der Reaktion von Natronlauge mit verdünnter Salzsäure und Essigsäure",
+                  "empfehlungen": [
+                    "Eindampfen der Lösungen",
+                    "allgemeine Wortgleichung der Neutralisation",
+                    "Temperatur-Sensor, pH-Wert-Sensor"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Chemische Verbindungen als Werkstoffe",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Vielfalt der Werkstoffe",
+              "operatoren": [],
+              "empfehlungen": [
+                "metallische Werkstoffe, keramische Werkstoffe, Kunststoffe, Baustoffeökonomisch-technische Bezüge"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen der Baustoffe als herkömmliche Werkstoffe",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "LBW 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "technischer Kalkkreislauf",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Kalkbrennen als chemisch-technisches Verfahren",
+                      "empfehlungen": [
+                        "Experiment"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Kalklöschen",
+                      "empfehlungen": [
+                        "Arbeitsschutz"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Abbinden des Kalkmörtels",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Wortgleichungen",
+                      "empfehlungen": [
+                        "Trivialnamen, Vergleich zur Alltagssprache"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Mörtelsorten – Zusammensetzung und Verwendung",
+                  "empfehlungen": [
+                    "Kalk- und Zementmörtel, Baumörtel"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Kunststoffe als Werkstoffe nach Maß",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erstellen einer Präsentation",
+                "Nutzung digitaler und traditioneller Medien"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Thermoplaste, Duroplaste und Elaste",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Bau, Eigenschaften, Verwendung",
+                      "empfehlungen": [
+                        "Anordnung der Makromoleküle"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Polyethylen und Polyvinylchlorid",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Entsorgung und Wiederverwendung von Kunststoffabfällen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Diskussion zu Aufwand und Nutzen",
+                "Recherche in verschiedenen digitalen und traditionellen Medien",
+                "Diskussion zu Möglichkeiten des Recyclings"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Glas und keramische Werkstoffe",
+          "lernziele": [
+            {
+              "text": "Übertragen des Wissens über den Zusammenhang von Eigenschaften und Verwendung auf Werkstoffe",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Glas",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Herstellung",
+                      "empfehlungen": [
+                        "SE: Darstellen einer Glasperle"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "wichtige Glassorten",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "experimentelles Bearbeiten von Glas",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "keramische Werkstoffe",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Überblick",
+                      "empfehlungen": [
+                        "Porzellan, Glaskeramik, Steingut, Steinzeug, Baukeramik historische Bezüge und Innovationen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Eigenschaften und Verwendung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Herstellung",
+                      "empfehlungen": [
+                        "Nutzen territorialer Besonderheiten, Exkursion"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Kraftstoffe",
+          "lernziele": [
+            {
+              "text": "Kennen der Kraftstoffe",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "herkömmliche und zukunftsweisende",
+                  "empfehlungen": [
+                    "Benzine, Diesel",
+                    "Ethanol, Wasserstoff, Kraftstoffe aus nachwachsenden Rohstoffen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zusammensetzung",
+                  "empfehlungen": [
+                    "Oktanzahl"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse zu Eigenschaften von Stoffen auf Benzin",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Geruch",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Löslichkeit",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Brennbarkeit",
+                  "empfehlungen": [
+                    "Löschmethoden"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zum Zusammenhang zwischen Verbrauch, Fahrverhalten und der Umweltbelastung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Das Element Kohlenstoff",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in natürliche Vorkommen des Elements Kohlenstoff",
+              "operatoren": [],
+              "empfehlungen": [
+                "Entstehung und Zusammensetzung von Stein- und Braunkohle",
+                "Nutzen regionaler Besonderheiten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "experimentelles Herstellen von Koks",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen verschiedener Modifikationen und ihrer Verwendung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Grafit, Diamant, Fullerene"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen des Zusammenhangs zwischen Bau, Eigenschaften und Verwendung auf Grafit und Diamant",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "8",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Auseinandersetzen mit Stoffen und chemischen Reaktionen als Beitrag zur Erschließung der Lebenswelt der Schüler",
+          "beschreibung": [
+            "Die Schüler lernen, ausgewählte Stoffe aus ihrem Erfahrungsbereich zu untersuchen, deren Eigenschaften zu erkunden und auf deren Verwendung zu schließen. Dabei wird ihnen die Bedeutung der Chemie im täglichen Leben bewusst. Sie entwickeln Fähigkeiten beim Beobachten und Beschreiben von Erscheinungen weiter. Kenntnisse zu Metallen, Nichtmetallen und deren Oxiden nutzen sie zur Unterscheidung von Stoffen nach ihren Eigenschaften. Für die Stoffgruppe der Metalle entdecken sie charakteristische gemeinsame Eigenschaften. Sie gewinnen einen ersten Einblick, dass ein Zusammenhang zwischen den Eigenschaften von Stoffen und ihrem Bau besteht.",
+            "Die Schüler erwerben erste Voraussetzungen, um die Notwendigkeit der Reinhaltung von Luft und Wasser als lebensnotwendige Stoffe erörtern zu können und eigene Schlüsse für umweltbewusstes Handeln abzuleiten.",
+            "Ausgehend von beobachtbaren Anzeichen für stoffliche Veränderungen erkennen die Schüler chemische Reaktionen als Vorgänge, die durch die Einheit von Stoff- und Energieumwandlung gekennzeichnet sind. Darüber hinaus wird ihnen das Gesetzmäßige des Stoffumsatzes bei quantitativen Betrachtungen chemischer Reaktionen bewusst."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erarbeiten von Aspekten naturwissenschaftlichen Denkens unter Nutzung von Experimenten und Modellen zur Erklärung chemischer Erscheinungen im Alltag",
+          "beschreibung": [
+            "Die Schüler erschließen sich das chemische Experiment als Mittel zum Erkenntnisgewinn. Sie nutzen erworbene Fähigkeiten im Beobachten, Vergleichen, Beschreiben und Interpretieren von Experimentergebnissen. Ihre Selbstständigkeit beim Durchführen und Auswerten von Experimenten entwickeln sie insbesondere im Lernbereich 2. Sie gewinnen erste Einblicke in die digitale Messwerterfassung. Sie erlernen den sachgerechten Umgang mit Chemikalien und Geräten und beachten geltende Bestimmungen des Gesundheits-, Arbeits- und Brandschutzes beim experimentellen Arbeiten.",
+            "Kenntnisse über Modellvorstellungen zum Teilchenaufbau der Stoffe wenden sie zunächst auf den Aufbau der Atome nach dem Kern-Hülle-Modell an, um sie zum Verstehen einiger Stoffeigenschaften zu nutzen. Die Schüler vollziehen in ihrem Denken den Übergang von der stofflichen Realität (makroskopische Betrachtung) zu Modellvorstellungen über den Bau der Stoffe aus Teilchen (submikroskopische Betrachtung)."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Sprachliches Darstellen chemischer Sachverhalte unter Verwendung der Fachsprache",
+          "beschreibung": [
+            "Die Schüler entwickeln sprachliche Fähigkeiten, indem sie lernen, chemische Erscheinungen zu beschreiben und erste Fachbegriffe verständig zu gebrauchen.",
+            "Sie lernen die Symbole der Elemente kennen, Formeln chemischer Verbindungen mithilfe von Nachschlagewerken aufzusuchen, Reaktionsgleichungen angeleitet zu entwickeln und sachgerecht zu interpretieren. Das Periodensystem der Elemente als wichtiges Arbeitsmittel und Ordnungsprinzip der Chemie nutzen sie dabei zielgerichtet. Zur Beschaffung von Informationen verwenden die Schüler das Tafelwerk."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Stoffe, die uns umgeben",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Bedeutung der Chemie im alltäglichen Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Haushaltchemikalien, Kosmetik, Farben, Lebensmittel, Medikamente, Verpackungen",
+                "Nutzung regionaler Besonderheiten",
+                "Diskussion zu Möglichkeiten und Problemen bei der Anwendung der Chemie",
+                "Nutzung digitaler Medien, Softwareapplikationen, Videosequenzen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen des sachgerechten Umgangs mit Geräten und Chemikalien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Beachtung des Gesundheits- und Arbeitsschutzes sowie des Brandschutzes"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Umgang mit einem Brenner",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Eigenschaften der Stoffe",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Stoff",
+                  "empfehlungen": [
+                    "Vorkommen als Roh-, Nähr-, Schad-, Gefahrstoffe, Stoffe als Energieträger"
+                  ],
+                  "verweise": [
+                    "BIO, Kl. 7, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Aggregatzustände",
+                  "empfehlungen": [
+                    "Einfluss äußerer Bedingungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Untersuchen von Eigenschaften",
+                  "empfehlungen": [
+                    "Auswählen charakteristischer Eigenschaften, Steckbrief",
+                    "Nutzung digitaler Werkzeuge zur Messwerterfassung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Beschreiben",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Experimentieren",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Ermitteln in Nachschlagewerken",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Reinstoffe und Stoffgemische",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "experimentelles Trennen eines Stoffgemisches",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Dekantieren, Filtrieren, Eindampfen",
+                      "empfehlungen": [
+                        "Auslesen, Sieben, Destillieren"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Anwenden des Wissens über den Zusammenhang von Eigenschaften und Verwendung auf die Stoffgruppe der Metalle und auf ausgewählte Nichtmetalle",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "LBW 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Metalle und Nichtmetalle",
+                  "empfehlungen": [
+                    "LegierungenWasserstoff, Kohlenstoff, Schwefel, Sauerstoff"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Edelmetalle und unedle Metalle",
+                      "empfehlungen": [
+                        "Schwermetalle und Leichtmetalle"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "chemisches Element",
+                  "empfehlungen": [
+                    "Stoff, der aus einer Atomart besteht"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "experimentelles Untersuchen charakteristischer Eigenschaften der Metalle",
+                  "empfehlungen": [
+                    "Löslichkeit, Härte, Strom- und Wärmeleitfähigkeit",
+                    "Stromstärke-Sensor",
+                    "Nutzung digitaler Werkzeuge zur Messwerterfassung"
+                  ],
+                  "verweise": [
+                    "PH, Kl. 8, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "experimentelles Untersuchen der Eigenschaften von Wasserstoff, Kohlenstoff und Schwefel",
+                  "empfehlungen": [
+                    "Stromstärke-Sensor",
+                    "Nutzung digitaler Werkzeuge zur Messwerterfassung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ableiten von Verwendungen aus den Eigenschaften",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Modellvorstellung zum Teilchenaufbau der Stoffe auf das Kern-Hülle-Modell des Atoms",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "PH, Kl. 6, LB 2",
+                "PH, Kl. 8, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Atom und Molekül",
+                  "empfehlungen": [
+                    "Moleküle als aus Atomen zusammengesetzte Teilchen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Symbol und Formel",
+                  "empfehlungen": [
+                    "Kennzeichnung von Elementen durch chemische Symbole"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "PSE als Arbeitsmittel und Ordnungsprinzip der Chemie",
+                  "empfehlungen": [
+                    "historischer BezugAufsuchen von Metallen und Nichtmetallen",
+                    "interessendifferenzierende Aufgabenstellungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Differenzieren der Reinstoffe als chemische Elemente und chemische Verbindungen",
+                  "empfehlungen": [
+                    "chemische Verbindung als Stoffe, die aus mehreren Atomarten zusammengesetzt sind"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Zusammensetzung der Luft",
+              "operatoren": [],
+              "empfehlungen": [
+                "Veranschaulichung durch grafische Darstellung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "experimentelles Bestimmen des Sauerstoffanteils",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Sauerstoff",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Darstellung und Nachweis",
+                  "empfehlungen": [
+                    "Spanprobe, SE"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Eigenschaften und Verwendung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bau aus Molekülen, Formel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden der Kenntnisse über Wasser als lebensnotwendigen Stoff",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wasservorräte, Einsatz im Haushalt, SparmaßnahmenLöse- und Transportmittel",
+                "Nutzung digitaler und traditioneller Medien für Recherchen"
+              ],
+              "verweise": [
+                "LBW 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Trinkwasser, Abwasser, Brauchwasser",
+                  "empfehlungen": [
+                    "Wasserkreislauf",
+                    "zunehmende Wasserverknappung und Belastung durch Schadstoffe"
+                  ],
+                  "verweise": [
+                    "GEO, Kl. 7, LB 5"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "Wasser als chemische Verbindung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bau aus Molekülen, Formel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Untersuchen von Stoffen",
+          "lernziele": [
+            {
+              "text": "Beherrschen experimenteller Tätigkeiten zum Untersuchen von Stoffeigenschaften – Prüfen und Zuordnen unbekannter Stoffproben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kohlenstoff, Schwefel, Eisen, Aluminium, Zink und Kupfer",
+                "Steckbrief",
+                "Stromstärke-Sensor",
+                "Nutzung digitaler Werkzeuge zur Messwerterfassung"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Beherrschen von Verfahren zur Trennung von Stoffgemischen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenhang Eigenschaften – TrennverfahrenEindampfen, Filtrieren, Papierchromatographie"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Gemische fester Stoffe",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lösungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Löslichkeit",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "gesättigte und ungesättigte Lösungen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Methoden zur Sicherung experimenteller Arbeitsergebnisse",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erstellen von ExperimentprotokollenZusammenarbeit der naturwissenschaftlichen Fächer",
+                "Nutzung von traditionellen und digitalen Medien"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Stoffe wandeln sich um",
+          "lernziele": [
+            {
+              "text": "Kennen der chemischen Reaktion als Stoff- und Energieumwandlung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "SE zum Feststellen der Bildung neuer Stoffe und energetischer Begleiterscheinungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ausgangsstoffe, Reaktionsprodukte",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Energieumwandlung, Energieformen, Aktivierungsenergie",
+                  "empfehlungen": [
+                    "chemische, elektrische, thermische und Strahlungsenergie"
+                  ],
+                  "verweise": [
+                    "PH, Kl. 7, LB 2"
+                  ],
+                  "unterziele": [
+                    {
+                      "text": "exotherme und endotherme Reaktion",
+                      "empfehlungen": [
+                        "ökologische und ökonomische Aspekte"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse über chemische Reaktionen auf die Oxidation von Metallen und Nichtmetallen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Oxidation der Metalle und Nichtmetalle an ausgewählten Beispielen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "experimentelles Untersuchen von Oxidationen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Metalloxide",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Nichtmetalloxide",
+                      "empfehlungen": [
+                        "Wasser, Kohlenstoff- und Schwefeldioxid"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Oxidation",
+                      "empfehlungen": [
+                        "Sauerstoffaufnahme"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Wortgleichung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Oxide als chemische Verbindungen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Bedeutung einiger Metalloxide in Haushalt, Technik und Umwelt, auch unter Nutzung des Computers oder mobiler digitaler Endgeräte",
+                  "empfehlungen": [
+                    "Korrosion",
+                    "Auswerten von statistischem Material"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Gestalten einer Präsentation zu Fragen der Luft- und Wasserreinhaltung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Smog, Ozon und saurer Regen",
+                "projektorientierter Unterricht",
+                "Nutzung digitaler und traditioneller Medien für Recherchen und die Erstellung einer Präsentation"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung",
+                "ästhetisches Empfinden",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse zu Redoxreaktionen auf die Herstellung von Metallen aus Metalloxiden",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "experimentelles Untersuchen von Redoxreaktionen",
+                  "empfehlungen": [
+                    "Wortgleichung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "SE: Reaktion von Kupfer(II)-oxid mit Kohlenstoff",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Reduktion",
+                  "empfehlungen": [
+                    "Sauerstoffabgabe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Redoxreaktion",
+                  "empfehlungen": [
+                    "gleichzeitiger Ablauf von Oxidation und Reduktion"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Feststellen von Reduktions- und Oxidationsmittel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Redoxreaktionen in der Technik, auch unter Nutzung geeigneter Lernsoftware",
+                  "empfehlungen": [
+                    "Thermitverfahren, Hochofenprozess, Stahlherstellung",
+                    "Internetrecherche, Nutzung von Videosequenzen",
+                    "Zusammenarbeit mit INF"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen eines Naturgesetzes – Gesetz der Erhaltung der Masse",
+              "operatoren": [],
+              "empfehlungen": [
+                "Interpretieren einfacher ReaktionsgleichungenNutzung digitaler Werkzeuge zur Messwerterfassung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Reaktionsgleichung als eines Bestandteils der chemischen Zeichensprache",
+              "operatoren": [],
+              "empfehlungen": [
+                "von der Wortgleichung zur ReaktionsgleichungNachschlagen von Formeln im Tafelwerk",
+                "leistungsdifferenzierende Aufgabenstellungen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen gesetzmäßiger Zusammenhänge des Stoffumsatzes bei chemischen Reaktionen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "quantitative Aussagen chemischer Zeichen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Stoffmenge",
+                      "empfehlungen": [
+                        "Veranschaulichen von Massen eines Mols verschiedener Stoffe"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Molare Masse",
+                      "empfehlungen": [
+                        "Arbeit mit dem Tafelwerk"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Ermitteln der Massen von Reaktionsteilnehmern",
+                  "empfehlungen": [
+                    "Lösungsalgorithmus"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Brände",
+          "lernziele": [
+            {
+              "text": "Kennen der Bedingungen zur Entstehung eines Brandes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ableiten mithilfe von Experimenten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden der Kenntnisse zum Löschen von Bränden",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Löschmittel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Löschmethoden",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Brandschutzmaßnahmen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Besuch einer Feuerwache"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Wasser",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Arbeit eines Klärwerkes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Besuch einer Kläranlage"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen der Reinigungsstufen eines Klärwerkes",
+              "operatoren": [],
+              "empfehlungen": [
+                "mechanische, biologische und chemische Reinigungsstufe",
+                "Herstellen eines Filtersystems zum Reinigen von Schmutzwasser"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Das Element Gold",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Geschichte des Goldes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Aberglaube, WissenschaftGoldwaschenGold in der Weltwirtschaft"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            },
+            {
+              "text": "Übertragen des Zusammenhangs zwischen Eigenschaften und Verwendung auf Gold",
+              "operatoren": [],
+              "empfehlungen": [
+                "Steckbrief"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Gold als Edelmetall",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gold in Legierungen",
+                  "empfehlungen": [
+                    "Feingoldanteil"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Falschgold",
+                  "empfehlungen": [
+                    "Vergolden einer Kupfermünze"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "9",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Auseinandersetzen mit Stoffen und chemischen Reaktionen als Beitrag zur Erschließung der Lebenswelt der Schüler",
+          "beschreibung": [
+            "Die Schüler lernen chemische Verbindungen des alltäglichen Lebens an ausgewählten Beispielen salzartiger Stoffe, Säuren und Verbindungen der organischen Chemie kennen und an ihren Eigenschaften und Verwendungsmöglichkeiten zu unterscheiden. Beim Beschäftigen mit Haushaltchemikalien können die Schüler aufgrund der erworbenen chemischen Kenntnisse Aussagen zum Einsatz und den Eigenschaften dieser Stoffe ableiten.",
+            "Sie erfassen die Bedeutung organischer Stoffgemische als Energieträger und Rohstoffe für die chemische Industrie. Sie gewinnen Einblicke in die Nutzung von Werkstoffen und deren Stellenwert im Alltag.",
+            "Die Schüler gewinnen die Einsicht, dass ein verantwortungsbewusster Umgang mit chemischen Verbindungen dem Erhalt der Umwelt und der eigenen Gesundheit dient.",
+            "Bei quantitativen Betrachtungen chemischer Reaktionen wenden die Schüler ihre Kenntnisse auf einfache Volumenberechnungen an."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erarbeiten von Aspekten naturwissenschaftlichen Denkens unter Nutzung von Experimenten und Modellen zur Erklärung chemischer Erscheinungen im Alltag",
+          "beschreibung": [
+            "Durch die Erweiterung der Modellvorstellung zum Atombau lernen die Schüler das Ion als neue Teilchenart kennen. Mithilfe der Kenntnisse über Ionenbindung und Atombindung können sie den Zusammenhalt der Teilchen erklären und auf charakteristische Stoffeigenschaften schließen.",
+            "Die Schüler nutzen das Experiment als Mittel zum Erkenntnisgewinn. Dabei übertragen sie die Kenntnisse zum fachspezifischen Beobachten und Auswerten chemischer Sachverhalte auf das Reaktionsverhalten ausgewählter anorganischer und organischer Verbindungen. Sie verwenden auch digitale Werkzeuge zur Messwerterfassung und -auswertung beim Experimentieren.",
+            "Die Schüler lernen einfache Ionennachweise kennen und wenden diese beim Unterscheiden chemischer Verbindungen an.",
+            "Im Lernbereich 3 entwickeln die Schüler eine zunehmende Selbstständigkeit beim experimentellen Arbeiten, in dem sie Experimente teilweise planen und Lösungsansätze zum Identifizieren unbekannter Stoffe finden."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Sprachliches Darstellen chemischer Sachverhalte unter Verwendung der Fachsprache",
+          "beschreibung": [
+            "Die Schüler entwickeln ihre sprachlichen Fähigkeiten weiter, indem sie chemische Erscheinungen unter Verwendung von Fachbegriffen beschreiben. Sie erweitern ihren Fachwortschatz, einschließlich des Kennenlernens wichtiger Trivialnamen.",
+            "Die Schüler können Reaktionsgleichungen unter Nutzung des Tafelwerks zunehmend selbstständig entwickeln und sachgerecht interpretieren."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Chemische Verbindung im Alltag",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Vielfalt der chemischen Verbindungen im Alltag",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vorstellen handelsüblicher Haushaltchemikalien und deren Verwendung als Reiniger, Konservierungsstoffe und Düngemittel",
+                "kritisches Werten von Medienbeiträgen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen salzartiger Stoffe",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Natriumchlorid als ein Salz unter vielen",
+                  "empfehlungen": [
+                    "Kochsalz, Überblick Salze",
+                    "außerschulische Lernorte nutzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Eigenschaften und Verwendung",
+                      "empfehlungen": [
+                        "experimentelles Ermitteln, Steckbrief"
+                      ],
+                      "verweise": [],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Methodenkompetenz"
+                      ]
+                    },
+                    {
+                      "text": "Vorkommen und Gewinnung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "experimentelles Untersuchen der elektrischen Leitfähigkeit",
+                      "empfehlungen": [
+                        "Festsubstanz, LösungAufbau aus Ionen",
+                        "Stromstärke-Sensor",
+                        "Nutzung digitaler Werkzeuge zur Messwerterfassung"
+                      ],
+                      "verweise": [
+                        "PH, Kl. 8, LB 1"
+                      ],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Ion als weitere Teilchenart",
+                      "empfehlungen": [
+                        "Ionen als elektrisch geladene Teilchen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Ionenbindung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "chemische Zeichen der Ionen, Formel",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Metallhydroxide und deren Lösungen am Beispiel von Natrium- und Calciumhydroxid",
+                  "empfehlungen": [
+                    "Rohrreiniger, Löschkalk"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Zusammenhang von Eigenschaften und Verwendung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Aufbau aus Ionen",
+                      "empfehlungen": [
+                        "Hydroxidion"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "chemische Zeichen der Ionen, Formeln",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "experimentelles Nachweisen der Hydroxidionen",
+                      "empfehlungen": [
+                        "Universalindikator"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "experimentelles Untersuchen basischer Lösungen",
+                      "empfehlungen": [
+                        "Reiniger, Waschmittel, Seifen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse zum Atombau auf den Bau von Ionen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 8, LB 1",
+                "PH, Kl. 9, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Schalenmodell",
+                  "empfehlungen": [
+                    "Erweiterung der Modellvorstellungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Außenelektronen, Achterschale",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zusammenhang Atombau – PSE",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vergleich Atom – Ion",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen einiger im Haushalt vorkommender saurer Lösungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Umgang und Entsorgung",
+                "Lebensmittel, Reinigungs- und Konservierungsmittel"
+              ],
+              "verweise": [
+                "WTH, Kl. 9, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Säuren am Beispiel der Essigsäure, Salzsäure, Schwefelsäure",
+                  "empfehlungen": [
+                    "Phosphorsäure, Kohlensäure, Ameisensäure, Zitronensäure"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Eigenschaften und Verwendung",
+                      "empfehlungen": [
+                        "verdünnte und konzentrierte Lösungen, Massenanteile",
+                        "Nutzung digitaler Werkzeuge zur Messwerterfassung"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Formel",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Ionen in Lösung, chemische Zeichen der Ionen",
+                      "empfehlungen": [
+                        "Wasserstoffionen, Chlorid- und Sulfationen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "experimentelles Nachweisen der Wasserstoffionen",
+                  "empfehlungen": [
+                    "Universalindikator",
+                    "Nutzung digitaler Werkzeuge zur Messwerterfassung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "experimentelles Nachweisen saurer Lösungen",
+                  "empfehlungen": [
+                    "Reiniger, Früchte, Getränke"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "experimentelles Untersuchen der Reaktion von Säuren mit unedlen Metallen",
+                  "empfehlungen": [
+                    "Knallgasprobe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "experimentelles Untersuchen der Reaktion von sauren mit basischen Lösungen",
+                  "empfehlungen": [
+                    "Temperatur-Sensor",
+                    "Nutzung digitaler Werkzeuge zur Messwerterfassung",
+                    "leistungsdifferenzierende Aufgabenstellungen Donator-Akzeptor-Prinzip (Protonenübergang)"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Neutralisation – neutrale Lösungen",
+                  "empfehlungen": [
+                    "teilchenmäßige Betrachtung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Mehrperspektivität",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Beurteilen der praktischen Bedeutung der Neutralisationsreaktion",
+              "operatoren": [],
+              "empfehlungen": [
+                "pH-Wert-Skala, Abwasserreinigung, Bodenverbesserung"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Verwendung von Ethanol im Alltag",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vor- und Nachteile von Ethanol als Kraftstoffzusatz",
+                "projektorientiertes Lernen, Pro- und Kontra-Debatten, Fish-Bowl"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Herstellung",
+                  "empfehlungen": [
+                    "alkoholische Gärung, technische Herstellung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Eigenschaften und Verwendung",
+                  "empfehlungen": [
+                    "Lösemittel, Brennspiritus, Kraftstoff, Trinkalkohol"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Formel, Hydroxylgruppe",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "experimentelles Unterscheiden von Ethanol- und Natriumhydroxidlösung",
+                  "empfehlungen": [
+                    "Universalindikator, elektrische Leitfähigkeit, Geruchsprobe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gefahren des Alkoholmissbrauchs",
+                  "empfehlungen": [
+                    "individueller Umgang mit Alkohol",
+                    "Einfluss von Medien auf das eigene Verhalten und auf das von anderen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung",
+                    "Werteorientierung"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Lernkompetenz",
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Chemische Verbindungen als Rohstoffe und Energieträger",
+          "lernziele": [
+            {
+              "text": "Kennen organischer Stoffgemische als Rohstoffe und Energieträger",
+              "operatoren": [],
+              "empfehlungen": [
+                "Organische Chemie"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bedeutung von Erdgas und Erdöl als begrenzt verfügbare Ressourcen",
+                  "empfehlungen": [
+                    "Kohle, Biogas"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "fraktionierte Destillation als Trennverfahren für Erdöl",
+                  "empfehlungen": [
+                    "LDE",
+                    "Verwendung der verschiedenen Fraktionen zur Herstellung wichtiger Produkte des Alltags"
+                  ],
+                  "verweise": [
+                    "LBW 2"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Vielfalt der Kohlenwasserstoffe",
+              "operatoren": [],
+              "empfehlungen": [
+                "gasförmige, flüssige, feste Kohlenwasserstoffe"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen ausgewählter gesättigter und ungesättigter Vertreter der Kohlenwasserstoffe",
+              "operatoren": [],
+              "empfehlungen": [
+                "Methan, Ethan, Propan, Butan, Ethen, Ethin"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Eigenschaften und Verwendung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bau und Formel",
+                  "empfehlungen": [
+                    "Summen- und Strukturformel"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Atombindung in Kohlenwasserstoffmolekülen",
+                  "empfehlungen": [
+                    "C-C-Bindung, C-H-Bindung, Mehrfachbindung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse über chemische Reaktionen auf Oxidationsreaktionen der Kohlenwasserstoffe zur Energiebereitstellung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Treibhauseffekt",
+                "alternative Energieträger",
+                "Wasserstoff",
+                "Nutzung von Simulationssoftware"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "experimentelles Untersuchen der vollständigen Oxidation",
+                  "empfehlungen": [
+                    "unvollständige Oxidation als Gefahrenquelle"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Kohlenstoffdioxidnachweis",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Berechnen des Volumens von Stoffen bei der Verbrennung von Kohlenwasserstoffen",
+                  "empfehlungen": [
+                    "Einführung des molaren Volumens",
+                    "leistungsdifferenzierende Aufgabenstellungen"
+                  ],
+                  "verweise": [
+                    "Kl. 8, LB 3"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Experimentelles Unterscheiden von Stoffen",
+          "lernziele": [
+            {
+              "text": "Beherrschen experimenteller Tätigkeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einhaltung des Arbeitsschutzes"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "beim Nachweisen von Teilchen und Analysieren von Stoffen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Nachweisen von Chlorid- und Sulfat-Ionen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Unterscheiden von wässrigen Lösungen",
+                      "empfehlungen": [
+                        "Unterscheiden von Salz- und Schwefelsäure",
+                        "Unterscheiden von Chloriden und Sulfaten",
+                        "saure, basische, neutrale LösungenpH-Wert-Bestimmung mithilfe der Farbskala und pH-Wert-Sensor",
+                        "Nutzung digitaler Werkzeuge zur Messwerterfassung"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "beim Durchführen von Neutralisationsreaktionen",
+                  "empfehlungen": [
+                    "weitere Beispielreaktionen",
+                    "Temperatur-Sensor, pH-Wert-Sensor"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz",
+                "Sozialkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Chemische Verbindungen als Werkstoffe",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Vielfalt der Werkstoffe",
+              "operatoren": [],
+              "empfehlungen": [
+                "metallische Werkstoffe, keramische Werkstoffe, Kunststoffe, Baustoffe",
+                "ökonomisch-technische Bezüge"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Baustoffe als herkömmliche Werkstoffe",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "LBW 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "technischer Kalkkreislauf",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Kalkbrennen als chemisch-technisches Verfahren",
+                      "empfehlungen": [
+                        "LDE"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Kalklöschen",
+                      "empfehlungen": [
+                        "Arbeitsschutz"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Abbinden des Kalkmörtels",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Wort- und Reaktionsgleichungen",
+                      "empfehlungen": [
+                        "Trivialnamen, Vergleich zur Alltagssprache"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Mörtelsorten – Zusammensetzung und Verwendung",
+                  "empfehlungen": [
+                    "Kalk- und Zementmörtel, Baumörtel"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Kunststoffe als Werkstoffe nach Maß",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erstellen einer Präsentation",
+                "Nutzung digitaler und traditioneller Medien für Recherchen und Erstellung einer Präsentation"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Thermoplaste, Duroplaste und Elaste",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Bau, Eigenschaften, Verwendung",
+                      "empfehlungen": [
+                        "Anordnung der Makromoleküle"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Polyethylen und Polyvinylchlorid",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "vom Monomer zum Polymer",
+                      "empfehlungen": [
+                        "Aufspalten der Doppelbindung"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Polymerisation",
+                      "empfehlungen": [
+                        "Wort- und Reaktionsgleichung"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Entsorgung und Wiederverwendung von Kunststoffabfällen unter Nutzung von digitalen Medien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Diskussion zu Möglichkeiten des Recyclings"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Glas und keramische Werkstoffe",
+          "lernziele": [
+            {
+              "text": "Übertragen des Wissens über den Zusammenhang von Eigenschaften und Verwendung auf Werkstoffe",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Glas",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Herstellung",
+                      "empfehlungen": [
+                        "SE: Darstellen einer Glasperle"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "wichtige Glassorten",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "experimentelles Bearbeiten von Glas",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "keramische Werkstoffe",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Überblick",
+                      "empfehlungen": [
+                        "Porzellan, Glaskeramik, Steingut, Steinzeug, Baukeramikhistorische Bezüge, Innovationen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Eigenschaften und Verwendung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Herstellung",
+                      "empfehlungen": [
+                        "Nutzen territorialer Besonderheiten, Exkursion"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Kraftstoffe",
+          "lernziele": [
+            {
+              "text": "Kennen von Kraftstoffen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "herkömmliche und zukunftsweisende",
+                  "empfehlungen": [
+                    "Benzine, DieselEthanol, Wasserstoff, Kraftstoffe aus nachwachsenden Rohstoffen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zusammensetzung",
+                  "empfehlungen": [
+                    "Oktanzahl"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse zu Eigenschaften von Stoffen auf Benzin",
+              "operatoren": [],
+              "empfehlungen": [
+                "Geruch, Löslichkeit, Brennbarkeit"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Herstellung von Benzin",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Cracken",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Reformieren",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Raffinieren",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zum Zusammenhang zwischen Verbrauch, Fahrverhalten und Umweltbelastung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Informationen verschiedener, divergierender Medienbeiträge"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Das Element Kohlenstoff",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in natürliche Vorkommen des Elements Kohlenstoff",
+              "operatoren": [],
+              "empfehlungen": [
+                "Entstehung und Zusammensetzung von Stein- und Braunkohle",
+                "Nutzen regionaler Besonderheiten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "experimentelles Herstellen von Koks",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen verschiedener Modifikationen und ihrer Verwendung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Grafit, Diamant, Fullerene"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen des Zusammenhangs zwischen Bau, Eigenschaften und Verwendung auf Grafit und Diamant",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "10",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Auseinandersetzen mit Stoffen und chemischen Reaktionen als Beitrag zur Erschließung der Lebenswelt der Schüler",
+          "beschreibung": [
+            "Mit der Klassenstufe 10 erhalten die Schüler eine Systematisierung und Vertiefung der facheigenen Linienführung. Sie eignen sich am Beispiel der Nährstoffe Wissen an, um biochemische Vorgänge besser zu verstehen.",
+            "An Beispielen erkennen die Schüler, dass chemische Prozesse in Technik und Umwelt unsere Lebenswelt direkt und indirekt beeinflussen, chemische Prozesse aber auch vom Menschen beeinflusst werden können. Bei quantitativen Betrachtungen chemischer Reaktionen übertragen sie ihre Kenntnisse zur Masse- und Volumenberechnung auf kombinierte Aufgabenstellungen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erarbeiten von Aspekten naturwissenschaftlichen Denkens unter Nutzung von Experimenten und Modellen zur Erklärung chemischer Erscheinungen im Alltag",
+          "beschreibung": [
+            "Die Schüler vertiefen ihre Kenntnisse zum Bau der Stoffe und erkennen, dass sich die Vielfalt der Stoffe nach chemischen Gesichtspunkten ordnen lässt. Durch komplexe Betrachtung chemischer Reaktionen unter makroskopischem und submikroskopischem Gesichtspunkt erschließen sich die Schüler stoffliche Veränderungen im Alltag. Die Schüler wenden das Experiment zur Lösung komplexer Aufgabenstellungen an und haben Erfahrung im Umgang mit digitalen Werkzeugen beim Experimentieren. Dabei beachten sie die Einhaltung der Richtlinien des Arbeits- und Brandschutzes im naturwissenschaftlichen Unterricht."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Sprachliches Darstellen chemischer Sachverhalte unter Verwendung der Fachsprache",
+          "beschreibung": [
+            "Die Schüler beherrschen den Umgang mit dem Tafelwerk und können Reaktionsgleichungen selbstständig aufstellen. Sie erweitern ihren Fachwortschatz und verwenden Fachbegriffe bei der Interpretation chemischer Reaktionen und der Erläuterung chemischer Prozesse in Technik und Umwelt."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Chemische Verbindungen in Lebensmitteln",
+          "lernziele": [
+            {
+              "text": "Anwenden des Zusammenhangs von Bau und Eigenschaften der Stoffe auf Nährstoffe",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Kohlenhydrate",
+                  "empfehlungen": [
+                    "Einteilung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Glucose als Grundbaustein",
+                      "empfehlungen": [
+                        "Summenformel, Strukturmodell"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "experimentelles Nachweisen von Glucose und Stärke",
+                      "empfehlungen": [
+                        "Löslichkeit"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Fette",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Glycerol und Fettsäuren als Grundbausteine",
+                      "empfehlungen": [
+                        "ungesättigte und gesättigte Fettsäuren",
+                        "Strukturmodelle"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "experimentelles Nachweisen von Mehrfachbindungen in Molekülen ungesättigter Fettsäuren",
+                      "empfehlungen": [
+                        "Bromat-/Bromidlösung bzw. basische Kaliumpermanganatlösung"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Eiweiße",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Aminosäuren als Grundbausteine",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "experimentelles Untersuchen der Eiweiße",
+                      "empfehlungen": [
+                        "Nachweis, Denaturierung",
+                        "Bedeutung der Nährstoffe für die Gesunderhaltung"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Bedeutung von Zusatzstoffen in Nahrungsmitteln",
+              "operatoren": [],
+              "empfehlungen": [
+                "Konservierungsmittel, Mineral-, Aroma- und Farbstoffe, Vitamine",
+                "Gesundheitserziehung",
+                "Vergleich der Sichtweisen von Produzenten und Verbrauchern"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Ordnen von Stoffen",
+          "lernziele": [
+            {
+              "text": "Anwenden der Kenntnisse über den Bau der Stoffe zum Erklären ihrer Eigenschaften",
+              "operatoren": [],
+              "empfehlungen": [
+                "Stoffbeispiele aus den Kl. 8 und 9"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Erkennen des Zusammenhangs zwischen dem Bau von Stoffen und charakteristischen Eigenschaften",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "experimentelles Untersuchen von Stoffbeispielen, auch unter Nutzung digitaler Werkzeuge zur Messwerterfassung",
+                      "empfehlungen": [
+                        "SE: elektrische Leitfähigkeit, Löslichkeit, Verhalten beim Erhitzen",
+                        "Stromstärke-Sensor"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Zuordnen von Stoffen zu Stoffklassen",
+                      "empfehlungen": [
+                        "Metalle, Ionen- und Molekülsubstanzen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Vergleichen des Baus von Stoffen",
+                  "empfehlungen": [
+                    "Anordnung von Teilchen in Stoffen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Teilchenarten und ihre Wechselwirkungen",
+                      "empfehlungen": [
+                        "Erklärung mithilfe von Modellvorstellungen",
+                        "Partialladungen, Dipole"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "chemische Bindung als Zusammenhalt von Teilchen – Ionenbindung, Atombindung, Metallbindung",
+                      "empfehlungen": [
+                        "leistungsdifferenzierende Aufgabenstellungen",
+                        "Nutzung digitaler und traditioneller Medien",
+                        "Einbeziehen von Lern- bzw. Simulationssoftware"
+                      ],
+                      "verweise": [],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "informatische Bildung"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Experimentelles Untersuchen chemischer Reaktionen",
+          "lernziele": [
+            {
+              "text": "Beherrschen der Nachweisreaktionen für Ionen und Erkennen unbekannter Stoffproben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wasserstoffion, Hydroxidion, Chloridion, Sulfation"
+              ],
+              "verweise": [
+                "Kl. 9, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Reaktionsgleichung in Ionenschreibweise",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen von Arbeitstechniken beim Untersuchen von chemischen Reaktionen, auch unter Nutzung digitaler Werkzeuge zur Messwerterfassung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Temperatur-Sensor, pH-Wert-Sensor"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Metalloxid und Wasser",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Nichtmetalloxid und Wasser",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Reaktionen von Säurelösungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "mit Metallhydroxidlösungen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "mit Carbonaten",
+                      "empfehlungen": [
+                        "Nachweis der entstehenden Gase"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "mit unedlen Metallen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Beherrschen von Nachweisreaktionen bei der komplexen Untersuchung eines Nahrungsmittels",
+              "operatoren": [],
+              "empfehlungen": [
+                "Planung des experimentellen Vorgehens"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Beherrschen des Protokollierens von Arbeitsergebnissen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Erkennen chemischer Reaktionen und ihres Nutzens in der Lebenswelt",
+          "lernziele": [
+            {
+              "text": "Gestalten einer Übersicht zur Bedeutung chemischer Reaktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Herstellung von Stoffen, Beseitigung von Schadstoffen, Energiebereitstellung, Vorgänge im lebenden Organismus",
+                "Nutzung traditioneller und digitaler Medien interessendifferenzierende Auswahl"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Anwenden des Wissens über Merkmale chemischer Reaktionen auf ausgewählte Beispiele",
+              "operatoren": [],
+              "empfehlungen": [
+                "bekannte chemische Reaktionen aus Kl. 8 und 9"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Stoff- und Energieumwandlung",
+                  "empfehlungen": [
+                    "SE, quantitative Betrachtung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Energieschemata",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Energieerhaltung",
+                      "empfehlungen": [
+                        "Betrachtung des Energieaustauschs zwischen Reaktionssystem und Umgebung"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Ermitteln des Stoffumsatzes",
+                  "empfehlungen": [
+                    "Übertragen der Lösungsalgorithmen zum chemischen Rechnen auf kombinierte Massen- und Volumenberechnungen"
+                  ],
+                  "verweise": [
+                    "Kl. 8, LB 3",
+                    "Kl. 9, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erklären der Stoffumwandlung mit Veränderungen von Teilchen und chemischen Bindungen",
+                  "empfehlungen": [
+                    "leistungdifferenzierende Aufgabenstellungen Donator-Akzeptor-Prinzip",
+                    "Redoxreaktion, Säure-Base-Reaktion"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Möglichkeiten, den Verlauf chemischer Reaktionen zu beeinflussen, auch unter Nutzung digitaler Werkzeuge zur Messwerterfassung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "experimentelles Erkunden von Einflussfaktoren",
+                  "empfehlungen": [
+                    "Temperatur, Konzentration, Zerteilungsgrad",
+                    "Methodenkompetenz"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Reaktionsgeschwindigkeit und Reaktionsbedingungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "informatische Bildung: Lernsoftware einsetzen, Medien auswählen und nutzen"
+                  ]
+                },
+                {
+                  "text": "Katalysator",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "experimentelles Untersuchen des Verlaufs einer chemischen Reaktion bei Veränderung der Bedingungen",
+                  "empfehlungen": [
+                    "SE"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen eines chemisch-technischen Prozesses und dessen Umweltrelevanz",
+              "operatoren": [],
+              "empfehlungen": [
+                "regionale Besonderheiten nutzen",
+                "Kalkbrennen, Schwefelsäureherstellung, Ammoniaksynthese, Stahlherstellung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Reaktionsprodukte, Ausgangsstoffe",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "chemische Reaktion und Reaktionsbedingungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bau und Funktion von Reaktionsapparaten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Umweltrelevanz chemischer Reaktionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "konkrete Beispiele, komplexe Zusammenhänge"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "chemische Reaktion und Umwelt",
+                  "empfehlungen": [
+                    "3-Wege-KatalysatorWirkung von FCKWbiologische OxidationFotosyntheseEntschwefelung von Rauchgasen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erstellen einer Präsentation über den Stellenwert der Chemie zum Themenkreis Mensch – Umwelt – Technik",
+                  "empfehlungen": [
+                    "Einbeziehen digitaler und traditioneller Medien für Recherche und Präsentation",
+                    "Projekt",
+                    "Zusammenarbeit mit INF, DE"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "Bildung für nachhaltige Entwicklung",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Düngemittel",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Vielfalt der Düngemittel",
+              "operatoren": [],
+              "empfehlungen": [
+                "Experimente zur Wirkung auf Pflanzen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Zusammensetzung, Löslichkeit und Wirkung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "experimentelles Untersuchen eines Düngemittels",
+                  "empfehlungen": [
+                    "Ionennachweise, pH-Wert-Bestimmung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zum Umgang und zur Anwendung von Düngemitteln",
+              "operatoren": [],
+              "empfehlungen": [
+                "Methoden des biologischen und ökologischen Anbaus"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Waschmittel",
+          "lernziele": [
+            {
+              "text": "Kennen von Seifen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Historisches, Internetrecherchen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "experimentelles Darstellen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Waschwirkung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in moderne Waschmittel",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vollwaschmittel, Feinwaschmittel, Wollwaschmittel"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Zusammensetzung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "experimentelles Prüfen des pH-Wertes",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zum Umgang mit Waschmitteln",
+              "operatoren": [],
+              "empfehlungen": [
+                "Entsorgung von Waschmitteln, Wirkung von Waschmittelrückständen auf die Umwelt"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Das Element Silicium",
+          "lernziele": [
+            {
+              "text": "Kennen von Silicium als Bestandteil elektronischer Bauteile",
+              "operatoren": [],
+              "empfehlungen": [
+                "Chip, elektronische Geräte"
+              ],
+              "verweise": [
+                "PH, Kl. 9, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden des Zusammenhangs zwischen Eigenschaften und Verwendung auf Silicium",
+              "operatoren": [],
+              "empfehlungen": [
+                "Steckbrief",
+                "Solarkollektoren, Fotovoltaik"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen der Kenntnisse über Redoxreaktionen auf die Herstellung von Silicium",
+              "operatoren": [],
+              "empfehlungen": [
+                "Reaktion von Quarzsand mit MagnesiumpulverHinweise zur Gewinnung von Reinsilicium"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
