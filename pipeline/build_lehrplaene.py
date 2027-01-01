@@ -126,16 +126,21 @@ def umwandeln(quelle, fach):
                 kpos += 1
                 kid = "%s-%s-k%d" % (fach_id, sid, kpos)
                 beschreibung = komp.get("beschreibung") or []
-                einleitung = beschreibung[0] if beschreibung else ""
-                punkte = beschreibung[1:]
-                kompetenzen.append({
-                    "id": kid,
-                    "stufe": sid,
-                    "position": kpos,
-                    "titel": komp.get("kompetenzbereich") or "",
-                    "text": einleitung,
-                    "abschnitte": [{"ebene": 2, "titel": None, "text": None, "punkte": punkte}],
-                })
+                bereich_titel = (komp.get("kompetenzbereich") or "").strip()
+                eintrag = {"id": kid, "stufe": sid, "position": kpos}
+                if bereich_titel:
+                    eintrag["titel"] = bereich_titel
+                    eintrag["text"] = beschreibung[0] if beschreibung else ""
+                else:
+                    # Kompetenzbeschreibung ohne Zwischenueberschrift: der Absatz
+                    # selbst ist die Kompetenz. Die Kachel kuerzt die Anzeige,
+                    # die Detailseite zeigt den vollen Text.
+                    eintrag["titel"] = beschreibung[0] if beschreibung else ""
+                    eintrag["text"] = ""
+                    eintrag["fliesstext"] = True
+                eintrag["abschnitte"] = [{"ebene": 2, "titel": None, "text": None,
+                                          "punkte": beschreibung[1:]}]
+                kompetenzen.append(eintrag)
                 ids.append(kid)
 
             # Lernbereiche: Nummer aus der Quelle übernehmen; fehlt sie (Deutsch GS),
@@ -207,7 +212,52 @@ def umwandeln(quelle, fach):
         stufen.append({"id": sid, "titel": stufe["titel"], "klassen": stufe["klassen"],
                        "hinweise": hinweise})
         # Nur fuer den Bericht, nicht Teil des Datenmodells.
-        stufen_info.append({"quelle": stufe_quelle, "id": sid, "kompetenzen": kpos})
+        absaetze = 0
+        zeichen = 0
+        for abschnitt in abschnitte:
+            for text in abschnitt.get("einleitung") or []:
+                absaetze += 1
+                zeichen += len(text or "")
+        stufen_info.append({"quelle": stufe_quelle, "id": sid, "kompetenzen": kpos,
+                            "einleitung_absaetze": absaetze, "einleitung_zeichen": zeichen})
+
+    # Stufen wie "3/4", die nur Kompetenzbereiche enthalten (Englisch), auf die
+    # einzelnen Klassenstufen verteilen: dieselbe Kompetenz gilt dann in Klasse 3
+    # und in Klasse 4. Die Kopien teilen sich "gruppe", damit die App zusammenhaengende
+    # Lernziele beider Klassenstufen anbieten kann.
+    vorhandene_stufen = {eintrag["id"] for eintrag in stufen}
+    aufzuloesen = []
+    for eintrag in stufen:
+        klassen = eintrag["klassen"]
+        if len(klassen) < 2:
+            continue
+        if not all(str(klasse) in vorhandene_stufen for klasse in klassen):
+            continue
+        if any(b["stufe"] == eintrag["id"] for b in lernbereiche):
+            continue
+        aufzuloesen.append(eintrag)
+
+    for eintrag in aufzuloesen:
+        eigene = [k for k in kompetenzen if k["stufe"] == eintrag["id"]]
+        for klasse in eintrag["klassen"]:
+            ziel = str(klasse)
+            belegt = len([k for k in kompetenzen if k["stufe"] == ziel])
+            for nummer, komp in enumerate(eigene, start=1):
+                kopie = dict(komp)
+                kopie["id"] = "%s-%s-k%d" % (fach_id, ziel, belegt + nummer)
+                kopie["stufe"] = ziel
+                kopie["position"] = belegt + nummer
+                kopie["gruppe"] = komp["id"]
+                kompetenzen.append(kopie)
+                ids.append(kopie["id"])
+        kompetenzen[:] = [k for k in kompetenzen if k["stufe"] != eintrag["id"]]
+        stufen[:] = [x for x in stufen if x["id"] != eintrag["id"]]
+        stufen_info[:] = [x for x in stufen_info if x["id"] != eintrag["id"]]
+        ids[:] = [i for i in ids if not i.startswith("%s-%s-k" % (fach_id, eintrag["id"]))]
+
+    # Zaehler im Bericht an das endgueltige Modell angleichen.
+    for info in stufen_info:
+        info["kompetenzen"] = len([k for k in kompetenzen if k["stufe"] == info["id"]])
 
     return {
         "id": fach_id,
@@ -304,10 +354,11 @@ def main():
         teile = []
         for s in _stufen[fach_id]:
             bereiche = [b for b in _lernbereiche[fach_id] if b["stufe"] == s["id"]]
-            teile.append("%s->%s k%d/lb%d/lz%d/wahl%d" % (
+            teile.append("%s->%s k%d/lb%d/lz%d/wahl%d/e%d(%d Z.)" % (
                 s["quelle"], s["id"], s["kompetenzen"], len(bereiche),
                 sum(len(b["lernziele"]) for b in bereiche),
-                len([b for b in bereiche if b["wahl"]])))
+                len([b for b in bereiche if b["wahl"]]),
+                s["einleitung_absaetze"], s["einleitung_zeichen"]))
         print("%-45s %s" % (fach_id, " | ".join(teile)))
     # Kompakt und direkt für die Fächerkarte in index.html (FAECHER) übernehmbar.
     print("\nFAECHER-Kennzahlen je Fach:")
