@@ -23,6 +23,10 @@ hier stehen nur die Regeln, die man brechen kann.
   `id` in `FACHQUELLEN` = `id` der Karte in `FAECHER` (`index.html`).
 - **Das Frontend ist eine einzige Datei.** `FAECHER` in `index.html` ist eine sehr lange Zeile;
   Änderungen dort programmatisch und minimal halten und danach die Skriptsyntax prüfen.
+- **Fließtext ist kein Fehler.** Kompetenzbeschreibungen ohne Zwischenüberschrift sind Absatz-Kacheln
+  (`fliesstext: true`). Keine Überschriften erfinden und die Absätze nicht zusammenfassen.
+- **Klassenübergreifende Kompetenzen** tragen `gruppe`; sie erscheinen in jeder betroffenen Klassenstufe.
+  Stufen wie „3/4“ mit nur Kompetenzen löst der Build deshalb auf – nicht von Hand in den Daten ändern.
 - **Barrierefreiheit hat Vorrang** vor Gestaltungswünschen: semantisches HTML, korrekte
   Überschriftenreihenfolge, sichtbarer Fokus, Farbe nie als einziges Informationsmittel.
 
@@ -71,3 +75,6 @@ hier stehen nur die Regeln, die man brechen kann.
 - Manche Fächer haben Stufen, die nur Kompetenzbereiche enthalten (z. B. Englisch „3/4“).
 - Zwei Quellen sind leer (`sport-gs` ID 89, `deutsch-als-zweitsprache-fuer-vorberei-gs` ID 109);
   Ursache ungeklärt. Nicht raten, sondern offen lassen und melden.
+- Bei Intensives Sprachenlernen (beide) fehlen in Klassenstufe 1/2 die Themen-Tabellen
+  („Thema: …“ mit den Sprachverwendungssituationen). Bekannter Importfehler, kein Datenverlust
+  durch dich – nicht mit erfundenen Lernbereichen füllen.
