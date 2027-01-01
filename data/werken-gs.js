@@ -39,7 +39,280 @@
       "hinweise": []
     }
   ],
-  "kompetenzen": [],
+  "kompetenzen": [
+    {
+      "id": "werken-gs-1-2-k1",
+      "stufe": "1-2",
+      "position": 1,
+      "titel": "Die Schüler nehmen die Vielfalt von Technik in ihrer Umgebung bewusst wahr. Sie sammeln erste Erfahrungen im Umgang mit technischen Objekten.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "werken-gs-1-2-k2",
+      "stufe": "1-2",
+      "position": 2,
+      "titel": "Die Schüler erwerben ein Grundverständnis vom Umgang mit Werkzeugen und Werkstoffen.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "werken-gs-1-2-k3",
+      "stufe": "1-2",
+      "position": 3,
+      "titel": "Die Schüler gewinnen Einblick in technische Funktionsweisen und erkennen technische Probleme. Unter Anleitung finden sie Lösungsvarianten, stellen sie dar und realisieren sie.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "werken-gs-1-2-k4",
+      "stufe": "1-2",
+      "position": 4,
+      "titel": "Sie lernen Möglichkeiten der sachbezogenen Information kennen.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "werken-gs-1-2-k5",
+      "stufe": "1-2",
+      "position": 5,
+      "titel": "Beim Umgang mit Werkzeugen und Werkstoffen erlernen und erproben die Schüler ausgewählte Arbeitstechniken und üben diese ein.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "werken-gs-1-2-k6",
+      "stufe": "1-2",
+      "position": 6,
+      "titel": "Ihren Arbeitsplatz können die Schüler zunehmend selbstständig einrichten. Mit Arbeitsmitteln gehen sie sorgfältig und sparsam um. Sie halten grundlegende Sicherheitsvorschriften ein.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "werken-gs-1-2-k7",
+      "stufe": "1-2",
+      "position": 7,
+      "titel": "Die Schüler nehmen erste Wertungen ihrer Tätigkeit, sowie ihres Verhaltens vor und beurteilen ihre Ergebnisse.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "werken-gs-3-k1",
+      "stufe": "3",
+      "position": 1,
+      "titel": "Die Schüler erweitern ihre Sicht auf Technik. Sie erleben, erkennen und gestalten technische Zusammenhänge und reflektieren deren gesellschaftliche Bedeutung. Die Schüler lernen Formen der Energiegewinnung kennen. Sie erwerben Wissen über elektrotechnische Sachverhalte und wenden dieses beim Bau einfacher technischer Objekte an.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "werken-gs-3-k2",
+      "stufe": "3",
+      "position": 2,
+      "titel": "Die Schüler festigen beim Planen, Konstruieren, Bauen und Gestalten technischer Objekte erlernte Arbeitstechniken. Dabei entwickeln sie Einsatzbereitschaft und Ausdauer. Sie erfassen und beschreiben technische Probleme. Zunehmend selbstständig finden und realisieren sie technische Lösungen zu einfachen Problemstellungen.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "werken-gs-3-k3",
+      "stufe": "3",
+      "position": 3,
+      "titel": "Die Schüler kennen Möglichkeiten der traditionellen und digitalen Informationsbeschaffung, Auswertung und Präsentation und nutzen diese zur Kommunikation miteinander.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "werken-gs-3-k4",
+      "stufe": "3",
+      "position": 4,
+      "titel": "Sie erweitern ihre praktischen Erfahrungen durch handelnden Umgang mit dem Werkstoff Holz. Sicherheitsvorschriften halten sie zunehmend bewusst ein.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "werken-gs-3-k5",
+      "stufe": "3",
+      "position": 5,
+      "titel": "Die Schüler werten ihr Handeln, ihre Arbeitsergebnisse und ihr Verhalten kritisch und lernen Verbesserungsvorschläge einzubringen.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "werken-gs-4-k1",
+      "stufe": "4",
+      "position": 1,
+      "titel": "Die Schüler gewinnen eine mehrperspektivische Sicht auf Technik in ihrer Umgebung. Sie erfassen und verstehen technische Sachverhalte zunehmend selbstständig und stellen diese verbal und grafisch dar. Die Schüler lernen Werkstoffe miteinander zu vergleichen.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "werken-gs-4-k2",
+      "stufe": "4",
+      "position": 2,
+      "titel": "Die Schüler planen, konstruieren, bauen und gestalten komplexere technische Objekte. Sie probieren individuelle Lösungsvarianten aus und begründen deren Realisierung. Die Schüler nutzen vielfältige Möglichkeiten der Informationsbeschaffung und Präsentation mit Hilfe traditioneller oder digitaler Medien und tauschen sich darüber aus.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "werken-gs-4-k3",
+      "stufe": "4",
+      "position": 3,
+      "titel": "In ihrem Sprachgebrauch verwenden sie zunehmend Fachbegriffe.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "werken-gs-4-k4",
+      "stufe": "4",
+      "position": 4,
+      "titel": "Die Schüler festigen erlernte Arbeitstechniken und wenden diese bei neuen Werkstoffen und Sachverhalten an. Die Schüler können einfache Wartungs- und Pflegearbeiten an Werkzeugen und Geräten ausführen. Sicherheitsvorschriften halten sie bewusst ein.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "werken-gs-4-k5",
+      "stufe": "4",
+      "position": 5,
+      "titel": "Die Schüler sind zur gemeinsamen Arbeit fähig. Sie vergleichen, beurteilen, bewerten und verbessern eigene technische Lösungen und Lösungsvorschläge der Gruppe.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    }
+  ],
   "lernbereiche": [
     {
       "id": "werken-gs-1-2-lb1",

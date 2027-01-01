@@ -39,7 +39,184 @@
       "hinweise": []
     }
   ],
-  "kompetenzen": [],
+  "kompetenzen": [
+    {
+      "id": "kunst-gs-1-2-k1",
+      "stufe": "1-2",
+      "position": 1,
+      "titel": "Ausgehend von ihrer Lebens- und Erfahrungswelt und durch bewussten Gebrauch aller Sinne erkunden die Schüler in vielfältigem künstlerisch-praktischen Tun, wie sie eigenes Erleben bildnerisch gestalten können. Durch die Begegnung mit verschiedenen Kunstwerken aus Musik, Literatur, Theater, Film, Tanz und bildender Kunst erhalten die Schüler Anregungen für die Entwicklung einer eigenen bildnerischen Idee. Sie machen Erfahrungen beim Arbeiten in ergebnisoffenen Prozessen. Dabei werden in besonderer Weise Fantasie und Kreativität sowie Lust und Freude am Erproben individueller Lösungswege gefördert, die Feinmotorik weiterentwickelt sowie Anstrengungsbereitschaft und Ausdauer gestärkt. Die Schüler gehen sachgerecht mit Arbeitsmitteln um und organisieren ihren Arbeitsplatz.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "kunst-gs-1-2-k2",
+      "stufe": "1-2",
+      "position": 2,
+      "titel": "Im Rahmen der künstlerisch-ästhetischen Bildung und Erziehung erwerben die Schüler altersgemäße Fähigkeiten des bildnerischen Ausdrucks im flächigen und körperhaft-räumlichen Gestalten. Darüber hinaus gewinnen sie erste Einsichten, den eigenen Körper als Ausdrucks- und Gestaltungsmittel einzusetzen und erkunden neue Spiel- und Bewegungsräume. Dabei entwickeln sie auch ihr räumliches Vorstellungsvermögen und schaffen sich individuelle und gemeinsame Raumerlebnisse. Die Schüler sind in der Lage, einfachen Objekten Bedeutung zu geben, sie zu arrangieren und zu präsentieren.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "kunst-gs-1-2-k3",
+      "stufe": "1-2",
+      "position": 3,
+      "titel": "In spielerischer Form nähern sich die Schüler ausgewählten Werken zeitgenössischer Kunst und Kunstgeschichte. Dabei tauschen sie sich über Sichtweisen und Bewertungen innerhalb der Gruppe aus. Unter Berücksichtigung vorschulischer Erfahrungen machen sich die Schüler mit vielfältigen Medienangeboten bekannt und erleben erste künstlerische Einsatzmöglichkeiten. Zudem trägt die Einbeziehung von Computern oder mobilen digitalen Endgeräten zur informatischen Vorbildung bei.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "kunst-gs-3-k1",
+      "stufe": "3",
+      "position": 1,
+      "titel": "Aufbauend auf den bereits erworbenen vielfältigen Erfahrungen erschließen die Schüler neue kreative Handlungsfelder. Sie arbeiten fantasievoll und zunehmend selbstständig in einem ergebnisoffenen Prozess und erlangen dadurch mehr Selbstvertrauen in das eigene bildnerische Können. Die Schüler erwerben grundlegende Kenntnisse zur ideenreichen Organisation eigener Bildwelten.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "kunst-gs-3-k2",
+      "stufe": "3",
+      "position": 2,
+      "titel": "Durch ausgewählte praktische Beispiele erlangen die Schüler die Fähigkeit, spielerisch und zielgerichtet mit flächigen, körperhaft-räumlichen und prozesshaften Gestaltungselementen umzugehen. Darüber hinaus vertiefen sie ihre Erfahrungen zum Agieren mit dem eigenen Körper. Sie erwerben in enger Verbindung von Spiel und fachübergreifendem Lernen elementare Kenntnisse und Fähigkeiten zur Nutzung verschiedener Medien bei der Umsetzung gestalterischer Ideen. Die Schüler entwickeln ihre Fähigkeit, sich über künstlerische Ausdrucksformen, Sichtweisen und Gestaltungsabsichten zu verständigen und formulieren entsprechende Werturteile.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "kunst-gs-3-k3",
+      "stufe": "3",
+      "position": 3,
+      "titel": "In der Auseinandersetzung mit Werken der bildenden Kunst lernen die Schüler elementare formanalytische und spielerisch-assoziative Rezeptionsmethoden kennen und erproben diese. Dabei erwerben sie erste Kenntnisse über symbolhafte Elemente in der Bildsprache, gewinnen Einblick in kunstgeschichtliche Zusammenhänge ausgewählter Werke der historischen und modernen Kunst und begegnen gegenständlichen und abstrakten Darstellungsformen.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "kunst-gs-3-k4",
+      "stufe": "3",
+      "position": 4,
+      "titel": "Die Schüler erwerben erste Fähigkeiten, Alltagsgegenstände hinsichtlich ihrer gestalteten Form und ihrer praktischen Funktion zu beurteilen und lernen, diese in einfachen gestalterischen Übungen zu berücksichtigen. Rezeptiv und produktiv gehen sie mit Körper- und Raumgefügen um und erproben mit einfachen Mitteln deren Ausdrucksqualitäten. Sie sind in der Lage, Arbeitsergebnisse wirkungsvoll aufzubereiten.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "kunst-gs-4-k1",
+      "stufe": "4",
+      "position": 1,
+      "titel": "Anknüpfend an die bisher erworbenen Kenntnisse und Fähigkeiten und unter Berücksichtigung unterschiedlicher Neigungen nutzen die Schüler innerhalb des bildnerischen Prozesses zunehmend gestalterische Freiräume. Sie entwickeln eigenständig eine bildnerische Idee und setzen sie kreativ um.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "kunst-gs-4-k2",
+      "stufe": "4",
+      "position": 2,
+      "titel": "Die Schüler sind in der Lage, unter Anwendung der aus vorangegangenen Klassenstufen bekannten Methoden Kunstwerke ansatzweise zu erschließen und zu interpretieren. Insbesondere über die Gegenwartskunst werden sie angeregt, ungewöhnliche Gestaltungsmittel zu entdecken und zu nutzen, unkonventionelle Bild- und Raumgefüge zu entwickeln und im Rahmen von Spiel und Aktion den eigenen Körper einzubeziehen. Sie erweitern ihre Erfahrungen im intermedialen Arbeiten und gelangen dadurch zu neuen Ausdrucksmöglichkeiten. Die Schüler vertiefen ihr künstlerisch-ästhetisches Urteilsvermögen im Austausch eigener Sichtweisen und Bewertungen und bemühen sich dabei um eine fachgerechte Terminologie.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "kunst-gs-4-k3",
+      "stufe": "4",
+      "position": 3,
+      "titel": "Im Kunstunterricht der Klassenstufe 4 wird bei den Schülern das Verständnis für gestaltete Umwelt, insbesondere architektonische Besonderheiten, angebahnt, so dass sie elementare Zusammenhänge von Kunst, Kultur, Wirtschaft und sozialem Leben erkennen. Die Schüler entwickeln kritisch-reflexiven und kreativen Umgang mit verschiedenartigen Medien und machen Erfahrungen im Herstellen eigener Beiträge. Innerhalb der problembezogenen Kunstrezeption nutzen sie den Computer als Informationsquelle über Künstler und Kunstwerke.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "kunst-gs-4-k4",
+      "stufe": "4",
+      "position": 4,
+      "titel": "Ihre Arbeitsergebnisse präsentieren, dokumentieren und inszenieren sie auch über den schulischen Bereich hinaus. Dabei wenden sie ihre Kenntnisse über Gestaltungskriterien an und beziehen vielfältige traditionelle und digitale Medien ein.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    }
+  ],
   "lernbereiche": [
     {
       "id": "kunst-gs-1-2-lb1",

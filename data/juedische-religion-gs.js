@@ -32,7 +32,152 @@
       "hinweise": []
     }
   ],
-  "kompetenzen": [],
+  "kompetenzen": [
+    {
+      "id": "juedische-religion-gs-1-2-k1",
+      "stufe": "1-2",
+      "position": 1,
+      "titel": "Die Schüler lernen in den Erzählungen der Tora die Entstehung der Welt als Schöpfung, Mabul als Mahnung und Ansporn und die Erfahrungen der Urväter und Urmütter mit G-tt kennen und erfahren die jüdische Zeiteinteilung als Grundlage jüdischen Lebens.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "juedische-religion-gs-1-2-k2",
+      "stufe": "1-2",
+      "position": 2,
+      "titel": "Die Schüler gewinnen Einblicke in die symbolische Sprache in der Tora.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "juedische-religion-gs-1-2-k3",
+      "stufe": "1-2",
+      "position": 3,
+      "titel": "Die Schüler gewinnen Einblicke in Festtraditionen und Brauchtum im Verlauf des jüdischen Jahreszyklus und lernen, diese beispielhaft und sachbezogen zu gestalten und miteinander zu feiern. Dabei verbinden sie eigene Erfahrungen mit Festtraditionen in der Gemeinde.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "juedische-religion-gs-1-2-k4",
+      "stufe": "1-2",
+      "position": 4,
+      "titel": "Die Schüler machen sich mit der jüdischen Begründung für Mitmenschlichkeit und solidarisches, verlässliches Handeln vertraut und erleben dabei, dass jüdischer Glaube sich als Lebensfreude und Lebensbejahung äußert. Ihnen ist auch die Bedeutung dieser Werte im Christentum und Islam bekannt.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "juedische-religion-gs-3-4-k1",
+      "stufe": "3-4",
+      "position": 1,
+      "titel": "Die Schüler gewinnen Einblick in den Aufbau der Tora und lernen weitere Inhalte an ausgewählten Erzählungen sowie ihre Bedeutung für das jüdische Volk kennen. Sie erweitern ihr Wissen über das jüdische Zeitverständnis sowie über die Festtraditionen und deren Bedeutung für die jüdische Identität.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "juedische-religion-gs-3-4-k2",
+      "stufe": "3-4",
+      "position": 2,
+      "titel": "Die Schüler lernen menschliches Reden in ihrer Wirkung auf das Miteinander kennen und erfahren dabei, auf welche Weise das Reden und Tun mit den ethischen Forderungen der Religion übereinstimmt.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "juedische-religion-gs-3-4-k3",
+      "stufe": "3-4",
+      "position": 3,
+      "titel": "Die Schüler lernen Mizwot als jüdische Lebenshaltung für gutes Handeln gegenüber G-tt, den Mitmenschen und der Natur kennen. Sie gewinnen Einblicke in das Christentum und den Islam.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "juedische-religion-gs-3-4-k4",
+      "stufe": "3-4",
+      "position": 4,
+      "titel": "Sie kennen die Synagoge als Ort der Versammlung der Gemeinde, erfassen Elemente des G-ttesdienstes und entwickeln ein Verständnis für die Rolle der Tefilla in Synagoge und Alltag.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "juedische-religion-gs-3-4-k5",
+      "stufe": "3-4",
+      "position": 5,
+      "titel": "Die Schüler nehmen die Verbundenheit der Juden zu Erez Jissrael wahr.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    }
+  ],
   "lernbereiche": [
     {
       "id": "juedische-religion-gs-1-2-lb1",

@@ -34,6 +34,22 @@
   ],
   "kompetenzen": [
     {
+      "id": "intensives-sprachenlernen-sorbisch-gs-1-2-k1",
+      "stufe": "1-2",
+      "position": 1,
+      "titel": "Die Schüler verinnerlichen vorrangig das fremde Lautsystem. Immer wieder hören sie in authentischen Sprachverwendungssituationen die fremde Sprache, lernen behutsam das neue Sprachmaterial und erste Redemittel kennen und erleben so ihren Lernfortschritt. In handlungsorientierten, abwechslungsreichen Übungsphasen wenden sie das Sprachmaterial zu den einzelnen Themen immer wieder an, festigen und erweitern es.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
       "id": "intensives-sprachenlernen-sorbisch-gs-3-4-k1",
       "stufe": "3-4",
       "position": 1,

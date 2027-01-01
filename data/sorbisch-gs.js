@@ -39,7 +39,264 @@
       "hinweise": []
     }
   ],
-  "kompetenzen": [],
+  "kompetenzen": [
+    {
+      "id": "sorbisch-gs-1-2-k1",
+      "stufe": "1-2",
+      "position": 1,
+      "titel": "In enger Verbindung von Lesen und Schreiben erwerben die Schüler die Grundlagen für das Verstehen und Verwenden der Schriftsprache. Die Schüler lernen Schrift als Kommunikations- und Gestaltungsmittel sowie als System von visuellen Zeichen kennen. In Auseinandersetzung mit Sprache erweitern sie ihren Wortschatz und gewinnen Einsichten in die Struktur der Sprache. Die Schüler kennen die Schulausgangsschrift, schreiben gut lesbar und flüssig und achten auf eine zweckentsprechende Gestaltung des Geschriebenen. Druckschrift kennen sie als eine Möglichkeit, sich schriftlich mitzuteilen.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "sorbisch-gs-1-2-k2",
+      "stufe": "1-2",
+      "position": 2,
+      "titel": "Das regelmäßige Vorstellen von Werken der Kinderliteratur sowie differenzierte Textangebote fördern die Lesefreude und das Interesse am selbstständigen Umgang mit Texten. Die Schüler erleben die Vielfalt und Schönheit der sorbischen Sprache und kommen mit sprachlichen Besonderheiten in Berührung. Texte erlesen sie still nach einfachen Aufgabenstellungen, erfassen in angemessener Zeit deren Inhalt und können diesen mit eigenen Worten wiedergeben. Sie nutzen Verfahren zum sinnverstehenden Lesen. Einen geübten Text lesen sie nach Sinneinheiten gegliedert vor. Die Schüler kennen und erproben verschiedene Medienangebote zum Lernen, Informieren und Unterhalten.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "sorbisch-gs-1-2-k3",
+      "stufe": "1-2",
+      "position": 3,
+      "titel": "In vielfältigen lebensnahen Situationen bringen die Schüler ihr individuelles Sprachvermögen ein und entwickeln ihre Ausdrucksfähigkeit. Sie erzählen von alltäglichen Erlebnissen und lernen die Bedeutung aufmerksamen Zuhörens schätzen. Die Schüler entwickeln die Bereitschaft und Fähigkeit, sich aktiv in die Klassengemeinschaft einzubringen. Sie erleben die Vielfalt der Gesprächskultur und halten elementare Gesprächsregeln ein. Zu einem begrenzten Thema sammeln sie Informationen und geben diese in zusammenhängenden Sätzen weiter.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "sorbisch-gs-1-2-k4",
+      "stufe": "1-2",
+      "position": 4,
+      "titel": "Eine anregende Schreibumgebung und vielfältige Schreibsituationen motivieren die Schüler, sich schriftlich mitzuteilen. Geeignete Schreibanlässe aufgreifend, lernen sie ausgewählte Gebrauchsformen mit ihren typischen Gestaltungsmitteln kennen. Die Schüler schätzen die Wirkung eines Textes auf Leser ein und erfahren, was es bedeutet, für sich und andere zu schreiben. Sie entwickeln eigene Textideen, überprüfen Texte auf Stimmigkeit und Aussage und kennen Verbesserungsmöglichkeiten. Dabei begreifen sie das Schreiben von Texten als Prozess.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "sorbisch-gs-1-2-k5",
+      "stufe": "1-2",
+      "position": 5,
+      "titel": "Die Schüler entwickeln Gespür für richtiges Schreiben und gewinnen erste Einsichten in rechtschriftliche Regelmäßigkeiten. Für selbstständiges Üben und Einprägen nutzen sie geeignete Arbeitstechniken und erwerben individuelle Lernstrategien. Sie erlernen Möglichkeiten, Texte zu berichtigen und kennen Rechtschreibwörterbücher als wichtiges Hilfsmittel. Beim Nachdenken über Sprache werden die Schüler auch zu Vergleichen zwischen der sorbischen und der deutschen Sprache angeregt.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "sorbisch-gs-3-k1",
+      "stufe": "3",
+      "position": 1,
+      "titel": "Die Schüler vertiefen ihre Einsichten in die Bedeutung von Lesen und Schreiben. Sie erhöhen ihre Lesesicherheit und -geläufigkeit. Die Schüler wenden bereits gelernte Verfahren zur Texterschließung an. Dabei entwickeln sie ihr Urteilsvermögen hinsichtlich Inhalt und Sprache. In Auseinandersetzung mit unterschiedlichen Texten erweitern sie ihre Leseerfahrungen und vertiefen ihr Leseinteresse. Sie lernen weitere Kinderliteratur aus dem sorbischen Kulturerbe und der zeitgenössischen Literatur kennen. Sie vergleichen genrespezifische Merkmale in sorbischen und in deutschen Texten. Die Schüler kennen Vorzüge und Nachteile verschiedener Medienangebote zum Lernen, Informieren und Unterhalten.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "sorbisch-gs-3-k2",
+      "stufe": "3",
+      "position": 2,
+      "titel": "In vielfältigen lebensnahen Situationen entwickeln die Schüler ihre individuelle Sprechfähigkeit und ihr Ausdrucksvermögen weiter. Sie können einander etwas erklären, erweitern ihre Fähigkeiten im Führen von Gesprächen und halten elementare Gesprächsregeln ein. Informationen können sie situationsadäquat aufnehmen, hinterfragen und in kleinen Vorträgen weitergeben. Sie wenden ihr Wissen zum partner- und situationsbezogenen Sprechen an. Die Schüler kennen Unterschiede zwischen emotionalen und sachlichen Äußerungen. Im Lernprozess übernehmen sie Verantwortung für sich und andere.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "sorbisch-gs-3-k3",
+      "stufe": "3",
+      "position": 3,
+      "titel": "Die Schüler wenden ihr Sprachwissen bei der Umsetzung unterschiedlicher Schreibabsichten an. Sie schreiben partner- und situationsbezogen. Bei der Auswahl geeigneter sprachlicher Mittel erweitern sie ihren Wortschatz. Sie festigen und vervollkommnen ihr Wissen zum Überarbeiten, Verbessern und Präsentieren von eigenen Texten. Die Schüler erhöhen ihre Schreibsicherheit und -geläufigkeit. Ihr Schriftbild gestalten sie auch nach formal-ästhetischen Aspekten.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "sorbisch-gs-3-k4",
+      "stufe": "3",
+      "position": 4,
+      "titel": "Die Schüler vertiefen ihr Verständnis für rechtschriftliche Regelmäßigkeiten und wenden rechtschriftliche Regeln auf den Orientierungswortschatz an. Sie nutzen grundlegende Arbeitstechniken und Strategien zum richtigen Schreiben. Die Schüler vertiefen und erweitern ihr Wissen über die Form und Bedeutung von Wörtern, Sätzen und Texten. Sie wenden ihr Wissen im Sprachgebrauch und im Vergleich mit der deutschen Sprache an.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "sorbisch-gs-3-k5",
+      "stufe": "3",
+      "position": 5,
+      "titel": "Bemerkung: Alle zwei Jahre finden unter professioneller Anleitung des Deutsch-Sorbischen Volkstheaters sorbische Theatertage für Kinder statt. Um sich in den Turnus der Theatertage einzuschalten, muss der Lehrer entscheiden, ob er diesen Lernbereich in der 3. oder in der 4. Klassenstufe wählt.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "sorbisch-gs-4-k1",
+      "stufe": "4",
+      "position": 1,
+      "titel": "Die Schüler vertiefen und erweitern ihre Leseerfahrungen und haben Freude am Entdecken literarischer Vielfalt. Sie wenden Verfahren der Texterschließung gezielt an. Die Schüler setzen sich mit Aussageabsicht und Gestaltungsmitteln unterschiedlicher Texte auseinander. Sie lesen einen ungeübten Text nach individueller Vorbereitungszeit fließend, sinnentsprechend und in Ansätzen betont vor. Verschiedene Medienangebote zum Lernen, Informieren und Unterhalten nutzen sie und treffen zunehmend kritisch im Hinblick auf eigene Interessen und Bedürfnisse eine begründete Auswahl. Die Schüler verfügen über Grundkenntnisse und erste Erfahrungen im Herstellen und Präsentieren eigener Medienbeiträge.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "sorbisch-gs-4-k2",
+      "stufe": "4",
+      "position": 2,
+      "titel": "Die Schüler sind in der Lage, Erzähl- und Gesprächssituationen sprachlich angemessen zu gestalten. Beim Sprechen achten sie besonders auf Adressatenbezug, Zuhörbedingungen und die Verwendung geeigneter Ausdrucksmittel. Meinungen und Gefühlen anderer begegnen sie achtungsvoll. Die Schüler sind in der Lage, aus Vorträgen und Gesprächsbeiträgen das Wesentliche mit eigenen Worten zusammenzufassen. In zunehmendem Maße beteiligen sie sich an der Gestaltung des Schulalltags und des Schullebens. Dabei erfahren sie gemeinsam aufgestellte Regeln als wichtiges Handlungselement des Zusammenlebens und –lernens. Im demokratischen Miteinander bilden sie sich einen Standpunkt und bringen diesen sprachlich angemessen zum Ausdruck.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "sorbisch-gs-4-k3",
+      "stufe": "4",
+      "position": 3,
+      "titel": "Die Schüler verfassen Texte unter Beachtung von Absicht, Adressat, Verwendungszweck sowie formalästhetischen Aspekten. Sie entwickeln eigene Textideen, planen, schreiben und überarbeiten Texte selbstständig. Dabei wenden sie bekannte Textmuster an. Die Schüler schreiben aufgenommene Informationen geordnet auf. Sie können sicher und geläufig schreiben.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "sorbisch-gs-4-k4",
+      "stufe": "4",
+      "position": 4,
+      "titel": "Die Schüler erfassen rechtschriftliche Regelmäßigkeiten und wenden rechtschriftliche Regeln beim Schreiben des Orientierungswortschatzes an. Sie erkennen eigene Unsicherheiten und nutzen individuelle Lernstrategien und bekannte Arbeitstechniken zum richtigen Schreiben. Den Umgang mit Wörterbüchern und altersangemessenen Nachschlagewerken beherrschen sie weitestgehend.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "sorbisch-gs-4-k5",
+      "stufe": "4",
+      "position": 5,
+      "titel": "Die Schüler verfügen über grundlegendes Wissen zur Form und Bedeutung von Wörtern, Sätzen, Texten und wenden es im Umgang mit Sprache zunehmend bewusst an. Sie vertiefen und erweitern ihr Wissen über Wortarten und Zeitformen. Sie nutzen häufige Formen der Wortbildung und erweitern ihren Wortschatz. In der entdeckenden Auseinandersetzung mit Sprache vergleichen sie Phänomene des Sorbischen und des Deutschen. Grundlegende grammatische und entsprechende lateinische Bezeichnungen wenden die Schüler richtig an",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "sorbisch-gs-4-k6",
+      "stufe": "4",
+      "position": 6,
+      "titel": "Bemerkung: Alle zwei Jahre finden unter professioneller Anleitung des Deutsch-Sorbischen Volkstheaters sorbische Theatertage für Kinder statt. Um sich in den Turnus der Theatertage einzuschalten, muss der Lehrer entscheiden, ob er diesen Lernbereich in der 3. oder in der 4. Klassenstufe wählt.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    }
+  ],
   "lernbereiche": [
     {
       "id": "sorbisch-gs-1-2-lb1",

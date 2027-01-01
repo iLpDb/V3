@@ -39,7 +39,440 @@
       "hinweise": []
     }
   ],
-  "kompetenzen": [],
+  "kompetenzen": [
+    {
+      "id": "evangelische-religion-gs-1-2-k1",
+      "stufe": "1-2",
+      "position": 1,
+      "titel": "Die Schüler lernen sich in einem vertrauensvollen dialogischen Miteinander als eigenständige Persönlichkeiten mit individuellen Erfahrungen und Entfaltungsmöglichkeiten kennen.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-1-2-k2",
+      "stufe": "1-2",
+      "position": 2,
+      "titel": "Sie entwickeln Bewusstsein der Zugehörigkeit zur Gemeinschaft und kennen deren schützende Funktion. In der Auseinandersetzung mit menschlichen Grunderfahrungen und zwischenmenschlichen Konflikten lernen sie ihre Emotionalität zu beschreiben, Bedürfnisse und Wünsche auszudrücken und beides bei anderen wertzuschätzen.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-1-2-k3",
+      "stufe": "1-2",
+      "position": 3,
+      "titel": "Die Schüler erfahren von der Zusage und Liebe Gottes und erkennen die Möglichkeit, diese in ihr Leben zu integrieren. Sie entwickeln einen eigenen Umgang mit Angst, Leid und Konflikten.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-1-2-k4",
+      "stufe": "1-2",
+      "position": 4,
+      "titel": "Die Schüler setzen sich mit der christlichen Begründung für Mitmenschlichkeit und solidarisches, verlässliches Handeln auseinander. Sie erleben dabei, wie sich christlicher Glaube als Lebensfreude und Lebensbejahung äußert.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-1-2-k5",
+      "stufe": "1-2",
+      "position": 5,
+      "titel": "Die Schüler lernen die Schöpfung mit allen Sinnen wahrzunehmen, sie zu achten und ästhetische Empfindungen mitzuteilen. Sie lernen sich als Teil der Schöpfung zu verstehen und werden sich ihrer Gottesvorstellungen bewusst und erweitern diese.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-1-2-k6",
+      "stufe": "1-2",
+      "position": 6,
+      "titel": "Sie gewinnen einen Einblick in die Methode des Theologisierens, indem sie existenzielle Fragen nach Identität, Welt und Gott stellen.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-1-2-k7",
+      "stufe": "1-2",
+      "position": 7,
+      "titel": "Die Schüler lernen Jesus von Nazareth im Kontext seiner Zeit und Umwelt kennen und wissen beispielhaft, wie sich in seinem Wirken und Reden Gottes Liebe zu den Menschen zeigt. Sie werden ermutigt, die Qualität dieser Zusage selbstständig in die eigene Lebensdeutung einzubeziehen. Sie kennen alttestamentliche Beispiele dafür, wie Leben zwischen Zweifeln und Vertrauen auf die Nähe und den Beistand Gottes gelingen kann.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-1-2-k8",
+      "stufe": "1-2",
+      "position": 8,
+      "titel": "Sie gewinnen Einblicke in Festtraditionen und Brauchtum im Verlauf des Kirchenjahres und lernen diese beispielhaft und sachbezogen zu gestalten und miteinander zu feiern. Dabei verbinden sie eigene Erfahrungen mit Festtraditionen in Kirche und Gemeinde.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-1-2-k9",
+      "stufe": "1-2",
+      "position": 9,
+      "titel": "Sie kennen Kirche als Ort der Versammlung der christlichen Gemeinde und beschäftigen sich mit ausgewählten Elementen christlicher Lebensgestaltung.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-3-k1",
+      "stufe": "3",
+      "position": 1,
+      "titel": "Die Schüler vertiefen ihr Verständnis von der Liebe Gottes zu jedem Menschen. Sie werden in ihrem Selbstvertrauen gestärkt und vermögen ihre Verhaltensweisen und Beziehungen zu reflektieren und zu beurteilen. Sie entwickeln eigene Vorstellungen für den Umfang mit Konflikten.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-3-k2",
+      "stufe": "3",
+      "position": 2,
+      "titel": "Die Schüler kennen Beispiele metaphorischer und symbolischer Sprache in Umgangssprache und Bibel. Sie lernen diese in ihrer Bedeutung zu verstehen und anzuwenden. Sie beschäftigen sich mit dem Hören und Sprechen von Gott in Metaphern, Symbolen und Bildern.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-3-k3",
+      "stufe": "3",
+      "position": 3,
+      "titel": "Die Schüler setzen eigene bildhafte Vorstellungen von einer friedlichen Welt in Beziehung zu alttestamentlichen Verheißungen und zur Vision Jesu vom Himmelreich Gottes.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-3-k4",
+      "stufe": "3",
+      "position": 4,
+      "titel": "Sie erweitern ihre Fähigkeit zu theologisieren.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-3-k5",
+      "stufe": "3",
+      "position": 5,
+      "titel": "Die Schüler kennen die Mose-Geschichte als Glaubenserfahrung des Volkes Israel und setzen sich mit der Botschaft von Gottes Führung, Befreiung und Gegenwart auseinander.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-3-k6",
+      "stufe": "3",
+      "position": 6,
+      "titel": "Sie gewinnen Einblick in das Judentum und lernen Jesus als Juden kennen.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-3-k7",
+      "stufe": "3",
+      "position": 7,
+      "titel": "Die Schüler setzen sich mit Jesu Umgang mit den von der Gesellschaft Ausgestoßenen auseinander und entwickeln Empathie für Menschen, die unter Benachteiligung leiden. Sie lernen Menschen kennen, die sich aus christlicher Überzeugung anderen zugewendet haben.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-3-k8",
+      "stufe": "3",
+      "position": 8,
+      "titel": "Die Schüler lernen den biblischen, geschichtlichen und konfessionellen Hintergrund christlicher Feste kennen.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-3-k9",
+      "stufe": "3",
+      "position": 9,
+      "titel": "Sie wissen, dass Jesus Christus im Mittelpunkt des Kirchenjahres steht und entdecken, dass im Erinnern und Feiern Gottes Taten immer wieder neu lebendig werden.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-4-k1",
+      "stufe": "4",
+      "position": 1,
+      "titel": "Die Schüler verstehen die Notwendigkeit von Regeln und Geboten für das menschliche Zusammenleben und bemühen sich um deren Anwendung. Sie lernen die biblischen Gebote als Zusage Gottes und Orientierung für das Leben kennen und setzen ihnen bekannte Regeln in Beziehung dazu.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-4-k2",
+      "stufe": "4",
+      "position": 2,
+      "titel": "Die Schüler setzen sich mit dem Phänomen Zeit auseinander, werden sich der Vergänglichkeit des Lebens bewusst und gewinnen Einblick in christliche Riten des Abschiednehmens.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-4-k3",
+      "stufe": "4",
+      "position": 3,
+      "titel": "Die Schüler positionieren sich zur Tradition des Sprechens mit Gott. Sie sind in der Lage, die Bedeutung von Symbolen auf das menschliche Leben zu übertragen.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-4-k4",
+      "stufe": "4",
+      "position": 4,
+      "titel": "Die Schüler kennen die Erzählung von Jakob und gewinnen die Einsicht, dass die unbedingte Zusage Gottes unabhängig vom Verhalten des Menschen gilt.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-4-k5",
+      "stufe": "4",
+      "position": 5,
+      "titel": "Sie befassen sich mit verschiedenen Bedeutungen biblischer Mahlgemeinschaft.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-4-k6",
+      "stufe": "4",
+      "position": 6,
+      "titel": "Die Schüler erlernen den Umgang mit der Bibel und erwerben Kenntnisse über deren Bedeutung, Inhalt, Entstehung und Aufbau.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-4-k7",
+      "stufe": "4",
+      "position": 7,
+      "titel": "Sie sind in der Lage, die Methode des Theologisierens bei der Beschäftigung mit einem biblischen Text anzuwenden.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-4-k8",
+      "stufe": "4",
+      "position": 8,
+      "titel": "Sie vervollständigen ihre Kenntnisse über das Kirchenjahr und positionieren sich zu dessen Bedeutung für das eigene Leben.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "evangelische-religion-gs-4-k9",
+      "stufe": "4",
+      "position": 9,
+      "titel": "Sie kennen Gemeinsamkeiten und Unterschiede evangelischer und katholischer Festtraditionen und entwickeln ein Verständnis für das Anliegen der Ökumene.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    }
+  ],
   "lernbereiche": [
     {
       "id": "evangelische-religion-gs-1-2-lb1",

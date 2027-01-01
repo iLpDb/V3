@@ -39,7 +39,328 @@
       "hinweise": []
     }
   ],
-  "kompetenzen": [],
+  "kompetenzen": [
+    {
+      "id": "musik-gs-1-2-k1",
+      "stufe": "1-2",
+      "position": 1,
+      "titel": "Der Musikunterricht der Klassenstufen 1 und 2 legt besonderen Wert auf die Erhaltung und Weiterentwicklung der Freude an musikalischer Betätigung. In allen Lernbereichen erwerben die Schüler musikalische Grundkompetenzen.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-1-2-k2",
+      "stufe": "1-2",
+      "position": 2,
+      "titel": "Die Schüler nehmen ihre Stimme als musikalisches Ausdrucks- und Kommunikationsmittel sowie als Instrument wahr und wenden sie zunehmend bewusst an. Sie setzen ihre Stimme immer sicherer beim Gestalten von Stimm-, Sprach- und Klangspielen ein. Beim Singen von Liedern beginnen sie Gestaltungsmittel anzuwenden.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-1-2-k3",
+      "stufe": "1-2",
+      "position": 3,
+      "titel": "Die Schüler untersuchen die Eigenschaften von Klängen und Geräuschen. Im Umgang mit Körper- und Rhythmusinstrumenten nehmen sie deren Eigenart wahr und erwerben erste Fähigkeiten sich mit diesen musikalisch auszudrücken. Dabei hören sie zunehmend besser aufeinander und üben sich in einen Gesamtklang einzuordnen.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-1-2-k4",
+      "stufe": "1-2",
+      "position": 4,
+      "titel": "Die Schüler setzen Musik in freie Bewegung, szenisches Spiel, Tanz und bildliche Darstellung um. Dabei erleben sie die enge Verbindung von Bewegung und Musik.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-1-2-k5",
+      "stufe": "1-2",
+      "position": 5,
+      "titel": "Die Schüler nehmen immer deutlicher die unterschiedliche Wirkung von Musik auf sich wahr. In vielfältigen Formen äußern sie sich zu dem Gehörten. In der Auseinandersetzung mit Beispielen aus der Breite des musikalischen Spektrums üben die Schüler aufmerksam hinzuhören und markante Merkmale herauszuhören. Sie werden mit ihrem näheren musikalischen Umfeld vertraut.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-1-2-k6",
+      "stufe": "1-2",
+      "position": 6,
+      "titel": "In der Umsetzung eigener musikalischer Aufführungen erleben sie die Besonderheiten publikumsgerichteten Musizierens.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-3-k1",
+      "stufe": "3",
+      "position": 1,
+      "titel": "Die Erhaltung und Weiterentwicklung der Freude an musikalischer Betätigung ist auch im Musikunterricht der Klassenstufe 3 Grundlage für die kontinuierliche Ausbildung von musikalischen Grundkompetenzen.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-3-k2",
+      "stufe": "3",
+      "position": 2,
+      "titel": "Die Schüler üben sich darin, bewusst mit ihrer Stimme umzugehen und sie über das Sprechen hinaus als musikalisches Ausdrucks- und Kommunikationsmittel zu nutzen. Ausgewählte Lieder singen sie sicher in angemessener Tonlage. Dabei wenden die Schüler zunehmend selbstständig Gestaltungsmittel an. Sie ordnen sich in einen homogenen Klassengesang ein, üben sich im einfachen mehrstimmigen Gesang und übernehmen solistische Aufgaben.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-3-k3",
+      "stufe": "3",
+      "position": 3,
+      "titel": "Die Schüler setzen Klänge und Geräusche zur Illustration von Themen, Texten, Szenen oder Bildern ein. Ihre Erfahrungen im Instrumentalspiel erweitern sie in der Nutzung eines breiteren Spektrums an Instrumenten. Die Schüler setzen diese als Ausdrucksmittel bei der Gestaltung von Liedern, beim Mitspielen zu Musikstücken sowie beim Musizieren von Stücken ein. Sie sammeln weitere Erfahrungen mit vielfältigen Instrumenten. Die Schüler erwerben erste Erfahrungen im Umgang mit dem traditionellen Notenbild in Bezug auf Rhythmus- und Tonhöhennotation.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-3-k4",
+      "stufe": "3",
+      "position": 4,
+      "titel": "Die Schüler setzen ihren Körper als Gestaltungsmittel beim freien und szenischen Bewegen ein. Bei der Ausübung verschiedener Tänze erwerben sie ein Grundrepertoire an Bewegungsbausteinen und tänzerischen Elementen. Die Schüler üben sich in der bildlichen Darstellung von Musik.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-3-k5",
+      "stufe": "3",
+      "position": 5,
+      "titel": "Beim Erkennen von Klangfarben, Ausdruckscharakteren, Gestaltungsprinzipien und musikalischen Formen entwickeln die Schüler ihre Hörfähigkeiten weiter. Sie gewinnen einen ersten Einblick in die Verbindung zwischen Leben und Schaffen ausgewählter Komponisten und verständigen sich über Musik und ihre Wirkung.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-3-k6",
+      "stufe": "3",
+      "position": 6,
+      "titel": "In der Umsetzung eigener musikalischer Aufführungen beachten die Schüler die Besonderheiten publikumsgerichteten Musizierens.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-3-k7",
+      "stufe": "3",
+      "position": 7,
+      "titel": "Erfahrungen in Bezug auf die Musik anderer Kulturen erwerben die Schüler durch die gezielte Auswahl von Liedern, Tänzen, Spiel- und Hörstücken.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-4-k1",
+      "stufe": "4",
+      "position": 1,
+      "titel": "Freude und Interesse an musikalischer Betätigung sind im Musikunterricht der Klassenstufe 4 die Grundlagen für die weitere systematische Ausbildung von musikalischen Grundkompetenzen. In den Klassenstufen 1 – 3 erworbenes Können wird aufgegriffen, weiterentwickelt und gefestigt.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-4-k2",
+      "stufe": "4",
+      "position": 2,
+      "titel": "Die Schüler gehen bewusst mit ihrer Stimme um und nutzen sie als musikalisches Ausdrucks- und Kommunikationsmittel. Erlernte Lieder singen sie sicher in angemessener Tonlage. Dabei wenden die Schüler differenziert Gestaltungsmittel an. Sie ordnen sich in einen homogenen Klassengesang ein, besitzen Sicherheit im einfachen mehrstimmigen Gesang und übernehmen solistische Aufgaben.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-4-k3",
+      "stufe": "4",
+      "position": 3,
+      "titel": "Die Schüler setzen Klänge und Geräusche treffend zur Verklanglichung verschiedener bildlicher und textlicher Vorlagen ein. Ihre Erfahrungen im Instrumentalspiel erweitern sie in der Nutzung eines breiten Spektrums an Instrumenten, welche sie zielgerichtet als Ausdrucksmittel bei der Gestaltung von Liedern, beim Mitspielen zu Musikstücken sowie beim Musizieren von Stücken einsetzen. Im Spiel einfacher Melodien oder Begleitstimmen mit Stabspielen und weiteren Melodieinstrumenten erwerben sie zunehmende Sicherheit. Die Schüler vertiefen ihre Erfahrungen im Umgang mit dem traditionellen Notenbild in Bezug auf Rhythmus- und Tonhöhennotation.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-4-k4",
+      "stufe": "4",
+      "position": 4,
+      "titel": "Die Schüler setzen ihren Körper vielfältig als Gestaltungsmittel beim freien und szenischen Bewegen ein. Bei der Ausübung von Tänzen verschiedener Stilrichtungen erweitern sie ihr Repertoire an Bewegungsbausteinen und tänzerischen Elementen. In der bildlichen Darstellung von Musik nehmen sie musikalische Besonderheiten wahr und setzen sie differenziert um.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-4-k5",
+      "stufe": "4",
+      "position": 5,
+      "titel": "In der Begegnung mit vielfältigen Musikstücken entwickeln die Schüler ihre Hörfähigkeiten weiter. Sie unterscheiden Klangfarben, Ausdruckscharaktere, Gestaltungsprinzipien und musikalische Formen. Sie äußern sich differenziert über Musik, deren Wirkung und mögliche Deutung. Sie vertiefen ihre Kenntnisse über die Verbindung zwischen Leben und Schaffen von Komponisten und lernen Musizierstätten in Sachsen kennen.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-4-k6",
+      "stufe": "4",
+      "position": 6,
+      "titel": "In der Umsetzung eigener musikalischer Aufführungen wenden die Schüler ihr Wissen um die Besonderheiten publikumsgerichteten Musizierens an.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    },
+    {
+      "id": "musik-gs-4-k7",
+      "stufe": "4",
+      "position": 7,
+      "titel": "Erfahrungen in Bezug auf die Musik in verschiedenen Zeiten und unterschiedlichen Kulturkreisen erwerben die Schüler durch gezielte Auswahl von Liedern, Tänzen, Spiel- und Hörstücken.",
+      "text": "",
+      "fliesstext": true,
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": []
+        }
+      ]
+    }
+  ],
   "lernbereiche": [
     {
       "id": "musik-gs-1-2-lb1",

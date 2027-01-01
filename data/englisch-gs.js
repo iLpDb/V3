@@ -14,15 +14,6 @@
   },
   "stufen": [
     {
-      "id": "3-4",
-      "titel": "Klasse 3/4",
-      "klassen": [
-        3,
-        4
-      ],
-      "hinweise": []
-    },
-    {
       "id": "3",
       "titel": "Klasse 3",
       "klassen": [
@@ -41,8 +32,8 @@
   ],
   "kompetenzen": [
     {
-      "id": "englisch-gs-3-4-k1",
-      "stufe": "3-4",
+      "id": "englisch-gs-3-k1",
+      "stufe": "3",
       "position": 1,
       "titel": "Hör- und Hör-/Sehverstehen",
       "text": "Die Schüler",
@@ -61,11 +52,12 @@
             "lernen Erwartungshaltungen zum Inhalt von Geschichten, Liedern, Reimen etc. aufzubauen."
           ]
         }
-      ]
+      ],
+      "gruppe": "englisch-gs-3-4-k1"
     },
     {
-      "id": "englisch-gs-3-4-k2",
-      "stufe": "3-4",
+      "id": "englisch-gs-3-k2",
+      "stufe": "3",
       "position": 2,
       "titel": "Sprechen",
       "text": "Die Schüler",
@@ -81,11 +73,12 @@
             "nutzen sprachliche und nichtsprachliche Mittel, um sich so zu äußern, dass Sinn und Mitteilungsabsicht erkannt und im Wesentlichen verstanden werden."
           ]
         }
-      ]
+      ],
+      "gruppe": "englisch-gs-3-4-k2"
     },
     {
-      "id": "englisch-gs-3-4-k3",
-      "stufe": "3-4",
+      "id": "englisch-gs-3-k3",
+      "stufe": "3",
       "position": 3,
       "titel": "Lesen",
       "text": "Die Schüler",
@@ -100,11 +93,12 @@
             "memorieren anhand des Schriftbildes bekannte Reime, Lieder etc."
           ]
         }
-      ]
+      ],
+      "gruppe": "englisch-gs-3-4-k3"
     },
     {
-      "id": "englisch-gs-3-4-k4",
-      "stufe": "3-4",
+      "id": "englisch-gs-3-k4",
+      "stufe": "3",
       "position": 4,
       "titel": "Schreiben",
       "text": "Die Schüler",
@@ -119,11 +113,12 @@
             "schreiben kleine Texte zu authentischen Anlässen ab."
           ]
         }
-      ]
+      ],
+      "gruppe": "englisch-gs-3-4-k4"
     },
     {
-      "id": "englisch-gs-3-4-k5",
-      "stufe": "3-4",
+      "id": "englisch-gs-3-k5",
+      "stufe": "3",
       "position": 5,
       "titel": "Interkulturelle Handlungsfähigkeit",
       "text": "Die Schüler",
@@ -138,11 +133,12 @@
             "lernen sprachliche Vielfalt als soziale Normalität zu empfinden."
           ]
         }
-      ]
+      ],
+      "gruppe": "englisch-gs-3-4-k5"
     },
     {
-      "id": "englisch-gs-3-4-k6",
-      "stufe": "3-4",
+      "id": "englisch-gs-3-k6",
+      "stufe": "3",
       "position": 6,
       "titel": "Sprachbewusstsein",
       "text": "Die Schüler",
@@ -158,7 +154,134 @@
             "entwickeln erste Fähigkeiten zur Organisation von Sprache."
           ]
         }
-      ]
+      ],
+      "gruppe": "englisch-gs-3-4-k6"
+    },
+    {
+      "id": "englisch-gs-4-k1",
+      "stufe": "4",
+      "position": 1,
+      "titel": "Hör- und Hör-/Sehverstehen",
+      "text": "Die Schüler",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": [
+            "erkennen und erfassen Klang, Rhythmus und Melodie der Zielsprache,",
+            "erfassen ein elementares Repertoire an sprachlichen Mitteln in vielseitigen Situationen,",
+            "verstehen Redemittel, die Dinge und Handlungen des unmittelbaren Umfeldes bezeichnen,",
+            "folgen einem normalen Sprechtempo und verstehen einfache Äußerungen in Standardsprache, wenn deutlich gesprochen und der Themenbezug eingehalten wird,",
+            "können sich über variantenreiche Hör- und Hör-/Seherfahrungen auf unterschiedliche Sprecher und verschiedene Medienarten einstellen,",
+            "achten auf Gestik, Mimik, Stimmstärke und Intonation sowie Visualisierungen als Hilfen zum Verstehen der Unterrichtssprache,",
+            "lernen Erwartungshaltungen zum Inhalt von Geschichten, Liedern, Reimen etc. aufzubauen."
+          ]
+        }
+      ],
+      "gruppe": "englisch-gs-3-4-k1"
+    },
+    {
+      "id": "englisch-gs-4-k2",
+      "stufe": "4",
+      "position": 2,
+      "titel": "Sprechen",
+      "text": "Die Schüler",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": [
+            "entwickeln wachsende Sicherheit im phonetisch richtigen Sprechen, in Betonung, Bindung, Rhythmus und Intonation,",
+            "setzen ein elementares Repertoire an sprachlichen Mitteln ein, um sich zu den Themen der Lernbereiche vorwiegend reagierend zu äußern,",
+            "realisieren über einen individuell differenzierten Wortschatz und die verbindlichen Redemittel einfache kommunikative Situationen innerhalb der vorgegebenen Themen der Lernbereiche,",
+            "nutzen sprachliche und nichtsprachliche Mittel, um sich so zu äußern, dass Sinn und Mitteilungsabsicht erkannt und im Wesentlichen verstanden werden."
+          ]
+        }
+      ],
+      "gruppe": "englisch-gs-3-4-k2"
+    },
+    {
+      "id": "englisch-gs-4-k3",
+      "stufe": "4",
+      "position": 3,
+      "titel": "Lesen",
+      "text": "Die Schüler",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": [
+            "gewinnen erste Einsichten in die Beziehungen zwischen Klang- und Schriftbild,",
+            "erkennen im Klangbild gesicherte Einzelwörter und Redemittel ganzheitlich wieder und verstehen diese,",
+            "memorieren anhand des Schriftbildes bekannte Reime, Lieder etc."
+          ]
+        }
+      ],
+      "gruppe": "englisch-gs-3-4-k3"
+    },
+    {
+      "id": "englisch-gs-4-k4",
+      "stufe": "4",
+      "position": 4,
+      "titel": "Schreiben",
+      "text": "Die Schüler",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": [
+            "können im Klangbild gesicherte Einzelwörter und Redemittel Abbildungen zuordnen und von Vorlagen schriftlich übernehmen,",
+            "lernen Lückentexte mit Wortvorgaben zu bearbeiten,",
+            "schreiben kleine Texte zu authentischen Anlässen ab."
+          ]
+        }
+      ],
+      "gruppe": "englisch-gs-3-4-k4"
+    },
+    {
+      "id": "englisch-gs-4-k5",
+      "stufe": "4",
+      "position": 5,
+      "titel": "Interkulturelle Handlungsfähigkeit",
+      "text": "Die Schüler",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": [
+            "erwerben erstes Wissen über Zielsprachenländer,",
+            "öffnen sich auf der Basis der eigenen Erfahrungswelt kulturellen Hintergründen und Traditionen,",
+            "lernen sprachliche Vielfalt als soziale Normalität zu empfinden."
+          ]
+        }
+      ],
+      "gruppe": "englisch-gs-3-4-k5"
+    },
+    {
+      "id": "englisch-gs-4-k6",
+      "stufe": "4",
+      "position": 6,
+      "titel": "Sprachbewusstsein",
+      "text": "Die Schüler",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": null,
+          "text": null,
+          "punkte": [
+            "entdecken sprachliche Vielfalt und vertiefen Neugier auf und Interesse an Sprache(n),",
+            "entwickeln Verständnis für die Rolle der Sprache(n) im sozialen Miteinander,",
+            "entdecken und erkennen Gemeinsamkeiten und Unterschiede zwischen deutscher und englischer Sprache,",
+            "entwickeln erste Fähigkeiten zur Organisation von Sprache."
+          ]
+        }
+      ],
+      "gruppe": "englisch-gs-3-4-k6"
     }
   ],
   "lernbereiche": [
