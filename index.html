@@ -365,6 +365,17 @@
   }
   .kompetenz-text { flex: 1 1 auto; min-width: 0; }
   .kompetenz-titel { font-size: 17px; font-weight: 700; line-height: 1.35; text-wrap: pretty; }
+  /* Kompetenzbeschreibung ohne Zwischenueberschrift: Kachel auf drei Zeilen
+     begrenzen, der volle Text steht auf der Detailseite. */
+  .kompetenz-titel--fliesstext {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    line-clamp: 3;
+    overflow: hidden;
+  }
+  /* Detailseite: der Absatz selbst ist die Ueberschrift, daher leichter gesetzt. */
+  .h2--fliesstext { font-size: 18px; font-weight: 400; line-height: 1.6; text-wrap: pretty; }
   .kompetenz-fliesstext {
     margin-top: 6px;
     font-size: 16px;
@@ -878,6 +889,16 @@
   }
 
 
+  /* Lange Kompetenzbeschreibungen im Breadcrumb auf Wortgrenze kuerzen. */
+  function kurzTitel(text, max) {
+    var wert = String(text || "");
+    if (wert.length <= max) return wert;
+    var teil = wert.slice(0, max);
+    var luecke = teil.lastIndexOf(" ");
+    if (luecke > max * 0.6) teil = teil.slice(0, luecke);
+    return teil.replace(/[,;:.\-]+$/, "") + "\u2026";
+  }
+
   function bereichKicker(bereich) {
     return (bereich.wahl ? "Wahlbereich " : "Lernbereich ") + bereich.nummer;
   }
@@ -1120,7 +1141,7 @@
         '<li><a class="kompetenz" href="#/kompetenz/' + encodeURIComponent(stufe) + "/" + encodeURIComponent(kompetenz.id) + '">' +
         '<span class="kompetenz-nr" aria-hidden="true">' + kompetenz.position + "</span>" +
         '<div class="kompetenz-text">' +
-        '<h3 class="kompetenz-titel">' + esc(kompetenz.titel) + "</h3>" +
+        '<h3 class="kompetenz-titel' + (kompetenz.fliesstext ? " kompetenz-titel--fliesstext" : "") + '">' + esc(kompetenz.titel) + "</h3>" +
         '<p class="kompetenz-meta">' + icon("chevron", 20, "chev") + "</p>" +
         "</div>" +
         "</a></li>"
@@ -2282,10 +2303,15 @@
     ];
     var gewaehlt = indices.map(function (i) { return kontext.ziele[i]; }).filter(Boolean);
     if (gewaehlt.length) {
-      zeilen.push("Berücksichtige dabei die folgenden Lernziele aus " + klasse + ":");
-      gewaehlt.forEach(function (ziel) { zeilen.push("- " + ziel.titel); });
+      var mehrstufig = gewaehlt.some(function (ziel) { return ziel.mehrstufig; });
+      zeilen.push("Berücksichtige dabei die folgenden Lernziele" + (mehrstufig ? ":" : " aus " + klasse + ":"));
+      gewaehlt.forEach(function (ziel) {
+        zeilen.push("- " + ziel.titel + (ziel.mehrstufig ? " (" + ziel.stufeTitel + ")" : ""));
+      });
     } else {
-      zeilen.push("Wähle dafür passende Lernziele aus " + klasse + " selbst aus.");
+      var mehrere = kontext.ziele.some(function (ziel) { return ziel.mehrstufig; });
+      zeilen.push("Wähle dafür passende Lernziele aus " +
+        (mehrere ? "den genannten Klassenstufen" : klasse) + " selbst aus.");
     }
     zeilen.push(
       "",
@@ -2302,25 +2328,55 @@
     return zeilen.join("\n");
   }
 
-  function viewKompetenz(fund) {
-    var kompetenz = fund.kompetenz;
-    var ziele = [];
-    bereicheInStufe(fund.fach, fund.stufe).forEach(function (bereich) {
-      bereich.lernziele.forEach(function (ziel) {
-        ziele.push({ titel: ziel.titel, text: ziel.text || "" });
+  /* Lernziele fuer den Kompetenznachweis. Gilt eine Kompetenz in mehreren
+     Klassenstufen (Feld "gruppe", z. B. Englisch Klasse 3 und 4), werden die
+     Lernziele aller dieser Klassenstufen zur Auswahl angeboten. */
+  function nachweisZiele(fach, stufe, kompetenz) {
+    var gruppe = kompetenz.gruppe || null;
+    var stufen = stufenOf(fach).filter(function (eintrag) {
+      return kompetenzenInStufe(fach, eintrag.id).some(function (k) {
+        return gruppe ? k.gruppe === gruppe : k.id === kompetenz.id;
       });
     });
+    if (!stufen.length) stufen = [{ id: stufe }];
+    var mehrstufig = stufen.length > 1;
+    var ziele = [];
+    stufen.forEach(function (eintrag) {
+      bereicheInStufe(fach, eintrag.id).forEach(function (bereich) {
+        bereich.lernziele.forEach(function (ziel) {
+          ziele.push({
+            titel: ziel.titel,
+            text: ziel.text || "",
+            stufe: eintrag.id,
+            stufeTitel: stufeTitel(fach, eintrag.id),
+            mehrstufig: mehrstufig
+          });
+        });
+      });
+    });
+    return { stufen: stufen, ziele: ziele, mehrstufig: mehrstufig };
+  }
+
+  function viewKompetenz(fund) {
+    var kompetenz = fund.kompetenz;
+    var auswahl = nachweisZiele(fund.fach, fund.stufe, kompetenz);
+    var ziele = auswahl.ziele;
     nachweisKontext = { fach: fund.fach, stufe: fund.stufe, kompetenz: kompetenz, ziele: ziele };
 
-    var zielHtml = ziele.length
-      ? '<fieldset class="nachweis-ziele"><legend class="nachweis-legend">Lernziele aus ' +
-        esc(stufeTitel(fund.fach, fund.stufe)) + " (optional)</legend>" +
-        ziele.map(function (ziel, index) {
-          return '<label class="nachweis-ziel"><input type="checkbox" data-nachweis-ziel="' + index + '"><span>' +
-            esc(ziel.titel) + "</span></label>";
+    var zielHtml = "";
+    auswahl.stufen.forEach(function (eintrag) {
+      var liste = ziele.map(function (ziel, index) { return { ziel: ziel, index: index }; })
+        .filter(function (eintrag2) { return eintrag2.ziel.stufe === eintrag.id; });
+      if (!liste.length) return;
+      zielHtml +=
+        '<fieldset class="nachweis-ziele"><legend class="nachweis-legend">Lernziele aus ' +
+        esc(stufeTitel(fund.fach, eintrag.id)) + " (optional)</legend>" +
+        liste.map(function (eintrag2) {
+          return '<label class="nachweis-ziel"><input type="checkbox" data-nachweis-ziel="' +
+            eintrag2.index + '"><span>' + esc(eintrag2.ziel.titel) + "</span></label>";
         }).join("") +
-        "</fieldset>"
-      : "";
+        "</fieldset>";
+    });
 
     var panel =
       '<section id="nachweis-panel" class="nachweis" hidden>' +
@@ -2340,11 +2396,12 @@
           width: "narrow",
           schulart: schulartFuerFach(fund.fach),
           breadcrumbs: fachBreadcrumbs(fund.fach, fund.stufe).concat([
-            { titel: kompetenz.titel }
+            { titel: kompetenz.fliesstext ? kurzTitel(kompetenz.titel, 44) : kompetenz.titel }
           ])
         }) +
         '<main class="main narrow">' +
-        '<h2 class="h2 mt-1">' + esc(kompetenz.titel) + "</h2>" +
+        '<h2 class="h2 mt-1' + (kompetenz.fliesstext ? " h2--fliesstext" : "") + '">' +
+        esc(kompetenz.titel) + "</h2>" +
         rahmenHtml(kompetenz) +
         '<hr class="kompetenz-trenner">' +
         '<button type="button" class="button button--primary" data-nachweis-action="toggle" aria-expanded="false" aria-controls="nachweis-panel">Kompetenznachweis generieren</button>' +
