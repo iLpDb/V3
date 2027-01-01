@@ -89,21 +89,22 @@ zusammen 3644 klickbare IDs. „Lernbereiche je Stufe“ = Pflicht / Wahlbereich
 | Deutsch | `deutsch-gs` | 908 | 5 / 0 | 15 | 117 |
 | Mathematik | `mathematik-gs` | 912 | 4 / 0 | 21 | 72 |
 | Ethik | `ethik-gs` | 69 | 4 / 6 | 12 | 60 |
-| Englisch | `englisch-gs` | 91 | 14 / 0 | 6 | 111 |
-| Evangelische Religion | `evangelische-religion-gs` | 72 | 4 / 5 | 0 | 72 |
+| Englisch | `englisch-gs` | 91 | 14 / 0 | 6 je Klasse 3 und 4 | 111 |
+| Evangelische Religion | `evangelische-religion-gs` | 72 | 4 / 5 | 27 | 72 |
 | Herkunftssprache im Wahlbereich | `herkunftssprache-im-wahlbereich-gs` | 97 | 4 / 0 | 4 | 24 |
 | Intensives Sprachenlernen | `intensives-sprachenlernen-gs` | 93 | 14 / 4 | 7 | 63 |
 | Intensives Sprachenlernen Sorbisch | `intensives-sprachenlernen-sorbisch-gs` | 92 | 11 / 6 | 7 | 57 |
-| Jüdische Religion | `juedische-religion-gs` | 82 | 5 / 6 | 0 | 43 |
+| Jüdische Religion | `juedische-religion-gs` | 82 | 5 / 6 | 9 | 43 |
 | Katholische Religion | `katholische-religion-gs` | 87 | 4 / 7 | 3 | 91 |
-| Kunst | `kunst-gs` | 64 | 3 / 4 | 0 | 48 |
-| Musik | `musik-gs` | 75 | 4 / 6 | 0 | 48 |
+| Kunst | `kunst-gs` | 64 | 3 / 4 | 11 | 48 |
+| Musik | `musik-gs` | 75 | 4 / 6 | 20 | 48 |
 | Sachunterricht | `sachunterricht-gs` | 80 | 6 / 8 | 12 | 97 |
-| Sorbisch | `sorbisch-gs` | 90 | 7 / 4 | 0 | 122 |
-| Werken | `werken-gs` | 73 | 3 / 3 | 0 | 35 |
+| Sorbisch | `sorbisch-gs` | 90 | 7 / 4 | 16 | 122 |
+| Werken | `werken-gs` | 73 | 3 / 3 | 17 | 35 |
 
-Abweichende Stufengliederung: Englisch hat 3/4 (nur Kompetenzbereiche), 3 und 4 · Herkunftssprache
-eine Stufe 1–4 · Intensives Sprachenlernen (beide) 1/2 und 3/4 · Jüdische Religion 1/2 und 3/4.
+Abweichende Stufengliederung: Englisch hat nur Klasse 3 und 4 (die Kompetenzbereiche gelten in
+beiden) · Herkunftssprache eine Stufe 1–4 · Intensives Sprachenlernen (beide) 1/2 und 3/4 ·
+Jüdische Religion 1/2 und 3/4.
 
 ### ID-Schema
 
@@ -118,11 +119,12 @@ solche Verschiebungen sichtbar.
 - **Zwei Quellen sind leer** (`abschnitte: []`): `sport-gs` (Lehrplan-ID 89) und
   `deutsch-als-zweitsprache-fuer-vorberei-gs` (ID 109). Der HTML-Import findet dort keine Klassenstufe;
   Ursache ungeklärt. Beide sind bewusst nicht in `FACHQUELLEN`, die Karten stehen auf `verfuegbar: false`.
-- **Sechs Fächer ohne Kompetenzbereiche** (Ev. Religion, Jüdische Religion, Kunst, Musik, Sorbisch, Werken).
-  Entweder haben diese Rahmenpläne keine eigene Kompetenzbereichs-Tabelle oder der Import erfasst sie nicht.
-  Die App blendet den Abschnitt dann aus. Vor einer Vollumstellung gegen die Originale prüfen.
-- **Intensives Sprachenlernen (beide):** Klassenstufe 1/2 ohne Inhalt erfasst. Der Tab erscheint gestrichelt
-  mit „… ist noch nicht erfasst“.
+- **Intensives Sprachenlernen (beide), Klassenstufe 1/2:** Der einleitende Fließtext ist erfasst und wird als
+  Kompetenzkachel gezeigt. Die Themen des Lehrplans („Thema: …“ mit den Sprachverwendungssituationen)
+  fehlen dagegen noch: Der Import liest diese Tabellenform nicht, deshalb hat die Stufe keine Lernbereiche.
+- **Kompetenzen ohne Zwischenüberschrift** (Ev. Religion, Jüdische Religion, Kunst, Musik, Sorbisch, Werken)
+  werden als je eine Kachel pro Absatz dargestellt; die Kachel ist auf drei Zeilen gekürzt. Ob dabei alle
+  Absätze wirklich Kompetenzbeschreibungen sind, ist noch nicht gegen die Originale geprüft.
 - **Acht Oberschul-Fächer ohne Daten** (Biologie, Deutsch, Englisch, Geographie, Geschichte, Informatik,
   Mathematik, Physik): Karten vorhanden, `verfuegbar: false`, keine Datendateien.
 - **`data/index.js` wächst mit jeder Quelle** (derzeit ~200 KB, wird für Deep-Links vollständig geladen).
@@ -134,6 +136,11 @@ solche Verschiebungen sichtbar.
   `wahl: true`, die Nummer aus dem Titel und den Titel ohne Präfix.
 - Die Leitidee in Mathematik ist laut Quelle kein Lernbereich; sie wird als Hinweis je Klassenstufe geführt.
 - Mehrere Abschnitte derselben Klassenstufe werden zu einer Stufe zusammengelegt.
+- Kompetenzbeschreibungen ohne Zwischenüberschrift werden zu je einer Kompetenz: der Absatz ist der
+  Titel, `fliesstext: true` kennzeichnet sie, die App kürzt die Kachel auf drei Zeilen.
+- Trägt eine Stufe wie „3/4“ nur Kompetenzbereiche und gibt es für die einzelnen Klassen eigene Stufen,
+  wird sie aufgelöst: die Kompetenzen erscheinen in jeder Klasse und teilen sich das Feld `gruppe`.
+  Der Kompetenznachweis bietet dann die Lernziele aller dieser Klassenstufen an.
 - Lernziele zeigen Operatoren, Empfehlungen und Verweise. Verweise (z. B. „ETH, Kl. 1/2, LB 2“) sind
   Kürzel der Quelle und nicht verlinkt. Mathematik-Empfehlungen enthalten LaTeX-Ausdrücke; sie werden
   unverändert angezeigt.
