@@ -9,7 +9,57 @@
       "klassenstufe": "1/2",
       "bildungsgang": null,
       "einleitung": [],
-      "kompetenzen": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler nehmen die Vielfalt von Technik in ihrer Umgebung bewusst wahr. Sie sammeln erste Erfahrungen im Umgang mit technischen Objekten."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler erwerben ein Grundverständnis vom Umgang mit Werkzeugen und Werkstoffen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler gewinnen Einblick in technische Funktionsweisen und erkennen technische Probleme. Unter Anleitung finden sie Lösungsvarianten, stellen sie dar und realisieren sie."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Sie lernen Möglichkeiten der sachbezogenen Information kennen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Beim Umgang mit Werkzeugen und Werkstoffen erlernen und erproben die Schüler ausgewählte Arbeitstechniken und üben diese ein."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Ihren Arbeitsplatz können die Schüler zunehmend selbstständig einrichten. Mit Arbeitsmitteln gehen sie sorgfältig und sparsam um. Sie halten grundlegende Sicherheitsvorschriften ein."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler nehmen erste Wertungen ihrer Tätigkeit, sowie ihres Verhaltens vor und beurteilen ihre Ergebnisse."
+          ],
+          "unterbereiche": []
+        }
+      ],
       "lernbereiche": [
         {
           "nummer": 1,
@@ -552,7 +602,43 @@
       "klassenstufe": "3",
       "bildungsgang": null,
       "einleitung": [],
-      "kompetenzen": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler erweitern ihre Sicht auf Technik. Sie erleben, erkennen und gestalten technische Zusammenhänge und reflektieren deren gesellschaftliche Bedeutung. Die Schüler lernen Formen der Energiegewinnung kennen. Sie erwerben Wissen über elektrotechnische Sachverhalte und wenden dieses beim Bau einfacher technischer Objekte an."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler festigen beim Planen, Konstruieren, Bauen und Gestalten technischer Objekte erlernte Arbeitstechniken. Dabei entwickeln sie Einsatzbereitschaft und Ausdauer. Sie erfassen und beschreiben technische Probleme. Zunehmend selbstständig finden und realisieren sie technische Lösungen zu einfachen Problemstellungen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler kennen Möglichkeiten der traditionellen und digitalen Informationsbeschaffung, Auswertung und Präsentation und nutzen diese zur Kommunikation miteinander."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Sie erweitern ihre praktischen Erfahrungen durch handelnden Umgang mit dem Werkstoff Holz. Sicherheitsvorschriften halten sie zunehmend bewusst ein."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler werten ihr Handeln, ihre Arbeitsergebnisse und ihr Verhalten kritisch und lernen Verbesserungsvorschläge einzubringen."
+          ],
+          "unterbereiche": []
+        }
+      ],
       "lernbereiche": [
         {
           "nummer": 1,
@@ -905,7 +991,43 @@
       "klassenstufe": "4",
       "bildungsgang": null,
       "einleitung": [],
-      "kompetenzen": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler gewinnen eine mehrperspektivische Sicht auf Technik in ihrer Umgebung. Sie erfassen und verstehen technische Sachverhalte zunehmend selbstständig und stellen diese verbal und grafisch dar. Die Schüler lernen Werkstoffe miteinander zu vergleichen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler planen, konstruieren, bauen und gestalten komplexere technische Objekte. Sie probieren individuelle Lösungsvarianten aus und begründen deren Realisierung. Die Schüler nutzen vielfältige Möglichkeiten der Informationsbeschaffung und Präsentation mit Hilfe traditioneller oder digitaler Medien und tauschen sich darüber aus."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "In ihrem Sprachgebrauch verwenden sie zunehmend Fachbegriffe."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler festigen erlernte Arbeitstechniken und wenden diese bei neuen Werkstoffen und Sachverhalten an. Die Schüler können einfache Wartungs- und Pflegearbeiten an Werkzeugen und Geräten ausführen. Sicherheitsvorschriften halten sie bewusst ein."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler sind zur gemeinsamen Arbeit fähig. Sie vergleichen, beurteilen, bewerten und verbessern eigene technische Lösungen und Lösungsvorschläge der Gruppe."
+          ],
+          "unterbereiche": []
+        }
+      ],
       "lernbereiche": [
         {
           "nummer": 1,

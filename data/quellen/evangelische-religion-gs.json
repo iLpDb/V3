@@ -9,7 +9,71 @@
       "klassenstufe": "1/2",
       "bildungsgang": null,
       "einleitung": [],
-      "kompetenzen": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler lernen sich in einem vertrauensvollen dialogischen Miteinander als eigenständige Persönlichkeiten mit individuellen Erfahrungen und Entfaltungsmöglichkeiten kennen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Sie entwickeln Bewusstsein der Zugehörigkeit zur Gemeinschaft und kennen deren schützende Funktion. In der Auseinandersetzung mit menschlichen Grunderfahrungen und zwischenmenschlichen Konflikten lernen sie ihre Emotionalität zu beschreiben, Bedürfnisse und Wünsche auszudrücken und beides bei anderen wertzuschätzen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler erfahren von der Zusage und Liebe Gottes und erkennen die Möglichkeit, diese in ihr Leben zu integrieren. Sie entwickeln einen eigenen Umgang mit Angst, Leid und Konflikten."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler setzen sich mit der christlichen Begründung für Mitmenschlichkeit und solidarisches, verlässliches Handeln auseinander. Sie erleben dabei, wie sich christlicher Glaube als Lebensfreude und Lebensbejahung äußert."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler lernen die Schöpfung mit allen Sinnen wahrzunehmen, sie zu achten und ästhetische Empfindungen mitzuteilen. Sie lernen sich als Teil der Schöpfung zu verstehen und werden sich ihrer Gottesvorstellungen bewusst und erweitern diese."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Sie gewinnen einen Einblick in die Methode des Theologisierens, indem sie existenzielle Fragen nach Identität, Welt und Gott stellen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler lernen Jesus von Nazareth im Kontext seiner Zeit und Umwelt kennen und wissen beispielhaft, wie sich in seinem Wirken und Reden Gottes Liebe zu den Menschen zeigt. Sie werden ermutigt, die Qualität dieser Zusage selbstständig in die eigene Lebensdeutung einzubeziehen. Sie kennen alttestamentliche Beispiele dafür, wie Leben zwischen Zweifeln und Vertrauen auf die Nähe und den Beistand Gottes gelingen kann."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Sie gewinnen Einblicke in Festtraditionen und Brauchtum im Verlauf des Kirchenjahres und lernen diese beispielhaft und sachbezogen zu gestalten und miteinander zu feiern. Dabei verbinden sie eigene Erfahrungen mit Festtraditionen in Kirche und Gemeinde."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Sie kennen Kirche als Ort der Versammlung der christlichen Gemeinde und beschäftigen sich mit ausgewählten Elementen christlicher Lebensgestaltung."
+          ],
+          "unterbereiche": []
+        }
+      ],
       "lernbereiche": [
         {
           "nummer": 1,
@@ -642,7 +706,71 @@
       "klassenstufe": "3",
       "bildungsgang": null,
       "einleitung": [],
-      "kompetenzen": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler vertiefen ihr Verständnis von der Liebe Gottes zu jedem Menschen. Sie werden in ihrem Selbstvertrauen gestärkt und vermögen ihre Verhaltensweisen und Beziehungen zu reflektieren und zu beurteilen. Sie entwickeln eigene Vorstellungen für den Umfang mit Konflikten."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler kennen Beispiele metaphorischer und symbolischer Sprache in Umgangssprache und Bibel. Sie lernen diese in ihrer Bedeutung zu verstehen und anzuwenden. Sie beschäftigen sich mit dem Hören und Sprechen von Gott in Metaphern, Symbolen und Bildern."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler setzen eigene bildhafte Vorstellungen von einer friedlichen Welt in Beziehung zu alttestamentlichen Verheißungen und zur Vision Jesu vom Himmelreich Gottes."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Sie erweitern ihre Fähigkeit zu theologisieren."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler kennen die Mose-Geschichte als Glaubenserfahrung des Volkes Israel und setzen sich mit der Botschaft von Gottes Führung, Befreiung und Gegenwart auseinander."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Sie gewinnen Einblick in das Judentum und lernen Jesus als Juden kennen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler setzen sich mit Jesu Umgang mit den von der Gesellschaft Ausgestoßenen auseinander und entwickeln Empathie für Menschen, die unter Benachteiligung leiden. Sie lernen Menschen kennen, die sich aus christlicher Überzeugung anderen zugewendet haben."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler lernen den biblischen, geschichtlichen und konfessionellen Hintergrund christlicher Feste kennen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Sie wissen, dass Jesus Christus im Mittelpunkt des Kirchenjahres steht und entdecken, dass im Erinnern und Feiern Gottes Taten immer wieder neu lebendig werden."
+          ],
+          "unterbereiche": []
+        }
+      ],
       "lernbereiche": [
         {
           "nummer": 1,
@@ -1127,7 +1255,71 @@
       "klassenstufe": "4",
       "bildungsgang": null,
       "einleitung": [],
-      "kompetenzen": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler verstehen die Notwendigkeit von Regeln und Geboten für das menschliche Zusammenleben und bemühen sich um deren Anwendung. Sie lernen die biblischen Gebote als Zusage Gottes und Orientierung für das Leben kennen und setzen ihnen bekannte Regeln in Beziehung dazu."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler setzen sich mit dem Phänomen Zeit auseinander, werden sich der Vergänglichkeit des Lebens bewusst und gewinnen Einblick in christliche Riten des Abschiednehmens."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler positionieren sich zur Tradition des Sprechens mit Gott. Sie sind in der Lage, die Bedeutung von Symbolen auf das menschliche Leben zu übertragen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler kennen die Erzählung von Jakob und gewinnen die Einsicht, dass die unbedingte Zusage Gottes unabhängig vom Verhalten des Menschen gilt."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Sie befassen sich mit verschiedenen Bedeutungen biblischer Mahlgemeinschaft."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler erlernen den Umgang mit der Bibel und erwerben Kenntnisse über deren Bedeutung, Inhalt, Entstehung und Aufbau."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Sie sind in der Lage, die Methode des Theologisierens bei der Beschäftigung mit einem biblischen Text anzuwenden."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Sie vervollständigen ihre Kenntnisse über das Kirchenjahr und positionieren sich zu dessen Bedeutung für das eigene Leben."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Sie kennen Gemeinsamkeiten und Unterschiede evangelischer und katholischer Festtraditionen und entwickeln ein Verständnis für das Anliegen der Ökumene."
+          ],
+          "unterbereiche": []
+        }
+      ],
       "lernbereiche": [
         {
           "nummer": 1,

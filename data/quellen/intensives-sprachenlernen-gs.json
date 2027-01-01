@@ -9,7 +9,15 @@
       "klassenstufe": "1/2",
       "bildungsgang": null,
       "einleitung": [],
-      "kompetenzen": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler verinnerlichen vorrangig das fremde Lautsystem. Immer wieder hören sie in authentischen Sprachverwendungssituationen die fremde Sprache, lernen behutsam das neue Sprachmaterial und erste Redemittel kennen und erleben so ihren Lernfortschritt. In handlungsorientierten, abwechslungsreichen Übungsphasen wenden sie das Sprachmaterial zu den einzelnen Themen immer wieder an, festigen und erweitern es."
+          ],
+          "unterbereiche": []
+        }
+      ],
       "lernbereiche": []
     },
     {
