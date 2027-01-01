@@ -1,0 +1,2245 @@
+{
+  "quelldatei": "96.html",
+  "schulart": "Oberschule",
+  "fach": "Ethik",
+  "lehrplanId": "96",
+  "fassung": "2004/2009/2019",
+  "abschnitte": [
+    {
+      "klassenstufe": "5",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Aneignen von Fähigkeiten der Lebensgestaltung in der Gemeinschaft",
+          "beschreibung": [
+            "Die Schüler entdecken am Beispiel von Alltagssituationen, welche Werte das Leben in der Gemeinschaft prägen und festigen ihre Einsicht in die Notwendigkeit des Einhaltens von Regeln für ein rücksichtsvolles Miteinander.",
+            "Die Schüler erweitern ihre Fähigkeit, verschiedene traditionelle und digitale Medien zur Informationsbeschaffung zu nutzen. Sie wenden verschiedene Darstellungsmöglichkeiten des erarbeiteten Wissens an."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von interkultureller Kompetenz und Erwerben religionskundlichen Wissens",
+          "beschreibung": [
+            "Die Schüler gewinnen Einsichten in mythische Vorstellungen vom Ursprung des Daseins. Sie kennen die Vielgestaltigkeit menschlichen Zusammenlebens und erkennen, dass es subjektive Wahrnehmungsunterschiede gibt."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von ethischer Reflexions- und Urteilsfähigkeit",
+          "beschreibung": [
+            "In der Begegnung mit philosophischen Fragen und Methoden erarbeiten sich die Schüler Grundlagen ethischen Reflektierens. In Auseinandersetzung mit der natürlichen Lebensgrundlage erwerben sie argumentative Kompetenzen und beurteilen Fragen der Notwendigkeit des Schutzes und der Erhaltung von Natur sowie einer nachhaltigen Lebensweise."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Vom Nachdenken über die Welt",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Bedeutung des philosophischen Fragens für das Leben der Menschen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wie nehme ich mein Leben wahr?",
+                "Sinneswahrnehmung und Gefühle",
+                "Welchen Wert hat die Sprache in meinem Leben?",
+                "Kommunikation und Erkennen der Wirklichkeit",
+                "Ist die Welt gerecht?",
+                "Wert von Lob und Tadel",
+                "eigene Fragen, kreatives Schreiben, Rollenspiel"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Kennen weiterer fachlicher Methoden",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Begriffsanalyse",
+                  "empfehlungen": [
+                    "Begriffe definieren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gedankenexperiment",
+                  "empfehlungen": [
+                    "Gründe und Alternativen suchen bzw. erklären"
+                  ],
+                  "verweise": [
+                    "GS, Kl. 4, LB 4"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zum eigenen Sprachgebrauch",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sprache als Abbild?",
+                "Wörter, die verletzen",
+                "Konfliktlösung im Gespräch",
+                "Projekt: „Sprachmüll“ in der Schule"
+              ],
+              "verweise": [
+                "Kl. 7, LB 1",
+                "DE, Kl. 5, LB 1",
+                "DE, Kl. 5, LB 5"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Mythen und religiöse Geschichten",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in verschiedene Mythen am Beispiel des Ursprungs der Welt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Mythische Überlieferungen aus der Frühzeit von Völkern und Stämmen",
+                "Wie ist die Welt entstanden? Wie ist die Welt geordnet? Wer oder was ist am Anfang?",
+                "altägyptische, griechische, germanische Mythen, Schöpfungsgeschichten der Bibel",
+                "Literatur- bzw. Internetrecherche, Puzzle, Rätsel, Gestaltung eines Papyrus, Bastelbögen, Traumreisen"
+              ],
+              "verweise": [
+                "GE, Kl. 5, LB 2",
+                "GE, Kl. 5, LB 3",
+                "KU, Kl. 5, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen ausgewählter Mythen oder religiöser Geschichten über die Entstehung des Menschen und sein Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wie ist der Mensch entstanden und welche Bedeutung hat er? Was bewirkt er?",
+                "Wem verdankt der Mensch seine Existenz? Wem fühlt er sich verantwortlich?",
+                "Prometheus, Wodan, Freyja und Donar, Adam und Eva, Kain und Abel, Turmbau zu Babel, Sintflut, Christophoruslegende",
+                "Elisabeth von Thüringen",
+                "regionale Bezüge",
+                "Collage, Handpuppenspiel, Rollenspiel"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Der Mensch und sein soziales Verhalten",
+          "lernziele": [
+            {
+              "text": "Kennen verschiedener Formen des gemeinschaftlichen und gesellschaftlichen Lebens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Familie, Schulklasse, Stadt, Land, Kulturkreis"
+              ],
+              "verweise": [
+                "EN, Kl. 5/6, LB Me and others"
+              ],
+              "unterziele": [
+                {
+                  "text": "Bestimmung des Menschen als soziales Wesen",
+                  "empfehlungen": [
+                    "Kann man allein leben?",
+                    "Bedürfnis nach dem Alleinsein und der Gemeinschaft",
+                    "Robinson Crusoe",
+                    "Gedankenexperiment, Collagen"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 5, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "eigene Sozialbeziehungen",
+                  "empfehlungen": [
+                    "Rollen: Sohn/Tochter, Schüler, Enkelkind, Freund, Mannschafts- oder Klassenkamerad",
+                    "Partnerinterview, Ich-Buch, Befragungen",
+                    "Feste organisieren und feiern",
+                    "Einbeziehen von Schülern, deren Herkunftssprache nicht oder nicht ausschließlich Deutsch ist"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der Notwendigkeit von Regeln des gemeinschaftlichen Lebens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einbeziehen kultureller Vielfalt"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Sinn und Funktion von Regeln",
+                  "empfehlungen": [
+                    "Grundlage für menschliches Zusammenleben",
+                    "Sind alle Regeln notwendig bzw. sinnvoll?",
+                    "Vermeidung von Konflikten durch Regeln"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Regeln im Schulalltag",
+                  "empfehlungen": [
+                    "Pflichten und Rechte, Hausordnung, Schulkonferenz, Schülersprecher, Streitschlichter",
+                    "Pro- und Kontra-Diskussion"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                },
+                {
+                  "text": "eigener Umgang mit Regeln",
+                  "empfehlungen": [
+                    "Verhaltensweisen in Familie, Klassengemeinschaft, im Freundeskreis, in Konfliktsituationen",
+                    "Empathieübungen, Rollenspiele, Texte"
+                  ],
+                  "verweise": [
+                    "Kl. 6, LB 3"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen ausgewählter sozialer Probleme und geeigneter Hilfsmöglichkeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kinderarmut, Arbeitslosigkeit, sexueller Missbrauch, Drogenmissbrauch und Suchtprävention, Kinderrechte, Grundgesetz",
+                "Expertenrunden zu Ursachen und Folgen",
+                "Erfahrungsberichte, Prospekte und Broschüren, Einrichten eines Infostandes"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Mensch und Natur",
+          "lernziele": [
+            {
+              "text": "Kennen des dialektischen Verhältnisses zwischen Mensch und Natur",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Mensch als Gegenüber der Natur",
+                  "empfehlungen": [
+                    "Schönheit der Natur, Rohstoffquelle, Lebens- und Gestaltungsraum, Erholungsraum",
+                    "Bildinterpretation, Sammlung von Naturmaterialien, Exkursion, Meditation mit Naturgeräuschen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Mensch als Teil der Natur",
+                  "empfehlungen": [
+                    "belebte und unbelebte Natur, Naturkatastrophen, Naturgesetze, Nutzungsgrenzen",
+                    "leistungsdifferenzierende Aufgabenstellungen, interessendifferenzierende Gruppenarbeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen des Umgangs mit der Natur",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Verantwortung für die nachfolgenden Generationen",
+                  "empfehlungen": [
+                    "Naturgestaltung, Naturschutz",
+                    "Rede des Häuptlings Seattle, Tierschutzabkommen, Umweltschutzorganisationen",
+                    "Einbeziehen aktueller gesellschaftlich relevanter Fragestellungen",
+                    "Collage „Eine Welt, die mir gefällt“",
+                    "Gespräch mit Förster, Landwirt"
+                  ],
+                  "verweise": [
+                    "BIO, Kl. 5, LB 3",
+                    "GEO, Kl. 5, LB 2"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                },
+                {
+                  "text": "eigenes Verhalten",
+                  "empfehlungen": [
+                    "Konsumverhalten, Urlaubsgestaltung, Tierhaltung, Müllvermeidung und -verwertung",
+                    "„Biografie“ eines Jogurtbechers, Tier- oder Baumpatenschaften, Mitarbeit in Umweltschutzgruppe, Aktion „Grüner Schulhof“"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Mein Freund, der Baum",
+          "lernziele": [
+            {
+              "text": "Kennen der natürlichen und der symbolischen Bedeutung der Bäume für den Menschen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Baum als Lebensraum",
+                "Bäume in Texten, Liedern, Bildern",
+                "Lebensbaum",
+                "Baum pflanzen",
+                "Exkursion, Bildbetrachtung"
+              ],
+              "verweise": [
+                "DE, Kl. 5, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Die Arbeit des Kindernotdienstes",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Arbeit des Kindernotdienstes und dessen Bedeutung für den Schutz der Kinderrechte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kindesmissbrauch",
+                "„Kinder haben niemals Schuld“",
+                "Wie hilft der Kindernotdienst?",
+                "Reaktions-, Aktionskette",
+                "Gespräch mit einem Mitarbeiter, Besichtigung einer Einrichtung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Lust auf Lernen",
+          "lernziele": [
+            {
+              "text": "Kennen des eigenen Lern- und Leistungsverhaltens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lerntyp, Lernerfolge, Lernschwierigkeiten",
+                "Möglichkeiten und Sinn gemeinsamen Lernens",
+                "Arbeitstechniken"
+              ],
+              "verweise": [
+                "DE, Kl. 5, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bewusstsein für individuelle Stärken und Schwächen"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Brauchtum im Jahreskreis",
+          "lernziele": [
+            {
+              "text": "Kennen der kulturgeschichtlichen und religiösen Bedeutung von Fest- und Feiertagen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Natur als Ordnungsprinzip: Jahreszeiten, Monate, Tage –„Lauf“ von Sonne, Mond und Erde",
+                "Feste im Jahresablauf – persönliche, religiöse, weltliche",
+                "Riten und Bräuche",
+                "Tradition des Schenkens und Wünschens",
+                "Erstellen von Glückwunschkarten und Einladungen"
+              ],
+              "verweise": [
+                "KU, Kl. 5, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "6",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Aneignen von Fähigkeiten der Lebensgestaltung in der Gemeinschaft",
+          "beschreibung": [
+            "Die Schüler erkennen die Bedeutung des ehrlichen Umgangs für ein vertrauensvolles Miteinander und lernen Vertrauen als sozialen Wert schätzen. Sie erweitern ihre Kenntnisse über soziale Verhältnisse in ihrem Lebensumfeld auf ausgewählte Zusammenhänge in der Gesellschaft.",
+            "Die Schüler erlangen Kenntnisse aus dem selbstständigen Nutzen von traditionellen und digitalen Medien."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von interkultureller Kompetenz und Erwerben religionskundlichen Wissens",
+          "beschreibung": [
+            "Die Schüler erwerben Kenntnisse über die Religion des Judentums und die Geschichte der Juden.",
+            "Die Schüler reflektieren ihre Begegnungen mit verschiedenen Menschen und Personengruppen, insbesondere mit solchen, die ihnen fremd sind. Sie lernen, Vorurteile abzubauen und entwickeln angemessene Verhaltensweisen, mit Fremdheit umzugehen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von ethischem Reflexions- und Urteilsvermögen",
+          "beschreibung": [
+            "Die Schüler entwickeln die Fähigkeit weiter, ihre Sinne bewusst einzusetzen und reflektieren ihre Bezüge zur Umwelt. Sie sind zunehmend in der Lage, Perspektivenwechsel vorzunehmen, um andere Menschen besser zu verstehen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Wahrnehmung und Wahrheit",
+          "lernziele": [
+            {
+              "text": "Kennen eigener Sinneswahrnehmungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sehen, Hören, Riechen, Schmecken, Tasten",
+                "Sinnestäuschungen, Relativität des ersten Eindruckes",
+                "Wahrnehmung als individuelle Sinneseindrücke, Vergleich mit Wahrnehmungen anderer",
+                "Informationsveränderung und -verlust beim Spiel „Stille Post“"
+              ],
+              "verweise": [
+                "PH, Kl. 6, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen der Kenntnisse über Sinneswahrnehmungen auf die Begriffe Wahrheit und Lüge",
+              "operatoren": [],
+              "empfehlungen": [
+                "Menschen haben eigene Wahrheiten",
+                "Zeugenaussagen vergleichen",
+                "Was ist eine Lüge? Warum lügen Menschen? Wahrheit und Vertrauen, Lügen und Misstrauen",
+                "begriffliches Arbeiten",
+                "Fallbeispiele, Empathieübungen, Rollenspiele, Texte, Bildergeschichten, Entwickeln von Comics"
+              ],
+              "verweise": [
+                "Modul 1, Umgang mit Wahrnehmung und Wahrheit"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            },
+            {
+              "text": "Beurteilen des eigenen Umgangs mit Wahrheit und Lüge",
+              "operatoren": [],
+              "empfehlungen": [
+                "Alltagserfahrungen, aktuelle Geschehnisse, Sprichwörter",
+                "Zuverlässigkeit von Quellen, Umgang mit Fake News"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Judentum",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die frühe Geschichte des Judentums",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Mose und Exodus Heiliges Land",
+                  "empfehlungen": [
+                    "König David, König Salomo, Tempel, Klagemauer"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen zentraler Glaubensinhalte und ethischer Forderungen des Judentums",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Gottes Bund mit seinem Volk",
+                  "empfehlungen": [
+                    "Monotheismus",
+                    "Bedeutung der Urväter Abraham, Isaak und Jakob",
+                    "Auserwählung, Messiaserwartung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Thora",
+                  "empfehlungen": [
+                    "Thora als Buch der Weisungen",
+                    "Ex 20, Dtn 5",
+                    "Darstellung als zwei Steintafeln",
+                    "drei Gebote, die sich auf Gott und sieben Gebote, die sich auf das Zusammenleben der Menschen beziehen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zehn Gebote",
+                  "empfehlungen": [
+                    "Bedeutung der Zehn Gebote für Juden, Christen und für nichtreligiöse Menschen",
+                    "Einhaltung der Gesetze, Speisevorschriften",
+                    "Einsatz von Unterrichtsfilmen, Puzzle, Spiele zu Mose, Musik, Kartenarbeit"
+                  ],
+                  "verweise": [
+                    "Kl. 5, LB 2"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die jüdische Lebensweise und deren Rituale",
+              "operatoren": [],
+              "empfehlungen": [
+                "Synagoge und deren Bedeutung, Rabbiner"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Synagoge",
+                  "empfehlungen": [
+                    "persönliche Feste, Feste im Jahreskreis, Vergleich mit Festen des Christentums"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Jüdische Feste",
+                  "empfehlungen": [
+                    "Internetrecherche",
+                    "Besuch einer Synagoge, eines jüdischen Friedhofs, Gespräch mit jüdischen Mitbürgern"
+                  ],
+                  "verweise": [
+                    "GE, Kl. 6, LB 3",
+                    "GE, Kl. 6, LB 4"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in jüdisches Leben in der Zeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Leben in der Diaspora und in Israel"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "mediale Darstellungen nutzen",
+                  "empfehlungen": [
+                    "Geschichte der Juden in Sachsen",
+                    "Bedeutung der Stadt Jerusalem",
+                    "jüdische Persönlichkeiten aus Wirtschaft, Wissenschaft und Kunst",
+                    "Einsatz von traditionellen und digitalen Dokumentationen, Recherche",
+                    "Videosequenzen, Zeitzeugengespräche, Exkursionen"
+                  ],
+                  "verweise": [
+                    "Kl. 8, LBW 2"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung",
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Wurzeln und Auswirkungen des Antisemitismus in Deutschland",
+              "operatoren": [],
+              "empfehlungen": [
+                "Diskriminierung der Juden und Verfolgung während der nationalsozialistischen Herrschaft",
+                "Shoa, Holocaust",
+                "Kinderzeichnungen aus Theresienstadt",
+                "Gedenken, Stolpersteine",
+                "aktuelle Erscheinungsformen des Antisemitismus"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Der Mensch und seine Verantwortung für den Mitmenschen",
+          "lernziele": [
+            {
+              "text": "Kennen der Entstehung von Vorurteilen und von Möglichkeiten zum Abbau von Vorurteilen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kein Mensch ist ohne Vorurteil.",
+                "Jeder Mensch muss bereit sein, Vorurteile zu prüfen und gegebenenfalls zu korrigieren."
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Unterscheidung der Begriffe Urteil und Vorurteil",
+                  "empfehlungen": [
+                    "Urteil als subjektive, aber begründete Entscheidung",
+                    "Vorurteile als Ergebnis begrenzter Wahrnehmung",
+                    "Urteile und Vorurteile im Kontext eines Schutzbedürfnisses",
+                    "Klischees",
+                    "interessendifferenzierende Rollenspiele, Gedankenexperiment",
+                    "Redewendungen",
+                    "Grundsatz in der Justiz: Im Zweifel für den Angeklagten",
+                    "Expertengespräch mit Ausländer- oder Gleichstellungsbeauftragtem, Vertreter des Sozialamtes, Vertreter des Arbeitsamtes",
+                    "Einbeziehung des Vertrauenslehrers"
+                  ],
+                  "verweise": [
+                    "Kl. 9, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Rolle der Medien",
+                  "empfehlungen": [
+                    "Information aus zweiter Hand",
+                    "Informationsauswahl, Desinformation",
+                    "Eigendynamik sozialer Netzwerke: Echokammern, Filterblasen"
+                  ],
+                  "verweise": [
+                    "Kl. 9, LB 3",
+                    "DE, Kl. 6, LB 4"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Übertragen eigener Erfahrungen des Vertraut- und des Andersseins auf die Lebenssituationen von Menschen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Familie, Nachbarschaft, Freundeskreis, Umzug, Schulwechsel, Scheidung der Eltern",
+                "Erfahrungen von Menschen mit Behinderungen",
+                "unterschiedliche Formen der Behinderung und ihre Folgen für die Lebensgestaltung,",
+                "Bedeutung integrativer und inklusiver Arbeit an Schulen",
+                "historische und politische Hintergründe der Probleme von Aussiedlern und Spätaussiedlern",
+                "Erfahrungen von von Schülern, deren Herkunftssprache nicht oder nicht ausschließlich Deutsch ist",
+                "A. de Saint-Exupery: „Der kleine Prinz“",
+                "R. Bach: „Möwe Jonathan”",
+                "Gesprächskreis, Arbeit mit statistischem Material der Ausländerbehörden"
+              ],
+              "verweise": [
+                "GS, Kl. 4, LB 2",
+                "DE, Kl. 6, LB 3",
+                "EN, Kl. 5/6, LB Me and others"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Mehrperspektivität",
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Beurteilen fremdenfeindlicher Verhaltensweisen",
+              "operatoren": [],
+              "empfehlungen": [
+                "wirtschaftliche Hintergründe, mediale Einflüsse",
+                "Einbeziehen von Darstellungen in digitalen und traditionellen Medien, Besprechen von Fallbeispielen",
+                "Rollenspiel"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Ursachen",
+                  "empfehlungen": [
+                    "Kompensation von Unsicherheiten, Verhalten aus Angst, Gruppenzwang"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erscheinungsformen",
+                  "empfehlungen": [
+                    "Ausgrenzung, Diskriminierung, Gewalt",
+                    "Erfahrungen aus dem Schulalltag"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Grenzen der Toleranz",
+                  "empfehlungen": [
+                    "Bedeutung der Gleichgültigkeit in der Gesellschaft, Ignoranz im unmittelbaren Umfeld",
+                    "Intoleranz gegen intolerantes Verhalten, strafrechtliche Konsequenzen"
+                  ],
+                  "verweise": [
+                    "Kl. 5, LB 3"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Werteorientierung",
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die rechtliche Fixierung der grundsätzlichen Gleichberechtigung aller Menschen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Menschenrechtscharta, Grundgesetz, Verfassung",
+                "Gespräch mit Abgeordneten"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Arbeit von Hilfsorganisationen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Besuch einer Sozialeinrichtung, Nutzung von Medien"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Juden in Sachsen",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse über das Judentum auf die lokale Situation der jüdischen Gemeinde",
+              "operatoren": [],
+              "empfehlungen": [
+                "jüdische Symbole im Stadtbild",
+                "Besuch einer Synagoge, einer Ausstellung, Gespräch mit jüdischen Mitbürgern"
+              ],
+              "verweise": [
+                "GE, Kl. 6, LB 4"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Besuch einer Einrichtung für behinderte Menschen",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zur Lebens- und Arbeitswelt von Menschen mit einer Behinderung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verständnis, Toleranz, Solidarität, Hilfe, Möglichkeiten zum Abbau von Vorurteilen, gesellschaftliche Verantwortung, Notwendigkeit geschützter Werkstätten und Behinderteneinrichtungen",
+                "Stationenlernen, Kreativwerkstatt"
+              ],
+              "verweise": [
+                "Kl. 6, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Mobbing in der Schule",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu Mobbingsituationen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wie und warum entsteht Mobbing?Wer ist betroffen?Wie reagiere ich richtig?",
+                "Schülererfahrungen nutzen",
+                "Goldene Regel",
+                "Rollenspiele, Gedankenexperiment"
+              ],
+              "verweise": [
+                "Kl. 5, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "7",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Aneignen von Fähigkeiten der Lebensgestaltung in der Gemeinschaft",
+          "beschreibung": [
+            "In der Auseinandersetzung mit unterschiedlichen Interessenlagen erfassen die Schüler die Vielfalt der Meinungen und Begründungen. Sie verstehen Konflikte als Bestandteil menschlichen Zusammenlebens und entwickeln angemessene Lösungsstrategien.",
+            "Die Schüler festigen ihre Kenntnisse zum zielgerichteten und selbstständigen Nutzen von traditionellen und digitalen Medien."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von interkultureller Kompetenz und Erwerben religionskundlichen Wissens",
+          "beschreibung": [
+            "Die Schüler erwerben Wissen über die christliche Religion, deren Tradition, Normen, Wertvorstellungen und historische Zusammenhänge. Sie eignen sich Kenntnisse darüber an, inwieweit ethische Forderungen des Christentums unseren Kulturkreis prägen und beurteilen das christliche Menschenbild."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von ethischem Reflexions- und Urteilsvermögen",
+          "beschreibung": [
+            "Die Schüler erweitern ihre Fähigkeiten, eigenen Positionen Ausdruck zu verleihen. Sie reflektieren kausale Zusammenhänge menschlichen Handelns und unterziehen diese einer ethischen Beurteilung."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Konflikte – Ursachen und Bewältigung",
+          "lernziele": [
+            {
+              "text": "Kennen innerer und äußerer Konfliktsituationen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Beispiele aus dem Lebensumfeld der Schüler"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Konfliktursachen",
+                  "empfehlungen": [
+                    "individuelle Ursachen: Angst, Neid, Hass, Unterlegenheitsgefühl, Suche nach Anerkennung, Unkenntnis, Fremdheitserfahrungen",
+                    "gesellschaftliche Ursachen: unterschiedliche Wertvorstellungen, Besitzverteilung, soziale und kulturelle Unterschiede, Benachteiligungen, Machtstreben",
+                    "Verschiedenheit wahrnehmen, anerkennen, schätzen lernen und dieser Wertschätzung Ausdruck verleihen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                },
+                {
+                  "text": "Konfliktfolgen",
+                  "empfehlungen": [
+                    "Vorurteile, Benachteiligungen, Aggressionen, Gewalt, Suchtverhalten",
+                    "Möglichkeiten der Suchtprävention",
+                    "Texte, Filme, Reportagen, Erfahrungsberichte, Rollenspiele, lautes Denken, begriffliches Arbeiten, Fragebogen, Partnerinterview, Mindmap, Interpretieren von Konfliktbildern"
+                  ],
+                  "verweise": [
+                    "Kl. 6, LB 1",
+                    "Kl. 6, LB 3",
+                    "DE HS, Kl. 7, LB 3",
+                    "DE RS, Kl. 7, LB 3",
+                    "EN HS, Kl. 7 bis 9, LB Me and others",
+                    "EN RS, Kl. 7/8, LB Me and others"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                },
+                {
+                  "text": "Kompromiss als Konfliktlösung",
+                  "empfehlungen": [
+                    "Begriffsdefinition Kompromiss, fauler Kompromiss, Ausprägung individueller Lern- und Leistungsbereitschaft durch Kompromissfähigkeit",
+                    "sich akzeptabel mitteilen, Konsequenzen antizipieren, Selbstbehauptung, aktives Zuhören, Formulieren von Feedbacks, Sammeln und Bewerten von Problemlösungen, Verhaltensalternativen entwickeln",
+                    "Konflikte und Kompromisse als Chance begreifen",
+                    "Streitschlichterprogramm an Oberschulen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse über Konflikte auf verschiedene Fallbeispiele",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sieg, Niederlage, Kompromiss",
+                "Gewinner – Verlierer, Verlierer – Gewinner, Gewinner – Gewinner, Verlierer – Verlierer",
+                "Gedankenexperiment, Empathieübungen, Rollenspiel, Partnerarbeit, Gruppenarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Christentum",
+          "lernziele": [
+            {
+              "text": "Kennen der Ursprünge des Christentums",
+              "operatoren": [],
+              "empfehlungen": [
+                "historische Bezüge",
+                "10 Gebote"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Jesus von Nazareth",
+                  "empfehlungen": [
+                    "außerbiblische Quellen seiner Existenz: Flavius Josephus, Tacitus, Sueton, Plinius d. J.",
+                    "biblische Quellen: Neues Testament",
+                    "Zuwendung Jesu zu den Armen und Entrechteten, Mt 25,31-46 und Lk 16,19-31",
+                    "Jesu Botschaft von der Barmherzigkeit Gottes, Lk 15,11-32",
+                    "Tod am Kreuz, Botschaft von der Auferstehung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bekenntnis der ersten Christen in der Bibel",
+                  "empfehlungen": [
+                    "Begriffe: Messias, Sohn Gottes, Herr, Erlöser, Heiland",
+                    "Trinität",
+                    "leistungs- und interessendifferenzierende Aufgabenstellungen"
+                  ],
+                  "verweise": [
+                    "Kl. 6, LB 3"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen zentraler Glaubensinhalte und ethischer Forderungen des Christentums",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bergpredigt, Mt 5-7 Gebot der Nächstenliebe",
+                  "empfehlungen": [
+                    "Seligpreisungen als Trost und Zusage",
+                    "ethische Forderungen, die sich nur aus dem Glauben an Gott erschließen",
+                    "Bedeutung für nichtreligiöse Menschen",
+                    "Goldene Regel",
+                    "Textarbeit: Gleichnisse, Lk 10,25-37"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Kirche als Gebäude, als Gemeinschaft gläubiger Christen und als Institution",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kirchen im Stadtbild, Kirchenzugehörigkeit durch Taufe, Gottesdienste, Feste, Kirch- bzw. Pfarrgemeinde als „Kirche vor Ort“, Begriff der Weltkirche, kirchliche Organisationen, Hilfswerke",
+                "Gruppen- oder Projektarbeit, Urlaubserlebnisse der Schüler, Kirchenbesuch, Klosterbesuch, Modellbau"
+              ],
+              "verweise": [
+                "GE, Kl. 7, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der wichtigsten christlichen Konfessionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "römisch-katholische Kirche: Weltkirche, Papst, Bischöfe, Bistum, Pfarrgemeinde",
+                "evangelische Kirchen: Landeskirche, Kirchgemeinde",
+                "orthodoxe Kirchen",
+                "Freikirchen",
+                "regionale Bezüge herstellen"
+              ],
+              "verweise": [
+                "GE, Kl. 7, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen des christlichen Menschenbildes",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Mensch als Geschöpf Gottes mit einmaligem Wert",
+                  "empfehlungen": [
+                    "erster und zweiter Schöpfungsbericht",
+                    "Gen 1-2; 3"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Mensch als Gestalter der Welt",
+                  "empfehlungen": [
+                    "Schöpfungsauftrag Freiheit und Verantwortung der Menschen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schuld, Vergebung, Wiedergutmachung und Neubeginn",
+                  "empfehlungen": [
+                    "Sündenfall, Brudermord, Turmbau zu Babel",
+                    "Gen 3; 4; 11",
+                    "Kreuzestod Jesu als Erlösung des Menschen",
+                    "Nächstenliebe und Vergebungsbereitschaft",
+                    "Mt 18,21f."
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Globalisierung – Armut und Reichtum",
+          "lernziele": [
+            {
+              "text": "Kennen globaler und regionaler Probleme der Verteilung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Relativität der Begriffe Armut und Reichtum",
+                  "empfehlungen": [
+                    "Armutsbegriff, Armutsberichte",
+                    "Durchschnittseinkommen in der Region, im internationalen und globalen Vergleich",
+                    "Nord-Süd-Gefälle",
+                    "Teilhabemöglichkeit am sozialen Leben",
+                    "materielle Armut, materieller Reichtum",
+                    "kulturelle Armut, kultureller Reichtum"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ursachen und Auswirkungen von Armut",
+                  "empfehlungen": [
+                    "Verantwortung für sich selbst, für andere",
+                    "verschiedene Bereiche des sozialen Ausgleichs",
+                    "Arbeitslosigkeit, Vereinsamung",
+                    "Depressionen, Aggressionen",
+                    "Sucht und Suchtprävention, Ver- und Überschuldung von Jugendlichen",
+                    "rechtliche und ethische Aspekte von Kinderarmut und Kinderarbeit",
+                    "Sozialstaat, Gespräch mit Vertretern von Behörden, karitativen Organisationen"
+                  ],
+                  "verweise": [
+                    "Kl. 7, LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Mehrperspektivität",
+                    "Werteorientierung",
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die globale Verantwortung der Industrienationen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Weltbank zur Förderung einer freien und fairen Entwicklung des Weltmarktes, Schuldenentwicklung und -erlass",
+                "Bezug zum eigenen Konsumverhalten",
+                "Entwicklungshilfe, friedenssichernde Maßnahmen",
+                "Internetrecherche",
+                "Expertengespräch"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Mehrperspektivität"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Zeugen gewaltfreien Handelns",
+          "lernziele": [
+            {
+              "text": "Kennen von Grundeinstellungen und Verhaltensweisen gewaltfreien Handelns",
+              "operatoren": [],
+              "empfehlungen": [
+                "Buchvorstellung, Textarbeit, Unterrichtsfilm zu möglichen Leitbildern: Jesus, Mahatma Gandhi, Martin Luther King"
+              ],
+              "verweise": [
+                "LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Mit offenen Augen die Welt betrachten",
+          "lernziele": [
+            {
+              "text": "Gestalten einer Dokumentation zum Thema Armut und Reichtum",
+              "operatoren": [],
+              "empfehlungen": [
+                "Untersuchung am Wohnort, Material aus Zeitungen und Zeitschriften, Texte. Bilder, Karikaturen, Grafiken, TV-Sendungen, Fotoausstellung",
+                "Nutzung traditioneller und digitaler Medien"
+              ],
+              "verweise": [
+                "GEO, Kl. 7, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Leben im Kloster",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse vom Christentum auf die Besonderheiten eines klösterlichen Lebens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Berufung zu einer besonderen Lebensweise",
+                "Tagesablauf und Aufgabenverteilung, Kloster als kulturelles und karitatives Zentrum, Kleidung, Kräutergarten, Selbstversorgung, Symbole, Bauwerke, Kunst",
+                "Klöster in Sachsen, Erstellung einer Kartenübersicht, Geschichten und Legenden zu Klöstern",
+                "virtueller Rundgang",
+                "Klosterbesuch, Bildgeschichte, darstellendes Spiel, Anfertigung einer Kräuterfibel"
+              ],
+              "verweise": [
+                "GE, Kl. 6, LB 4"
+              ],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "8",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Aneignen von Fähigkeiten der Lebensgestaltung in der Gemeinschaft",
+          "beschreibung": [
+            "Die Schüler erkennen im Prozess der Selbstfindung Chancen und Probleme der individuellen Entwicklung. Auf dem Weg zum Erwachsensein werden sie sich zunehmend der Verantwortung für sich und andere bewusst. In diesem Zusammenhang bewerten sie verschiedene Sinnangebote zur Werteorientierung hinsichtlich der persönlichen Lebensgestaltung.Mit Hilfe unterschiedlicher Informationsquellen entwickeln die Schüler begründete Positionen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von interkultureller Kompetenz und Erwerben religionskundlichen Wissens",
+          "beschreibung": [
+            "Die Schüler erwerben Wissen über die Religion des Islam. Sie festigen ihre Bereitschaft, andere Lebensformen und Wertvorstellungen zu tolerieren."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von ethischem Reflexions- und Urteilsvermögen",
+          "beschreibung": [
+            "Die Schüler entwickeln ein Bewusstsein für die Begrenztheit und Ergänzungsbedürftigkeit subjektiver Wahrnehmung. Sie eignen sich die Fähigkeit an, okkulte Phänomene in deren persönlichkeitsgefährdenden Tendenzen zu erkennen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Ich werde erwachsen",
+          "lernziele": [
+            {
+              "text": "Kennen der Notwendigkeit von Orientierung und Sinnsuche",
+              "operatoren": [],
+              "empfehlungen": [
+                "sachliche Selbsteinschätzung als Basis für Selbstvertrauen",
+                "Frage nach der eigenen Identität",
+                "Wer bin ich? Woher komme ich? Wohin gehe ich?",
+                "Gedanken zur eigenen Lebensgestaltung",
+                "Sinnsuche als individuelle Herausforderung und veränderliches Geschehen",
+                "Werte und Ziele vertreten",
+                "Vorbilder",
+                "Begriffsanalyse, Argumentationskette, Gedankenexperiment, Selbst- und Fremdreflexion, Träumebaum, Blitzlicht",
+                "Arbeit mit philosophischen Texten und Symbolen"
+              ],
+              "verweise": [
+                "Kl. 5, LB 1",
+                "Kl. 7, LB 1",
+                "Kl. 9, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bewusstsein für individuelle Stärken und Schwächen",
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Kennen des Zusammenhanges von zunehmender Eigenverantwortung und Freiheit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erwartungen von Jugendlichen und Erwachsenen",
+                "Verantwortungsvoller Umgang mit Freiheit: Möglichkeiten und Grenzen",
+                "Rechte und Pflichten im Jugendalter",
+                "JUSchG, Strafmündigkeit",
+                "Besuch von Beratungsstellen und Behörden",
+                "Begriffsanalyse, Begriffspyramide,",
+                "Gleichnisse,",
+                "Arbeit mit philosophischen Texten,",
+                "Projektunterricht"
+              ],
+              "verweise": [
+                "Modul 1, Umgang mit Wahrnehmung und Wahrheit",
+                "Kl. 6, LB 3",
+                "Kl. 7, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zum Umgang mit Erfolg und Misserfolg",
+              "operatoren": [],
+              "empfehlungen": [
+                "innere und äußere Ursachen",
+                "Möglichkeiten des Umgangs",
+                "Jeder Enttäuschung geht eine Täuschung voraus.",
+                "Erfahrung nenn‘ ich meine Misserfolge.",
+                "Suchtprävention",
+                "Partnerinterview, Stegreifspiel, Rollenspiel, Gedankenexperiment"
+              ],
+              "verweise": [
+                "Kl. 10, LB 1",
+                "BIO, Kl. 8, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bewusstsein für individuelle Stärken und Schwächen",
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Bedeutung der Arbeit für das eigene Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "individuelle und soziale Aspekte",
+                "Lern- und Leistungsbereitschaft",
+                "Anforderungen in der Arbeitswelt am Beispiel sozialer Berufe",
+                "Kooperation mit außerschulischen Partnern"
+              ],
+              "verweise": [
+                "EN HS, Kl. 7 bis 9, LB Education and work",
+                "EN RS, Kl. 7/8, LB Education and work"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Islam",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Verbreitung des Islam und in islamische Einflüsse auf unsere Kultur",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wahrnehmen und Beschreiben islamischer Spuren im Alltag, Erfahrungen der Schüler",
+                "Verbreitung, islamische Staaten",
+                "Muslime in Deutschland"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Übertragen von Kenntnissen über Judentum und Christentum auf den Islam",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gemeinsamer Ursprung der monotheistischen Religionen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zentrale Glaubensinhalte und ethische Forderungen des Islam",
+                  "empfehlungen": [
+                    "Islam: Hingabe, Friedenssuche, Errettung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Prophet Mohammed",
+                      "empfehlungen": [
+                        "Biografie und Bedeutung des Propheten Mohammed"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Koran",
+                      "empfehlungen": [
+                        "Aufbau des Korans, Bedeutung für den Alltag"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Fünf Säulen",
+                      "empfehlungen": [
+                        "Menschenbild: Mensch als Geschöpf und Diener Gottes",
+                        "fünf Säulen: Glaubensbekenntnis, tägliches Pflichtgebet, Almosen-Geben, Fasten im Ramadan, Pilgerfahrt nach Mekka",
+                        "Bedeutung für nichtreligiöse Menschen",
+                        "Gebete, Rituale, Bilderverbot, Speisevorschriften"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "islamische Lebensweise",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Moschee",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Islamische Feste und Zeitrechnung",
+                      "empfehlungen": [
+                        "bauliche Besonderheiten, Verbindung mit Symbolen und Gegenständen",
+                        "Vergleich Moschee, Kirche, Synagoge",
+                        "begriffliches Arbeiten: Kalenderarbeit, Bedeutung des Jahres 622",
+                        "Vergleich mit jüdischer und christlicher Zeitrechnung"
+                      ],
+                      "verweise": [
+                        "GE, Kl. 6, LB 4"
+                      ],
+                      "unterziele": [],
+                      "verweiseKompetenz": [
+                        "Mehrperspektivität"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen medialer Darstellungen des Islam",
+              "operatoren": [],
+              "empfehlungen": [
+                "historische Quellen, aktuelle Meldungen aus traditionellen und digitalen Medien",
+                "Umgang mit Stereotypen und Islamfeindlichkeit"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Religiöse Sondergemeinschaften und Okkultismus",
+          "lernziele": [
+            {
+              "text": "Kennen gemeinsamer Merkmale von religiösen Sondergemeinschaften",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lösungskonzept für alle individuellen und gesellschaftlichen Probleme",
+                "absoluter Wahrheits- und Geltungsanspruch, Feindbilder und Abgrenzungen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wege des Einstiegs",
+                  "empfehlungen": [
+                    "Lebenskrisen, Enttäuschungen, Einsamkeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Praktiken der Mitglieder-Werbung",
+                  "empfehlungen": [
+                    "persönliche Ansprache, „Love-Bombing“, Herstellung von materiellen und psychischen Abhängigkeiten",
+                    "Gespräch mit Beauftragten für Sekten- und Weltanschauungsfragen",
+                    "begriffliches Arbeiten: Schicksal, Zufall, Vorherbestimmung"
+                  ],
+                  "verweise": [
+                    "Kl. 7, LB 1"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu okkulten Praktiken",
+              "operatoren": [],
+              "empfehlungen": [
+                "Horoskope, Wahrsagerei, Pendeln, Karten legen, Handlesen",
+                "Symbolik"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "ethische und rechtliche Aspekte",
+                  "empfehlungen": [
+                    "GG, Art. 2 (Freiheit der Person) und 4 (Glaubens-, Gewissens- und Bekenntnisfreiheit); StGB, § 86 und § 86a, aktuelle Rechtsprechung,",
+                    "rituelle Gewalt gegen Mensch und Tier"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "extreme und gewaltverherrlichende Strömungen",
+                  "empfehlungen": [
+                    "Satanismusszene"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Darstellung in den Massenmedien",
+                  "empfehlungen": [
+                    "Vermarktung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Mein Lebenstraum",
+          "lernziele": [
+            {
+              "text": "Gestalten von eigenen Zukunftsvisionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wünsche, Träume, Ziele, Irrglauben, Gefahren",
+                "Menschen, die Orientierungshilfe geben können",
+                "Mein Vorbild – ein Star? Warum wird jemand zum Star?",
+                "Bedeutung für das eigene Leben",
+                "Befragungen, Interviews, Recherchen zu Stars und Idolen, Collage",
+                "Einbeziehen von Themen zur nachhaltigen Entwicklung"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung",
+                "Bildung für nachhaltige Entwicklung",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Jerusalem – Stadt der drei monotheistischen Weltreligionen",
+          "lernziele": [
+            {
+              "text": "Beurteilen der aktuellen politischen Situation Jerusalems",
+              "operatoren": [],
+              "empfehlungen": [
+                "geographische Einordnung, Kartenarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "heiliger Ort für Menschen unterschiedlicher Religionen",
+                  "empfehlungen": [
+                    "salomonischer Tempel, Leidensweg Jesu, El Kuds, Jerusalem in der Zeit der Kreuzfahrer",
+                    "Arbeit mit Symbolen, Gruppenarbeit, „als Pilger unterwegs“, Reiseprospekte, Collage"
+                  ],
+                  "verweise": [
+                    "GE, Kl. 6, LB 4"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Probleme der Friedenslösung im Nahen Osten",
+                  "empfehlungen": [
+                    "Beispiele aus aktuellen Medien",
+                    "Pro- und Kontra-Diskussion, Präsentationen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung",
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Werte und Normen",
+          "lernziele": [
+            {
+              "text": "Anwenden von Kenntnissen über Normen und Werte auf die individuelle Lern- und Leistungsbereitschaft",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wertbegriffe, Betrachten von Wertkonflikten, Werte und Verhalten, Höflichkeit, Pünktlichkeit, Toleranz, Gerechtigkeit, Ehrlichkeit",
+                "begriffliches Arbeiten, Stationslernen, Empathieübungen, Expertenrunden, Dilemmageschichten, Diskussion, Befragungen, Suchtprävention"
+              ],
+              "verweise": [
+                "GE, Kl. 8, LB 5",
+                "Modul 2, Menschrechte und Verbrechen gegen die Menschlichkeit",
+                "Kl. 5, LB 3",
+                "Kl. 6, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "9",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Aneignen von Fähigkeiten der Lebensgestaltung in der Gemeinschaft",
+          "beschreibung": [
+            "Die Schüler reflektieren Gestaltungsfreiräume und Möglichkeiten selbstbestimmten Lebens. In diesem Zusammenhang erfahren sie, dass in allen Lebenssituationen die Handlungsmöglichkeiten begrenzt sind. Sie denken über ethische Fragen nach und werden sich der Bedeutung verantwortlichen Entscheidens bewusst. Sie erarbeiteten sich zu Problemen des gesellschaftlichen Lebens eine eigene Position.",
+            "Die Schüler erweitern ihre Orientierungsfähigkeit in einer medial geprägten Welt, indem sie sich bei der Herstellung eigener Medienbeiträge mit der Macht der Bilder und modernen Mythen auseinandersetzen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von interkultureller Kompetenz und Erwerben religionskundlichen Wissens",
+          "beschreibung": [
+            "Die Schüler erwerben Wissen über den Buddhismus und Hinduismus. Sie entwickeln eine Vorstellung von fernöstlicher Lebensweise und erkennen deren Einflüsse auf die westliche Kultur."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von ethischem Reflexions- und Urteilsvermögen",
+          "beschreibung": [
+            "Die Schüler analysieren ethische und religiöse Problemstellungen und entwickeln die Fähigkeit, Lösungen zu bewerten und zu begründen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Das menschliche Leben – ein Weg",
+          "lernziele": [
+            {
+              "text": "Kennen des menschlichen Lebenszyklus",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "die Kindheit",
+                  "empfehlungen": [
+                    "Lebensweltbezug: Welche Bedeutung besitzt die familiäre Situation für die Entwicklung eines Kindes? Wie werden soziale Normen erlernt?",
+                    "begriffliches Arbeiten: Kernfamilie, Großfamilie, Patchworkfamilie, alleinerziehende Elternteile",
+                    "Stationslernen, Texte, Lieder, Gedichte"
+                  ],
+                  "verweise": [
+                    "WTH, Kl. 9, LB 4"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "die Jugend – eine Zeit des Suchens",
+                  "empfehlungen": [
+                    "Merkmale von Jugend: Anzweifeln von Autoritäten, Protest, Rebellion gegen Wertvorstellungen der Erwachsenen, Suche nach dem eigenen Ich, Bedeutung von Peergroups",
+                    "Straftaten in Verbindung mit Drogen, Verhalten als Mitwisser, Hilfsangebote",
+                    "Karikaturen, Erfahrungsberichte, Collagen, Rollenspiele"
+                  ],
+                  "verweise": [
+                    "Kl. 8, LB 1",
+                    "GK, Kl. 9, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Phasen des Erwachsenenalters",
+                  "empfehlungen": [
+                    "Vergleichen von Idealvorstellung und Realität verschiedener Lebensformen wie Ehe, Nicht-eheliche Lebensgemeinschaft, Single, Wohngemeinschaften",
+                    "Nachlassen der körperlichen Leistungsfähigkeit im Alter, Altersweisheit, Erfahrungsschatz",
+                    "Umgang mit alten Menschen",
+                    "Metapherübungen zum Begriff alt, Grafiken, Statistiken, Dokumentationen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der Bedeutung von Freundschaft, Liebe und Sexualität für ein gelingendes Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kennzeichen von Freundschaft und Liebe, Verliebtsein und Liebe, Zusammenhang von Körper, Seele und Geist, Spannungsbogen von Gemeinschaft und Individualität, von Festhalten und Loslassen",
+                "interessendifferenzierende Gruppenarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "sexuelle Veranlagung",
+                  "empfehlungen": [
+                    "Entwicklung sexueller Identität",
+                    "Anerkennung sexueller und geschlechtlicher Vielfalt"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verhaltensweisen",
+                  "empfehlungen": [
+                    "Freundschaft, Liebe und Sexualität als menschliche Grundbedürfnisse, gegenseitige Zuneigung und Achtung, Selbstbestimmung, Freiwilligkeit der Partner"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verantwortung",
+                  "empfehlungen": [
+                    "Schwangerschaftsverhütung, Schutz vor AIDS und Geschlechtskrankheiten"
+                  ],
+                  "verweise": [
+                    "BIO, Kl. 7, LB 1"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Realität des Sterbens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sterbebedingungen und die Sterbephasen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einstellungen gegenüber dem Tod",
+                  "empfehlungen": [
+                    "Vergleich verschiedener Todesdeutungen: Erlösung, absolutes Ende, Tor zum neuen Leben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sterben in Würde",
+                  "empfehlungen": [
+                    "Hospizbewegungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sterbehilfe und Euthanasie",
+                  "empfehlungen": [
+                    "Euthanasieprogramm des NS-Staates",
+                    "aktive und passive Sterbehilfe"
+                  ],
+                  "verweise": [
+                    "GE, Kl. 9, LB 4"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Suizid",
+                  "empfehlungen": [
+                    "Motive, Warnsignale von Suizidgefährdeten, Hilfsangebote, Erfahrungsberichte, Statistiken"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Tod als Anfrage an das Leben",
+                  "empfehlungen": [
+                    "Endlichkeit des Lebens als Ursache seiner Kostbarkeit",
+                    "Formen des Abschiednehmens und Trauer als notwendige Reaktion auf den Verlust eines geliebten Menschen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Hinduismus und Buddhismus",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die vom Hinduismus geprägte Lebensweise",
+              "operatoren": [],
+              "empfehlungen": [
+                "Polytheismus, indische Kultur und Götterwelt, Heilige Tiere, Kastenwesen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Biographie Siddharta Gautamas",
+              "operatoren": [],
+              "empfehlungen": [
+                "Leben als Prinz, vier Ausfahrten, Weg zur Erleuchtung, Wanderschaft, Mönchsorden, Gleichnisse (Bogen)"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen ausgewählter Elemente der buddhistischen Lehre und Ethik",
+              "operatoren": [],
+              "empfehlungen": [
+                "System eines Weges zur Aufhebung des Leidens, Verhaltensweisen zur Erlösung",
+                "Die vier edlen Wahrheiten",
+                "Der edle achtgliedrige Pfad",
+                "Das Rad des Lebens:",
+                "Karma: gedachte und ausgeführte Taten des Menschen und Folgen von Taten",
+                "Samsara: Kreislauf der Wiedergeburt",
+                "Nirvana: zu Lebzeiten und nach Auflösen des Körpers, Erlöschen, Verwehen",
+                "Symbolik: Rad der Lehre, Lotusblüte, Stupa, weißer Elefant, Mandala",
+                "Mönchsgemeinschaften: Besitz, Tagesablauf im Kloster, Pflichten, spirituelles Leben mit Meditation, Schriftenstudium, Aufnahmebedingungen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Vielfalt fernöstlicher Einflüsse auf unsere Weltanschauung und Lebensweise",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wat, Stupas, Pagoden, Buddhastatuen",
+                "Ernährungsgewohnheiten, kulinarische Einflüsse",
+                "Toleranz gegen andere Glaubens- und Lebensformen, Popularität buddhistischer Lebensart",
+                "Möglichkeiten einer harmonischen Lebensführung wie Yoga, Tai Chi, Qigong"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Der Umgang mit Medien und die Macht der Bilder",
+          "lernziele": [
+            {
+              "text": "Beurteilen der Wirkung von Medien auf das Individuum und die Gesellschaft",
+              "operatoren": [],
+              "empfehlungen": [
+                "Medien als Wirtschaftsfaktor, Verlage und Vertriebswege, Profit, Einschaltquote",
+                "Pressefreiheit, öffentliche Meinungsbildung, Unterschied zwischen öffentlich-rechtlichen und privaten Medien",
+                "Formen des kritischen und unkritischen Umganges mit Medien hinsichtlich der Funktionen Information, Bildung, Unterhaltung, Kommunikation",
+                "Werbung für Alkohol und Tabak",
+                "Desinformation, Propaganda, Demagogie",
+                "Kriegsberichterstattung, gewalttätige Szenen",
+                "Gruppenarbeit, Gruppenpuzzle, Besuch in einer Redaktion, regionale TV-Sender, vergleichende Zeitungsschau"
+              ],
+              "verweise": [
+                "MU, Kl. 9, LBW 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in moderne Mythen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Macht der Werbung, Idole, Jugend- und Schönheitswahn, falsche Glücksverheißungen",
+                "Alltagsmythen",
+                "Einteilung der Welt in Gut und Böse",
+                "Legitimation oder Instrumentalisierung „des Bösen“",
+                "Fortschrittsmythos",
+                "Kritik durch die Wissenschaft",
+                "Auseinandersetzung in der Öffentlichkeit",
+                "Entmythologisierung in den monotheistischen Weltreligionen"
+              ],
+              "verweise": [
+                "Kl. 8, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Gestalten einer Medienproduktion und -präsentation unter Berücksichtigung ausgewählter ethischer und rechtlicher Aspekte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Nachrichtenzusammenschnitt, Hörspiel, Schülerzeitung, Video, Nutzen digitaler Medien",
+                "Medien mit Altersbeschränkung, indizierte Inhalte, Schutz der Privatsphäre, üble Nachrede",
+                "GG, Art. 2; StGB, § 86 und § 86a",
+                "Expertenbefragung Jugendschutz"
+              ],
+              "verweise": [
+                "Kl. 7, LB 1",
+                "GK, Kl. 8, LB 2",
+                "GK, Kl. 9, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Wa(h)re Liebe",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zur Darstellung des menschlichen Körpers in den Medien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Werbung, Serien, Unterhaltungssendungen, Printmedien, Internet, Fernsehen analysieren",
+                "Werbestrategien und Intentionen hinterfragen",
+                "Collage zur Problematik, dass man „Liebe“ als Ware verkaufen und kaufen kann",
+                "Diskussion: „Die Würde des Menschen ist unantastbar.“"
+              ],
+              "verweise": [
+                "EN HS, Kl. 7 bis 9, LB Media and arts",
+                "EN RS, Kl. 9/10, LB Media and arts"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Besuch eines Seniorenheims",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zum gesellschaftlichen Umgang mit alten Menschen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Hoffnungen, Wünsche, Erwartungen, Ängste alter Menschen erfassen, Leben im Seniorenheim, Sichtweise der Altenpfleger, der Heimbewohner, der Angehörigen, freiwilliges soziales Jahr",
+                "Interviews, Lebensbiografien erstellen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Vielfalt indischer und fernöstlicher Kultur",
+          "lernziele": [
+            {
+              "text": "Einblick in den Zusammenhang von Körper und Geist gewinnen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verschiedene Entspannungsübungen, Fantasiereise, Faszination indischer Musik"
+              ],
+              "verweise": [
+                "Kl. 9, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "10",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Aneignen von Fähigkeiten der Lebensgestaltung in der Gemeinschaft",
+          "beschreibung": [
+            "Die Schüler verstehen den Zusammenhang zwischen persönlicher Freiheit und Verantwortung für das eigene Handeln und dessen Bedeutung für die Gesellschaft. Sie setzen sich kritisch mit Leistungen und Zukunftsvisionen der modernen Gesellschaft auseinander.",
+            "Sie erweitern ihre argumentativen Fähigkeiten, die der Bewältigung von Problemen im Alltag dienen und festigen ihre Medienbildung."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von interkultureller Kompetenz und Erwerben religionskundlichen Wissens",
+          "beschreibung": [
+            "Die Schüler erkennen religiöse, kulturelle und politische Zusammenhänge und die Notwendigkeit allgemeingültiger Normen und Werte."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von ethischem Reflexions- und Urteilsvermögen",
+          "beschreibung": [
+            "Die Schüler sind in der Lage, ihr Handeln ethisch zu begründen. Die Schüler gehen kritisch mit ethischen und religiösen Problemstellungen um."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Gewissen und Verantwortung",
+          "lernziele": [
+            {
+              "text": "Kennen verschiedener Gewissensmodelle",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kant, Nietzsche, Freud, christliche Sicht",
+                "Gewissen als Instanz der Einhaltung von Werten und Normen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Anwenden der Begriffe Freiheit, Verantwortung und Gewissen auf ethische Entscheidungssituationen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriffliches Arbeiten",
+                "Verkehrsregeln, Lüge, Diebstahl, Schwarzfahren",
+                "Gruppenarbeit"
+              ],
+              "verweise": [
+                "EN, Kl. 9/10, LB My world"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Gestalten einer ethischen Argumentation",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Notwendigkeit und Möglichkeiten, sein Handeln ethisch zu begründen",
+                  "empfehlungen": [
+                    "Gewissensentscheidungen",
+                    "Beispiele aus Politik und Gesellschaft sowie Alltagssituationen",
+                    "Gerichte und Urteile, Kausalität von menschlichen Handlungen",
+                    "Begrifflichkeit von Gut und Böse: glücksethisch, tugendethisch, verantwortungsethisch, pflichtethisch, utilitaristisch"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Grundbegriffe des ethischen Argumentierens",
+                  "empfehlungen": [
+                    "sechs Gruppen von „guten Gründen“: Tatsache, Gefühl, Folgen, moralische Normen, moralische Autoritäten, Gewissen",
+                    "These durch Begründung stützen, ethisches Ziel mit Anspruch auf Allgemeingültigkeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Kommunikationsfähigkeit"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Verantwortung des Menschen in Wissenschaft und Technik",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "BIO, Kl. 10, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Ethik der Gentechnik",
+                  "empfehlungen": [
+                    "Problematik der Menschenwürde bei Embryonenforschung, Klonen, Pränatale Diagnostik, Chancen und Risiken in Nahrungsmittelindustrie und Landwirtschaft, Stammzellenforschung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Medizinethik",
+                  "empfehlungen": [
+                    "Abhängigkeit von medizinischen Apparaten, Komaproblematik, Dilemmata, Abtreibungsproblematik, Organtransplantation, Sterbehilfe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Medienethik",
+                  "empfehlungen": [
+                    "Information, Desinformation, Selbstdarstellung in Talkshows, Voyeurismus, Werbung",
+                    "Expertengespräch",
+                    "Pro- und Kontra-Diskussion"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Eine Ethik für alle?",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu einem ausgewählten politischen und religiösen Konflikt auf der Grundlage ethischer Forderungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Grundforderung des Projektes Weltethos: Jeder Mensch muss menschlich behandelt werden.",
+                "vier Weisungen des Projektes Weltethos: Hab Ehrfurcht vor dem Leben! Handle gerecht und fair! Rede und handle wahrhaftig! Achtet und liebet einander!",
+                "Die goldene Regel",
+                "Suche nach weltweit geltenden Werten und Normen, Einhaltung der Menschenrechte, Möglichkeiten und Chancen der UNO",
+                "Weltfrieden durch Religionsfrieden",
+                "leistungs- oder interessendifferenzierende Gruppenarbeit"
+              ],
+              "verweise": [
+                "DE, Kl. 10, LB 2",
+                "GE, Kl. 10, LB 2",
+                "GE, Kl. 10, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "kulturelle Gemeinsamkeiten und Unterschiede",
+                  "empfehlungen": [
+                    "Würde der Person und ihre Begründung, religiöse und kulturelle Pluralität, Toleranz und Grenzen der Toleranz, Haltungen zu Krieg und Frieden, Rolle der Frau, Einstellungen zur Schwangerschaftsverhütung und Kindererziehung, Trauer- und Beerdigungsrituale",
+                    "Gespräch mit Politikern, Vertretern verschiedener Religionen und ethnischer Minderheiten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Auswirkungen auf das lokale und globale Zusammenleben der Menschen",
+                  "empfehlungen": [
+                    "Frieden, Wohlstand, Umwelt"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in das Leben herausragender Persönlichkeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Henry Dunant, Albert Schweitzer, Nelson Mandela, Mutter Teresa",
+                "Internetrecherche, fiktives Interview"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Gestalten eigener Vorstellungen zu globalen ethischen Maßstäben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Förderung leistungsstärkerer oder besonders interessierter Schüler durch projektorientiertes Arbeiten",
+                "Nutzung verschiedener Präsentationsformen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Zukunftsträume",
+          "lernziele": [
+            {
+              "text": "Gestalten eigener Ansätze zur Frage nach dem Sinn des Lebens",
+              "operatoren": [],
+              "empfehlungen": [
+                "philosophische und religiöse Deutungsmuster",
+                "Wofür lohnt es sich zu leben? Persönliche Antworten auf diese Frage für die eigene Lebensgestaltung"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Die Sehnsucht des Menschen nach Glück",
+          "lernziele": [
+            {
+              "text": "Einblick in die vielfältigen Konzepte des Glücks gewinnen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Philosophie, Märchen, Psychologie",
+                "Glück ist für mich: ..., begriffliches Arbeiten: Glück haben, glücklich sein"
+              ],
+              "verweise": [
+                "EN, Kl. 9/10, LB Life on earth"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Technik – Segen oder Fluch?",
+          "lernziele": [
+            {
+              "text": "Übertragen der Auswirkungen moderner Techniken auf das individuelle und gesellschaftliche Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bio- und Gentechnologien",
+                "Auswirkungen moderner Informations- und Kommunikationstechnik",
+                "Reportagen, Collagen, Rollenspiele, Diskussion"
+              ],
+              "verweise": [
+                "BIO, Kl. 10, LB 1",
+                "INF, Kl. 10, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "informatische Bildung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

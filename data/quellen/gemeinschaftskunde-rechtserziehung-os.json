@@ -1,0 +1,886 @@
+{
+  "quelldatei": "70.html",
+  "schulart": "Oberschule",
+  "fach": "Gemeinschaftskunde/Rechtserziehung",
+  "lehrplanId": "70",
+  "fassung": "2019",
+  "abschnitte": [
+    {
+      "klassenstufe": "7",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erwerb von intelligentem Wissen über gesellschaftliche, politische, rechtliche und ökonomische Sachverhalte in ihrer Komplexität und Interdependenz",
+          "beschreibung": [
+            "Die Schüler erwerben Wissen über",
+            "- das Zusammenleben in unserer Gesellschaft,",
+            "- die Aufgaben des Rechts und die Rechtsstellung von Kindern und Jugendlichen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit, fachspezifische Arbeitsmethoden der politischen Bildung zu reflektieren und Ergebnisse in angemessener Fachsprache in Wort und Schrift zu präsentieren",
+          "beschreibung": [
+            "Die Schüler sind in der Lage,",
+            "- Informationen aus bildlichen Gestaltungen und Texten zu erschließen, einzuordnen und dazu traditionelle und digitale Medien zu nutzen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der gesellschaftlichen, politischen und ökonomischen Urteilsfähigkeit auf Grundlage eigener begründeter, wertbezogener und rationaler Maßstäbe",
+          "beschreibung": [
+            "Die Schüler entwickeln Urteilsfähigkeit, indem sie",
+            "- ausgehend von ihrer Interessenslage sich mit Vorstellungen des Zusammenlebens und den Möglichkeiten der Informationsgewinnung durch Medien auseinandersetzen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit zur Toleranz im Rahmen der freiheitlichen demokratischen Grundordnung",
+          "beschreibung": [
+            "Die Schüler entwickeln diese Fähigkeit, indem sie",
+            "- unterschiedliche Vorstellungen über das Leben in der Gesellschaft reflektieren,",
+            "- die Bedeutung der europäischen und globalen Dimension für das eigene Leben erkennen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit und Bereitschaft, sich vor dem Hintergrund demokratischer Handlungsoptionen aktiv in die freiheitliche Demokratie einzubringen",
+          "beschreibung": [
+            "Die Schüler entwickeln diese Fähigkeit und Bereitschaft, indem sie",
+            "- Möglichkeiten der Mitwirkung und Partizipation in ihrem Lebensumfeld erkennen,",
+            "- sich aktiv an kooperativen Lernprozessen beteiligen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Leben in der Gesellschaft",
+          "lernziele": [
+            {
+              "text": "Beurteilen von Vorstellungen des Zusammenlebens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenleben in sozialen Gruppen",
+                "Familie, Schule, Vereine",
+                "Verantwortung übernehmen, aktive Mitgestaltung",
+                "Demokratie in der Schule, Schülermitwirkung, Elternmitwirkung",
+                "Konsens- und Kompromissfindung im Alltag, Streitschlichtung",
+                "Interpretation bildlicher Gestaltungen, kooperative Lernformen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Mehrperspektivität",
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen ausgewählter Aspekte der europäischen und globalen Dimension des Zusammenlebens im Alltag",
+              "operatoren": [],
+              "empfehlungen": [
+                "Berührungspunkte mit europäischen und globalen Aspekten im Alltag",
+                "eigene Interessen und die Interessen anderer mit Bezug auf Auswirkungen im Alltag, Umweltschutz"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Beurteilen der Möglichkeiten der Informationsgewinnung durch Medien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Medien zwischen Ereignis, Unterhaltung und Information",
+                "Medienvergleich am aktuellem Beispiel",
+                "Chancen und Risiken von digitalen Medien"
+              ],
+              "verweise": [
+                "DE, Kl. 7, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Begegnung mit Recht",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Kinder- und Menschenrechte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kinderrechtskonvention und Menschenrechtscharta der Vereinten Nationen",
+                "Möglichkeiten zum Schutz von Kinderrechten durch verschiedene Akteure"
+              ],
+              "verweise": [
+                "ETH, Kl. 6, LB 3",
+                "GE, Kl. 9, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Beurteilen der Rechte und Pflichten von Kindern und Jugendlichen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Altersstufen im Recht",
+                "Kinder, Jugendliche, Heranwachsende, Erwachsene",
+                "Jugendschutz",
+                "Fallbeispiele"
+              ],
+              "verweise": [
+                "ETH, Kl. 8, LB 1",
+                "RE/k, Kl. 8, LB 1",
+                "WTH, Kl. 9, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Anwenden von Wissen über die Aufgaben des Rechts auf Fallbeispiele",
+              "operatoren": [],
+              "empfehlungen": [
+                "Notwendigkeit der Rechtsordnung für ein friedliches Zusammenleben in der Gesellschaft",
+                "staatliches Gewaltmonopol vs. Selbstjustiz",
+                "kontroverse Gesprächsführung, Rollenspiel"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Aktuelles aus Politik und Gesellschaft",
+          "lernziele": [
+            {
+              "text": "Sich positionieren in einer aktuellen Kontroverse in der Gesellschaft",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Jugendliche als Marktteilnehmer",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zum Konsumverhalten Jugendlicher",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "8",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erwerb von intelligentem Wissen über gesellschaftliche, politische, rechtliche und ökonomische Sachverhalte in ihrer Komplexität und Interdependenz",
+          "beschreibung": [
+            "Die Schüler erwerben Wissen über",
+            "- Grundlagen und Grundzüge des demokratischen Verfassungsstaates,",
+            "- politische und rechtliche Prozesse in der Gesellschaft,",
+            "- Ziele und Handlungsfelder der Europäischen Union,",
+            "- internationale Konflikte."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit, fachspezifische Arbeitsmethoden der politischen Bildung zu reflektieren und Ergebnisse in angemessener Fachsprache in Wort und Schrift zu präsentieren",
+          "beschreibung": [
+            "Die Schüler sind in der Lage,",
+            "- Informationen aus bildlichen Gestaltungen und Texten zunehmend selbstständig zu erschließen, einzuordnen und zu nutzen,",
+            "- durch Nutzung außerschulischer Lernorte ihre Erfahrungswelt zu erweitern."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der gesellschaftlichen, politischen und ökonomischen Urteilsfähigkeit auf Grundlage eigener begründeter, wertbezogener und rationaler Maßstäbe",
+          "beschreibung": [
+            "Die Schüler entwickeln Urteilsfähigkeit, indem sie",
+            "- sich mit politischen Prozessen auf kommunaler Ebene kritisch auseinandersetzen,",
+            "- die Rolle der Medien reflektieren."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit zur Toleranz im Rahmen der freiheitlichen demokratischen Grundordnung",
+          "beschreibung": [
+            "Die Schüler entwickeln diese Fähigkeit, indem sie",
+            "- den Wert des Grundrechtskatalogs für unsere freiheitlich-demokratische Gesellschaft erkennen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit und Bereitschaft, sich vor dem Hintergrund demokratischer Handlungsoptionen aktiv in die freiheitliche Demokratie einzubringen",
+          "beschreibung": [
+            "Die Schüler entwickeln diese Fähigkeit und Bereitschaft, indem sie",
+            "- ihre eigene Interessenlage erkennen und Möglichkeiten der Mitwirkung und Partizipation in ihrem Lebensumfeld zunehmend nutzen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Politische Prozesse in der Kommune",
+          "lernziele": [
+            {
+              "text": "Beurteilen von Entscheidungsprozessen und Partizipationsmöglichkeiten auf Kommunalebene",
+              "operatoren": [],
+              "empfehlungen": [
+                "kommunale Selbstverwaltung",
+                "Pflichtaufgaben, freiwillige Aufgaben",
+                "Kommunalwahl, Demonstrationen, Bürgerinitiative, Bürgerbegehren Bürgerentscheid, neue Beteiligungsformen",
+                "Interessenverbände, Vereine",
+                "aspektbezogene Erkundung, Expertengespräch",
+                "Verantwortung übernehmen: Engagement für die Gemeinde, Arbeit in Jugendparlamenten"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Rechtsordnung der Bundesrepublik Deutschland",
+          "lernziele": [
+            {
+              "text": "Anwenden des Wissens über die Grundrechte nach Art. 1 - 19 GG auf Fallbeispiele",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bedeutung der Grundrechte für das Zusammenleben",
+                "Art. 79 GG",
+                "Grundrechtskonflikte, Verfassungsbeschwerde",
+                "Bedeutung von Meinungs- und Pressefreiheit für die Demokratie",
+                "Rolle der Medien"
+              ],
+              "verweise": [
+                "GE, Kl. 7, LB 3",
+                "GE, Kl. 8, LB 3",
+                "GE, Kl. 8, LB 4",
+                "GE, Kl. 8, LB 5"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in den Ablauf des Rechtsweges",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zivilprozess, Strafprozess",
+                "Prozessbeteiligte",
+                "Arbeit mit einem Fallbeispiel"
+              ],
+              "verweise": [
+                "Modul 1, Umgang mit Wahrnehmung und Wahrheit"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Rechtsgrundlagen der Mediennutzung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Urheberrecht, Recht am eigenen Bild, Datenschutz"
+              ],
+              "verweise": [
+                "INF, Kl. 9, LB 1"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Leben in einer Welt",
+          "lernziele": [
+            {
+              "text": "Kennen der europäischen Idee und der Hauptziele der europäischen Integration",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wirtschaftsgemeinschaft, Wertegemeinschaft, Solidargemeinschaft, Friedensgemeinschaft",
+                "Interpretation bildlicher Gestaltungen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in alltagsrelevante Entscheidungen der europäischen Politik",
+              "operatoren": [],
+              "empfehlungen": [
+                "Beispiele für EU-Regelungen und Verordnungen",
+                "Verbraucherschutz, Landwirtschaft, etc."
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in Ursachen und Folgen aktueller internationaler Konflikte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gerechtigkeit, Kriege, Migration, Umwelt",
+                "Arbeit mit thematischen Karten"
+              ],
+              "verweise": [
+                "GEO, Kl. 9, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Aktuelles aus Politik und Gesellschaft",
+          "lernziele": [
+            {
+              "text": "Sich positionieren in einer aktuellen Kontroverse in der Gesellschaft",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Herausforderung Digitalisierung",
+          "lernziele": [
+            {
+              "text": "Kennen Chancen und Gefahren der Digitalisierung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Medienbildung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "9",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erwerb von intelligentem Wissen über gesellschaftliche, politische, rechtliche und ökonomische Sachverhalte in ihrer Komplexität und Interdependenz",
+          "beschreibung": [
+            "Die Schüler erwerben Wissen über",
+            "- die Vielfalt der politischen und rechtlichen Prozesse in der Gesellschaft,",
+            "- Prinzipien der freiheitlich-demokratischen Grundordnung,",
+            "- Handlungsmöglichkeiten internationaler Organisationen zur Lösung globaler Probleme."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit, fachspezifische Arbeitsmethoden der politischen Bildung zu reflektieren und Ergebnisse in angemessener Fachsprache in Wort und Schrift zu präsentieren",
+          "beschreibung": [
+            "Die Schüler sind in der Lage,",
+            "- Medienprodukte zu gestalten und sich mit dem Entstehungsprozess kritisch auseinanderzusetzen,",
+            "- mit Unterstützung einen internationalen Konflikt in seinen Grundzügen zu analysieren,",
+            "- durch Nutzung außerschulischer Lernorte ihr Verständnis für politische und rechtliche Prozesse weiterzuentwickeln."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der gesellschaftlichen, politischen und ökonomischen Urteilsfähigkeit auf Grundlage eigener begründeter, wertbezogener und rationaler Maßstäbe",
+          "beschreibung": [
+            "Die Schüler entwickeln Urteilsfähigkeit, indem sie",
+            "- durch kontroverse Gesprächsführung sich mit vielfältigen Argumenten auseinandersetzen, ihre eigene Meinung hinterfragen und so zu einem reflektierten Werturteil gelangen,",
+            "- sich mit Chancen und Gefahren im Umgang mit traditionellen und digitalen Medien auseinandersetzen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln die Fähigkeit zur Toleranz im Rahmen der freiheitlichen demokratischen Grundordnung",
+          "beschreibung": [
+            "Die Schüler entwickeln diese Fähigkeit, indem sie",
+            "- die freiheitliche demokratische Grundordnung als Grundkonsens unserer Gesellschaft anerkennen,",
+            "- die Menschenrechte als schützenswertes Gut für die eigene Gesellschaft und auf internationaler Ebene verstehen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln die Fähigkeit und Bereitschaft, sich vor dem Hintergrund demokratischer Handlungsoptionen aktiv in die freiheitliche Demokratie einzubringen",
+          "beschreibung": [
+            "Die Schüler entwickeln diese Fähigkeit und Bereitschaft, indem sie",
+            "- eigene und andere Interessenlagen erkennen und Möglichkeiten der Mitwirkung und Partizipation in der Gesellschaft nutzen und deren Notwendigkeit verstehen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Entscheidungsprozesse und politische Ordnung",
+          "lernziele": [
+            {
+              "text": "Kennen der Verfassungsprinzipien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verfassungsprinzipien des Art.20, GG"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Sich positionieren zur politischen Beteiligung im Rahmen der freiheitlichen demokratischen Grundordnung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wahlen",
+                "Verantwortung übernehmen in Parteien, Verbänden, Vereinen oder Initiativen",
+                "Motive und Folgen von politischem Desinteresse",
+                "kontroverse Gesprächsführung"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Anwenden des Wissens über das Zusammenwirken der Verfassungsorgane auf ein Fallbeispiel der Gesetzgebung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rollenspiele zum Gesetzgebungsprozess",
+                "aspektbezogene Erkundung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beurteilen der Gefahren für die Demokratie",
+              "operatoren": [],
+              "empfehlungen": [
+                "wehrhafte Demokratie",
+                "gruppenbezogene Menschenfeindlichkeit, Extremismus, Terrorismus",
+                "Populismus",
+                "Zivilcourage",
+                "Analyse von Liedtexten, Filmanalyse"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Gestalten eines Medienproduktes zu einem politischen Sachverhalt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Blog, Erklärfilm, Comic, Radiosendung",
+                "Nachrichtensendung, Talkshow, Flugblatt, Feature",
+                "Meinungsumfrage"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Leben in einem Rechtsstaat",
+          "lernziele": [
+            {
+              "text": "Anwenden der Grundsätze des Rechtsstaates auf Fallbeispiele",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gewaltenteilung, Rechtsgleichheit, Rechtsschutz, Rechtsbindung, richterliche Unabhängigkeit",
+                "Rechtsvorschriften zum Schutz der sorbischen Minderheit",
+                "kontroverse Gesprächsführung"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Sich positionieren zu den Ursachen und Folgen von Kriminalität an einem Rechtsfall",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sinn und Zweck von Strafe, Bedeutung von Resozialisierung",
+                "Maßnahmen des Jugendstrafrechts",
+                "Täter-Opfer-Ausgleich",
+                "Spannungsverhältnis zwischen Recht und Gerechtigkeit",
+                "aspektbezogene Erkundung",
+                "Interpretation bildlicher Gestaltungen"
+              ],
+              "verweise": [
+                "Modul 1, Umgang mit Wahrnehmung und Wahrheit"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität",
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Zusammenleben in einer Welt",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Chancen und Herausforderungen internationaler Organisationen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Entscheidungsprozesse bei supranationaler und intergouvernementaler Zusammenarbeit, NGO"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beurteilen der Weiterentwicklung der EU vor dem Hintergrund unterschiedlicher politischer und ökonomischer Interessenslagen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Europa der verschiedenen Geschwindigkeiten",
+                "ausgewählte Politikfelder wie Euro-Zone, EU-Erweiterung oder Austritt von Ländern",
+                "kontroverse Gesprächsführung"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen der Hauptziele und Organe der Vereinten Nationen hinsichtlich ihrer Aufgaben bei der Konfliktbearbeitung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Weltsicherheitsrat",
+                "Mittel der Konfliktbearbeitung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu Maßnahmen der Konfliktbeilegung anhand eines Fallbeispiels",
+              "operatoren": [],
+              "empfehlungen": [
+                "EU, NATO, OSZE, UNO als Systeme kollektiver Sicherheit, Akteur Bundeswehr",
+                "Konfliktanalyse"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beurteilen von Möglichkeiten zum Schutz der Menschenrechte",
+              "operatoren": [],
+              "empfehlungen": [
+                "UN-Menschenrechtskonvention",
+                "Internationale Schutzverantwortung vs. staatliche Souveränität"
+              ],
+              "verweise": [
+                "Modul 2, Menschenrechte und Verbrechen gegen die Menschlichkeit"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Aktuelles aus Politik und Gesellschaft",
+          "lernziele": [
+            {
+              "text": "Sich positionieren in einer aktuellen Kontroverse in der Gesellschaf",
+              "operatoren": [],
+              "empfehlungen": [
+                "Debatte"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Sachsen und die Europäische Union",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Auswirkung europäischer Politik auf Sachsen",
+              "operatoren": [],
+              "empfehlungen": [
+                "ausgewählte Politikfelder",
+                "Ausschuss der Regionen",
+                "Fördermittel"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "10",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erwerb von intelligentem Wissen über gesellschaftliche, politische, rechtliche und ökonomische Sachverhalte in ihrer Komplexität und Interdependenz",
+          "beschreibung": [
+            "Die Schüler erwerben Wissen über",
+            "- unterschiedliche Gerechtigkeitsvorstellungen vor dem Hintergrund der sozialen Marktwirtschaft in der Bundesrepublik Deutschland,",
+            "- Globalisierungsprozesse und deren Auswirkungen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit, fachspezifische Arbeitsmethoden der politischen Bildung zu reflektieren und Ergebnisse in angemessener Fachsprache in Wort und Schrift zu präsentieren",
+          "beschreibung": [
+            "Die Schüler sind in der Lage,",
+            "- Methoden selbstständig in komplexen Sachverhalten anzuwenden."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der gesellschaftlichen, politischen und ökonomischen Urteilsfähigkeit auf Grundlage eigener begründeter, wertbezogener und rationaler Maßstäbe",
+          "beschreibung": [
+            "Die Schüler entwickeln Urteilsfähigkeit, indem sie",
+            "- das Wirken der Europäischen Union als Akteur der internationalen Politik reflektieren."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit zur Toleranz im Rahmen der freiheitlichen demokratischen Grundordnung",
+          "beschreibung": [
+            "Die Schüler entwickeln diese Fähigkeit, indem sie",
+            "- ihre Verantwortung für das Leben zukünftiger Generationen anerkennen,",
+            "- die Gefahren autoritärer politischer Systeme für die persönliche Freiheit erkennen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln der Fähigkeit und Bereitschaft, sich vor dem Hintergrund demokratischer Handlungsoptionen aktiv in die freiheitliche Demokratie einzubringen",
+          "beschreibung": [
+            "Die Schüler entwickeln diese Fähigkeit und Bereitschaft, indem sie",
+            "- für eine gerechte Gestaltung der Gesellschaft eintreten,",
+            "- Lösungsansätze für ein aktuelles politisches oder rechtliches Problem entwickeln,",
+            "- eigene Visionen für das Zusammenleben in Europa entwickeln,",
+            "- sich aktiv für den Erhalt und die Sicherung des Friedens einsetzen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Herausforderung Gerechtigkeit in der sozialen Marktwirtschaft",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zum Spannungsverhältnis von wirtschaftlicher Freiheit und sozialer Gerechtigkeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Stabilitätsgesetz, Magisches Vieleck",
+                "Chancengerechtigkeit, Leistungsgerechtigkeit, Verteilungsgerechtigkeit",
+                "soziale Sicherungssysteme",
+                "Möglichkeiten des Engagements von Jugendlichen für Gerechtigkeit",
+                "Meinungsumfrage, kontroverse Gesprächsführung"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Werteorientierung",
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Beurteilen von Entwicklungsmöglichkeiten der sozialen Marktwirtschaft",
+              "operatoren": [],
+              "empfehlungen": [
+                "demografischer Wandel",
+                "Digitalisierung",
+                "Zukunft von Arbeit",
+                "Genossenschaftsmodell, Sharing Economy, Prosumentennetzwerke"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Auseinandersetzung mit internationaler Politik",
+          "lernziele": [
+            {
+              "text": "Kennen der Bedeutung der EU als politischer Akteur auf globaler Ebene",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rolle der EU in internationalen Organisationen",
+                "Politikfelder in globalen Dimensionen: Klima, Umwelt, Wirtschaft"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Gestalten einer Vision für ein friedliches Zusammenleben in Europa",
+              "operatoren": [],
+              "empfehlungen": [
+                "Szenario",
+                "Zukunftswerkstat"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu Chancen, Gestaltungspielräumen und Risiken von Globalisierung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Dimensionen von Globalisierung",
+                "Ursachen globaler Entwicklungsunterschiede",
+                "Möglichkeiten und Grenzen der Entwicklungszusammenarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen von Mechanismen autoritärer politischer Systeme",
+              "operatoren": [],
+              "empfehlungen": [
+                "Merkmale autoritärer politischer Systeme",
+                "Einschränkung von Freiheitsrechten",
+                "Fallanalyse"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Analyse eines aktuellen politischen oder rechtlichen Problems",
+          "lernziele": [
+            {
+              "text": "Gestalten von Problemlösungen anhand eines aktuellen Fallbeispiels aus den Bereichen Politik oder Recht mit internationalen Dimensionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Dilemma-Diskussion",
+                "Projektorientierung, Simulationsspiel, Szenario, Planspiel, Zukunftswerkstatt",
+                "Feature, Reportage"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Gesellschaftlicher Zusammenhalt",
+          "lernziele": [
+            {
+              "text": "Sich positionieren in einer aktuellen Kontroverse in der Gesellschaft",
+              "operatoren": [],
+              "empfehlungen": [
+                "Solidarität, Gerechtigkeit, Geschlecht etc."
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Zukunftsfähigkeit",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu einer aktuellen Kontroverse in der Gesellschaft",
+              "operatoren": [],
+              "empfehlungen": [
+                "Klima, Umwelt, Ressourcenknappheit etc.",
+                "Wirtschaft ohne Wachstum, Club of Rome, Postwachstumsökonomie"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

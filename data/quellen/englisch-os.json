@@ -1,0 +1,4402 @@
+{
+  "quelldatei": "103.html",
+  "schulart": "Oberschule",
+  "fach": "Englisch",
+  "lehrplanId": "103",
+  "fassung": "2004/2019",
+  "abschnitte": [
+    {
+      "klassenstufe": "5/6",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln sprachlicher Kompetenzen",
+          "beschreibung": [],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln kultureller Kompetenzen",
+          "beschreibung": [
+            "Soziokulturelles Wissen",
+            "verfügen über Orientierungswissen bezüglich der Alltagskultur ausgewählter englischsprachiger Länder, insbesondere Großbritanniens (z. B. Lebensweise, Feste, Bräuche, Gegenden, Sehenswürdigkeiten),",
+            "gewinnen exemplarische und authentische Einblicke in andere Lebenswirklichkeiten und vergleichen diese mit ihren eigenen.",
+            "verfügen über Offenheit gegenüber anderen Lebensweisen,",
+            "sind sich eigener und fremder Verhaltensweisen und Lebensformen bewusst,",
+            "verfügen über eine kulturelle Sensibilität, die es ihnen erlaubt, das eigene kulturelle Wertesystem mit anderen zu vergleichen.",
+            "Die Schüler",
+            "Interkulturelles Bewusstsein und interkulturelle Handlungsfähigkeit",
+            "Die Schüler"
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von Kompetenzen zum Erwerb und Gebrauch einer Fremdsprache",
+          "beschreibung": [
+            "Methodenkompetenz",
+            "sind unter Anleitung zunehmend fähig zur Selbsteinschätzung hinsichtlich der sprachlichen Fähigkeiten und des individuellen Fortschritts,",
+            "erlernen Formen der Selbstbewertung und Selbstdarstellung (autonomes Lernen),",
+            "sind fähig zu selbstständiger Arbeit, Partner- und Teamarbeit,",
+            "beherrschen erste Texterschließungsstrategien (z.B. pictures, titles, captions, keywords),",
+            "können zunehmend unbekannte Wörter aus dem Kontext erschließen,",
+            "können Aussprache und Bedeutung von Wortschatz traditionell und digital nachschlagen,",
+            "kennen verschiedene Möglichkeiten der Wortschatzsicherung (z.B. Vokabelkartei, Vokabelheft und Lernprogramme) und nutzen regelmäßig die für sie geeignete Form,",
+            "beherrschen individuelle und partnerschaftliche Lerntechniken zum Wortschatz,",
+            "können Wortschatz umwälzen und strukturieren (z. B. mind map, Hierarchisierungen, Wortfelder),",
+            "können grammatische Anhänge von Lehrwerken bzw. andere altersgemäße Nachschlagemöglichkeiten zur Grammatik nutzen,",
+            "können zunehmend wesentliche Gedanken von gehörten oder gelesenen Texten durch Notieren von Stichwörtern festhalten (note taking),",
+            "beherrschen Strategien zum Nachfragen und zum Ausgleich von Defiziten.",
+            "englischsprachige multimediale Lernmittel unter Anleitung nutzen,",
+            "einfache Visualisierungstechniken anwenden,",
+            "einfache Sachverhalte und Arbeitsergebnisse mit traditionellen und modernen Präsentationsmedien dokumentieren und präsentieren.",
+            "Die Schüler",
+            "Medienkompetenz",
+            "Die Schüler können"
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": null,
+          "titel": "Me and others",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Familienleben englischsprachiger Länder",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "ETH, Kl. 5, LB 3",
+                "RE/e, Kl. 5, LB 4"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zum Darstellen von Familien und deren Alltag",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "GS, Kl. 4, LB Me, my familiy and my friends"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel in Vorstellungs- und Begegnungssituationen",
+              "operatoren": [],
+              "empfehlungen": [
+                "summer camp"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "GS, Kl. 4, LB At school"
+              ],
+              "unterziele": [
+                {
+                  "text": "das Alltagsleben englischsprachiger Schüler",
+                  "empfehlungen": [
+                    "Tagesablauf englischer Schüler"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zum Darstellen des eigenen Alltages",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            },
+            {
+              "text": "Übertragen auf andere Personen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "GS, Kl. 4, LB Around the year"
+              ],
+              "unterziele": [
+                {
+                  "text": "die Vorbereitung und Durchführung von Familienfeierlichkeiten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sitten und Bräuche in englischsprachigen Ländern",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen sprachlicher Mittel zur Planung und Organisation eigener und schulischer Feiern/Feste",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "GS, Kl. 4, LB Food and drink",
+                "GS, Kl. 4, LB Let’s go shopping"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel auf persönliche und schulische Feiern/ Feste",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einladungen, Glückwünsche, Flyer",
+                "Gestaltung einer schulischen Feier songs/games/recipes"
+              ],
+              "verweise": [
+                "TC, Kl. 6, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu unterschiedlichen Feierlichkeiten und deren Bedeutung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "My world",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Lebensräume und Wohnumwelten englischsprachiger Länder",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "GS, Kl. 4, LB At home"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wohnort",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "DE, Kl. 5, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Haus/Wohnung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einrichtung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gebrauchsgegenständen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel auf den persönlichen Bereich",
+              "operatoren": [],
+              "empfehlungen": [
+                "Darstellen der eigenen Wohnverhältnisse",
+                "künstlerisches Produkt: Mein Traumhaus",
+                "Präsentationen",
+                "Pflichten innerhalb der Familie"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu Sach- und/oder Wertvorstellungen im Bereich des Wohnens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vergleichen verschiedener Wohnwelten z. B. mit Großbritannien oder anderen Ländern"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Life on earth",
+          "lernziele": [
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Haustieren/Nutztieren",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GS, Kl. 4, LB Animals",
+                    "GS, Kl. 4, LB Food and drink",
+                    "GS, Kl. 4, LBW Special activities in all seasons"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zootieren/Wildtieren",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Aussehen, Lebensweise und Haltung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "auf den persönlichen Bereich",
+                  "empfehlungen": [
+                    "Präsentation zum Thema Haustier/Zootier"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "auf Herkunft und Lebensbedingungen von Tieren",
+                  "empfehlungen": [
+                    "Projekt: Zoobesuch, Besuch im Wildpark oder auf dem Bauernhof",
+                    "virtueller Zoobesuch in englischer Sprache",
+                    "Nutzen von Aufnahmetechnik (Erstellen eines Audioguides)"
+                  ],
+                  "verweise": [
+                    "BIO, Kl. 5, LB 5"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Haltung von Tieren",
+              "operatoren": [],
+              "empfehlungen": [
+                "adopt an animal"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Monaten/Jahreszeiten",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GS, Kl. 4, LB Around the year",
+                    "GS, Kl. 4, LB At home",
+                    "GS, Kl. 4, LBW Special activities in all seasons"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wetter",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur Darstellung von Wetterbeobachtungen sowie einfacher Prognosen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zu Pflanzengruppen und ausgewählten Arten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Projekt: Growing a plant"
+              ],
+              "verweise": [
+                "GS, Kl. 4, LBW Special activities in all seasons"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Education and work",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Alltagsleben von Schülern an Schulen im englischen Sprachraum",
+              "operatoren": [],
+              "empfehlungen": [
+                "Websites"
+              ],
+              "verweise": [
+                "GS, Kl. 4, LB At school",
+                "GS, Kl. 4, LB My body and my clothes",
+                "TC, Kl. 5, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung der eigenen Schule",
+              "operatoren": [],
+              "empfehlungen": [
+                "Präsentation der Schule"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu Unterschieden zwischen deutschen Schulen und Schulen anderer Länder",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur Darstellung von Wunsch- bzw. Zukunftsvorstellungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "My dream school",
+                "persönliche Schulkarriere"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung eines Schultages",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur Darstellung des persönlichen Schultages",
+              "operatoren": [],
+              "empfehlungen": [
+                "My school day/my dream school day"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung: Normen"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Healthy life",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Lebensführung von Familien in anderen Ländern",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einbeziehen von Erfahrungen der Schüler, deren Herkunftssprache nicht oder nicht ausschließlich Deutsch ist"
+              ],
+              "verweise": [
+                "GS, Kl. 4, LB My body and my clothes",
+                "GS, Kl. 4, LB Food and drink"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Beherrschen sprachlicher Mittel zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Essen und Trinken",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Kleidung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Teile des Körpers",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "sportlicher Betätigung",
+                  "empfehlungen": [
+                    "in Zusammenarbeit mit SPO"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Hygiene",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur Beschreibung eigener Lebensgewohnheiten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Tagesrhythmus",
+                  "empfehlungen": [
+                    "Tagebuch"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ernährung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zweckmäßige Kleidung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu eigenen Lebensgewohnheiten und denen anderer",
+              "operatoren": [],
+              "empfehlungen": [
+                "Interessendifferenzierung: Essgewohnheiten, Rauchen, Freizeitgestaltung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zu gesundheitlichen Beschwerden",
+              "operatoren": [],
+              "empfehlungen": [
+                "typische Krankheiten, Unfälle, Menschen mit körperlichen und geistigen Behinderungen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur Darstellung eigener gesundheitlicher Probleme und deren Vermeidung",
+              "operatoren": [],
+              "empfehlungen": [
+                "auch im Unterrichtsgespräch",
+                "Sit.: At the doctor’s",
+                "Sit.: At the dentist’s"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Me as a consumer",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Einkaufsmöglichkeiten und Einkaufsgewohnheiten in anderen Ländern",
+                  "empfehlungen": [
+                    "supermarket, department store, shopping mall, online shop"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "das Konsumverhalten heute und früher",
+                  "empfehlungen": [
+                    "village shop vs. online shopping"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "GS, Kl. 4, LB My body and my clothes"
+              ],
+              "unterziele": [
+                {
+                  "text": "Kleidung",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GS, Kl. 4, LB Let’s go shopping"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lebensmitteln",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GS, Kl. 4, LB Food and drink"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Waren des täglichen Bedarfs",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Währungen englischsprachiger Länder",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zum Führen einfacher Einkaufsgespräche",
+                  "empfehlungen": [
+                    "Sit.: In a supermarket"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                },
+                {
+                  "text": "zur Orientierung in Kaufhäusern und Supermärkten",
+                  "empfehlungen": [
+                    "shopping guides"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zur inhaltlichen Erschließung von Werbematerial",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zu umweltbewusstem Konsumverhalten",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "TC, Kl. 5, LBW 3"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "zu eigenen finanziellen Möglichkeiten",
+                  "empfehlungen": [
+                    "Taschengeld/Verdienstmöglichkeiten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Media and arts",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Medienangebote und den Umgang mit Medien in englischsprachigen Ländern",
+              "operatoren": [],
+              "empfehlungen": [
+                "Print- und digitale Medien"
+              ],
+              "verweise": [
+                "DE, Kl. 5, LB 5",
+                "DE, Kl. 6, LB 5",
+                "GS, Kl. 4, LB My hobbies"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "GS, Kl. 4, LB My hobbies"
+              ],
+              "unterziele": [
+                {
+                  "text": "Printmedien",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Fernsehen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Filmen/Kino",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Computer/Internet/Smartphone",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Musik",
+                  "empfehlungen": [
+                    "Musikinstrumente, Musikrichtungen"
+                  ],
+                  "verweise": [
+                    "MU, Kl. 5, LB 2"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel in Bezug auf",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gestaltung eines Comics, Tutorials, Interviews, einer TV-Sendung, Präsentation des Lieblingskünstlers"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "individuelle Mediennutzung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zur individuellen Mediennutzung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zum Telefonieren",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel auf das Führen von Telefongesprächen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sit.: Making a phone call"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "The world of English",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "die Verbreitung der englischen Sprache in der Welt",
+                  "empfehlungen": [
+                    "geographische Verbreitung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "die Bedeutung der englischen Sprache in Europa",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GS, Kl. 4, LB Me, my familiy and my friends"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen und Beherrschen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "der Namen englischsprachiger Länder",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "Geographie, Kl. 6, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "der Namen europäischer Länder und der Bezeichnungen der dort gesprochenen Sprachen",
+                  "empfehlungen": [
+                    "Portfolio, Projekte zur Mehrsprachigkeit",
+                    "Berücksichtigung der aktuellen Klassensituation"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Bedeutung des Beherrschens von Fremdsprachen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Deutsch als Zweitsprache, Zweite Fremdsprache",
+                "Differenzierung: Sprachverwendung Deutsch/Englisch"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in sprachbezogene nationale Traditionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "nursery rhymes, limericks"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Hobbies and leisure",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Möglichkeiten der Freizeitgestaltung von Kindern in englischsprachigen Ländern",
+              "operatoren": [],
+              "empfehlungen": [
+                "after school activities, clubs"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Hobbys",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "sportliche Aktivitäten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zur Freizeitgestaltung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Interessendifferenzierung"
+              ],
+              "verweise": [
+                "GS, Kl. 4, LB My hobbies"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel auf",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "die persönliche Freizeitgestaltung",
+                  "empfehlungen": [
+                    "Gestalten eines Projektes zur Vorstellung der persönlichen Freizeitgestaltung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "das Einholen und Austauschen von Informationen",
+                  "empfehlungen": [
+                    "Fragen nach Ort, Zeit oder Häufigkeit einer Sportgruppe oder AG/Club"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zur",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "eigenen Freizeitgestaltung und der anderer",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bewusstsein für individuelle Stärken und Schwächen"
+                  ]
+                },
+                {
+                  "text": "Freizeitgestaltung zu Hause und auf Reisen",
+                  "empfehlungen": [
+                    "Skifahren, Wandern"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zum Thema Reisen und Verkehr",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verkehrsmittel, Fahrpläne"
+              ],
+              "verweise": [
+                "TC, Kl. 5, LBW 1"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Past, present and future",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in ausgewählte Fest- und Feiertage englischsprachiger Länder",
+              "operatoren": [],
+              "empfehlungen": [
+                "May Day, Labour Day, Mother’s Day, Guy Fawkes Day/Bonfire Night"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen sprachlicher Mittel zur Darstellung der ausgewählten Feiertage/Ereignisse",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "GS, Kl. 4, LB Around the year"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zum Umgang mit Mythen und Legenden englischsprachiger Regionen und Länder",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Medien entdecken",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Arbeiten mit Lernprogrammen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Fachwortschatz Computer"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen des Umganges mit Lernsoftware",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Literatur erleben",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in englischsprachige Literatur",
+              "operatoren": [],
+              "empfehlungen": [
+                "Märchen, Sagen, Legenden",
+                "Gedichte, Poetenwettstreit, Slam Poetry",
+                "Ganzschrift",
+                "Hörspiel",
+                "szenisches Gestalten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Die Welt erkunden",
+          "lernziele": [
+            {
+              "text": "Gestalten eines Sach-Fach-Moduls in Verbindung mit anderen Fächern oder Wahlbereichen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Sprache betrachten",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in kreative Gestaltungsmöglichkeiten mit Sprache",
+              "operatoren": [],
+              "empfehlungen": [
+                "Spelling Contest",
+                "Emoticons, SMS",
+                "internationale Alphabete",
+                "Geheimsprache"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Menschen begegnen",
+          "lernziele": [
+            {
+              "text": "Gestalten von bi- und multilateralem Austausch",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schulpartnerschaften, Schülerbegegnungen, Projekte, Schülerfirmen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "7/9",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln sprachlicher Kompetenzen",
+          "beschreibung": [
+            "Im Englischunterricht des Hauptschulbildungsganges werden bis zum Ende der Klassenstufe 9 elementare Formen der Sprachrezeption, Sprachproduktion und der Sprachmittlung entwickelt. Besonderes Augenmerk ist dabei auf Anwendungsorientierung sowie deutliche Berücksichtigung des weiteren Bildungsweges und des Berufslebens der Schüler zu legen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler können",
+            "in Alltagssituationen vermittelnd agieren (mündlich oder schriftlich),",
+            "einfache sprachliche Äußerungen und Texte sinngemäß von der einen in die andere Sprache übertragen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln kultureller Kompetenzen",
+          "beschreibung": [
+            "Soziokulturelles Wissen",
+            "verfügen über grundlegendes Orientierungswissen bezüglich der Alltagskultur, sprachlicher und gesellschaftlicher Konventionen in ausgewählten englischsprachigen Ländern,",
+            "kennen Stereotype und Klischees und setzen sich mit ihnen kritisch auseinander.",
+            "sind aufgeschlossen und bereit, sich mit anderen Kulturen auseinander zu setzen und sie mit der eigenen zu vergleichen,",
+            "verfügen über eine kulturelle Sensibilität, die es ihnen erlaubt, das eigene kulturelle Wertesystem nicht als das allein gültige anzusehen,",
+            "können sich in wichtigen Situationen kulturspezifisch angemessen verhalten.",
+            "Die Schüler",
+            "Interkulturelles Bewusstsein und interkulturelle Handlungsfähigkeit",
+            "Die Schüler"
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von Kompetenzen zum Erwerb und Gebrauch einer Fremdsprache",
+          "beschreibung": [
+            "Methodenkompetenz",
+            "sind fähig zur Selbsteinschätzung hinsichtlich ihrer sprachlichen Fähigkeiten und ihres individuellen Lernfortschritts,",
+            "können Formen der Selbstbewertung und Selbstdarstellung anwenden,",
+            "nehmen in Ansätzen die Bedeutung persönlich erfolgreicher Lernbedingungen und Lernweisen wahr und nutzen sie zum Teil zur Entwicklung und Optimierung eigener Lerntechniken und Lernstrategien,",
+            "nutzen traditionelle und digitale Nachschlagewerke zu Wortschatz und Grammatik sowie Lernhilfen,",
+            "können Lern- und Arbeitstechniken zur Wortschatzarbeit anwenden,",
+            "können wesentliche Gedanken von Gehörtem oder Gelesenem in Stichwörtern festhalten,",
+            "beherrschen elementare Techniken zur Texterschließung, -bearbeitung und -erstellung.",
+            "multimediale Lernmittel und Lernhilfen nutzen,",
+            "einfache Sachverhalte und Arbeitsergebnisse mit traditionellen und modernen Präsentationsmedien dokumentieren und präsentieren,",
+            "das medienspezifische englische Vokabular verstehen und verarbeiten,",
+            "im Internet recherchieren und die gewonnenen Informationen mit Hilfestellungen kritisch auswerten.",
+            "Die Schüler",
+            "Medienkompetenz",
+            "Die Schüler können"
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": null,
+          "titel": "Me and others",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in unterschiedliche Lebensentwürfe aus dem englischen Sprachraum",
+              "operatoren": [],
+              "empfehlungen": [
+                "Single, WG, gleichgeschlechtliche Partnerschaften, religiöse Lebensentwürfe, Generationskonflikt"
+              ],
+              "verweise": [
+                "RE/e, Kl. 7, LB 4"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zum Darstellen der Bedeutung von Freundschaft und Liebe im Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "einfache literarische Texte (short stories, poems, songs)",
+                "Rollenspiele, Theater-Projekt"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen sprachlicher Mittel zum Darstellen der eigenen Lebensplanung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Differenzierte Förderung: umfassende Darstellung der eigenen Lebensplanung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu Lebenskonzepten anderer",
+              "operatoren": [],
+              "empfehlungen": [
+                "Anführen von Gründen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung: Weltanschauung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Jugendkulturen unterschiedlicher Orte und Zeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "hip hop, pop",
+                "fachübergreifende Projekte"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zum Darstellen unterschiedlicher aktueller internationaler Jugendkulturen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Modenschau"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu unterschiedlichen Jugendkulturen",
+              "operatoren": [],
+              "empfehlungen": [
+                "zu historischen Entwicklungen",
+                "punks, hippies"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in Interessen gleichaltriger Jugendlicher anderer Länder",
+              "operatoren": [],
+              "empfehlungen": [
+                "Online gaming, social networks"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zum Einholen von Informationen über Jugendliche anderer Länder",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Interessen, Neigungen, Vorlieben",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gewohnheiten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Probleme, Konflikte",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zum Aufbau und zur Pflege von zwischenmenschlichen Beziehungen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zur Stellungnahme in Konflikten und zu deren Bewältigung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Mobbing, Geschlechterrollen, Interessengruppen"
+              ],
+              "verweise": [
+                "ETH, Kl. 7, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Sich positionieren zu eigenen Problemsituationen und zu Konflikten anderer",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rechte und Pflichten"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "My world",
+          "lernziele": [
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zum umfassenden Darstellen von",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wohnort, Region, Deutschland/Herkunftsland"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lebensbedingungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lebensweisen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lebensumständen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zur Orientierung in einer fremden Umgebung",
+                  "empfehlungen": [
+                    "touristisches Informationsmaterial",
+                    "Differenzierte Förderung: Wegbeschreibungen/ Sehenswürdigkeiten",
+                    "Nutzen von Medien zum Suchen von Informationen",
+                    "Sit.: At the travel agency"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zum Erfassen von Funktionsbeschreibungen und Instruktionen",
+                  "empfehlungen": [
+                    "Bedienen von technischen Geräten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Angeboten und Perspektiven für Jugendliche in ihrer unmittelbaren Umgebung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Auseinandersetzen mit Problemen und Entwicklungen",
+                "Jugendclubs, Freizeitangebote, Jobs",
+                "Differenzierte Förderung: Gestaltung einer multimedialen Präsentation"
+              ],
+              "verweise": [
+                "WTH, Kl. 9, LBW 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Aspekte des Zusammenlebens von Menschen unterschiedlicher Nationalitäten",
+              "operatoren": [],
+              "empfehlungen": [
+                "aktuelle Klassensituation berücksichtigen",
+                "in Zusammenarbeit mit ETH und RE/e/k"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Life on earth",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Umweltsituation englischsprachiger Länder",
+              "operatoren": [],
+              "empfehlungen": [
+                "aktuelle Aspekte"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Umwelt",
+                  "empfehlungen": [
+                    "Wetterphänomene"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umweltproblemen",
+                  "empfehlungen": [
+                    "Klimawandel"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umweltschutz",
+                  "empfehlungen": [
+                    "national parks, rules for walkers, save water, recycling, adopt a highway"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "auf das persönliche Umfeld",
+                  "empfehlungen": [
+                    "Kommentieren einfacher Tabellen und Diagramme",
+                    "Umweltsituation im Wohnort",
+                    "persönliche Aktivitäten",
+                    "Projekt: Recycling",
+                    "Präsentation"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "auf Vorstellungen über die Zukunft",
+                  "empfehlungen": [
+                    "Fantasiegeschichte, Comic"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Auswirkungen von Umweltbelastungen auf Pflanzen, Tiere und Menschen",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "BIO, Kl. 9, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zukunftsprognosen in den Medien und im persönlichen Umfeld",
+                  "empfehlungen": [
+                    "Differenzierte Förderung: Problemdiskussion"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Education and work",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in ausgewählte Aspekte unterschiedlicher Schulsysteme englischsprachiger Länder",
+              "operatoren": [],
+              "empfehlungen": [
+                "Uniform, Organisations- und Lernformen, Notengebung",
+                "USA: homeschooling, Australien: “School of the Air“"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung von Schulsystemen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur Darstellung des eigenen Schulsystems",
+              "operatoren": [],
+              "empfehlungen": [
+                "graphische Darstellung"
+              ],
+              "verweise": [
+                "INF, Kl. 7, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu Vor- und Nachteilen der einzelnen Schulsysteme",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vergleichen und Begründen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in Arbeitsmöglichkeiten von Jugendlichen in englischsprachigen Ländern",
+              "operatoren": [],
+              "empfehlungen": [
+                "typische Jobs (paper round, supermarket)",
+                "Differenzierte Förderung: Motivation Jugendlicher, Arbeitsrechte Jugendlicher"
+              ],
+              "verweise": [
+                "ETH, Kl. 8, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu Möglichkeiten Jugendlicher Geld zu verdienen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zur Rezeption von Stellenangeboten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Anzeigen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "der eigenen Fähigkeiten",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "WTH, Kl. 8, LB 1",
+                    "WTH, Kl. 9, LB 1",
+                    "DE, Kl. 8, LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bewusstsein für individuelle Stärken und Schwächen"
+                  ]
+                },
+                {
+                  "text": "von Arbeitsmöglichkeiten im eigenen Umfeld",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel auf",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "einfache (Online-) Bewerbungen",
+                  "empfehlungen": [
+                    "Ausfüllen von Formularen, tabellarischer Lebenslauf, auch Ferienarbeit, Praktika"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "die Darstellung beruflicher Zukunftsaussichten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Healthy life",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in verschiedene Ernährungsweisen und Esskulturen",
+              "operatoren": [],
+              "empfehlungen": [
+                "historische Aspekte und Ernährungstrends"
+              ],
+              "verweise": [
+                "GE, Kl. 9, LB 3"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "gesunden/ungesunden Lebensmitteln",
+                  "empfehlungen": [
+                    "Differenzierte Förderung: Nahrungsmittelzusammensetzung",
+                    "Ernährungspyramide"
+                  ],
+                  "verweise": [
+                    "WTH, Kl. 8, LB 2",
+                    "BIO, Kl. 7, LB 1"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "Ernährung/Diäten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen sprachlicher Mittel zu persönlichen sportlichen Aktivitäten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur Darstellung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "des Essverhaltens",
+                  "empfehlungen": [
+                    "persönliches Essverhalten",
+                    "(Fast-Food)-Angebote im Umfeld",
+                    "Sit.: In a restaurant",
+                    "Sit.: In a shop/supermarket"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "von Vorlieben und Abneigungen bei der Freizeitgestaltung hinsichtlich einer gesunden Lebensweise",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "SPO, Kl. 8-10, LB Gymnastik/Aerobic/Tanz"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zu unterschiedlichem Essverhalten von Jugendlichen",
+                  "empfehlungen": [
+                    "Differenzierte Förderung: Diskussion",
+                    "Essstörungen"
+                  ],
+                  "verweise": [
+                    "BIO, Kl. 7, LB 1",
+                    "WTH, Kl. 8, LBW 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "zur kulinarischen Vielfalt im eigenen Umfeld",
+                  "empfehlungen": [
+                    "Ethno-Food"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zum Zusammenhang von sportlicher Betätigung und gesunder Lebensweise",
+                  "empfehlungen": [
+                    "Unfallschutz",
+                    "Gesundheitsbewusstsein"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur Bewältigung von Notfallsituationen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Notruf",
+                "Beschreiben der Notfallsituation",
+                "Sit.: Emergency",
+                "Sit.: At the doctor’s/hospital"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu gesundheitsbeeinträchtigenden Faktoren",
+              "operatoren": [],
+              "empfehlungen": [
+                "legale und illegale Drogen",
+                "Suchtverhalten, -prävention"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Me as a consumer",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Konsumverhalten Jugendlicher",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zu Dienstleistungsgesprächen",
+                  "empfehlungen": [
+                    "internationale Währungen",
+                    "touristisches Informationsmaterial mit KostenEintritte, Stadtrundfahrten, Fahrgeld, Telefon, Briefmarken, Speisekarten",
+                    "Sit.: At the post office/bank"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zur Finanzierung von Freizeitangeboten",
+                  "empfehlungen": [
+                    "Preisvergleiche"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "auf das persönliche Umfeld",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zum Führen von Dienstleistungsgesprächen",
+                  "empfehlungen": [
+                    "Sit.: At the tourist information office",
+                    "Sit.: In a department store"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen verschiedener Einkaufsmöglichkeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Versand, Second-hand-shops, online-shopping, Auktionen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zu Preis-Leistungs-Verhältnissen",
+                  "empfehlungen": [
+                    "consumer reportKleidung, Urlaub, Gastronomie"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zum persönlichen Kaufverhalten",
+                  "empfehlungen": [
+                    "Umfrage zum Konsumverhalten Jugendlicher"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zum Kaufverhalten anderer",
+                  "empfehlungen": [
+                    "fair trade, Oxfam"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Media and arts",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in englischsprachige",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Sendungen für Jugendliche",
+                  "empfehlungen": [
+                    "Videoclips, Explainities, Serien"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 9, LB 4"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Informationsmaterialien",
+                  "empfehlungen": [
+                    "News"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Jugendzeitschriften",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Werbematerialien",
+                  "empfehlungen": [
+                    "Flyer, Broschüren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Kunst englischsprachiger Länder",
+              "operatoren": [],
+              "empfehlungen": [
+                "Graffiti, Pop-Art, Aboriginal Art, Native Art"
+              ],
+              "verweise": [
+                "KU, Kl. 8, LBW 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Film und Fernsehen",
+                  "empfehlungen": [
+                    "Filmgenres",
+                    "Sit.: At the ticket office"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Computer und Internet",
+                  "empfehlungen": [
+                    "Risiken und Gefahren in digitalen Umgebungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Kunst und Musik",
+                  "empfehlungen": [
+                    "darstellende/bildende Kunst"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel auf",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "ausgewählte Filme und Sendungen",
+                  "empfehlungen": [
+                    "Filmvorstellung",
+                    "Lieblingsserie"
+                  ],
+                  "verweise": [
+                    "DE, Kl. 9, LBW 2",
+                    "ETH, Kl. 9, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Computerspiele",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "INF, Kl. 7, LBW 1"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen verschiedener",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Sendungen",
+                  "empfehlungen": [
+                    "Jugendschutz"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                },
+                {
+                  "text": "Computerspiele",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zu eigener künstlerischer Betätigung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zum Einfluss von Medien auf den Menschen",
+                  "empfehlungen": [
+                    "Fake news",
+                    "Differenzierte Förderung: Umfrage über Nutzung traditioneller und digitaler Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel auf das Hinterlassen und Übermitteln von Nachrichten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sit.: On the phone"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "The world of English",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "geographische Strukturen der englischsprachigen Welt",
+                  "empfehlungen": [
+                    "Britische Inseln, USA, Australien, Kanada"
+                  ],
+                  "verweise": [
+                    "GEO, Kl. 7, LB 4",
+                    "GEO, Kl. 8, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "regionale und soziale Varietäten der englischen Sprache",
+                  "empfehlungen": [
+                    "Scottish English, Australian E., American E., Dialekte, Soziolekte, Jugendsprache",
+                    "Differenzierte Förderung: stilistische Varietäten der englischen Sprache und deren Gebrauch"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen und Beherrschen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "ausgewählter Amerikanismen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "ausgewählter Unterschiede zwischen BE und AE",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen des Einflusses des Amerikanischen im eigenen Alltag",
+              "operatoren": [],
+              "empfehlungen": [
+                "Songs, Werbung, Hinweisschilder"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in sprachbezogene nationale Traditionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bedeutung von Literatur im Alltag,"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Hobbies and leisure",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in persönlichkeitsbildende Aspekte unterschiedlicher Formen der Freizeitgestaltung",
+              "operatoren": [],
+              "empfehlungen": [
+                "aktives und passives Freizeitverhalten, sinnvolle und weniger sinnvolle Aktivitäten, Werte, Normen, Gewohnheiten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zur",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Freizeitgestaltung",
+                  "empfehlungen": [
+                    "Theater-, Kino-, Konzertbesuch, Vereine, Fanclub, Musizieren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Nutzung von Medien",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Trendsportarten",
+                  "empfehlungen": [
+                    "fun sport, extreme sport"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel beim Einholen, Austauschen und Weitergeben von Informationen zu",
+              "operatoren": [],
+              "empfehlungen": [
+                "touristisches Informationsmaterial, Telefongespräche, E-Mail, Internet, Reisebüro, Touristeninformation"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Freizeitangeboten",
+                  "empfehlungen": [
+                    "Sit.: At the tourist information office"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Reisen und Verkehr",
+                  "empfehlungen": [
+                    "Sit.: Asking the way",
+                    "Sit.: At a hotel/youth hostel",
+                    "Sit.: At the ticket office",
+                    "Sit.: In a souvenir shop",
+                    "Sit.: At the airport/station"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der Freizeitgestaltung Jugendlicher in Deutschland und ausgewählten Ländern",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Sich positionieren zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "gefährlichen Hobbys",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "sinnvoller Freizeitgestaltung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bewusstsein für individuelle Stärken und Schwächen"
+                  ]
+                },
+                {
+                  "text": "Finanzierungsmöglichkeiten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umweltverträglichkeit",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Gestalten einer Präsentation zu Nutzung und Erweiterung bestehender Freizeitangebote",
+              "operatoren": [],
+              "empfehlungen": [
+                "Differenzierte Förderung: Konzeptionsvorschlag"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Past, present and future",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in grundlegende historische Aspekte englischsprachiger Länder",
+              "operatoren": [],
+              "empfehlungen": [
+                "British Parliament, Native and Black Americans, Besiedlung Australiens, Inuit, Nordirlandkonflikt"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung historischer Ereignisse und/oder Personen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur exemplarischen Darstellung historischer Ereignisse und/ oder Personen der eigenen Region/des eigenen Landes",
+              "operatoren": [],
+              "empfehlungen": [
+                "a local hero"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu ausgewählten Aspekten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zu Möglichkeiten zukünftiger Entwicklungen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel auf die Darstellung eigener Zukunftsvorstellungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Differenzierte Förderung: Chancen und Gefahren zukünftiger Entwicklungen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Medien entdecken",
+          "lernziele": [
+            {
+              "text": "Anwenden von Sprachwissen auf den Umgang mit Medien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Computerspiele kritisch bewerten, social media, Newsletter, Webquests, Web-Units, Diskussionsforen",
+                "Präsentationen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Literatur erleben",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in englischsprachige Literatur",
+              "operatoren": [],
+              "empfehlungen": [
+                "Fotoroman, Comic, Hörspiel, szenisches Gestalten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Die Welt erkunden",
+          "lernziele": [
+            {
+              "text": "Gestalten eines Sach-Fach-Moduls in Verbindung mit anderen Fächern",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Sprache betrachten",
+          "lernziele": [
+            {
+              "text": "Anwenden von Sprachwissen auf sprachvergleichende Betrachtungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sprachen im Vergleich (2. Fremdsprache, Herkunftssprachen)",
+                "Varietäten",
+                "Sprache in der Musik"
+              ],
+              "verweise": [
+                "DE, Kl. 9, LB 2"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Menschen begegnen",
+          "lernziele": [
+            {
+              "text": "Gestalten von bi- und multilateralem Austausch",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schulpartnerschaften, Schülerbegegnungen, Projekte, Schülerfirmen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "7/8",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln kultureller Kompetenzen",
+          "beschreibung": [
+            "Soziokulturelles Wissen",
+            "verfügen über Orientierungswissen bezüglich der Alltagskultur, der sprachlichen und gesellschaftlichen Konventionen in englischsprachigen Ländern,",
+            "kennen Stereotype und Klischees und setzen sich mit ihnen kritisch auseinander.",
+            "verfügen zunehmend über kulturelle Sensibilität, interkulturelle Gesprächsfähigkeit und Offenheit gegenüber anderen Kulturen,",
+            "sind sich eigener und fremder Verhaltensweisen, Lebensformen und Wertvorstellungen durch den Erwerb interkulturellen Orientierungswissens zunehmend bewusst,",
+            "können sich in wichtigen Situationen kulturspezifisch angemessen verhalten,",
+            "sind fähig, altersgemäß und angemessen im Rahmen der Themen der Lernbereiche zu kommunizieren,",
+            "sind fähig zu internationaler Kommunikation und Kooperation in Alltagssituationen.",
+            "Die Schüler",
+            "Interkulturelles Bewusstsein und interkulturelle Handlungsfähigkeit",
+            "Die Schüler"
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von Kompetenzen zum Erwerb und Gebrauch einer Fremdsprache",
+          "beschreibung": [
+            "Methodenkompetenz",
+            "entwickeln durch Sprachanwendung in Realsituationen und bei persönlichen Kontakten ein Bewusstsein für den hohen kommunikativen Wert des Englischen,",
+            "sind fähig zur Selbsteinschätzung hinsichtlich ihrer sprachlichen Fähigkeiten und ihres individuellen Fortschritts,",
+            "nehmen die Bedeutung persönlich erfolgreicher Lernbedingungen und Lernweisen wahr und nutzen sie zur Entwicklung und Optimierung eigener Lerntechniken und Lernerstrategien,",
+            "nutzen traditionelle und digitale Medien zum Erschließen von Wortschatz und grammatischen Sachverhalten,",
+            "können zum Wortschatzerwerb und zur Wortschatzerweiterung besondere Lern- und Arbeitstechniken (z. B. Umschreibungstechnik, Wortableitungen, Wortfelder, Wortfamilien, mind maps, Synonym, Antonym) anwenden,",
+            "können wesentliche Gedanken von gehörten oder gelesenen Texten durch Notieren von Stichwörtern festhalten (note-taking),",
+            "können Stichpunkte für die inhaltliche Vorbereitung eigener fremdsprachlicher Gestaltungsvorhaben sammeln, gliedern, sichten und ordnen (note-making),",
+            "beherrschen Texterschließungsstrategien (z. B. key words, outlines, high-lighting).",
+            "multimediale Lernmittel und Lernhilfen selbstständig nutzen,",
+            "elektronische Kommunikationsmittel effektiv nutzen,",
+            "verschiedene Visualisierungstechniken anwenden,",
+            "im Internet recherchieren und die gewonnenen Informationen mit Hilfestellungen kritisch auswerten,",
+            "Sachverhalte und Arbeitsergebnisse mit traditionellen und digitalen Präsentationsmedien dokumentieren und präsentieren.",
+            "Die Schüler",
+            "Medienkompetenz",
+            "Die Schüler können"
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": null,
+          "titel": "Me and others",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in unterschiedliche Lebensentwürfe aus dem englischen Sprachraum",
+              "operatoren": [],
+              "empfehlungen": [
+                "Single, WG, gleichgeschlechtliche Partnerschaften, religiöse Lebensentwürfe",
+                "einfache literarische Texte (short stories, poems)"
+              ],
+              "verweise": [
+                "RE/e, Kl. 7, LB 4"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen sprachlicher Mittel zur Darstellung von Vorstellungen die Partnerwahl betreffend",
+              "operatoren": [],
+              "empfehlungen": [
+                "Personenbeschreibung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen sprachlicher Mittel zur Darstellung der eigenen Lebensplanung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu Lebenskonzepten anderer",
+              "operatoren": [],
+              "empfehlungen": [
+                "Anführen von Gründen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung: Toleranz",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Lebensweise gleichaltriger Jugendlicher in anderen Ländern",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zum Einholen von Informationen über Jugendliche anderer Länder",
+              "operatoren": [],
+              "empfehlungen": [
+                "online gaming, social networks"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Interessen, Neigungen, Vorlieben",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gewohnheiten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Probleme, Konflikte",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zum Aufbau und zur Pflege von zwischenmenschlichen Beziehungen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen sprachlicher Mittel zu Konfliktsituationen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Mobbing, Geschlechterrollen, Interessengruppen in der Klasse"
+              ],
+              "verweise": [
+                "ETH, Kl. 7, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "My world",
+          "lernziele": [
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zur umfassenden Darstellung von",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lebensbedingungen",
+                  "empfehlungen": [
+                    "Wohnung, Nachbarn, Wohnort, Region, Deutschland/Herkunftsland, öffentliche Einrichtungen"
+                  ],
+                  "verweise": [
+                    "2. FS, Kl. 6/7, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lebensweisen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lebensumständen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zur Orientierung in einer fremden Umgebung",
+                  "empfehlungen": [
+                    "Wegbeschreibung, Sehenswürdigkeiten, touristisches Informationsmaterial",
+                    "Projekte (Stadtführung, Erstellen von Reiseführern)"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zum Erfassen von Funktionsbeschreibungen und Instruktionen",
+                  "empfehlungen": [
+                    "Bedienen von technischen Geräten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen regionaler Gegebenheiten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Angeboten und Perspektiven für Jugendliche in ihrer unmittelbaren Umgebung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vor- und Nachteile des Lebens auf dem Land/in der Stadt",
+                "Auseinander setzen mit Problemen und Entwicklungen",
+                "Jugendclubs, Freizeitangebote, Jobs"
+              ],
+              "verweise": [
+                "WTH, Kl. 9, LBW 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in Aspekte des Zusammenlebens von Menschen unterschiedlicher Nationalitäten",
+              "operatoren": [],
+              "empfehlungen": [
+                "aktuelle Klassensituation berücksichtigen",
+                "in Zusammenarbeit mit ETH und RE/e/k"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Life on earth",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Umweltsituation in englischsprachigen Ländern",
+              "operatoren": [],
+              "empfehlungen": [
+                "aktuelle Aspekte"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Umwelt",
+                  "empfehlungen": [
+                    "Wetterphänomene"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umweltproblemen",
+                  "empfehlungen": [
+                    "Klimawandel"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umweltschutz",
+                  "empfehlungen": [
+                    "national parks, rules for walkers, save water, recycling, adopt a highway"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "auf das persönliche Umfeld und die Region",
+                  "empfehlungen": [
+                    "Umweltsituation im Wohnort",
+                    "Kommentieren einfacher graphischer Darstellungen",
+                    "persönliche Aktivitäten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zur Darstellung von Umweltproblemen und deren Auswirkungen",
+                  "empfehlungen": [
+                    "Projekt: Recycling",
+                    "Präsentation, Website"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "eigenem Umweltverhalten",
+                  "empfehlungen": [
+                    "Sit.: At the bus stop, At the airport"
+                  ],
+                  "verweise": [
+                    "BIO, Kl. 9, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "dem Umweltverhalten anderer",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "nationalen und internationalen Lösungsansätzen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Education and work",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die unterschiedlichen Schulsysteme englischsprachiger und/oder anderer Länder",
+              "operatoren": [],
+              "empfehlungen": [
+                "auch spezielle landestypische Besonderheiten, homeschooling (USA)",
+                "Partnerschaften in Europa mit Englisch als Lingua franca"
+              ],
+              "verweise": [
+                "2. FS, Kl. 8/9, LB 4"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung von Schulsystemen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Auswerten von graphischen Darstellungen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur Darstellung des sächsischen Schulsystems",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gestaltung eines Faltblattes/einer Präsentation",
+                "eigene graphische Darstellungen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu Vor- und Nachteilen der einzelnen Schulsysteme",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vergleichen und Begründen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "rechtliche Rahmenbedingungen und Arbeitsmöglichkeiten Jugendlicher im englischsprachigen Raum",
+                  "empfehlungen": [
+                    "typische Jobs (paper round, supermarket (USA))"
+                  ],
+                  "verweise": [
+                    "ETH, Kl. 8, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Motivationen dieser Jugendlichen",
+                  "empfehlungen": [
+                    "auch wirtschaftliche Zwänge Afrika, asiatischer Raum"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung eigener",
+              "operatoren": [],
+              "empfehlungen": [
+                "berufliche Bildung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Motivationen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bewusstsein für individuelle Stärken und Schwächen"
+                  ]
+                },
+                {
+                  "text": "Möglichkeiten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Fähigkeiten",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "WTH, Kl. 8, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Arbeitserfahrungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Arbeit von Jugendlichen im Schulalter",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Healthy life",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in verschiedene Ernährungsweisen und Esskulturen",
+              "operatoren": [],
+              "empfehlungen": [
+                "historische Aspekte und Ernährungstrends"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Nahrungsmittelzusammensetzung",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "BIO, Kl. 7, LB 1",
+                    "WTH, Kl. 8, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ernährung/Diäten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen sprachlicher Mittel zu persönlichen sportlichen Aktivitäten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur Darstellung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "des Essverhaltens",
+                  "empfehlungen": [
+                    "persönliches Essverhalten, Essstörungen",
+                    "(Fast-Food-)Angebote im Umfeld",
+                    "Sit.: In a restaurant",
+                    "Differenzierung: Vergleiche mit anderen Ländern"
+                  ],
+                  "verweise": [
+                    "2. FS, Kl. 8/9, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "von Vorlieben und Abneigungen bei der Freizeitgestaltung hinsichtlich einer gesunden Lebensweise",
+                  "empfehlungen": [
+                    "Diskussion"
+                  ],
+                  "verweise": [
+                    "WTH, Kl. 8, LBW 3",
+                    "SPO, Kl. 8-10, LB Gymnastik/Aerobic/Tanz"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Sich positionieren",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zum unterschiedlichen Essverhalten von Jugendlichen",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "BIO, Kl. 7, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "zur kulinarischen Vielfalt im eigenen Umfeld",
+                  "empfehlungen": [
+                    "Ethno-Food",
+                    "Diskussion"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zum Zusammenhang von sportlicher Betätigung und gesunder Lebensweise",
+                  "empfehlungen": [
+                    "Gesundheitsbewusstsein"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur Bewältigung einer Notfallsituation",
+              "operatoren": [],
+              "empfehlungen": [
+                "Notruf",
+                "Beschreiben der Notfallsituation",
+                "Sit.: Emergency",
+                "Sit.: At the doctor’s/hospital"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu gesundheitsbeeinträchtigenden Faktoren",
+              "operatoren": [],
+              "empfehlungen": [
+                "legale und illegale Drogen",
+                "Suchtverhalten"
+              ],
+              "verweise": [
+                "BIO, Kl. 7, LB 1",
+                "BIO, Kl. 8, LB 1"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Me as a consumer",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Konsumverhalten Jugendlicher",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zu Dienstleistungsgesprächen",
+                  "empfehlungen": [
+                    "internationale Währungen",
+                    "touristisches Informationsmaterial mit Preisangeboten, Eintritte, Stadtrundfahrten, Fahrgeld",
+                    "Sit.: At the post office/bank"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zur Finanzierung von Freizeitangeboten",
+                  "empfehlungen": [
+                    "Preisvergleiche"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Sozialkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "auf das persönliche Umfeld",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zum Führen von Dienstleistungsgesprächen",
+                  "empfehlungen": [
+                    "Sit.: In a restaurant",
+                    "Sit.: At the tourist information office",
+                    "Sit.: In a supermarket/department store"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen verschiedener Einkaufsmöglichkeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einkaufszentren, Versand, Second-hand-shops, Online-Kauf, Auktionen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zum Preis-Leistungs-Verhältnis",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zum persönlichen Kaufverhalten",
+                  "empfehlungen": [
+                    "Umfrage zum Kaufverhalten Jugendlicher"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zum Kaufverhalten anderer",
+                  "empfehlungen": [
+                    "Oxfam, fair trade"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Media and arts",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in englischsprachige",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Sendungen für Jugendliche",
+                  "empfehlungen": [
+                    "Videoclips, Explainities, Serien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Informationsmaterialien",
+                  "empfehlungen": [
+                    "News"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Jugendzeitschriften",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Werbematerialien",
+                  "empfehlungen": [
+                    "Flyer, Broschüren, Programme für Theater, Kino",
+                    "Veranstaltungspläne"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Kunst englischsprachiger Länder",
+              "operatoren": [],
+              "empfehlungen": [
+                "Graffiti, Pop-Art, Native Art, Art of the First Nations"
+              ],
+              "verweise": [
+                "KU, Kl. 8, LBW 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zu Film und Fernsehen",
+                  "empfehlungen": [
+                    "Filmgenres"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zu Computer und Internet",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "INF, Kl. 7, LBW 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Kunst und Musik",
+                  "empfehlungen": [
+                    "Differenzierung: bildende/darstellende Kunst"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "auf ausgewählte Filme und Sendungen",
+                  "empfehlungen": [
+                    "Filmvorstellung, Lieblingsserie",
+                    "Sit.: At the ticket office/cinema"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "auf Computerspiele",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen verschiedener",
+              "operatoren": [],
+              "empfehlungen": [
+                "Jugendschutz"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Fernsehsendungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Computerspiele",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Sich positionieren",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zu eigener künstlerischer Betätigung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zum Einfluss von Medien auf den Menschen",
+                  "empfehlungen": [
+                    "Fake News",
+                    "Umfrage über Nutzung traditioneller und digitaler Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel auf das Hinterlassen von Nachrichten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sit.: On the phone"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "The world of English",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "geographische Strukturen englischsprachiger Länder",
+                  "empfehlungen": [
+                    "Großbritannien, USA, Australien, Kanada"
+                  ],
+                  "verweise": [
+                    "GEO, Kl. 7, LB 4",
+                    "GEO, Kl. 8, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "regionale und soziale Varietäten der englischen Sprache",
+                  "empfehlungen": [
+                    "Scottish English, American E., Indian E., Dialekte, Soziolekte, Jugendsprache"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen und Beherrschen stilistischer Varietäten der englischen Sprache",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einsatz authentischer Materialien"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zum Gebrauch stilistischer Varietäten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "ausgewählter Amerikanismen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "ausgewählter Unterschiede zwischen BE und AE",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der Rolle des Amerikanischen im eigenen Alltag",
+              "operatoren": [],
+              "empfehlungen": [
+                "Songs, Werbung, Hinweisschilder"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in sprachbezogene nationale Traditionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bedeutung von Literatur im Alltag, Werteorientierung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Hobbies and leisure",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in persönlichkeitsbildende Aspekte unterschiedlicher Formen der Freizeitgestaltung",
+              "operatoren": [],
+              "empfehlungen": [
+                "aktives und passives Freizeitverhalten, Werte, Normen, Gewohnheiten"
+              ],
+              "verweise": [
+                "WTH, Kl. 9, LBW 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Freizeitgestaltung",
+                  "empfehlungen": [
+                    "Theater-, Kino-, Konzertbesuch, Vereine, Fanclub, Musizieren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Nutzung von Medien",
+                  "empfehlungen": [
+                    "Bücher, Video, Musik, Computer, Video- und Computerspiele"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Trendsportarten",
+                  "empfehlungen": [
+                    "fun sport/extreme sport"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel beim Einholen, Austauschen und Weitergeben von Informationen zu",
+              "operatoren": [],
+              "empfehlungen": [
+                "touristisches Informationsmaterial, Telefongespräche, E-Mail, Internet, Reisebüro, Touristeninformation"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Freizeitangeboten",
+                  "empfehlungen": [
+                    "Sit.: At the tourist information office"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Reisen und Verkehr",
+                  "empfehlungen": [
+                    "Sit.: Asking the waySit.: At a hotel/youth hostel Sit.: At the ticket office Sit.: In a souvenir shop Sit.: At the airport/station"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der Freizeitgestaltung Jugendlicher in Deutschland und ausgewählten Ländern",
+              "operatoren": [],
+              "empfehlungen": [
+                "Umfrage"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "gefährlichen Hobbys",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "sinnvoller Freizeitgestaltung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bewusstsein für individuelle Stärken und Schwächen"
+                  ]
+                },
+                {
+                  "text": "Finanzierungsmöglichkeiten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umweltverträglichkeit",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Past, present and future",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in ausgewählte historische Aspekte englischsprachiger Länder",
+              "operatoren": [],
+              "empfehlungen": [
+                "British Parliament, Native and Black Americans, Inuit, Nordirlandkonflikt"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung historischer Ereignisse und/oder Personen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur exemplarischen Darstellung historischer Ereignisse und/ oder Personen der eigenen Region/des eigenen Landes",
+              "operatoren": [],
+              "empfehlungen": [
+                "a local hero"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu ausgewählten Aspekten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Medien entdecken",
+          "lernziele": [
+            {
+              "text": "Anwenden von Sprachwissen auf den Umgang mit Medien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Computerspiele kritisch bewerten",
+                "social media, Newsletter, Webquests, Web-Units",
+                "E-learning",
+                "Diskussionsforen",
+                "Präsentationen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Literatur erleben",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in englischsprachige Literatur",
+              "operatoren": [],
+              "empfehlungen": [
+                "Fotoroman, Comic, Ganzschrift, Hörspiel",
+                "szenisches Gestalten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Die Welt erkunden",
+          "lernziele": [
+            {
+              "text": "Gestalten eines Sach-Fach-Moduls in Verbindung mit anderen Fächern oder Wahlbereichen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Sprache betrachten",
+          "lernziele": [
+            {
+              "text": "Anwenden von Sprachwissen auf sprachvergleichende Betrachtungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sprachen im Vergleich (2. Fremdsprache, Herkunftssprachen)",
+                "Varietäten",
+                "Sprache in der Musik"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Menschen begegnen",
+          "lernziele": [
+            {
+              "text": "Gestalten von bi- und multilateralem Austausch",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schulpartnerschaften, Schülerbegegnungen, Projekte, Schülerfirmen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "9/10",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln kultureller Kompetenzen",
+          "beschreibung": [
+            "Soziokulturelles Wissen",
+            "verfügen über Erkenntnisse und Einsichten bezüglich landeskundlicher, politischer und sozialer Sachverhalte, Fragen und Probleme englischsprachiger Länder,",
+            "wissen, dass es kulturelle Gemeinsamkeiten und Unterschiede zwischen Deutschland und anderen Ländern gibt, dass jedoch auch innerhalb jedes dieser Länder kulturelle Vielfalt herrscht und dass durch näheres Kennen lernen des jeweiligen Landes bzw. der anderen Kultur stereotype Auffassungen differenzierten Sichtweisen weichen und die eigene Kultur bewusster wahrgenommen wird.",
+            "haben eine kulturelle Sensibilität entwickelt, die es ihnen erlaubt, die eigene kulturelle Sichtweise und das eigene kulturelle Wertesystem nicht als das allein gültige anzusehen,",
+            "können mit anderen Kulturen so verkehren, dass interkulturelle Missverständnisse oder Konfliktsituationen durch gegenseitiges Verständnis einvernehmlich geklärt werden können.",
+            "Die Schüler",
+            "Interkulturelles Bewusstsein und interkulturelle Handlungsfähigkeit",
+            "Die Schüler"
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von Kompetenzen zum Erwerb und Gebrauch einer Fremdsprache",
+          "beschreibung": [
+            "Methodenkompetenz",
+            "haben in erkennbarem Maße die Fähigkeit entwickelt, persönlich erfolgreiche Lernbedingungen und Lernweisen wahrzunehmen,",
+            "sind fähig zur Selbsteinschätzung hinsichtlich der sprachlichen Fähigkeiten und des individuellen Fortschritts,",
+            "nutzen diese zur Entwicklung und Optimierung eigener Lerntechniken und Lernerstrategien,",
+            "können die Struktur und den Kontext unbekannter Wörter zur Erschließung ihrer Bedeutung und ihrer Wortart heranziehen,",
+            "können traditionelle und digitale Nachschlagewerke selbstständig benutzen,",
+            "verfügen über Techniken des Wortschatzerwerbs und der Wortschatzerweiterung,",
+            "können Texten inhaltliche Zusammenhänge entnehmen und graphisch darstellen sowie Tabellen, Diagramme und schematische Übersichten zusammenhängend versprachlichen,",
+            "beherrschen Techniken zur Texterschließung, -bearbeitung und -erstellung.",
+            "multimediale Lernmittel zur Übung und Festigung von Aussprache, Wortschatz, Strukturen und Formen sowie zur Schulung des Hör- und Leseverstehens ohne Anleitung verwenden,",
+            "verfügen über Techniken der Nutzung englischsprachiger Quellen in gedruckter und elektronischer Form zur Informationsgewinnung,",
+            "können Informationen, Sachverhalte und Arbeitsergebnisse unter Einbeziehung moderner Medien aufbereiten, kritisch bewerten, darstellen, präsentieren und weitergeben.",
+            "Die Schüler",
+            "Medienkompetenz",
+            "Die Schüler können"
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": null,
+          "titel": "Me and others",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in typische Konfliktsituationen Jugendlicher",
+              "operatoren": [],
+              "empfehlungen": [
+                "interessendifferenzierendes Arbeiten: Geschlechterrollen, Generationskonflikt, Schulverweigerung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zur Stellungnahme in Konflikten und zu deren Bewältigung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rechte und Pflichten",
+                "Theaterstück als fächerverbindendes Projekt"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu eigenen Problemsituationen und Konflikten anderer",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rollenspiele"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Jugendkulturen unterschiedlicher Orte und Zeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "fachübergreifende Projekte"
+              ],
+              "verweise": [
+                "2. FS, Kl. 10, LB 1",
+                "2. FS, Kl. 10, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zum Darstellen unterschiedlicher aktueller internationaler Jugendkulturen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu unterschiedlichen Jugendkulturen",
+              "operatoren": [],
+              "empfehlungen": [
+                "historische Entwicklungen und aktuelle Trends"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Gestalten einer multimedialen Präsentation zu unterschiedlichen Jugendkulturen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "INF, Kl. 10, LB 2",
+                "GK, Kl. 9, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Lebensziele Jugendlicher anderer Länder",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "RE/e, Kl. 10, LB 3",
+                "2. FS, Kl. 10, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zum umfassenden Darstellen der eigenen Lebensplanung",
+              "operatoren": [],
+              "empfehlungen": [
+                "auch literarische Texte"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Familie/Partnerschaft",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "persönliche und berufliche Ziele",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Bedeutung zwischenmenschlicher Beziehungen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität",
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Bedeutung ehrenamtlicher und karitativer Tätigkeiten in englischsprachigen Ländern",
+              "operatoren": [],
+              "empfehlungen": [
+                "volunteering, charity shops, donations"
+              ],
+              "verweise": [
+                "ETH, Kl. 8, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zum Darstellen eigener Möglichkeiten ehrenamtlicher bzw. karitativer Tätigkeit",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Gestalten eines karitativen Projekts",
+              "operatoren": [],
+              "empfehlungen": [
+                "fächerverbindend",
+                "Welthungerhilfe, Patenschaften"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "My world",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu Werten, Rechten und Pflichten als aktiv gestaltendes Mitglied der Gesellschaft",
+              "operatoren": [],
+              "empfehlungen": [
+                "Problemdiskussion, Rollenspiel, Debatte",
+                "(multi-)mediale Präsentation"
+              ],
+              "verweise": [
+                "ETH, Kl. 10, LB 1",
+                "RE/e, Kl. 10, LB 3",
+                "INF, Kl. 9, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung: freiheitlich-demokratische Grundordnung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Life on earth",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "ausgewählte Naturkatastrophen",
+                  "empfehlungen": [
+                    "aktuelle Ereignisse"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "die Arbeit von Umweltorganisationen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Ursachen/Prävention von Naturkatastrophen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zielen, Aufgaben und Formen der Arbeit von Umweltorganisationen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "neuen Technologien",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "WTH, Kl. 8, LB 4",
+                    "WTH, Kl. 9, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "deren Einfluss auf das Leben",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur Darstellung von Zukunftsvisionen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Gestalten einer Problemdiskussion",
+              "operatoren": [],
+              "empfehlungen": [
+                "zu ausgewählten Aspekten des Lernbereiches",
+                "Zukunftswerkstatt"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Education and work",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "internationale Möglichkeiten der Ausbildung für Jugendliche",
+                  "empfehlungen": [
+                    "Europa",
+                    "Sit.: Staying with a family"
+                  ],
+                  "verweise": [
+                    "2. FS, Kl. 10, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "internationale Erwartungen und Gepflogenheiten in Bewerbungsverfahren",
+                  "empfehlungen": [
+                    "auch Praktika, Austauschprogramme"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zum Einholen von Angeboten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Anzeigen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur Darstellung der eigenen Person in Bewerbungssituationen",
+              "operatoren": [],
+              "empfehlungen": [
+                "insbesondere Darstellung eigener Fähigkeiten und Arbeitserfahrung",
+                "Betriebspraktika"
+              ],
+              "verweise": [
+                "WTH, Kl. 8, LB 1",
+                "WTH, Kl. 9, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bewusstsein für individuelle Stärken und Schwächen"
+              ]
+            },
+            {
+              "text": "Gestalten von Bewerbungsunterlagen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Portfolio, Berufswahlpass"
+              ],
+              "verweise": [
+                "DE, Kl. 9, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in Probleme des Arbeitsmarktes englischsprachiger und/oder europäischer Länder",
+              "operatoren": [],
+              "empfehlungen": [
+                "Arbeitslosigkeit, Rolle von Frauen und Männern, Erfordernisse wie Mobilität und deren Auswirkungen, Arbeitsrecht"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur Darstellung eigener beruflicher Zukunftsvorstellungen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu einer sich verändernden Arbeitswelt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Mobilität, life-long learning, Digitalisierung der Arbeitswelt"
+              ],
+              "verweise": [
+                "WTH, Kl. 8, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Healthy life",
+          "lernziele": [
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zu",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Drogen und Abhängigkeit",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "ETH, Kl. 7, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Prävention",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "WTH, Kl. 8, LBW 1",
+                    "WTH, Kl. 8, LBW 1",
+                    "WTH, Kl. 8, LBW 1",
+                    "BIO, Kl. 7, LB 1",
+                    "BIO, Kl. 8, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Folgen des Drogenmissbrauchs",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umgang mit Krankheit",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zum Vergleich mit der Situation in anderen Ländern",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu alternativen Lebenskonzepten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Selbstfindung",
+                "Problemdiskussion"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung: Toleranz",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Me as a consumer",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in den Umgang mit Finanzen und deren Einfluss auf das Leben Jugendlicher",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "WTH, Kl. 9, LB 3"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zum Umgang mit Finanzen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Auswahl von Kriterien zur eigenen Entscheidungsfindung und der Einfluss äußerer Faktoren (Familie, Freunde, Werbung)"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur Darstellung der persönlichen Präferenzen beim Umgang mit Finanzen",
+              "operatoren": [],
+              "empfehlungen": [
+                "finanzielle Abhängigkeiten",
+                "Rechte und Pflichten als Kunde",
+                "Sit.: At a bank"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu möglichen Ursachen finanzieller Probleme",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Media and arts",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Werbestrategien",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "WTH, Kl. 8, LB 3"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zum Analysieren von audiovisuellem und visuellem Werbematerial",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel zur Darstellung des Einflusses von Medien auf persönliche Lebenskonzepte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Diskussion, Debatte"
+              ],
+              "verweise": [
+                "DE, Kl. 9, LB 4"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu persönlichen Konsequenzen o. g. Einflüsse",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Gestalten von Werbematerial",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "KU, Kl. 10, LB 4"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "The world of English",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Einflüsse anderer Sprachen auf das Englische",
+              "operatoren": [],
+              "empfehlungen": [
+                "historische Entwicklung, invasions, Norman Conquest",
+                "Differenzierung: Vergleiche mit anderen Sprachen",
+                "Fremdwortschatz in der englischen Sprache insbesondere deutsche Einflüsse"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Entwicklung des Englischen als Weltsprache",
+              "operatoren": [],
+              "empfehlungen": [
+                "Commonwealth, European Community"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Einflüsse des Englischen auf andere Sprachen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Anglizismen im Deutschen, Russischen oder anderen Sprachen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zur heutigen Bedeutung des Englischen",
+              "operatoren": [],
+              "empfehlungen": [
+                "kritische Betrachtung",
+                "internationale Verständlichkeit vs. nationale Identität; Generations- und soziale Differenzen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in sprachbezogene nationale Traditionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "debating societies, Speaker's Corner, parliamentary debate"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Hobbies and leisure",
+          "lernziele": [
+            {
+              "text": "Gestalten eines Konzeptionsvorschlages zur Nutzung und Erweiterung bestehender Freizeitangebote",
+              "operatoren": [],
+              "empfehlungen": [
+                "klassenübergreifende Umfragen",
+                "Erfassen von Freizeitangeboten in der Region",
+                "alternative Möglichkeiten, Interessendifferenzierung",
+                "Gestaltung einer Broschüre, eines Posters, einer multimedialen Präsentation",
+                "Homepage der Schule",
+                "Präsentation außerhalb der Schule"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Past, present and future",
+          "lernziele": [
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung möglicher künftiger Entwicklungen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden sprachlicher Mittel in Bezug auf die eigenen Zukunftsvorstellungen im Zusammenhang mit gesamtgesellschaftlichen Entwicklungen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Chancen und Gefahren zukünftiger Entwicklungen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Medien entdecken",
+          "lernziele": [
+            {
+              "text": "Gestalten von Unterrichtsmaterialien",
+              "operatoren": [],
+              "empfehlungen": [
+                "E-learning",
+                "Webquests, Web-Units",
+                "Übungsmaterial für Schüler anderer Klassen",
+                "Präsentationen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Literatur erleben",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in englischsprachige Literatur",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ganzschrift",
+                "szenisches Gestalten",
+                "Literaturverfilmungen",
+                "Hörspiel"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Die Welt erkunden",
+          "lernziele": [
+            {
+              "text": "Gestalten eines Sach-Fach-Moduls in Verbindung mit anderen Fächern",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Sprache betrachten",
+          "lernziele": [
+            {
+              "text": "Kennen und Beherrschen sprachlicher Mittel in besonderen Verwendungssituationen",
+              "operatoren": [],
+              "empfehlungen": [
+                "English for special purposes (business English)"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich: Menschen begegnen",
+          "lernziele": [
+            {
+              "text": "Gestalten von bi- und multilateralem Austausch",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schulpartnerschaften, Schülerbegegnungen, Projekte, Schülerfirmen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

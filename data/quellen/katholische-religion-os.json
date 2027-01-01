@@ -1,0 +1,2758 @@
+{
+  "quelldatei": "107.html",
+  "schulart": "Oberschule",
+  "fach": "Katholische Religion",
+  "lehrplanId": "107",
+  "fassung": "2004/2019",
+  "abschnitte": [
+    {
+      "klassenstufe": "5",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler erfahren sich selbst als eigenständige Persönlichkeiten. Sie erkennen das Leben in Gemeinschaft als Herausforderung für ihr eigenes Denken und Handeln in Verantwortung für sich und andere. Sie erweitern ihre Fähigkeit, sich in andere Personen hineinzuversetzen und sie in ihren Gefühlen und Bedürfnissen zu verstehen. Sie erfahren christliche Rituale und Feste als Eckpunkte religiösen Lebens."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler beschäftigen sich mit biblischen Gottesvorstellungen und erweitern ihre religiöse Sprachfähigkeit hinsichtlich der Verwendung und Deutung von Symbolen und Metaphern."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Sie vertiefen ihr Wissen über das Judentum als eine lebendige Religion und kenne religiöse Feste, insbesondere den Sabbat, als Vergegenwärtigung des Handelns Gottes an seinem Volk."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler erweitern ihre Fähigkeit, sich in der Bibel zu orientieren. Sie vertiefen ihre Kenntnisse über deren Entstehung und Weitergabe. Sie erfahren konfessionelle Gemeinsamkeiten und Unterschiede."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Das eigene Leben und unsere Welt",
+          "lernziele": [
+            {
+              "text": "Kennen der Einmaligkeit der eigenen Person",
+              "operatoren": [],
+              "empfehlungen": [
+                "Fähigkeiten, Talente, Stärken und Schwächen",
+                "Erfahrungen, Erlebnisse und Bedürfnisse",
+                "Träume und Sehnsüchte",
+                "Phantasiereisen, Stilleübungen, Placemat"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bewusstsein für individuelle Stärken und Schwächen"
+              ]
+            },
+            {
+              "text": "Anwenden der Kenntnisse und Erfahrungen der Einmaligkeit der eigenen Person auf das Leben in der Gemeinschaft",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wo bin ich zu Hause?",
+                "Wer gehört zu meiner Familie?",
+                "Freundeskreis, Anderssein von Mitschülern",
+                "Schüler mit Migrationshintergrund",
+                "gemeinsames Entwickeln von Verhaltensregeln",
+                "Rollenspiele, Entscheidungsspiele",
+                "Darstellen und Erfassen von Gefühlen durch Farben, Musik, Sprache, Film- oder Tonbeiträge"
+              ],
+              "verweise": [
+                "RE/e, Kl. 5, LB 3",
+                "DE, Kl. 5, LB 3",
+                "MU, Kl. 5, LB 1",
+                "MU, Kl. 5, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Familie",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "kirchliche Gemeinschaften",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schülersprecherwahl",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verhaltensregeln",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Übertragen ausgewählter ethischer Inhalte der Bibel auf die eigene Lebenswirklichkeit und das Zusammenleben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ex 20,1-21",
+                "Mt 7,12; Lk 6,31",
+                "Erfahrungen der Schüler mit Rechten und Pflichten in der Familie",
+                "Hausordnung der Schule",
+                "Spielszenen, Zeitungsschau, Internetrecherche, Diskussion"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Dekalog",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Goldene Regel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Die Botschaft der Bibel",
+          "lernziele": [
+            {
+              "text": "Kennen der Entstehung und des Aufbaus der Bibel",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zeitleiste, Zeitrechnung",
+                "Bibel als Bibliothek",
+                "Gottes Wort und menschliche Autorenschaft",
+                "Kanonbildung",
+                "Lernen an Stationen",
+                "Nachschlagen, Lesetechniken, Markieren",
+                "Heftgestaltung, Visualisieren"
+              ],
+              "verweise": [
+                "GS, Kl. 4, LB 3",
+                "RE/e, Kl. 5, LB 1",
+                "GE, Kl. 5, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Beurteilen der Bedeutung ausgewählter Perikopen aus dem AT und NT für das eigene Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Abraham als Stammvater der Glaubenden",
+                "Mose als zentrale Gestalt des AT",
+                "Petrus – ein Weg mit Jesus",
+                "Berufung der Jünger, Mt 4,18; Mk 1,16",
+                "Stillung des Sturms: Mt 8,23-27",
+                "Textarbeit, Szenisches Gestalten, Lernen an Stationen"
+              ],
+              "verweise": [
+                "GS, Kl. 3, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Lernkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Menschen suchen Gott",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in verschiedene Vorstellungen und Ausdrucksformen menschlicher Religiosität",
+              "operatoren": [],
+              "empfehlungen": [
+                "Naturfrömmigkeit",
+                "Götterwelt der Ägypter, Griechen, Römer, Germanen",
+                "Indianer, Rede des Häuptlings Seattle",
+                "Kultstätten, Heilige Zeiten",
+                "Profanes und Sakrales",
+                "Projektarbeit, Internetrecherche, Reiseberichte",
+                "Collage"
+              ],
+              "verweise": [
+                "TC, Kl. 5, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen von Gebeten als Form des Sprechens zu Gott",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vaterunser als gemeinsames Gebet aller Christen",
+                "Gegrüßet seist du, Maria",
+                "Rosenkranz, Litaneien, Psalmen, Lieder",
+                "Gebetshaltungen",
+                "Stilleübungen, Kreatives Schreiben, Meditation, Bildbetrachtung, Stoßgebete",
+                "innere Differenzierung:",
+                "Schüler aus christlichen Familien sprechen über eigene Erfahrungen mit dem Gebet. Schüler ohne Religionszugehörigkeit berichten von Erfahrungen mit sinnstiftenden Texten und äußern Vermutungen über die Bedeutung des Gebetes.",
+                "Wahrnehmungskompetenz",
+                "Sprachkompetenz"
+              ],
+              "verweise": [
+                "RE/e, Kl. 5, LB 2, konfessionell – kooperativ"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen der Kenntnisse von Symbolen als religiöse Sprachform auf eigene und fremde Lebenszusammenhänge",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bedeutung von Symbolen und Metaphern",
+                "Baum, Regenbogen, Wasser, Licht, Labyrinth, Kreis, Ring",
+                "Stilleübung, Phantasiereise, Lieder, Meditation"
+              ],
+              "verweise": [
+                "GS, Kl. 3, LB 2",
+                "RE/e, Kl. 5, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            },
+            {
+              "text": "Kennen ausgewählter Aspekte der Religion des Judentums",
+              "operatoren": [],
+              "empfehlungen": [
+                "Auserwählung",
+                "Tora als Buch der Weisung",
+                "Talmud",
+                "jüdisches Zeitverständnis",
+                "Initiationsriten Feste: Pessach, Shavuot, Sukkot",
+                "Jesus als Jude",
+                "Bilder, Karten, Filme, Internetrecherche"
+              ],
+              "verweise": [
+                "GS, Kl. 3, LB 1",
+                "GE, Kl. 6, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Bund Gottes mit Israel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Monotheismus und Messiaserwartung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedeutung des Sabbat",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in jüdisches Leben mit Hilfe medialer Darstellungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "jüdische Gemeinden in Deutschland und Sachsen",
+                "Verhältnis zwischen Juden und Christen",
+                "Jerusalem als Stadt der drei monotheistischen Weltreligionen",
+                "Besuch einer Synagoge, eines jüdischen Friedhofes",
+                "Gespräch mit jüdischen Mitbürgern und Mitschülern",
+                "Bilder und Nachrichten aus Israel",
+                "Internetrecherche"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Wurzeln und Auswirkungen des Antisemitismus in Deutschland",
+              "operatoren": [],
+              "empfehlungen": [
+                "Diskriminierung der Juden und Verfolgung während der nationalsozialistischen Herrschaft",
+                "Shoa, Holocaust",
+                "aktuelle Erscheinungsformen des Antisemitismus"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Christen und Kirche in Geschichte und Gegenwart",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Feier des Kirchenjahrs und die Liturgie als gestalteter Raum und gestaltete Zeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Visualisieren des Kirchenjahres",
+                "Liturgie als feierliche Ausdrucksform des Glaubens",
+                "Verbindung zwischen Kalenderjahr und Kirchenjahr",
+                "Kunstwerke, Christusdarstellungen in verschiedenen Epochen",
+                "christliche Architektur, modernes christliches Liedgut, Taizé-Gesänge",
+                "Angebote von Pfarrgemeinden"
+              ],
+              "verweise": [
+                "GS, Kl. 4, LB 4",
+                "MU, Kl. 5, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            },
+            {
+              "text": "Kennen der Bedeutung des Begriffes Kirche als",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sakralbauten, Profanbauten",
+                "Raumwahrnehmung",
+                "Ausstattung, Kirchenschiff, Kirchturm",
+                "Erkundung katholischer und evangelischer Kirchenräume mit Gemeinsamkeiten und Unterschieden",
+                "Apg 2,1-13; Apg 2,43-47",
+                "Kirche als Gebäude aus lebendigen Steinen",
+                "1 Petr 2,5",
+                "Pfingsten als „Geburtstag“ der Kirche",
+                "biblische Bilder für Kirche",
+                "Aufbau, Struktur, rechtliche Verfasstheit, Geschichtlichkeit",
+                "Gestalten einer Kirche"
+              ],
+              "verweise": [
+                "GS, Kl. 4, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Gebäude",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gemeinschaft",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Institution",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen konfessioneller Gemeinsamkeiten und Unterschiede in ihrer Bedeutung für das Zusammenleben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vaterunser",
+                "gemeinsames Glaubensbekenntnis",
+                "Taufe, Feste und Traditionen",
+                "konfessionsverschiedene Ehen, Chancen und Probleme",
+                "Christen als Minderheit in Sachsen"
+              ],
+              "verweise": [
+                "GS, Kl. 4, LB 4",
+                "RE/e, Kl. 5, LB 2, konfessionell – kooperativ"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Freundschaft hat viele Gesichter",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse über Freundschaft auf das persönliche Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vertrauen, Geheimnisse haben",
+                "wahre – falsche Freunde",
+                "Konflikte, Clique, Eigenart von Freunden",
+                "Streit, Versöhnung",
+                "David und Jonathan, 1Sam 17,55 – 18,4",
+                "Rut 1,16-17",
+                "Menschen mit unterschiedlicher Herkunft und unterschiedlichen Kulturen",
+                "Freundschaft zu Tieren",
+                "Rollenspiele, Erzählungen, Lieder, Textarbeit, Comics, Briefe, Steckbrief, Arbeit mit Fotos, Elf-Wort-Gedicht"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "mein bester Freund, meine beste Freundin",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Freundschaft Jungen – Mädchen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Miteinander Christ sein",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Leben evangelischer Christen in unserem Land",
+              "operatoren": [],
+              "empfehlungen": [
+                "Besuch einer ev. Kirche",
+                "Besuch einer ev.-freikirchlichen Gemeinde",
+                "Besuch eines ev. Gottesdienstes",
+                "Gespräch mit einem ev. Pfarrer, einer ev. Pastorin",
+                "Bedeutung der Reformation",
+                "Reformationstag, Buß- und Bettag",
+                "Umgang mit der Bibel",
+                "regionale Bräuche, regionale Geschichte",
+                "Elternbefragung, Schülerbefragung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Heilige des Mittelalters",
+          "lernziele": [
+            {
+              "text": "Kennen ausgewählter Aspekte des Lebens der Elisabeth von Thüringen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lebensumstände im 12./13. Jahrhundert",
+                "Herkunft, frühe Heirat, Mutter von drei Kindern, Leben am Fürstenhof, Verlust des Ehegatten",
+                "Franziskanische Frömmigkeit",
+                "Hinwendung zu den Armen, Freude am Geben",
+                "befreiende Besitzlosigkeit",
+                "Legende vom Rosenwunder",
+                "Verehrung als Heilige, Gedenktag 19. November",
+                "Lied: Wenn das Brot, das wir teilen als Rose blüht",
+                "Exkursion zur Wartburg",
+                "Engagement im Schulalltag, in der Gemeinde, in der Gesellschaft, in der Welt"
+              ],
+              "verweise": [
+                "GS, Kl. 1/2, LBW 6"
+              ],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "6",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler erkennen Möglichkeiten der Mitverantwortung für nachhaltiges Handeln in ihrem Umfeld und erweitern ihre Fähigkeit, mit Konflikten umzugehen. Sie vertiefen ihr Wissen über islamische Glaubens- und Lebensformen und entwickeln Toleranz gegenüber Menschen aus anderen Religionen und Kulturen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Sie erwerben Kenntnisse über die Lebensgeschichte biblischer Personen und erleben metaphorische und symbolhafte Sprache als Tor zum Verständnis der Religionen. Sie kennen neutestamentliche Wundererzählungen und stellen Parallelen zur heutigen Lebenswirklichkeit her. Sie erwerben Kenntnisse über das Leben Heiliger und erfahren die Möglichkeit der Nachfolge Jesu in Wort und Tat."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Sie erweitern ihre Kenntnisse über die Ursprünge des Christentums."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Das eigene Leben und unsere Welt",
+          "lernziele": [
+            {
+              "text": "Beurteilen des Umgangs mit der Zeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zeit als Lebenszeit",
+                "Zeitmessung, Zeiteineilung, Zeitempfinden",
+                "Koh 3,1-8; Mk 1,14f.",
+                "Chronos, Kairos",
+                "Zeit für andere, Zeit für mich, Zeit für Gott, keine Zeit haben, erfüllte Zeit",
+                "Redewendungen",
+                "Zeit und Ewigkeit",
+                "Rollenspiel, Darstellen von Alltagssituationen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen der Kenntnisse von Konflikten und verschiedenen Lösungswegen auf Beispiele aus dem Lebensumfeld",
+              "operatoren": [],
+              "empfehlungen": [
+                "innere, zwischenmenschliche, soziale Konflikte",
+                "Bedürfnispyramide, „Eisbergmodell“",
+                "Eskalationsstufen, Gewaltspirale",
+                "Verschweigen, Verdrängen, Beschönigen, ehrliches Ansprechen, faires Streiten",
+                "Kompromiss als konstruktive Konfliktbewältigung, „fauler“ Kompromiss",
+                "Unterschiedlichkeiten aushalten",
+                "Rollenspiele",
+                "Streitschlichter"
+              ],
+              "verweise": [
+                "Kl. 5, LB 1",
+                "DE, Kl. 6, LB 3"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen verschiedener Formen gemeinschaftsschädigenden und gemeinschaftszerstörenden Verhaltens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Formen, Ursachen und Auswirkungen unbewältigter Konflikte",
+                "Unterscheidung von Verhalten und Person",
+                "Formen, Ursachen und Auswirkungen unbewältigter Konflikte",
+                "Unterscheidung von Verhalten und Person",
+                "Geld, Macht, Genuss",
+                "Egoismus, Vereinsamung, Ellenbogenmentalität",
+                "Missbrauch von Kindern durch Pornografie und Prostitution",
+                "Wirkung medialer Darstellungen",
+                "Zuverlässigkeit von Quellen",
+                "Verbreitung von Fake News, Mobbing in sozialen Netzwerken",
+                "Werbung für Alkohol, Zigaretten",
+                "Zusammenarbeit mit DE",
+                "Rollenspiele, Entscheidungsspiele",
+                "Pro- und Kontra-Diskussion",
+                "Expertengespräch, Beratungsmöglichkeiten"
+              ],
+              "verweise": [
+                "Modul 1, Umgang mit Wahrheit und Wahrnehmung"
+              ],
+              "unterziele": [
+                {
+                  "text": "Lüge",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gewalt",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Drogenmissbrauch",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "sexueller Missbrauch",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der Notwendigkeit von Kinderrechten",
+              "operatoren": [],
+              "empfehlungen": [
+                "UNO – Kinderrechtskonvention",
+                "täglicher Überlebenskampf um Nahrung und Unterkunft",
+                "Spannungsverhältnis von Rechten und Pflichten",
+                "Flüchtlingskinder, Kindersoldaten, Kinderarbeit, Kinderhandel",
+                "Hilfsorganisationen",
+                "Collage, Gruppenarbeit",
+                "Internetrecherche",
+                "Kommunikation mit Verantwortungsträgern aus Politik und Gesellschaft durch Nutzung digitaler Medien"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Mehrperspektivität",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Die Botschaft der Bibel",
+          "lernziele": [
+            {
+              "text": "Kennen ausgewählter Gleichnisse Jesu und deren Bedeutung als Botschaft vom Reich Gottes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriff vom Reich Gottes als Anbruch einer neuen Ordnung und Geschenk der Gerechtigkeit und Barmherzigkeit Gottes",
+                "Lk 10,25-37",
+                "Lk 15,11-32",
+                "Mk 4,30-32",
+                "Gleichnisse als Metaphern deuten",
+                "Verdeutlichung einer verborgenen Wirklichkeit"
+              ],
+              "verweise": [
+                "RE/e, Kl. 6, LB 1, konfessionell – kooperativ"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen der Kenntnisse über Gleichnisse und neutestamentliche Wundererzählungen auf das eigene Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Heilung des blinden Bartimäus, Mk 10,46-52",
+                "Der Hauptmann von Kafarnaum, Mt 8,5-13",
+                "Gleichnis von den Arbeitern im Weinberg, Mt 20,1-16",
+                "Wunder der Brotvermehrung, Mt 14,13-21",
+                "Glaube als Voraussetzung und als Folge der Wunder",
+                "Gleichnisse als Spiegelbild des menschlichen Lebens, als Metaphern vom Reich Gottes und des Wesens Gottes",
+                "Bibliodrama oder andere aktuelle Möglichkeiten der Schriftauslegung, Collage, Rollenspiel"
+              ],
+              "verweise": [
+                "RE/e, Kl. 6, LB , konfessionell – kooperativ"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Gestalten einer eigenen Reich-Gottes-Vorstellung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Talente als Gaben und Aufgaben Gottes",
+                "auf Gottes Macht vertrauen",
+                "Visionen, Träume",
+                "Brainstorming, Schreibmeditation"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Menschen suchen Gott",
+          "lernziele": [
+            {
+              "text": "Kennen verschiedener religiöser Texte und deren Wahrheitsgehalt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schöpfungsmythen, Legenden",
+                "Ausschmückungen in Heiligengeschichten",
+                "Unterscheidung von historischer und religiöser Wahrheit",
+                "Metaphern, Gleichnisse",
+                "Gebete als Anrufungen Gottes"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen in ausgewählte Aspekte der Religion des Islam",
+              "operatoren": [],
+              "empfehlungen": [
+                "Islam: Hingabe, Friedenssuche, Errettung",
+                "Koran, Umgang mit dem Koran",
+                "Vergleich Bibel – Koran",
+                "99 Namen Gottes",
+                "Umma, Bedeutung der Gemeinschaft",
+                "Feste, Gebete, Rituale, Hadsch",
+                "islamische Gemeinden in Deutschland mit unterschiedlichen Bekenntnissen",
+                "Sunniten, Schiiten, Aleviten, Ahmadiyya",
+                "Topographie",
+                "Leben von jugendlichen Muslimen in Deutschland",
+                "Darstellung des Islam in den Medien und im Internet: Umgang mit Stereotypen und Islamfeindlichkeit",
+                "Internetrecherche",
+                "Besuch einer Moschee, Gespräch mit Muslimen"
+              ],
+              "verweise": [
+                "GE, Kl. 6, LB 4",
+                "RE/e, Kl. 7, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Spezifikum des islamischen Monotheismus",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Biographie und Bedeutung des Propheten Mohammed",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zusammenleben von Muslimen, Juden und Christen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Christen und Kirche in Geschichte und Gegenwart",
+          "lernziele": [
+            {
+              "text": "Kennen der Geschichte der frühen Kirche",
+              "operatoren": [],
+              "empfehlungen": [
+                "Paulinische Missionsreisen, Apg 16,9-10",
+                "Areopagrede des Paulus, Apg 17,22",
+                "Röm 3",
+                "Evangelium und Offenbarung des Johannes",
+                "Kaiserkult, Christenverfolgung, Fisch als Geheimzeichen",
+                "Martyrium und Glaubensabfall",
+                "Ausbreitung des Christentums",
+                "Konzil von Nicäa 325 n. Chr.",
+                "Internetrecherche, Referat",
+                "Bilder, Karten, Film, Video"
+              ],
+              "verweise": [
+                "GE, Kl. 6, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Judenchristentum",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Paulus und das Gesetz",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Christen im Römischen Reich zwischen Duldung und Bedrängnis",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Konstantinische Wende",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "abendländisches Schisma (1054)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse über die Taufe auf andere Sakramente",
+              "operatoren": [],
+              "empfehlungen": [
+                "Merkmale der Sakramente: biblische Wurzel, Deutungswort, Spender, Empfänger",
+                "weitere Sakramente: Buße, Krankensalbung, Ehe, Weihe",
+                "Mahlgemeinschaft Jesu, Abendmahl",
+                "Brot und Wein als Symbol der Liebe und der Annahme",
+                "Riten der Initiation in der modernen Gesellschaft",
+                "Diskussion über die Bedeutung der Entscheidung für ein Sakrament"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Eucharistie",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Firmung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Bedeutung ausgewählter Zeugen des Glaubens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Elisabeth von Thüringen, Franz von Assisi, Norbert von Xanten, Benno von Meißen, Alois Andritzki, Maximilian Kolbe, Mutter Teresa",
+                "Namenstage",
+                "Informationen zu Biografie und Historie, Lesen von Sagen und Legenden",
+                "Bild- und Filmmaterial",
+                "Beispiele in der Gegenwart",
+                "Zeitzeugenbefragung, Interviews"
+              ],
+              "verweise": [
+                "DE, Kl. 6, LB 4",
+                "RE/e, Kl. 6, LB 2, konfessionell – kooperativ"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Nehmt einander an",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse von Geschichten aus dem Neuen Testament über das Annehmen und Angenommensein von Jesus auf das eigene Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Versöhnung",
+                "Jesus und Kinder, Mt 19,13-15",
+                "Jesus und Kranke, Mk 1,40-45; Mk 10,46-52; Lk 17,11-19",
+                "Jesus und Fremde, Mt 15,21-28",
+                "Jesus und Ausgestoßene",
+                "Lk 7,36-50; Lk 19,1-10; Joh 8,1-11",
+                "Jesus und Arme, Mk 12,41-44",
+                "Erzählungen, Rollenspiele, kreatives Schreiben"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Firmung – Konfirmation – Jugendweihe",
+          "lernziele": [
+            {
+              "text": "Kennen von Firmung, Konfirmation und Jugendweihe als Ausdruck",
+              "operatoren": [],
+              "empfehlungen": [
+                "Firmung als Sakrament, Besiegelung durch den Heiligen Geist",
+                "Firmspruch, Firmname",
+                "Konfirmation als Bestätigung der Taufzusage und Segen auf den Lebensweg",
+                "Konfirmationsspruch",
+                "Patenamt",
+                "Jugendweihe als Initiation ins Erwachsenenleben"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "des Erwachsenwerdens",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "des Bekenntnisses",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Firmung, Konfirmation und Jugendweihe",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schülerbefragung, Textarbeit, Pro- und Kontra-Diskussionen",
+                "Zusammenarbeit mit ETH"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Leben im Kloster",
+          "lernziele": [
+            {
+              "text": "Kennen des Klosterlebens als Form der Nachfolge Jesu",
+              "operatoren": [],
+              "empfehlungen": [
+                "Berufung",
+                "Armut, Keuschheit und Gehorsam",
+                "Regel des heiligen Benedikt, „ora et labora“",
+                "Kultur des Gemeinschaftslebens",
+                "Martin von Tours, Hildegard von Bingen",
+                "Diakonissen, Bruderschaft von Taizé",
+                "Gemeinschaftliche Lebensformen, Fokolare",
+                "Steckbriefe, Schülerreferat",
+                "Exkursion in ein Kloster"
+              ],
+              "verweise": [
+                "Kl. 7, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Beurteilen der Vielfalt der Auswirkungen klösterlichen Lebens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenhang von Christianisierung und Kultivierung",
+                "Kunst, Literatur, Architektur, Handwerk und Sprache",
+                "Gregorianik, Handschriften, Entwicklung der Landwirtschaft und Medizin"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "7",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler werden sich bewusst, dass die Lebensphase des Erwachsenwerdens ein wichtiger Bestandteil ihres Lebensweges ist. Sie reflektieren deren entwicklungspsychologische und ethische Bedeutung."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Anhand des Vergleiches der abrahamitischen Religionen erweitern sie ihr religionskundliches Wissen und ihre interkulturelle Kompetenz. Sie vertiefen ihr Wissen über die Bedeutung und die biblischen Wurzeln christlicher Feste."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "In Auseinandersetzung mit biblischen Personen, insbesondere den Propheten, und Gestalten der Kirchengeschichte entwickeln die Schüler eigene Wertvorstellungen und die Motivation zu einem Leben aus dem christlichen Glauben."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Das eigene Leben und unsere Welt",
+          "lernziele": [
+            {
+              "text": "Kennen der Besonderheiten des Erwachsenwerdens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Veränderungen in den Beziehungen zum eigenen und zum anderen Geschlecht",
+                "Kind, Jugendlicher, Erwachsener",
+                "Veränderung der Gefühlswelt",
+                "Schönheiten und Schwierigkeiten der Jugendzeit",
+                "Biographien",
+                "Vorbilder/Abgrenzung zu Idolen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "körperliche und psychische Veränderungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sexualität",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Generationskonflikt",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedeutungsgewinn von Freundschaften",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "sich verlieben",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Einflüssen und zur Funktion der Medien für die eigene Persönlichkeitsentwicklung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vielfalt der Medien mit unterschiedlicher Wirkungsweise",
+                "Information, Deformation, Unterhaltung, Bildung",
+                "Orientierung, Lebenshilfe, Desorientierung",
+                "Produktion, Konsum",
+                "Ästhetik, Schönheitsideale, Idole, Vorbilder",
+                "Vermarktung der Sexualität",
+                "Medienrecherche",
+                "Rollenspiel, Pro- und Kontra-Diskussion"
+              ],
+              "verweise": [
+                "BIO, Kl. 7, LB 1",
+                "DE, Kl. 7, LB 3",
+                "DE, Kl. 7, LB 3",
+                "WTH, Kl. 7, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung",
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Beurteilen der ethischen Ansprüche an Beziehungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kameradschaft, Freundschaft, Liebe",
+                "Geschenk und Verantwortung",
+                "voreheliche Sexualität",
+                "AIDS",
+                "Ehe, Sakrament, Familie",
+                "Umgang mit sexueller Vielfalt: Heterosexualität, Homosexualität, Intersexualität",
+                "Goldene Regel",
+                "Hld",
+                "Mt 19,1-12; Lk 16,16-18; Joh 7,53 – 8,11",
+                "1 Kor 13,4-7",
+                "A. de Saint-Exupery „Der kleine Prinz“",
+                "Gespräche mit Eltern, Interview, Placemat"
+              ],
+              "verweise": [
+                "LB 4",
+                "RE/e, Kl. 7, LB 4, konfessionell – kooperativ"
+              ],
+              "unterziele": [
+                {
+                  "text": "Treue",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verlässlichkeit",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vertrauen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ehrlichkeit",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Enthaltsamkeit",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Werteorientierung",
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Botschaft der Bibel",
+          "lernziele": [
+            {
+              "text": "Kennen des Prophetentums und ausgewählter Propheten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Berufung, Beauftragung, Gerichts- bzw. Heilsbotschaft",
+                "Jer 1,4-19",
+                "Visionen, Auditionen, Träume, Intuition, Ekstasen",
+                "Kultkritik",
+                "1Kön 18,17-40; Am 5,21-25",
+                "Sozial- und Rechtskritik",
+                "Am 2,6-8; 4,1-3; 5,10-15",
+                "Johannes der Täufer, Mt 3,1-12",
+                "Das Prophetische im Handeln Jesu, Lk 21,5-24; Mk 11,15-19",
+                "Salbung mit Chrisam im Taufritus:",
+                "„Du bist gesalbt zum Priester, König und Propheten.“",
+                "Bildbetrachtung: Sieger Köder, \"Der Prophet\"",
+                "Steckbrief, Rollenspiel, Textarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Merkmale und Aufgaben eines Propheten im AT",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Johannes der Täufer",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse über das Prophetentum auf Gestaltung eines Lebensbildes und auf das eigene Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Dom Helder Camara",
+                "Johannes XXIII.",
+                "Martin Luther King",
+                "Dag Hammerskjöld",
+                "Nelson Mandela",
+                "„Speakers corner“ auf dem Schulhof",
+                "prophetische Aussagen künstlerisch umsetzen",
+                "prophetische Reden an die Menschheit schreiben und veröffentlichen",
+                "Brief an Verantwortungsträger schreiben",
+                "Werbeflächen mieten und gestalten",
+                "Schülerzeitung",
+                "Internetrecherche",
+                "Steckbrief, fiktives Interview"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Berufung und Nachfolge",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zeugnis im Alltag",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bewusstsein für individuelle Stärken und Schwächen",
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Gestalten eines Vergleiches zwischen den Weihnachtsgeschichten bei Lk 2 und Mt 1-2",
+              "operatoren": [],
+              "empfehlungen": [
+                "Unterscheidung zwischen dem Kern der biblischen Weihnachtsbotschaft und literarischer Gestalt",
+                "synoptischer Vergleich",
+                "Vertiefung durch die Behandlung der Metapher Licht in Joh 1,9-13"
+              ],
+              "verweise": [
+                "KU, Kl. 7, LB 1",
+                "DE, Kl. 7, LB 1",
+                "DE, Kl. 7, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnis der weihnachtlichen Botschaft auf Sehnsüchte und Hoffnungen der Menschen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Liebe, Familie, Versöhnung, Frieden",
+                "Vielfalt weihnachtlicher Musik",
+                "Kultur des Schenkens",
+                "Hilfsaktionen",
+                "Entfremdung und Kommerzialisierung",
+                "Weihnachtstraditionen, Sitten und Bräuche anderer Länder",
+                "Waffenstillstand in Kriegsgebieten",
+                "Brainstorming, Internetrecherche",
+                "Präsentation: Kunst-Kitsch"
+              ],
+              "verweise": [
+                "MU, Kl. 7, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            },
+            {
+              "text": "Kennen biblischer Zeugnisse über Maria",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verkündigung, Lk 1,26-38",
+                "Magnifikat, Lk 1,46-55",
+                "beim Kreuz, Joh 19,25",
+                "Maria in der Gemeinde, Apg 1,14",
+                "Maria als Himmelskönigin, Offb 12,1-6",
+                "Bildbetrachtung",
+                "Michelangelo, Pieta",
+                "F. Press, Mariendarstellungen",
+                "Galeriebesuch im Internet"
+              ],
+              "verweise": [
+                "KU, Kl. 7, LB 1"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Menschen suchen Gott",
+          "lernziele": [
+            {
+              "text": "Kennen ausgewählter Grundzüge der abrahamitischen Religionen Judentum, Christentum, Islam",
+              "operatoren": [],
+              "empfehlungen": [
+                "Offenbarung, Gott spricht zu den Menschen",
+                "Heilswille Gottes für alle Menschen",
+                "Gefahr des Fundamentalismus",
+                "interreligiöse Bewegungen",
+                "Jerusalem als heilige Stadt",
+                "Monotheismus, Nächstenliebe",
+                "Vergleich Tora/Bibel (AT/NT)/Koran",
+                "Projekt Weltethos",
+                "Kartenarbeit, Textarbeit, Arbeit an Stationen, Schülervortrag"
+              ],
+              "verweise": [
+                "Kl. 10, LB 1",
+                "GE, Kl. 6, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Stifter/Gründer",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedeutung Abrahams",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gemeinsamkeiten und Unterschiede",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Chancen und Grenzen des multikulturellen und multireligiösen Zusammenlebens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bereicherungen und Schwierigkeiten",
+                "kulinarische, musikalische Vielfalt",
+                "Feiertage",
+                "Kleiderordnung, Speisevorschriften",
+                "aktuelle Verbreitung der Religionen in Deutschland",
+                "Auswertung statistischen Materials",
+                "Internetrecherche",
+                "Gespräch mit einem Vertreter der Ausländerbehörde",
+                "Rollenspiel, Interview"
+              ],
+              "verweise": [
+                "MU, Kl. 7, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Christen und Kirche in Geschichte und Gegenwart",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Geschichte des abendländischen Mönchtums",
+              "operatoren": [],
+              "empfehlungen": [
+                "Regeln klösterlichen Zusammenlebens",
+                "Ordensgründungen",
+                "Aktion und Kontemplation",
+                "Steckbrief, Video"
+              ],
+              "verweise": [
+                "GE, Kl. 6, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Kennen der Ausbreitungsgeschichte des christlichen Glaubens im deutschsprachigen Raum",
+              "operatoren": [],
+              "empfehlungen": [
+                "Taufe des Frankenkönigs Chlodwig",
+                "Bonifatius als Apostel Deutschlands",
+                "Bedeutung der Zisterzienser für den mittel- und ostdeutschen Raum",
+                "Benno von Meißen, Norbert von Xanten",
+                "Steckbrief, Vortrag",
+                "Exkursion"
+              ],
+              "verweise": [
+                "KU, Kl. 8, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Sich positionieren zur gesellschaftlichen Bedeutung der Klöster als Orte von Kunst, Musik und Sprachentwicklung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Klöster von Hiddensee bis Oybin",
+                "Klosterbesuch: in Helfta, Marienthal, Marienstern, Wechselburg, Huysburg",
+                "Internetrecherche, Wandzeitung und Collage",
+                "in Zusammenarbeit mit MU und KU"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Arm und Reich",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse und Erfahrungen aus biblischen Erzählungen über Arm und Reich auf Situationen in der eigenen Wirklichkeitserfahrung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriffsklärung: Armut, Reichtum",
+                "Relativität von Armut und Reichtum",
+                "Teufelskreis der Armut",
+                "Armut als Ursache von Isolation, Sucht, Depression, Aggression, Krankheit, Tod",
+                "Der reiche Kornbauer, Lk 12,16-21",
+                "Vom reichen Mann und dem armen Lazarus, Lk 16,19-31",
+                "Die Gefahr des Reichtums, Jak 2,1-9",
+                "Selbsterfahrungsübungen zum Thema Teilen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Flucht in die Sucht",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zur Suchtproblematik",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriff: Sucht; Ursachen und Formen von Sucht"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vorbeugung",
+                  "empfehlungen": [
+                    "Sehnsüchte, Suche, Neugierde"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schutz",
+                  "empfehlungen": [
+                    "Problemverschleierung, Ängste",
+                    "Beeinflussung durch andere",
+                    "Selbstbewusstsein",
+                    "„Ich kann nein sagen.“",
+                    "Kontakt zu Suchtberatungsstellen",
+                    "Placemat, Karussell"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Stars, Idole, Vorbilder",
+          "lernziele": [
+            {
+              "text": "Kennen der Unterschiede der Begriffe: Star, Idol, Vorbild und der Problematik medialer Darstellungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lebensbilder und Lebensziele",
+                "Wünsche, Träume, Illusionen, Enttäuschungen",
+                "Starkult, „Vergötterung“",
+                "Einfluss der Medien, Geld und Ruhm",
+                "Isolation, Einsamkeit",
+                "Vorbilder konstruieren",
+                "Favoriten vorstellen",
+                "Vision zur eigenen Zukunft entwickeln",
+                "biblische Vorbilder entdecken"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu Lebensweisen von Stars, Idolen und Vorbildern",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rollenspiele, Kreatives Schreiben, Pro- und Kontra-Diskussion"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "8",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler erweitern und differenzieren ihre Vorstellung vom Sinn des Lebens und erkennen die ethischmoralische Bedeutung des eigenen Handelns. Sie reflektieren die Entwicklung des eigenen Gewissens und lernen Wege der Umkehr, der Vergebung und Versöhnung kennen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler erkennen den Zusammenhang von persönlich verantwortetem, nachhaltigem Handeln und dem Auftrag zur Gestaltung und Bewahrung der Schöpfung. Sie erweitern ihre Kenntnisse über die Botschaft von Passion und Ostern als Mitte der christlichen Verkündigung."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler lernen den Glauben und das Leben der Hindus kennen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Sie setzen sich mit der kirchlichen, theologischen und politischen Bedeutung der Reformation auseinander."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Das eigene Leben und unsere Welt",
+          "lernziele": [
+            {
+              "text": "Kennen der Möglichkeiten und Grenzen der Selbstbestimmung und Selbstverwirklichung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Leben als höchstes Gut",
+                "Freiheit und Verantwortung",
+                "Führerschein, Strafmündigkeit, Jugendschutz",
+                "sexuelle, psychische, soziale und ethische Reife",
+                "Drogen, Süchte",
+                "Rollenspiel, Partnerarbeit, Fallbeispiele, Filmbesprechung",
+                "Kontakt zu Beratungsstellen und Behörden"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Autorität, Selbstverantwortung, Bedeutung von Vertrauenspersonen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorstellungen von der eigenen Zukunft",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umgang mit Enttäuschungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Maßstäben des Handelns in eigener Verantwortung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gewissen und Gewissensbildung",
+                "Röm 2,15; 1Kor 8,7-13",
+                "Zusammenhang von Werten und Normen",
+                "Kardinaltugenden, Sekundärtugenden",
+                "Freiheit, Frieden, Gerechtigkeit, Solidarität",
+                "Eingeständnis der Schuld als Zeichen von Ich-Stärke, Möglichkeiten und Grenzen der Wiedergutmachung",
+                "Bedeutung einer „zweiten Chance“ für die Bereitschaft, Schuld einzugestehen",
+                "Entscheidungsspiele",
+                "Verantwortung für andere übernehmen",
+                "Engagement in Gemeinde, Vereinen und Politik"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Gewissen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Werte und Normen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Tugenden",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schuld, Bekenntnis, Vergebung, Sühne, Wiedergutmachung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen biblischer Orientierungshilfen bei der Suche nach dem Sinn des Lebens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Nachfolge Jesu, Gottes- und Nächstenliebe, Weltgestaltung nach der Verheißung vom Reich Gottes",
+                "Gal 2,20; Röm 6,8",
+                "Lk 10,27; Mt 26,31-46",
+                "Lk 19,11-26; Mt 13,31",
+                "Suche nach weiteren Orientierungshilfen in der Bibel",
+                "Firmung als „Ratifizierung“ der Taufe, als Zeichen der Entscheidung und des Erwachsenwerdens",
+                "Rollenspiel"
+              ],
+              "verweise": [
+                "Kl. 7, LB 2",
+                "Kl. 10, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Botschaft der Bibel",
+          "lernziele": [
+            {
+              "text": "Kennen der Schöpfungsgeschichten als ein Bekenntnis zu Gott, dem Schöpfer der Welt und der Gottebenbildlichkeit des Menschen als Mann und Frau",
+              "operatoren": [],
+              "empfehlungen": [
+                "Unterscheidung zwischen theologischer Aussage und naturwissenschaftlichem Weltbild",
+                "Ps 8",
+                "Film: \"Wunder des Lebens\"",
+                "Glaubenszeugnisse von Naturwissenschaftlern",
+                "Zusammenhang von Glauben und Wissen",
+                "J. Zink: Die letzten sieben Tage der Schöpfung",
+                "Meditation, Collage"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Gen 1,1 – 2,4a",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gen 2,4b-25",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zum Verhalten des Menschen im Umgang mit der Schöpfung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Spannungsverhältnis Gestaltung und Bewahrung der Schöpfung, Ökonomie und Ökologie",
+                "Enzyklika „Laudato si“",
+                "Gentechnik, ökologisches Gleichgewicht, Klimaschutz",
+                "Nachhaltigkeit ökonomischen Handelns",
+                "Pro- und Kontra-Diskussion"
+              ],
+              "verweise": [
+                "BIO, Kl. 9, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Freiheit des Menschen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Missbrauch der Freiheit",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen der Bedeutung von Passion und Auferstehung Jesu als Mitte der christlichen Verkündigung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Hingabe, Stellvertretung, Erlösung",
+                "Solidarität Gottes mit den Menschen",
+                "Sieg über den Tod, neues Leben, ewiges Leben",
+                "Passionsgeschichte, Auferstehungszeugnisse",
+                "Deutung der Gottesknechtslieder bei Jesaja auf Jesu Leiden und Sterben",
+                "Phil 2,6-11; Hebr 4,14 – 5,6; 1Kor 15,20-22; Röm 5,14f.",
+                "Karwoche, Karliturgie",
+                "Auferstehungserfahrungen, Ostersymbole",
+                "Kreuzweg gestalten, Passionsspiele, Textarbeit",
+                "Osterfrühstück, regionale Bräuche"
+              ],
+              "verweise": [
+                "Kl. 10, LB 2",
+                "MU, Kl. 8, LB 2"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Menschen suchen Gott",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Religion des Hinduismus",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ziele des menschlichen Lebens:",
+                "Artha (Reichtum), Kãma (Vergnügen), Dharma (Pflicht), Moksha (endgültige Befreiung und Erlösung von allen weltlichen Bindungen)",
+                "Yoga, verschiedene Wege der Vereinigung: Karma-Yoga (Selbstloses Handeln), Bhakti-Yoga (hingebende Liebe), Jñãna-Yoga (Weg der abstrakten Erkenntnis)",
+                "Tempel, lokale Kulte, Bestattungsrituale, Waschungen im Ganges",
+                "Karma und Dharma",
+                "Selbstbeherrschung und Gewaltlosigkeit",
+                "Mahatma Gandhi",
+                "Bedeutung der Kasten",
+                "Film „Der Elefantengott“",
+                "Reiseberichte, Internetrecherche"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "individuelle Vollendung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wiedergeburt",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Kastenwesen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen religiöser und weltanschaulicher Alternativangebote im Vergleich zur christlichen Botschaft",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriffsklärung: „Sekten“, religiöse Sondergemeinschaften",
+                "Psychokulte, Okkulte Praktiken",
+                "Love – Bombing, Abbruch sozialer Kontakte",
+                "Abhängigkeit, psychisch und materiell",
+                "Projektarbeit",
+                "Internetrecherche",
+                "Zusammenarbeit mit Beratungsstellen für Weltanschauungsfragen"
+              ],
+              "verweise": [
+                "RE/e, Kl. 8, LB 2, konfessionell – kooperativ"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Christen und Kirche in Geschichte und Gegenwart",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Geschichte der Versuchungen der Kirche zum Missbrauch der Macht",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kreuzzüge, Inquisition, Hexenprozesse, Ablasshandel, Missionierungen mit Gewalt",
+                "Dominikaner und Jesuiten",
+                "Friedrich von Spee, Bartolomé de las Casas",
+                "Kartenarbeit, Textarbeit an Quellen, Rollenspiel"
+              ],
+              "verweise": [
+                "GE, Kl. 6, LB 4",
+                "RE/e, Kl. 8, LB 3, konfessionell – kooperativ"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Ursachen und den Verlauf der Reformation",
+              "operatoren": [],
+              "empfehlungen": [
+                "Missstände in der Kirche, Ablasshandel",
+                "Rechtfertigungslehre",
+                "Entdeckung und Entwicklung des Buchdruckes",
+                "römische Reaktionen",
+                "Kirchenspaltung",
+                "Reformation in Sachsen"
+              ],
+              "verweise": [
+                "GE, Kl. 7, LB 2",
+                "RE/e, Kl. 8, LB 3, konfessionell – kooperativ"
+              ],
+              "unterziele": [
+                {
+                  "text": "Martin Luther – ein Mensch auf der Suche nach dem barmherzigen Gott",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "politische, soziale und kirchliche Umstände",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der immerwährenden Reformbedürftigkeit der Kirche",
+              "operatoren": [],
+              "empfehlungen": [
+                "Beschlüsse des Konzils von Trient, Gegenreformation",
+                "Heilige als Erneuerer der Kirche",
+                "Aufnahme reformatorischer Entdeckungen in der Geschichte der katholischen Kirche",
+                "Bedeutung der Heiligen Schrift, Schrift und Tradition",
+                "Schuld und Fehlentscheidungen in der Kirchengeschichte",
+                "offizielle Entschuldigungen",
+                "II. Vatikanisches Konzil",
+                "Fortschritte in der Ökumene",
+                "31.10.1999, Augsburg: gemeinsame Erklärung zur Rechtfertigungslehre",
+                "Gottesdienstformen und Segensspendung im digitalen Raum – Möglichkeiten und Grenzen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Gewissenhaft – Gewissenlos?!",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse biblischer Normen und Werte als Maßstab und Richtschnur auf menschliches Handeln",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ex 20,2-17; Dtn 5,6-18",
+                "Dekalog, Gewissensbildung, Strafen, Verzeihen",
+                "Pro- und Kontra-Diskussionen, Textarbeit, Collage",
+                "Untersuchungen von Angeboten im Internet",
+                "Medien analysieren und bewerten",
+                "Textarbeit, Collage"
+              ],
+              "verweise": [
+                "Modul 1, Umgang mit Wahrheit und Wahrnehmung",
+                "Modul 2, Menschenrechte und Verbrechen gegen die Menschlichkeit",
+                "Kl. 9, LB 1",
+                "Kl. 10, LB 1"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Höhen und Tiefen des Christentums",
+          "lernziele": [
+            {
+              "text": "Kennen ausgewählter kirchengeschichtlicher Ereignisse und Zusammenhänge und deren Folgen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Christen im Römischen Reich",
+                "Bedeutung der Märtyrer für die Glaubwürdigkeit des Christentums",
+                "Konstantinische Wende",
+                "Verbindung von kirchlicher und weltlicher Autorität, Missbrauch des kirchlichen Amtes",
+                "Kreuzzüge",
+                "Zwangsmissionierungen",
+                "Franz von Assisi, Franz Xaver",
+                "Internetrecherche",
+                "Textarbeit, fiktives Interview"
+              ],
+              "verweise": [
+                "LB 4"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Der Prophet Elia",
+          "lernziele": [
+            {
+              "text": "Kennen des Propheten Elia",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lebensbild",
+                "1Kön; 2Kön",
+                "Bezüge zum Propheten im NT",
+                "Lk 9,8-33",
+                "Lucas Cranach d. J.: Elia und die Baalspriester, 1545",
+                "Textarbeit, Entscheidungsspiele, Steckbrief"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "9",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler setzen sich mit Fragen auseinander, die Menschen angesichts ihrer Erfahrungen mit Leid, Sterben und Tod bewegen. Sie erkennen die Bedeutung und Verantwortung der Generationen füreinander und können diese als persönliche und gesellschaftliche Aufgabe beurteilen. Sie beschäftigen sich mit der Rolle der Frauen in der Gesellschaft und mit Aspekten der im 19. und 20. Jahrhundert entwickelten katholischen Soziallehre."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler beschäftigen sich mit Fragen der Berufsfindung und reflektieren die Bedeutung der menschlichen Arbeit als Sicherung der materiellen Lebensgrundlage, als Dienst am Gemeinwohl, als Bestandteil eines sinnerfüllten Lebens und als Erfüllung des Schöpfungsauftrages Gottes."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler informieren sich über Person und Lehre Buddhas sowie über die von ihm gestiftete Erlösungsreligion."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Basierend auf Kenntnissen über die Zeit des Nationalsozialismus und des Sozialismus in Deutschland setzen sich die Schüler mit der Position der katholischen Kirche zu diesen Diktaturen auseinander."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Das eigene Leben und unsere Welt",
+          "lernziele": [
+            {
+              "text": "Kennen der Besonderheiten von Altern und Sterben als Phasen des Lebens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Stellung alter Menschen in Familie und Gesellschaft",
+                "Altersweisheit und -gebrechlichkeit",
+                "Erfahrungen im Umgang mit alten Menschen",
+                "Sterbephasen nach E. Kübler-Ross",
+                "Einsamkeit und Geheimnishaftigkeit des Sterbens",
+                "Besuch eines Altersheimes, Pflegeheimes",
+                "Kontakt mit Hospizdienst"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zum Umgang mit Sterben und Tod und zur eigenen Endlichkeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vielfältigkeit menschlichen Sterbens",
+                "Trauerrituale, Wegekreuze, Rosenkranz",
+                "Kostbarkeit des Lebens durch seine Endlichkeit",
+                "Sehnsucht nach einem Leben danach, nach Vollendung",
+                "christliche Hoffnung, 1Kor 15,12-20",
+                "Suizid – Problematik",
+                "Partnerarbeit, Collage",
+                "Das Tagebuch der Anne Frank",
+                "Maxie Wander und ähnliche Lebensbilder"
+              ],
+              "verweise": [
+                "Kl. 7, LBW 2",
+                "Kl. 8, LBW 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Problematik der Sterbehilfe und Sterbebegleitung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Recht auf Leben, 5. Gebot",
+                "Sterben als intensives Leben",
+                "ethische, religiöse, rechtliche Aspekte",
+                "aktive und passive Sterbehilfe",
+                "Hospizarbeit",
+                "Euthanasie"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen sozialer Berufe und Einrichtungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verantwortung für andere",
+                "Gründe und Motivationen für soziales Engagement",
+                "Krankenpfleger und -schwester, Altenpfleger, Sozialarbeiter, Nachbarschaftshelfer",
+                "Sozialstationen und Wohlfahrtsverbände: Caritas, Diakonie",
+                "Besuch sozialer Einrichtungen, Projektarbeit"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der personalen und sozialen Begründung der Arbeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bewertung der Arbeit als materielle Lebensgrundlage",
+                "Nutzen für das Wohl der Gemeinschaft",
+                "Traumberufe",
+                "Arbeit als Segen, Ps 128,2",
+                "Last der Arbeit, Gen 3,17-19",
+                "Lebenssicherung, 2Thess 3,10-12",
+                "Selbstverwirklichung durch schöpferisches Tätigwerden",
+                "Projektarbeit",
+                "Praktikum"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Botschaft der Bibel",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in naturwissenschaftliche Theorien zur Weltentstehung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Urknall- und Evolutionstheorie und deren Weiterentwicklung",
+                "in Zusammenarbeit mit PH",
+                "Recherche in einer Bibliothek, im Internet"
+              ],
+              "verweise": [
+                "BIO, Kl. 10, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden der Kenntnisse der biblischen Schöpfungsgeschichten beim Vergleich mit naturwissenschaftlichen Vorstellungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Weltbilder in geschichtlicher Entwicklung",
+                "Stationen der Auseinandersetzungsgeschichte zwischen Religion und Naturwissenschaft",
+                "Nikolaus Kopernikus, Galileo Galilei, Giordano Bruno, Charles Darwin",
+                "Weltbild und Wissenschaftsverständnis des 19. Jahrhunderts",
+                "Marxismus – Leninismus als „wissenschaftliche Weltanschauung“",
+                "Joseph Haydn: Die Schöpfung"
+              ],
+              "verweise": [
+                "Kl. 8, LB 2",
+                "MU, Kl. 9, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen des Zusammenhanges von Glauben und Wissen als verschiedene Zugänge zur Wirklichkeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "naturwissenschaftliche Erkenntnismethoden, hypothetischer Charakter, Glaube an die Erkennbarkeit der Welt",
+                "Chancen und Grenzen wissenschaftlicher Erkenntnis",
+                "Glaube als Vertrauen, Glaube als Wagnis und Geschenk"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zur Situation der Frauen zur Zeit der Entstehung des Buches Rut und zu Entscheidungen Ruts",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rolle der Frauen, Rolle der Männer",
+                "Kinderlosigkeit und deren soziale Konsequenzen",
+                "Leviratsehe",
+                "Situation von Witwen",
+                "Rut als Nichtisraelitin, die ein Bekenntnis zum Gott Israels ablegt",
+                "Gottes Segen für Menschen anderer Völker",
+                "Rut als Glaubende und Liebende",
+                "Rut als emanzipierte Frau, Frau des Boas und Mutter Obeds",
+                "Rut 1,16f.",
+                "Mt 1,5 Rut im Stammbaum Jesu",
+                "Wandel der Rollen von Frau und Mann in der Geschichte",
+                "Textarbeit",
+                "Interview, Rollenspiel",
+                "Pro- und Kontra-Diskussion"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz: Bewusstsein für individuelle Stärken und Schwächen"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Menschen suchen Gott",
+          "lernziele": [
+            {
+              "text": "Kennen der Frage nach Gott als Frage der Menschheit",
+              "operatoren": [],
+              "empfehlungen": [
+                "globale Verteilung der Weltreligionen",
+                "Phänomen und Verbreitung des Atheismus",
+                "Gründe für Glauben oder Nichtglauben",
+                "Vatikanum II: Lumen Gentium",
+                "interreligiöser Dialog, Friedensgebete in Assisi",
+                "Situation im Lebensumfeld der Schüler",
+                "Internetrecherche",
+                "statistische Jahrbücher",
+                "Arbeit mit Landkarten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Problematik der Theodizee und in ausgewählte Aussagen des Buches Hiob",
+              "operatoren": [],
+              "empfehlungen": [
+                "Warum lässt Gott das Leid zu?",
+                "Woher kommt das Böse?",
+                "Erklärungen der Freunde Hiobs, Reaktionen Hiobs und seine Begegnung mit Gott",
+                "Sprichwörter",
+                "Erfahrungen der Gottesferne",
+                "Gott als mitleidender Gott: Jesu Hingabe am Kreuz als Zeichen der unbedingten Solidarität Gottes mit den leidenden Menschen",
+                "Textarbeit, Partnerarbeit, Gruppenarbeit",
+                "Sprüche auf Grabsteinen und auf Todesannoncen sammeln",
+                "Szenisches Gestalten"
+              ],
+              "verweise": [
+                "Kl. 8, LB 2",
+                "KU, Kl. 9, LB 3"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zur Religion des Buddhismus",
+              "operatoren": [],
+              "empfehlungen": [
+                "Biographie des Siddharta Gautama",
+                "Geburtslegende, Erleuchtung unter dem Bodhi-Baum",
+                "Buddhas Lehre, ethische Grundsätze des Buddhismus",
+                "Die \"Fähren\" des Buddhismus",
+                "Merkmale des Daseins",
+                "Vier edle Wahrheiten, Wiedergeburt, Nirwana",
+                "Gemeinsamkeiten und Unterschiede zwischen Buddhismus und Christentum",
+                "Meditation, Mandala",
+                "Reiseberichte, Videos"
+              ],
+              "verweise": [
+                "RE/e, Kl. 9, LB 2 konfessionell – kooperativ"
+              ],
+              "unterziele": [
+                {
+                  "text": "Buddha",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Glaube und Leben",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verbreitung und Geschichte",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Christen und Kirche in Geschichte und Gegenwart",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Antwort der Kirche auf die soziale Frage im 19. und 20. Jahrhundert",
+              "operatoren": [],
+              "empfehlungen": [
+                "Industrialisierung, Verstädterung, Landflucht, Arbeiterelend",
+                "A. Kolping, E. v. Ketteler, J. H. Wichern",
+                "Verhältnis der Kirchen zur Arbeiterbewegung",
+                "Enzyklika „Rerum novarum“",
+                "Prinzipien der katholischen Soziallehre: Personalität, Solidarität, Subsidiarität, Gemeinwohl",
+                "Quellentexte, Vortrag, Bilder, Karikaturen"
+              ],
+              "verweise": [
+                "GK, Kl. 10, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zur Rolle der Kirche in den Diktaturen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Anpassung und Widerstand",
+                "Kirche und Nationalsozialismus",
+                "Konkordat",
+                "Kardinal von Galen, Maximilian Kolbe",
+                "Kirche im Sozialismus",
+                "Rolle der Kirchen bei der Friedlichen Revolution 1989",
+                "örtliche Ausstellungen, Veröffentlichungen, Zeitzeugenbefragung",
+                "Internet- und Medienrecherche",
+                "Befragungen im Lebensumfeld der Schüler"
+              ],
+              "verweise": [
+                "GE, Kl. 8, LB 4",
+                "GE, Kl. 9, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen ausgewählter Aspekte der gegenwärtigen Situation der Kirche",
+              "operatoren": [],
+              "empfehlungen": [
+                "gemeinsames Priestertum, Dienstpriestertum",
+                "Rolle und Bedeutung der Laien",
+                "spirituelle Aufbrüche",
+                "Evangelisierung, Zivilisation der Liebe",
+                "Fortschritte und Rückschritte auf dem Weg zur Einheit der Kirchen",
+                "Einsatz für Frieden, Gerechtigkeit und Bewahrung der Schöpfung",
+                "RE/e, konfessionell – kooperativ"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Zweites Vatikanum",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ökumene/konziliarer Prozess",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Mehrperspektivität",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Hildegard von Bingen",
+          "lernziele": [
+            {
+              "text": "Kennen der Hildegard von Bingen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lebenslauf, Prophezeiungen und Visionen",
+                "medizinische Kenntnisse",
+                "musikalische Kompositionen",
+                "Klostergründung, Gebete und Gedichte, Theologische Kenntnisse",
+                "Arbeit mit Naturmaterialien, Musikbeispiele hören, Textarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "als außergewöhnliche Frau ihrer Zeit",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "als Frau in der Nachfolge Jesu",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Kirche im 20. Jahrhundert",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu ausgewählten Aspekten der Kirchengeschichte im 20. Jahrhundert",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verhältnis von Staat und Kirche",
+                "Röm 13,1-7",
+                "Rolle der Kirche im Ersten Weltkrieg, zur Zeit des Nationalsozialismus, im Zweiten Weltkrieg",
+                "Widerstand gegen Willkür, Diktatur und Irrlehren",
+                "Rolle von Papst Pius XII.",
+                "Konkordat",
+                "Enzyklika „Mit brennender Sorge“",
+                "Kardinal von Galen, Alfred Delp, Kreisauer Kreis",
+                "Bekennende Kirche",
+                "Internetrecherche, aktuelle Medienrecherche",
+                "Pro- und Kontra-Diskussion, Rollenspiel, Thesenauswertung"
+              ],
+              "verweise": [
+                "LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Antisemitismus",
+          "lernziele": [
+            {
+              "text": "Beurteilen des Antisemitismus",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wurzeln des Antisemitismus: religiös, wirtschaftlich, rassistisch, politisch",
+                "Antisemitismus in der Geschichte",
+                "Pogrome",
+                "Protokolle der Weisen von Zion",
+                "Friedhofsschändungen",
+                "aktuelle Erscheinungsformen des Antisemitismus",
+                "Maßnahmen zur Bekämpfung von Antisemitismus",
+                "Antisemitismus in der Ortsgeschichte",
+                "Zeitungs- und Internetrecherche",
+                "Pro- und Kontra-Diskussion, Placemat"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "10",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler setzen sich vor dem Hintergrund ihrer Alltagserfahrungen in einer säkularisierten Welt mit der Frage nach dem Sinn des Lebens auseinander und werden sich der Bedeutung, der Bedrohung und der Infragestellung des Glaubens bewusst. Sie vergleichen die Weltreligionen miteinander und kennen insbesondere die Unterschiede und Gemeinsamkeiten und deren Gottesvorstellungen im Vergleich zum Christentum."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": null,
+          "beschreibung": [
+            "Die Schüler vertiefen ihre Kenntnisse über die Heilige Schrift, übertragen den Anspruch des Evangeliums auf das Erscheinungsbild der Kirche und erkennen die Aufgabe der persönlichen Mitverantwortung für lokale, regionale und globale Entwicklungen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Die Suche nach Gott im Leben des Christen",
+          "lernziele": [
+            {
+              "text": "Kennen christlicher Antworten auf die Frage nach dem Sinn des Lebens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenhang zwischen religiösen Vorstellungen und Menschenbildern",
+                "Praxis des Glaubens, Gottesdienst- und Liturgieformen",
+                "Bedeutung der Sakramente: Weihe, Ehe, Buße, Krankensalbung"
+              ],
+              "verweise": [
+                "DE, Kl. 10, LB 4",
+                "KU, Kl. 10, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Vollendung in Gott",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verherrlichung Gottes",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Hingabe, Liebe",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Bedeutung des Glaubens für das menschliche Leben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Röm 4,16",
+                "Röm 6,3-11; Joh 10,28",
+                "1Kor 13",
+                "Spuren Gottes in der Welt",
+                "Gottesbeweise: Thomas von Aquin u. a.",
+                "Formen und Ursachen des Atheismus",
+                "Quellentexte, Pro- und Kontra-Diskussion",
+                "Befragung im Lebensumfeld"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Glaube als Geschenk",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Glaube als Bekenntnis und Zeugnis",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Hoffnung durch Glaube",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gewissheit des Glaubens",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schwierigkeiten mit dem Glauben",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Zusage Gottes durch Jesus Christus und zu ethischen Weisungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Doppelgebot als Erfüllung des ganzen Gesetzes",
+                "Gottes-, Nächsten- und Selbstliebe",
+                "Seligpreisungen, Feindesliebe",
+                "Zeitgenossen über Jesus",
+                "radikale Nachfolge Jesu",
+                "Jesus im Urteil von Nichtchristen",
+                "Antithesen formulieren"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "im Doppelgebot",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "in der Bergpredigt",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Mehrperspektivität",
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Gestalten eines Religionsvergleiches",
+              "operatoren": [],
+              "empfehlungen": [
+                "Heilige Schriften und Stätten",
+                "Erlösungsvorstellungen",
+                "Gottesvorstellungen, Offenbarung Gottes",
+                "religiös begründete Ethik",
+                "Verbreitung",
+                "Internetrecherche"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Die Botschaft der Bibel in Geschichte und Gegenwart der Kirche 20",
+          "lernziele": [
+            {
+              "text": "Anwenden der Kenntnisse über die Überlieferung und Eigenart der Evangelien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ergebnisse der historischen Forschung",
+                "Sitz im Leben, Synopse",
+                "Die Botschaft des Engels am leeren Grab, Mt 28,1-8; Mk 16,1-8; Lk 24,1-12; Joh 20,1-13",
+                "Bibel teilen: Das Gleichnis vom barmherzigen Vater Lk 15,11-32",
+                "Bibliodrama, Bibelerzählen, Bibliolog",
+                "Textarbeit, Rollenspiel, Gruppenarbeit"
+              ],
+              "verweise": [
+                "Kl. 8, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "synoptischer Vergleich",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bibliodrama",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bibel teilen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zur Kirche als Sakrament des Heils für die Welt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Biblische Bilder",
+                "Festigung der Gemeinschaft nach dem Tod Jesu",
+                "Pfingsten; Geist Jesu; Heiliger Geist",
+                "Kirche als Dienerin des Reiches Gottes",
+                "heilige Kirche – sündige Kirche",
+                "Kirche und Frau, Jugend in der Kirche",
+                "Pfarrgemeinderäte, Diözesanräte",
+                "Verbandskatholizismus",
+                "Zentralkomitee der deutscher Katholiken",
+                "Verhältnis der Kirche zu Staat und Gesellschaft",
+                "Quellentexte",
+                "Interview mit Amtsträgern",
+                "Collage"
+              ],
+              "verweise": [
+                "Kl. 9, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "biblische Grundlagen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "theologische Definition",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vatikanum II",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "heutige Struktur der Kirche",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ökumene",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "persönliche Teilhabe und Mitwirkung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Mehrperspektivität",
+                "Sozialkompetenz"
+              ]
+            },
+            {
+              "text": "Beurteilen der Bemühungen um die Entwicklung eines Weltethos",
+              "operatoren": [],
+              "empfehlungen": [
+                "kulturelle, religiöse, ethnische und ethische Vielfalt im Lebensumfeld der Schüler",
+                "Position der Katholischen Kirche zur Digitalisierung und zu künstlicher Intelligenz",
+                "neue Formen religiöser Kommunikation und Vernetzung",
+                "Friedensgebete des Papstes in Assisi",
+                "Hans Küng: Projekt Weltethos",
+                "Grundforderung: Jeder Mensch muss menschlich behandelt werden",
+                "Internetrecherche"
+              ],
+              "verweise": [
+                "RE/e, Kl. 10, LB 1, konfessionell – kooperativ",
+                "GK, Kl. 10, LB 2",
+                "GK, Kl. 10, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Prozesse der Globalisierung und Digitalisierung als Chance und Problem",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vier Weisungen: Hab' Ehrfurcht vor dem Leben. Handle gerecht und fair. Rede und handle wahrhaftig. Achtet und liebet einander",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Goldene Regel als gemeinsames Gut der Weltreligionen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Mehrperspektivität",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Christliche Persönlichkeiten des 20. und 21. Jahrhunderts",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu verschiedenen Ansätzen christlicher Lebensgestaltung am Beispiel ausgewählter Persönlichkeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Nachfolge Jesu",
+                "Gottes- und Nächstenliebe",
+                "Weltgestaltung im Dienst am Reich Gottes",
+                "Engagement von Christen in Kirche und Gesellschaft",
+                "Martin Luther King, Dietrich Bonhoeffer, Albert Schweitzer, Papst Johannes XXIII., Mutter Teresa, Maximilian Kolbe, Alois Andritzki, Papst Johannes Paul II., Edith Stein, Papst Benedikt XVI.",
+                "Steckbrief, fiktives Interview, Bildinterview, Zeitungsrecherche"
+              ],
+              "verweise": [
+                "Kl. 7, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Kirche in der Bundesrepublik und in der DDR",
+          "lernziele": [
+            {
+              "text": "Kennen unterschiedlicher Entwicklung der Kirchen in der DDR und in der Bundesrepublik Deutschland",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kirche in der Diktatur – Ausgrenzung und Widerstand",
+                "Kirche in der Demokratie",
+                "Kirche in pluralistischer Gesellschaft"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu Fragen der Übernahme gesellschaftlicher Verantwortung aus christlicher Motivation",
+              "operatoren": [],
+              "empfehlungen": [
+                "Mitarbeit in kommunalen, öffentlichen und staatlichen Einrichtungen",
+                "Befragungen, Interview, Textarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Glück ist ein Geschenk Gottes",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zur These: “Glück ist ein Geschenk Gottes\"",
+              "operatoren": [],
+              "empfehlungen": [
+                "Begriff: Glück",
+                "Beispiele aus dem Alltag",
+                "Redensarten, Sprichwörter",
+                "Geschichten vom Glück, Glück haben, glücklich sein",
+                "Lebenssinn",
+                "Segen Gottes",
+                "Seligpreisungen, Mt 5,1-12",
+                "Collagen, Plakate, Placemat, Gruppenpuzzle",
+                "Filmbesprechung"
+              ],
+              "verweise": [
+                "LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

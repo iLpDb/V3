@@ -1,0 +1,2894 @@
+{
+  "quelldatei": "99.html",
+  "schulart": "Oberschule",
+  "fach": "Geographie",
+  "lehrplanId": "99",
+  "fassung": "2004/2009/2019",
+  "abschnitte": [
+    {
+      "klassenstufe": "5",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erkennen von Raumstrukturen und -prozessen",
+          "beschreibung": [
+            "Über die Beschreibung von Merkmalen verschiedener Landschaften unterschiedlichen Maßstabs eignen sich die Schüler Wissen zu ausgewählten Naturfaktoren an und erkennen Raumstrukturen. Sie erfassen einfache Zusammenhänge zwischen Klima und Vegetation sowie zwischen geologischem Bau und Relief. Die Schüler können Merkmale und Entwicklungen von Ballungsgebieten am Beispiel des Ruhrgebietes beschreiben."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von raumbezogener Handlungskompetenz",
+          "beschreibung": [
+            "Über die Diskussion zur Nutzung von Räumen gewinnen die Schüler Grundeinstellungen zum Umgang mit der Natur und leiten Schlussfolgerungen für das eigene Handeln ab. Am Beispiel des Tourismus, des Bergbaus und seiner Folgelandschaften lernen sie Eingriffe des Menschen in den Naturhaushalt zu bewerten. Die Schüler entwickeln Interesse für ihren Heimatraum. Sie akzeptieren die Lebensweise verschiedener Völker der Erde und entwickeln dabei auch das Verständnis für ihre eigene Lebensweise weiter."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erwerben topographischen Orientierungswissens und räumlicher Ordnungsvorstellungen",
+          "beschreibung": [
+            "Die Schüler kennen die Gliederung der Erde in Kontinente und Ozeane. Sie gebrauchen den Äquator und die Himmelsrichtungen als Orientierungsgrundlage. Die Schüler kennen die politisch-administrative und die naturräumliche Gliederung Deutschlands und erwerben ein topographisches Grundwissen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Aneignen geographischer Denk- und Arbeitsweisen sowie Entwickeln der Kommunikationsfähigkeit unter Anwendung des Fachwortschatzes",
+          "beschreibung": [
+            "Die Schüler beschreiben die Lage geographischer Objekte und Räume vorwiegend nach Himmelsrichtungen und stellen einfache Lagebeziehungen her. Sie erlernen Fähigkeiten im Umgang mit dem Schulatlas und können seine Suchinstrumente benutzen. Die Schüler sind in der Lage, thematische und physische Karten mittels traditioneller und digitaler Medien zu lesen. Dabei erlernen sie den Umgang mit der Maßstabsleiste und das Messen von Entfernungen. Die Schüler können einfache kartographische Skizzen und Profilskizzen zeichnen. Sie lesen Temperatur- und Niederschlagswerte aus Klimadarstellungen ab. Die Schüler gewinnen über konkrete Aufgabenstellungen Informationen aus einfachen Sachtexten, Bildern, Tabellen und Diagrammen. Sie sind in der Lage, geographische Erkundungen durchzuführen, sich im Gelände mit Karte, Kompass und digitalen Hilfsmitteln zu orientieren und einfache Kartierungen anzufertigen. Dabei lernen sie den Ablauf einer Fachexkursion kennen. Die Schüler beginnen ein System geographischer Fachbegriffe zu entwickeln."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Unsere Erde",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Vielgestaltigkeit der Erde",
+              "operatoren": [],
+              "empfehlungen": [
+                "Planet, EinzigartigkeitErfahrungen der Schüler, BildersammlungMindmap"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Bewegungen der Erde und ihrer Folgen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schrägstellung der ErdachseRotation, Revolution"
+              ],
+              "verweise": [
+                "PH, Kl. 6, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Gliederung der Erde in Kontinente und Ozeane",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Abbildungsarten",
+                  "empfehlungen": [
+                    "vergleichende Betrachtung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Weltraumbild",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Globus",
+                      "empfehlungen": [
+                        "Kugelgestalt"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Karte",
+                      "empfehlungen": [],
+                      "verweise": [
+                        "GS, SU, Kl. 3, LB 5"
+                      ],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Lage und Lagebeziehungen",
+                  "empfehlungen": [
+                    "Windrose",
+                    "sprachliche Formulierungen wie: „Nördlich vom Äquator liegt ...“"
+                  ],
+                  "verweise": [
+                    "GS, SU, Kl. 3, LB 5"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Verfahren zur Orientierung im Schulatlas",
+              "operatoren": [],
+              "empfehlungen": [
+                "Arbeit mit Inhaltsverzeichnis, Register und Kartenzeichen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in das Leben der Menschen in unterschiedlichen geographischen Räumen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenhang: Natur und Lebensweise"
+              ],
+              "verweise": [
+                "ETH, Kl. 5, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz: Akzeptanz anderer Lebensweisen"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Orientierung in Deutschland",
+          "lernziele": [
+            {
+              "text": "Kennen der Lage, der Größe und der Gliederung Deutschlands",
+              "operatoren": [],
+              "empfehlungen": [
+                "Atlasarbeit, Erfassen von Lagebeziehungen, Größenvergleiche"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bevölkerung Nachbarländer",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GS, SU, Kl. 4, LB 5"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Großlandschaften und typische Reliefformen",
+                  "empfehlungen": [
+                    "Tiefland, Mittelgebirge, HochgebirgeZuordnung ausgewählter Landschaften"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "politisch-administrative Gliederung",
+                  "empfehlungen": [
+                    "Bundesländer und Hauptstädte"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Berlin als Hauptstadt",
+                  "empfehlungen": [
+                    "Hauptstadtfunktionen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden des Lesens einfacher thematischer Karten während einer Exkursion",
+              "operatoren": [],
+              "empfehlungen": [
+                "physische Karten, politisch-administrative Karten, Stadtplan",
+                "Geocaching",
+                "Umgang mit traditionellen und digitalen Karten und Kompass"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "vom Bild zur Karte",
+                  "empfehlungen": [
+                    "Luftbilder, Karten großen Maßstabs"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Entfernungsbestimmung mittels Maßstabsleiste",
+                      "empfehlungen": [
+                        "mit traditionellen und digitalen Medien"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Nord- und Ostseeküste",
+          "lernziele": [
+            {
+              "text": "Kennen der Gliederung des Küstenraumes in Halbinseln und Inseln",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vergleich Nordsee und Ostsee als Randmeer und Binnenmeer"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Besonderheiten des Küstenraumes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Lernen an Stationen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Flach- und Steilküste",
+                  "empfehlungen": [
+                    "Profilskizzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gezeitenküste",
+                  "empfehlungen": [
+                    "Gezeiten als Erscheinung ohne Ursachenbetrachtung, Watt, Trichtermündung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Küstenschutz",
+                  "empfehlungen": [
+                    "Buhnen, Strandhafer, Deich"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Lernkompetenz"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Methode des Anfertigens von Profilskizzen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zum Verhalten als Tourist",
+              "operatoren": [],
+              "empfehlungen": [
+                "Freizeitverhalten, Wirtschaftsraum"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Tiefland",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Vielfalt des Naturraumes",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Landschaften",
+                  "empfehlungen": [
+                    "Fläming, Lüneburger Heide, Leipziger Tieflandsbucht"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gewässernetz",
+                  "empfehlungen": [
+                    "Flüsse, Seen, Kanäle"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen ausgewählter landwirtschaftlicher Nutzungsmöglichkeiten in Ackerbau und Viehwirtschaft",
+              "operatoren": [],
+              "empfehlungen": [
+                "Überblick Landwirtschaftsgebiete"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu Auswirkungen des Braunkohlebergbaus",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenhang Ökonomie – Ökologie"
+              ],
+              "verweise": [
+                "PH, Kl. 7, LB 2",
+                "PH, Kl. 7, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Abbaugebiete, Abbau und Verwendung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Rekultivierung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Ausgewählte Ballungsgebiete",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Gliederung der Wirtschaft in Bereiche und Zweige",
+              "operatoren": [],
+              "empfehlungen": [
+                "Industrie, Dienstleistung, Landwirtschaft und Bergbau",
+                "Arbeit mit Symbolen und thematischen Karten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Merkmale und der Entwicklung von Ballungsgebieten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Stadt, Ballungsgebiet"
+              ],
+              "verweise": [
+                "GE, Kl. 7, LB 5"
+              ],
+              "unterziele": [
+                {
+                  "text": "Ruhrgebiet",
+                  "empfehlungen": [
+                    "Herausbildung und Strukturwandel",
+                    "WachstumsindustrienAuswahl: München, Hamburg"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 6,
+          "titel": "Mittelgebirgsland",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Vielfalt des Naturraumes",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Landschaften",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gewässernetz",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GS, SU, Kl. 4, LB 3",
+                    "BIO, Kl. 5, LB 2"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in ausgewählte Gesteinsarten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Heimatbezug",
+                "Merkmale und Vorkommen der Gesteine Granit, Gneis, Basalt, Sandstein",
+                "Anlegen einer Gesteinssammlung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der landschaftsprägenden Tätigkeit des fließenden Wassers",
+              "operatoren": [],
+              "empfehlungen": [
+                "Talbildung",
+                "Zusammenhänge: geologischer Bau – Relief – Wasser"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beurteilen von Nutzungsmöglichkeiten und des Schutzes der Mittelgebirge",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bezug zu Sachsen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wasserspeicher",
+                  "empfehlungen": [
+                    "Stauniederschläge, Luv, Lee, Talsperren, Gefahren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Forstwirtschaft",
+                  "empfehlungen": [
+                    "Waldsterben, Waldpflege"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Exkursion im Heimatraum – Städtischer Raum",
+          "lernziele": [
+            {
+              "text": "Kennen der Stadt als Siedlungsform",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erkundung, Befragung, Fotosammlung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Leben und Arbeiten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Funktionen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden der Kenntnisse zur thematischen Karte",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Kartierung der Nutzungsarten",
+                  "empfehlungen": [
+                    "Flächennutzung, Gebäudenutzung",
+                    "Arbeit mit Symbolen und Farben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Stadtplan",
+                  "empfehlungen": [
+                    "Einnorden, Route, Standorte"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Exkursion im Heimatraum – Ländlicher Raum",
+          "lernziele": [
+            {
+              "text": "Kennen des Dorfes als Siedlungsform",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erkundung, Befragung, Fotosammlung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Leben und Arbeiten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Funktionswandel",
+                  "empfehlungen": [
+                    "Vergleich früher und heute"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden der Kenntnisse zur thematischen Karte",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Kartierung der Nutzungsarten",
+                  "empfehlungen": [
+                    "Flächennutzung, Gebäudenutzung, Arbeit mit Symbolen und Farben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wegeskizze",
+                  "empfehlungen": [
+                    "Nordpfeil, Route, Standorte"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Exkursion im Heimatraum – Die natürliche Umwelt",
+          "lernziele": [
+            {
+              "text": "Kennen des Heimatraumes als naturnahe Landschaft oder vom Mensch stark überprägte Landschaft",
+              "operatoren": [],
+              "empfehlungen": [
+                "Beobachten, Beschreiben, Messen der Fließgeschwindigkeit und der Tiefe eines Flusses, Fotografieren",
+                "Umweltaspekte",
+                "Nationalpark, Bergbau, Talsperre"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden der Kenntnisse zur thematischen Karte",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Abbildung von Geländeformen",
+                  "empfehlungen": [
+                    "Profilskizze, kartographische Skizze"
+                  ],
+                  "verweise": [
+                    "GS, SU, Kl. 3, LB 5"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "topographische Karte",
+                  "empfehlungen": [
+                    "Einnorden, Route, Standorte"
+                  ],
+                  "verweise": [
+                    "GS, SU, Kl. 4, LB 5"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "6",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln von raumbezogener Handlungskompetenz",
+          "beschreibung": [
+            "Die Schüler wenden ihr Wissen zu Auswirkungen des Tourismus und des Kohlebergbaus auf Raumbeispiele Europas an und entwickeln ihre Grundeinstellungen zum verantwortungsvollen Umgang mit der Natur weiter. Dabei setzen sie sich mit Strukturen, Entwicklungen und Folgewirkungen auseinander. Am Beispiel des Massentourismus bewerten die Schüler Eingriffe des Menschen in den Naturhaushalt. Die Schüler ordnen ihre Kenntnisse zum Heimatraum in Raumstrukturen Europas ein. Sie erhalten einen Einblick in die kulturelle Vielfalt Europas und gewinnen an Sozialkompetenz, um Verständnis für andere Kulturen und deren Individualität zu entwickeln."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erwerben topographischen Orientierungswissens und räumlicher Ordnungsvorstellungen",
+          "beschreibung": [
+            "Die Schüler erhalten einen Überblick zur staatlichen sowie naturräumlichen Gliederung Europas und erwerben dadurch topographisches Wissen. Dabei nehmen sie Einblick in unterschiedliche Gliederungs- und Abgrenzungsmöglichkeiten des Kontinents. Auf der Grundlage der Beleuchtungszonen lernen sie die Abfolge der Klimazonen (nach Neef) und der Vegetationszonen Europas als ein weiteres räumliches Orientierungsraster kennen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Aneignen geographischer Denk- und Arbeitsweisen sowie Entwickeln der Kommunikationsfähigkeit unter Anwendung des Fachwortschatzes",
+          "beschreibung": [
+            "Die Schüler vertiefen ihre Fähigkeiten zur Lagebeschreibung. Sie erlernen das Arbeiten mit Satellitenbildern. Ihre Kenntnisse zu Profilskizzen, zum Lesen von Karten, Tabellen und Diagrammen wenden die Schüler auf neue Sachverhalte an. Sie lernen den Aufbau von Klimadiagrammen kennen, lesen Temperatur- und Niederschlagsmerkmale ab und beschreiben deren Verlauf. Die Schüler entwickeln ihre sprachlichen Fähigkeiten weiter, indem sie Zusammenhänge erklären und Kausalketten aufstellen. Sie erweitern ihren geographischen Fachwortschatz."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Europa im Überblick",
+          "lernziele": [
+            {
+              "text": "Kennen der Vielgestaltigkeit des Kontinents",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erfahrungen der Schüler, digitale Materialsammlung, Reiseberichte",
+                "Abgrenzungskriterien zur natur- und räumlichen Gliederung Europas"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Gliederung, Fläche und Bevölkerung",
+                  "empfehlungen": [
+                    "Bevölkerungsdichte",
+                    "Größenverhältnisse"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "EU-Erweiterung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "informatische Bildung: Arbeit mit digitalen Medien"
+                  ]
+                },
+                {
+                  "text": "Inseln und Halbinseln, Großlandschaften, Gewässernetz",
+                  "empfehlungen": [
+                    "Arbeit mit der stummen Karte"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen ausgewählter Verkehrsprojekte und deren Bedeutung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Überblick über das Verkehrsnetz, Tunnel, Brücken, Kanäle",
+                "Auswerten thematischer Karten, Vergleich zum Heimatraum"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die kulturelle Vielfalt",
+              "operatoren": [],
+              "empfehlungen": [
+                "europäische Kulturen"
+              ],
+              "verweise": [
+                "DE, Kl. 6, LB 3",
+                "GE, Kl. 6, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Klima und Vegetation",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Beleuchtungsverhältnisse der Erde",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Zonen",
+                  "empfehlungen": [
+                    "polare, gemäßigte und tropische"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Merkmale",
+                  "empfehlungen": [
+                    "Einfallswinkel, Temperatur, Tageslänge, Polartag, Polarnacht"
+                  ],
+                  "verweise": [
+                    "MA, Kl. 5, LB 3"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Veränderungen von Temperatur und Niederschlag von Nord nach Süd",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einordnung des Heimatraumes"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Abfolge der Klimazonen",
+                  "empfehlungen": [
+                    "polare bis subtropische Klimazone"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Beeinflussung der Zonalität durch Golfstrom und Relief",
+                  "empfehlungen": [
+                    "Auswirkungen auf das Leben und Wirtschaften der Menschen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Auswirkungen auf die natürliche Vegetation",
+                  "empfehlungen": [
+                    "Vegetationszonen und deren Erscheinungsbild Eiswüste, Tundra, borealer Nadelwald, Laub- und Mischwald, Hartlaubgewächse"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Arbeitsmethode Auswerten eines Klimadiagramms",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zeichnen eines Klimadiagramms unter Anleitung"
+              ],
+              "verweise": [
+                "MA, Kl. 6, LB 2",
+                "PH, Kl. 6, LB 3"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen der Kenntnisse zum Klima auf die Anpassung der Vegetation in der Zone der Hartlaubgewächse",
+              "operatoren": [],
+              "empfehlungen": [
+                "Auswirkungen der Klimaveränderung"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Kommunikationsfähigkeit: Beschreiben einfacher Zusammenhänge mit weil ..., deshalb"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Im Norden Europas",
+          "lernziele": [
+            {
+              "text": "Kennen der Staaten und Hauptstädte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Skandinavien, Baltikum"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen glazialer Abtragungs- und Ablagerungslandschaften und deren Nutzungsmöglichkeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Arbeit mit Blockprofilen, Vorgangsbeschreibung, Anfertigen von Profilskizzen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Aufbau und Entstehung eines Gletschers",
+                  "empfehlungen": [
+                    "Inlandeis"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Oberflächenformen, deren Entstehung und Nutzung",
+                  "empfehlungen": [
+                    "Einbeziehen des Norddeutschen Tieflands",
+                    "Entstehung Löss"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Fjord, Fjell, Schäre",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "glaziale Serie",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Nutzung und Raumwirksamkeit des Rohstoffs Holz",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wirtschaft, Architektur, Lebensweise"
+              ],
+              "verweise": [
+                "Kl. 5, LB 6"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Europa zwischen Atlantik und Ural",
+          "lernziele": [
+            {
+              "text": "Kennen der Staaten, Hauptstädte und Landschaften",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen der Kenntnisse zur Klimadifferenzierung der gemäßigten Klimazone auf",
+              "operatoren": [],
+              "empfehlungen": [
+                "Arbeit mit Klimadiagrammen",
+                "Auswerten thematischer Karten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "die Differenzierung in Klimatypen",
+                  "empfehlungen": [
+                    "Seeklima, Übergangsklima, Kontinentalklima"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "die Anpassungsmerkmale der Vegetation am Beispiel der Steppen",
+                  "empfehlungen": [
+                    "Löss",
+                    "Folgen der Umgestaltung durch den Menschen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen europäischer Metropolen als zentrale Wirtschaftsstandorte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Auswahl: London, Paris, Moskau",
+                "Zentralität, Wachstumsindustrien"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen der Kenntnisse zur Entwicklung von Ballungsgebieten auf Merkmale altindustrialisierter Räume",
+              "operatoren": [],
+              "empfehlungen": [
+                "Auswahl: Mittelengland, Oberschlesisches Industriegebiet"
+              ],
+              "verweise": [
+                "Kl. 5, LB 5"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Beurteilen von Eingriffen des Menschen in den Naturhaushalt am Beispiel der Niederlande",
+              "operatoren": [],
+              "empfehlungen": [
+                "Küstenschutz, Neulandgewinnung"
+              ],
+              "verweise": [
+                "Kl. 5, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Arbeit mit Satellitenbildern",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "GE, Kl. 7, LB 5"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Im Alpenraum",
+          "lernziele": [
+            {
+              "text": "Kennen der Lage und Gliederung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 5, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Staaten und Hauptstädte",
+                  "empfehlungen": [
+                    "Satellitenbild Alpen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden der Kenntnisse zu Zusammenhängen zwischen Klima und Vegetation auf die Höhenstufung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Auswerten von Abbildungen und Diagrammen mit traditionellen und digitalen Medien",
+                "Rückgang der Gletscher"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich positionieren zu Folgen des Tourismus",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 5, LB 3",
+                "DE, Kl. 6, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "wirtschaftlicher Wandel",
+                  "empfehlungen": [
+                    "Tourismus als bedeutender Wirtschaftsfaktor"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Entwicklung zum Massentourismus",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Auswirkungen auf Natur, Landwirtschaft und Verkehr",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit: Rollenspiel"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 6,
+          "titel": "Im Süden Europas",
+          "lernziele": [
+            {
+              "text": "Kennen der Staaten und Hauptstädte, Landschaften sowie des Gewässernetzes",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Erscheinungen von Vulkanismus und Erdbeben sowie deren Auswirkungen auf das Leben der Menschen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Aufbau eines Schichtvulkans – Arbeit mit Modellen, Lava, Magma",
+                "Beschreibung von Vorgängen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden der Klimakenntnisse auf die landwirtschaftliche Nutzung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bewässerungsfeldbau, Trockenfeldbau"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen der Kenntnisse zum Tourismus auf den Mittelmeerraum",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Zusammenarbeit in Europa",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die länderüberschreitenden Kooperationsbeziehungen bei der Herstellung eines europäischen Produktes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Arbeit mit Fallbeispielen,Airbus, Ariane-Projekt, Volkswagen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "informatische Bildung: Beschaffung aktueller Daten aus digitalen Medien"
+              ]
+            },
+            {
+              "text": "Sich positionieren zu wirtschaftlichen Kooperationen in Europa",
+              "operatoren": [],
+              "empfehlungen": [
+                "EU-Erweiterung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Ein Nachbarstaat Sachsens",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in ausgewählte naturräumliche, wirtschaftsräumliche und kulturelle Faktoren eines Nachbarstaates von Sachsen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Materialsammlung, Anfertigen einer kartographischen Skizze"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "informatische Bildung: Recherche in digitalen Medien, Nachschlagewerke",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Sich positionieren zur europäischen Integration mit unseren Nachbarn am Beispiel einer Euroregion",
+              "operatoren": [],
+              "empfehlungen": [
+                "Aufnahme von Verbindungen zu Kindern oder Einrichtungen"
+              ],
+              "verweise": [
+                "Kl. 6, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung: Toleranz, Völkerverständnis",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Welthafen Rotterdam",
+          "lernziele": [
+            {
+              "text": "Kennen von Rotterdam als einen der größten Häfen der Welt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Arbeit mit thematischen Karten mittels traditioneller und digitaler Medien"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lage und Entwicklung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Aufbau und Funktion",
+                  "empfehlungen": [
+                    "Hafenrundfahrt"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der wirtschaftlichen Bedeutung des Hafens für Europa und die Welt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Arbeit mit Tabellen und Diagrammen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "informatische Bildung: Beschaffung aktueller Daten aus digitalen Medien"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "7",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erkennen von Raumstrukturen und -prozessen",
+          "beschreibung": [
+            "Die Schüler erfassen Zusammenhänge zwischen Klima- und Vegetationsmerkmalen in den Tropen und können diese erklären. Über den Vergleich mit den Alpen sind sie in der Lage, die Höhenstufung der Vegetation in den Tropen als eine Abweichung von der zonalen Gliederung zu verstehen. Die Schüler erkennen Raumnutzungsprobleme am Beispiel der Sahelzone und der Monowirtschaft Afrikas. Sie erfassen Besonderheiten der Raumstruktur ausgewählter Länder. Die Schüler analysieren die an die Natur angepasste Nutzung und die Übernutzung von Räumen durch den Menschen. Sie lernen die Funktionen des Weltmeeres kennen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von raumbezogener Handlungskompetenz",
+          "beschreibung": [
+            "Am Beispiel der Desertifikation bewerten die Schüler die sich ergebenden Auswirkungen in regionaler Dimension. Sie setzen sich mit der globalen Gefährdung des Weltmeeres durch den Menschen auseinander. Durch das Kennenlernen verschiedener Kulturen verstehen sie die unterschiedlichen Lebensweisen der dort lebenden Völker und entwickeln ein tieferes Verständnis für deren Leben in unserer Heimat. Am Beispiel Südafrikas lernen die Schüler kennen, wie sich wechselnde politische Entwicklungen auf die Raumstruktur auswirken."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erwerben topographischen Orientierungswissens und räumlicher Ordnungsvorstellungen",
+          "beschreibung": [
+            "Die Schüler erweitern ihr topographisches Grundwissen über die Welt um die Kontinente Afrika, Australien und Antarktika. Bei der Betrachtung der Tropen nutzen die Schüler ihre bereits erworbenen Kenntnisse zu den Beleuchtungszonen. Somit wird das zonale Ordnungsraster zu Klima und Vegetation vervollständigt und abgeschlossen. Die Schüler kennen die Gliederung des Weltmeeres."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Aneignen geographischer Denk- und Arbeitsweisen sowie Entwickeln der Kommunikationsfähigkeit unter Anwendung des Fachwortschatzes",
+          "beschreibung": [
+            "Die in den Klassenstufen 5 und 6 eingeführten Arbeitsweisen werden durch die Schüler angewandt, weiter gefestigt und der Grad der Selbstständigkeit wird erhöht. Sie entwickeln ihre Kenntnisse zur Arbeit mit Klimadiagrammen weiter und überführen bisher quantitative Aussagen in qualitative Formulierungen. Die Schüler sind in der Lage, thematische Karten gleichen Maßstabs miteinander zu vergleichen. Die Ermittlung von Entfernungen erfolgt zunehmend unter Anwendung des Maßstabsverhältnisses. Unter Einbeziehung von Karikaturen erkennen die Schüler geographische Probleme und Zusammenhänge. Sie nutzen das experimentelle Arbeiten und das Auswerten von Satellitenbildern zunehmend zum Erkenntnisgewinn. Die Schüler kennen und wenden die Fachbegriffe an und ordnen diese in Begriffssysteme ein. In Diskussionen und bei der Vorstellung von Arbeitsergebnissen erlangen die Schüler größere Sicherheit in der freien Rede."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Afrika im Überblick",
+          "lernziele": [
+            {
+              "text": "Kennen von Einflüssen traditioneller und digitaler Medien bei der Ausprägung von Vorstellungen über das Leben der Menschen in Afrika",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bildergalerie, Bücher, Internet"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung: Raumwahrnehmung",
+                "Werteorientierung: Achtung gegenüber anderen Völkern",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen charakteristischer Merkmale des Kontinents",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Größe und Gliederung",
+                  "empfehlungen": [
+                    "Fläche, Einwohner, Halbinseln und Inseln",
+                    "Maßstabsverhältnis"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Grundzüge des Reliefs und des Gewässernetzes",
+                  "empfehlungen": [
+                    "Becken, Schwelle",
+                    "Zusammenhänge erläutern"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "koloniale Vergangenheit",
+                  "empfehlungen": [
+                    "willkürliche Grenzziehung, ausgewählte Staaten"
+                  ],
+                  "verweise": [
+                    "GE, Kl. 7, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "kulturelle Vielfalt",
+                  "empfehlungen": [
+                    "Betrachtung verschiedener Völker",
+                    "Entwicklung in einzelnen Räumen"
+                  ],
+                  "verweise": [
+                    "RE/e, Kl. 7, LB 2",
+                    "RE/k, Kl. 6, LB 3",
+                    "ETH, Kl. 8, LB 2"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Klima und Vegetation Afrikas",
+          "lernziele": [
+            {
+              "text": "Anwenden der Kenntnisse zu den Beleuchtungsverhältnissen der Erde auf die Tropen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 6, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Bewegungen der Erde und deren Folgen",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "Kl. 5, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "scheinbare Wanderung der Sonne",
+                  "empfehlungen": [
+                    "Zenit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Gestalten einer thematischen Karte zu den Klima- und Vegetationszonen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vergleich der räumlichen Verbreitung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Luftmassen und deren Wandern",
+                  "empfehlungen": [
+                    "Differenzierung: Passatzirkulation"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Klimazonen",
+                  "empfehlungen": [
+                    "Auswerten von Klimadiagrammen",
+                    "Merkmale des Klimas, humid, arid"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vegetationszonen",
+                  "empfehlungen": [
+                    "Merkmale der Vegetation"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Anwenden der Klimakenntnisse auf die Anpassung der Vegetation",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wirkungsgefüge, Bezüge zur Tierwelt"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen der Kenntnisse zur Höhenstufung der Vegetation auf die Tropen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Satellitenbild Kilimandscharo"
+              ],
+              "verweise": [
+                "Kl. 6, LB 5"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Beispiele der Raumnutzung Afrikas",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse zu Naturbedingungen auf landwirtschaftliche Nutzungsformen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "nomadische Viehwirtschaft",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Oasenwirtschaft",
+                  "empfehlungen": [
+                    "Niloase, Delta",
+                    "Satellitenbild Nildelta"
+                  ],
+                  "verweise": [
+                    "Kl. 7, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wanderfeldbau und Alternativen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Eingriffen des Menschen in den Naturhaushalt am Beispiel des Sahel",
+              "operatoren": [],
+              "empfehlungen": [
+                "Desertifikation",
+                "Problemdiskussion"
+              ],
+              "verweise": [
+                "DE, Kl. 7, LB 1",
+                "DE, Kl. 7, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Kennen der Auswirkungen der Monowirtschaft in ausgewählten Räumen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Erdölwirtschaft Nigerias",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Kaffeeanbau in Äthiopien",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "Kl. 7, LB 2"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Besonderheiten der Entwicklung Südafrikas",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "räumliche Auswirkungen der Apartheid und deren Überwindung",
+                  "empfehlungen": [
+                    "Homelands, Townships"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "wirtschaftliche Stärke",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung: Nutzen verschiedener traditioneller und digitaler Informationsquellen"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Australien und Ozeanien, Polargebiete",
+          "lernziele": [
+            {
+              "text": "Kennen der Lage, Größe und Gliederung Australiens und Ozeaniens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Größenvergleiche, Ausdehnung mittels Maßstabsverhältnis",
+                "ausgewählte Staaten und Hauptstädte",
+                "Mikronesien, Melanesien und Polynesien"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Gestalten einer Präsentation zu charakteristischen Merkmalen Australiens",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bevölkerung",
+                  "empfehlungen": [
+                    "Aborigines"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Naturraum",
+                  "empfehlungen": [
+                    "Experiment: artesischer Brunnen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wirtschaftsraum",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in Probleme der Raumnutzung Ozeaniens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenhang Natur – Lebensweise",
+                "Vulkan- und Koralleninseln",
+                "Raumenge"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Gemeinsamkeiten und Unterschiede der Polargebiete",
+              "operatoren": [],
+              "empfehlungen": [
+                "Arktis, Antarktis"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Das Weltmeer",
+          "lernziele": [
+            {
+              "text": "Anwenden topographischer Kenntnisse auf die Gliederung des Weltmeeres",
+              "operatoren": [],
+              "empfehlungen": [
+                "Randmeer, Binnenmeer"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Funktionen und der Nutzung des Weltmeeres",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "als Klimaregulator",
+                  "empfehlungen": [
+                    "Wasserkreislauf, Wasserhaushalt, Differenzierung: Meeresströmungen"
+                  ],
+                  "verweise": [
+                    "CH, Kl. 8, LB 1",
+                    "CH, Kl. 8, LB 1",
+                    "PH, Kl. 8, LB 3",
+                    "PH, Kl. 8, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "als Verkehrsweg",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "als Nahrungsquelle und Rohstofflieferant",
+                  "empfehlungen": [
+                    "Experiment: Salzgehalt der Meere"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der Nutzung der Meere durch den Menschen an einem ausgewählten Beispiel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Kenia",
+          "lernziele": [
+            {
+              "text": "Gestalten einer Raumanalyse zu Chancen und Gefahren des Tourismus für die Entwicklung des Landes",
+              "operatoren": [],
+              "empfehlungen": [
+                "natürliche Bedingungen, Wirtschaftssektoren, Tourismus als Wirtschaftsfaktor",
+                "soziale und wirtschaftliche Folgen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung: Präsentation von Räumen mittels traditioneller und digitaler Medien"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: In den Wüsten",
+          "lernziele": [
+            {
+              "text": "Kennen der Auswirkungen exogener Kräfte auf die Entstehung verschiedener Wüstenarten",
+              "operatoren": [],
+              "empfehlungen": [
+                "globale Betrachtung",
+                "Experimente"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden der Kenntnisse zum Naturraum auf",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 7, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "das Leben der Menschen",
+                  "empfehlungen": [
+                    "traditionelle und moderne Lebensweise"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Reisebedingungen",
+                  "empfehlungen": [
+                    "Extremwerte, Ausrüstung, Gefahren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: AIDS - Epidemie im südlichen Afrika",
+          "lernziele": [
+            {
+              "text": "Kennen von Ursachen der Ausbreitung der AIDS-Epidemie im südlichen Afrika",
+              "operatoren": [],
+              "empfehlungen": [
+                "kulturelle, soziale, ökonomische Ursachen",
+                "Vergleich zur Welt"
+              ],
+              "verweise": [
+                "BIO, Kl. 7, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Beurteilen von räumlichen Auswirkungen der AIDS-Epidemie",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bevölkerung, Wirtschaft"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "8",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erkennen von Raumstrukturen und -prozessen",
+          "beschreibung": [
+            "Die Schüler erkennen, dass die heutigen Reliefeinheiten das Ergebnis des langwierigen Wirkens endogener und exogener Kräfte sind. Sie analysieren das Wirken formenbildender Kräfte bei der exemplarischen Betrachtung von Vorgängen an den Plattenrändern. Sie erfassen die Bedeutung von Standortfaktoren für die Standortwahl am Beispiel der Wirtschaft der USA. Die Schüler diskutieren Möglichkeiten der Erschließung Amazoniens und die sich daraus ergebenden Folgen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von raumbezogener Handlungskompetenz",
+          "beschreibung": [
+            "Über die Charakteristik Amerikas als Einwanderungskontinent und die Erkenntnis der Notwendigkeit des Zusammenlebens verschiedener Völker erkennen die Schüler die Gleichwertigkeit verschiedener Kulturen an. Auf dieser Grundlage entwickeln sie Toleranz und Achtung. Die Schüler beurteilen die Nachhaltigkeit von Raumentwicklungsprozessen am Beispiel Amazoniens."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erwerben topographischen Orientierungswissens und räumlicher Ordnungsvorstellungen",
+          "beschreibung": [
+            "Die Schüler vervollkommnen ihr topographisches Grundwissen über die Welt um den Doppelkontinent Amerika. Die Schüler erhalten einen Überblick zur Gliederung der Erde in Platten. Sie kennen die Einteilung der Erde in Zeitzonen als Ordnungsraster und erweitern ihre Kenntnisse zum Gradnetz der Erde."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Aneignen geographischer Denk- und Arbeitsweisen sowie Entwickeln der Kommunikationsfähigkeit unter Anwendung des Fachwortschatzes",
+          "beschreibung": [
+            "Auf der Grundlage der Kenntnisse zum Gradnetz nehmen die Schüler Lagebeschreibungen vor. Sie können mithilfe der Zeitzonen Zeitunterschiede ermitteln. Sie wenden verschiedene Darstellungsformen bei der Analyse von Räumen sicher an. Zunehmend selbstständig nutzen die Schüler digitale Medien zur Informationsbeschaffung und -verarbeitung und erweitern ihre Fähigkeiten beim Auswerten von Sachtexten, Diagrammen und Bildern. Die Schüler entwickeln ihre sprachlichen Fähigkeiten weiter, indem sie komplexere geographische Zusammenhänge erklären. Sie erweitern den Fachwortschatz und können die Fachbegriffe in Begriffssysteme einordnen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Gradnetz und Zeitzonen der Erde",
+          "lernziele": [
+            {
+              "text": "Kennen von Lagebestimmungen mithilfe des Gradnetzes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Differenzierung: Nord-Süd-Entfernungen"
+              ],
+              "verweise": [
+                "Kl. 5, LB 1",
+                "MA, Kl. 7, LB 3",
+                "Kl. 7, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Funktion und Aufbau des Gradnetzes",
+                  "empfehlungen": [
+                    "Breitenkreis, Äquator, Längenkreis, Meridian"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lagebestimmung einzelner Orte und Räume",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse zur Rotation auf die Einteilung der Erde in Zeitzonen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Berechnung von Zeitunterschieden"
+              ],
+              "verweise": [
+                "Kl. 5, LB 1"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Der Doppelkontinent Amerika im Überblick",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu Einflüssen der amerikanischen Lebensweise in unserem Alltag",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einbeziehung von Schülererfahrungen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung: Einsatz digitaler Medien"
+              ]
+            },
+            {
+              "text": "Kennen der Lage, Größe und Gliederung des Doppelkontinents",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vergleich zu den anderen Kontinenten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "kontinentale Abgrenzung",
+                  "empfehlungen": [
+                    "Nord- und Südamerika"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "kulturelle Vielfalt",
+                  "empfehlungen": [
+                    "Anglo- und Lateinamerika"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "ausgewählte Staaten und Hauptstädte",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gewässernetz",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen charakteristischer Merkmale des Doppelkontinents",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bevölkerung",
+                  "empfehlungen": [
+                    "multikulturell"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "W-O-Abfolge der Großlandschaften",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "klimatische Besonderheiten Nordamerikas und deren Auswirkungen auf das Leben der Menschen",
+                  "empfehlungen": [
+                    "Tornado, Blizzard, Hurrikan"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Entstehung ausgewählter Oberflächenformen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Auswerten von thematischen Karten und Satellitenbildern"
+              ],
+              "verweise": [
+                "Kl. 6, LB 6"
+              ],
+              "unterziele": [
+                {
+                  "text": "Gliederung der Erde in Platten, deren Bewegungen und Folgen",
+                  "empfehlungen": [
+                    "Schalenbau",
+                    "Differenzierung: Experiment – driftende Platten",
+                    "Tiefseegraben, Erdbeben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Anden, San-Andreas-Spalte",
+                  "empfehlungen": [
+                    "Auswirkungen von Vulkanismus und Erdbeben auf das Leben der Menschen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zusammenwirken endogener und exogener Kräfte",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Beispiele der Raumnutzung des Doppelkontinents",
+          "lernziele": [
+            {
+              "text": "Kennen der USA als Wirtschaftsmacht",
+              "operatoren": [],
+              "empfehlungen": [
+                "Standortbedingungen, Standortanforderungen"
+              ],
+              "verweise": [
+                "GE, Kl. 9, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Bevölkerung und Wirtschaftsräume",
+                  "empfehlungen": [
+                    "Mobilität, Agglomerationen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Standortfaktoren einer Wachstumsindustrie",
+                  "empfehlungen": [
+                    "Ursachen der Standortwahl und Vielfalt der Verflechtungen",
+                    "Raumfahrtindustrie, High-Tech-Industrie"
+                  ],
+                  "verweise": [
+                    "Kl. 5, LB 5",
+                    "Kl. 6, LB 4",
+                    "WTH, Kl. 8, LB 1"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "informatische Bildung: Informationsbeschaffung mit Hilfe digitaler Medien"
+              ]
+            },
+            {
+              "text": "Beurteilen von Raumentwicklungsprozessen am Beispiel Amazoniens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Besiedlung, Rohstoffgewinnung, Folgen"
+              ],
+              "verweise": [
+                "Kl. 7, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Metropolisierung in Lateinamerika",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse zu Merkmalen einer Metropole auf eine lateinamerikanische Stadt",
+              "operatoren": [],
+              "empfehlungen": [
+                "São Paulo, Mexiko-Stadt"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen von Problemen der Metropolisierung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verkehr, Umwelt, Lebensbedingungen, Unterschiede zwischen arm und reich, Straßenkinder"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Ursachen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Folgen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Im Blickpunkt: Ureinwohner",
+          "lernziele": [
+            {
+              "text": "Beurteilen der Stellung der Ureinwohner in der Gesellschaft",
+              "operatoren": [],
+              "empfehlungen": [
+                "Indianer Nordamerikas, Inuit"
+              ],
+              "verweise": [
+                "Kl. 7, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Siedlungsräume",
+                  "empfehlungen": [
+                    "früher und heute"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Veränderungen und ihre Folgen",
+                  "empfehlungen": [
+                    "Brauchtum, Arbeiten, Wohnen, Kleiden, sich Versorgen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Besonderheit: Nationalpark",
+          "lernziele": [
+            {
+              "text": "Anwenden der Kenntnisse zur landschaftsprägenden Tätigkeit exogener oder endogener Kräfte am Beispiel eines Nationalparks",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verwitterung, Wind, Tätigkeit des fließenden Wassers, Geysire",
+                "Experiment: Temperaturverwitterung"
+              ],
+              "verweise": [
+                "Kl. 5, LB 6",
+                "EN, Kl. 7 bis 9, LB",
+                "EN, Kl. 7/8, LB"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden: Schönheit der Natur"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "9",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erkennen von Raumstrukturen und -prozessen",
+          "beschreibung": [
+            "Die Schüler wenden ihre Kenntnisse zu Merkmalen von Klima und Vegetation auf Zonen und einzelne Gebiete in Asien an. Sie erfassen die Bedeutung des tropischen Monsuns für das Leben der Menschen. Die Schüler lernen ausgewählte Wirtschaftsräume unterschiedlicher Dimension Asiens kennen, die sich durch starke dynamische Wirtschaftsprozesse verändern. Dabei setzen sie sich mit wirtschaftlichen Prozessen der Vergangenheit und Gegenwart sowie deren ökonomischen, sozialen und ökologischen Auswirkungen auf Regionen unterschiedlicher Größe auseinander.",
+            "Als Beispiel für die Notwendigkeit der Bewältigung globaler Probleme erkennen die Schüler Ursachen für das rasche Bevölkerungswachstum in China. Die Schüler kennen die Anbaubedingungen von Reis, verstehen seine Bedeutung für die Ernährungssicherung der wachsenden Bevölkerung und die damit verbundene Notwendigkeit des intensiven Anbaus."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von raumbezogener Handlungskompetenz",
+          "beschreibung": [
+            "Die Schüler setzen sich mit Lösungsansätzen zur Regulierung der Bevölkerungsentwicklung in China und Indien auseinander. Den Schülern gelingt es zunehmend, die Bewertung von Eingriffen in die Natur sowie nachhaltige Entwicklung von Räumen selbstständig und differenziert vorzunehmen. Die Schüler kommen zur Einsicht, dass globale Probleme globaler Lösungen bedürfen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erwerben topographischen Orientierungswissens und räumlicher Ordnungsvorstellungen",
+          "beschreibung": [
+            "Die Schüler komplettieren ihr topographisches Wissen über die Welt um den Kontinent Asien und kennen seine Gliederung in Kulturerdteile. Sie erkennen die zonale Nord-Süd-Abfolge der Klimazonen in Asien wieder. Die Schüler erfassen, dass die Verteilung der Bevölkerung auf der Erde auch vom Verlauf der Trocken- und Kältegrenze abhängig ist. Sie kennen Merkmale von Industrie- und Entwicklungsländern."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Aneignen geographischer Denk- und Arbeitsweisen sowie Entwickeln der Kommunikationsfähigkeit unter Anwendung des Fachwortschatzes",
+          "beschreibung": [
+            "Für die Gewinnung neuer geographischer Sachverhalte nutzen die Schüler ihre erworbenen Fähigkeiten zunehmend selbstständig. Die Schüler erfassen die Darstellungsform und die Inhalte eines Bevölkerungsdiagrammes. Sie vervollständigen ihr geographisches Begriffssystem und wenden es zweckmäßig zur Erklärung geographischer Sachverhalte an. Die Schüler erweitern ihre Kompetenzen in der zusammenhängenden Präsentation von Unterrichtsinhalten. Dabei sind sie in der Lage, logisch zu argumentieren und in zunehmend komplexeren Wirkungsgefügen funktionale Zusammenhänge aufzuzeigen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Asien im Überblick",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in traditionsbewusste und moderne Lebensweisen Asiens und deren Widerspiegelung in Medien",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Kennen der Lage, Größe und Gliederung Asiens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Nutzen des Maßstabsverhältnisses zum Größenvergleich"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "kulturelle Vielfalt",
+                  "empfehlungen": [
+                    "Vergleich von Lebensgewohnheiten, Weltbildern, Wertvorstellungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "ausgewählte Staaten und Hauptstädte",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Halbinseln und Inseln",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Landschaften und Gewässernetz",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Auswirkungen klimabedingter Besonderheiten auf das Leben der Menschen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Permafrostboden",
+                  "empfehlungen": [
+                    "Zusammenhang Klima – Boden",
+                    "Experiment"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "tropischer Monsun",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Bevölkerung",
+          "lernziele": [
+            {
+              "text": "Kennen der Bevölkerungsverteilung der Erde",
+              "operatoren": [],
+              "empfehlungen": [
+                "Anzahl, Dichtegebiete, Ursachen",
+                "Satellitenbilder"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "informatische Bildung: Informationsbeschaffung mit Hilfe traditioneller und digitaler Medien"
+              ]
+            },
+            {
+              "text": "Beurteilen der Bevölkerungsentwicklung Chinas und Indiens",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Auswerten von Bevölkerungsdiagrammen",
+                  "empfehlungen": [
+                    "Vergleich Deutschland",
+                    "Differenzierung: Urne, Pyramide und Glocke"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ursachen und Folgen",
+                  "empfehlungen": [
+                    "Geburtenrate, Sterberate"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Steuerung des Bevölkerungswachstums",
+                  "empfehlungen": [
+                    "in Zusammenarbeit mit ETH, RE/e oder RE/k"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Beispiele der Raumnutzung Asiens",
+          "lernziele": [
+            {
+              "text": "Kennen der Kulturpflanze Reis als Hauptnahrungsmittel Asiens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Problemorientierung – Ernährung der wachsenden Bevölkerung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Anbaugebiete",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Anbaubedingungen und Anbau",
+                  "empfehlungen": [
+                    "natürliche Voraussetzungen, Arbeitsprozess, Intensität, Gentechnik"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen von Zielen und Folgen menschlicher Eingriffe in den Naturhaushalt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Auswahl: Dreischluchtenprojekt, Baumwollanbau in Mittelasien"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen eines wirtschaftlich bedeutenden Staates Asiens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Auswahl: China, Japan, Indien, Südkorea"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wirtschaftsstruktur",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Global Player",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "informatische Bildung: Nutzung geeigneter Software"
+              ]
+            },
+            {
+              "text": "Kennen der Dynamik von Veränderungsprozessen einer Region",
+              "operatoren": [],
+              "empfehlungen": [
+                "Auswahl: Bengaluru, Shenzhen, Shanghai"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Leben in der Einen Welt",
+          "lernziele": [
+            {
+              "text": "Anwenden geographischer Kenntnisse zur Darstellung von Disparitäten zwischen Industrie- und Entwicklungsländern",
+              "operatoren": [],
+              "empfehlungen": [
+                "globale Probleme",
+                "Vergleich"
+              ],
+              "verweise": [
+                "GK, Kl. 9, LB 3",
+                "GE, Kl. 9, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Ressourcenverbrauch",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "Wirtschaftsleistung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "gegenseitige Abhängigkeit",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung: Nutzung aktueller Daten aus traditionellen und digitalen Medien"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Sibirien",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse zu den natürlichen Verhältnissen auf die Erschließung Sibiriens",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Verkehrswege",
+                  "empfehlungen": [
+                    "Nördlicher Seeweg, BAM, Transsib"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Rohstoffe",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Besiedlung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Golfregion",
+          "lernziele": [
+            {
+              "text": "Kennen der Erdölwirtschaft der Golfregion",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 7, LB 3",
+                "CH, Kl. 9, LB 2",
+                "CH, Kl. 9, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Förderung und Transport",
+                  "empfehlungen": [
+                    "Fördergebiete, Auswirkungen in der Region"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Stellung in der Welt",
+                  "empfehlungen": [
+                    "OPEC, Öl als Machtinstrument"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "informatische Bildung: Informationsbeschaffung aus traditionellen und digitalen Medien"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Himalaja",
+          "lernziele": [
+            {
+              "text": "Gestalten eines Vortrages zur Besteigung des Mount Everest",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vorbereitung, Ablauf, Gefahren, Vermarktung, Massentourismus, Umweltverschmutzung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lage, äußeres Erscheinungsbild",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "Entstehung",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "Kl. 8, LB 2"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "10",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Erkennen von Raumstrukturen und -prozessen",
+          "beschreibung": [
+            "Auf der Grundlage der Modelle der Landschaft und des Kulturraumes vertiefen und systematisieren die Schüler ihr Wissen zu ausgewählten Komponenten der Landschaft und den Elementarstrukturen des Wirtschafts- und Sozialraumes sowie deren Wechselwirkungen. Sie weisen Merkmale und Merkmalskorrelationen der Komponenten bzw. der Elementarstrukturen beider Modelle im Heimatraum nach. Durch Maßstabswechsel erweitern die Schüler ihr Wissen, indem sie ihre Kenntnisse zu den Landschaftskomponenten und deren Wechselwirkungen für die Analyse der Zone der immerfeuchten Tropen nutzen. Sie können Folgen menschlicher Tätigkeit als Eingriff in das Wirkungsgefüge des Modells der Landschaft beschreiben und beurteilen. Die Schüler können ausgewählte Dimensionen der Globalisierung in ihrer Auswirkung auf den Heimatraum beschreiben."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln von raumbezogener Handlungskompetenz",
+          "beschreibung": [
+            "In der originalen Begegnung mit dem Heimatraum werden die Schüler für die heimatliche Landschaft und für Möglichkeiten der Mitwirkung bei der Gestaltung ihres Heimatraumes sensibilisiert. Sie erfassen über die Analyse der Elementarstrukturen Möglichkeiten, Grenzen und Chancen der eigenen Berufsfindung sowohl im Heimatraum als auch darüber hinaus. In der Auseinandersetzung mit globalen Entwicklungen begreifen sich die Schüler als Teil des Prozesses zunehmender Globalisierung und leiten Konsequenzen für ihre Entscheidungen ab. Die Schüler bewerten das Zusammenwirken von Wirtschaft, Gesellschaft, Umwelt und Politik."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erwerben topographischen Orientierungswissens und räumlicher Ordnungsvorstellungen",
+          "beschreibung": [
+            "Die Schüler erweitern ihr Wissen zu den Ordnungsrastern um die geographischen Zonen. Sie sind in der Lage, Räume in verschiedenen Maßstabsbereichen mehrperspektivisch wahrzunehmen. Die Schüler vertiefen ihre topographischen Kenntnisse zu Sachsen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Aneignen geographischer Denk- und Arbeitsweisen sowie Entwickeln der Kommunikationsfähigkeit unter Anwendung des Fachwortschatzes",
+          "beschreibung": [
+            "Durch die Arbeit mit Modellen sind die Schüler in der Lage, geographische Sachverhalte zu verallgemeinern. Die Schüler werden zur reflektierten Nutzung vielfältiger traditioneller und digitaler Informationsquellen befähigt, um eigenständig Rauminformationen gewinnen, verarbeiten, dokumentieren, präsentieren und bewerten zu können. Sie führen Untersuchungen im Heimatraum durch, fertigen Kartierungen an und arbeiten mit Kausalprofilen. Die Schüler erreichen eine höhere Abstraktionsebene in der Nutzung der Fachsystematik und der Begriffssysteme. Sie vervollkommnen ihre kommunikativen Fähigkeiten durch die zusammenhängende Darstellung von Unterrichtsergebnissen und tiefgründigen Argumentationen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Die heimatliche Landschaft im System der geographischen Zonen",
+          "lernziele": [
+            {
+              "text": "Kennen des Modells der Landschaft",
+              "operatoren": [],
+              "empfehlungen": [
+                "Sphären, Landschaftskomponenten: Klima, Bios, Boden, Bau, Relief, Wasser"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen allgemeingeographischer Merkmale ausgewählter Komponenten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Klima",
+                  "empfehlungen": [
+                    "Wetter und Klima, Klimaveränderung, Erwärmung der Luft, Entstehung von Wind, Wolken und Niederschlag"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "geologischer Bau",
+                  "empfehlungen": [
+                    "Gesteinsarten, Gesteinskreislauf"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Boden",
+                  "empfehlungen": [
+                    "Bodenarten, Bodentypen, Bodenbildung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden der Kenntnisse zu ausgewählten Komponenten der heimatlichen Landschaft bei einer Exkursion",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lage, Größe und Gliederung Sachsens",
+                  "empfehlungen": [
+                    "angrenzende Staaten und Bundesländer, ausgewählte Städte, Gewässernetz, naturräumliche Gliederung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Durchführung und Auswertung der Exkursion",
+                  "empfehlungen": [
+                    "Einordnung des Exkursionsraumes",
+                    "Arbeit mit Karte und Kompass, Bestimmen von Gesteinen, Wetterbeobachtung, Experimente vor Ort",
+                    "Eingriffe des Menschen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung: Heimatverbundenheit"
+              ]
+            },
+            {
+              "text": "Anwenden der Kenntnisse zu den Komponenten der Landschaft auf die Zone der immerfeuchten Tropen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Unterschied Landschaft – geographische Zone",
+                "Veränderungen durch Eingriffe des Menschen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Abfolge der geographischen Zonen",
+                  "empfehlungen": [
+                    "Vergleich mit Klima- und Vegetationszonen"
+                  ],
+                  "verweise": [
+                    "Kl. 6, LB 2",
+                    "Kl. 7, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Merkmale und Merkmalskorrelationen",
+                  "empfehlungen": [
+                    "Klima, Bios, Wasser, Boden"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Nutzung",
+                  "empfehlungen": [
+                    "Nachhaltigkeitsdreieck"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Der heimatliche Kulturraum im System globaler wirtschafts- und sozialräumlicher Entwicklungen",
+          "lernziele": [
+            {
+              "text": "Kennen des Kulturraummodells",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Elementarstrukturen",
+                  "empfehlungen": [
+                    "Infrastruktur, Bevölkerungsstruktur, Produktionsstruktur, Naturressourcenstruktur"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verflechtungen",
+                  "empfehlungen": [
+                    "Siedlungsstruktur"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse zum Zusammenwirken ausgewählter Elementarstrukturen auf den Heimatraum",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verkehrsströme, Flächennutzung, demographische Zusammensetzung, Freizeitverhalten, Berufswahl",
+                "Gruppenarbeit mit Präsentation"
+              ],
+              "verweise": [
+                "BIO, Kl. 10, LB 3",
+                "WTH, Kl. 9, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Lernkompetenz"
+              ]
+            },
+            {
+              "text": "Sich positionieren zu Vorteilen und Gefahren der Globalisierung für den Heimatraum",
+              "operatoren": [],
+              "empfehlungen": [
+                "Problemanalyse und Diskussion"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bevölkerungsbewegungen",
+                  "empfehlungen": [
+                    "„Welt als globales Dorf“",
+                    "Migration, Pendelwanderung",
+                    "Verstädterung, Spuren der Globalisierung in Städten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Logistik von Waren- und Informationsströmen",
+                  "empfehlungen": [
+                    "„Vernetzte Welt“ – Internet als Datenautobahn digitale Medien, Just-in-time – nachfrageorientierte Produktion"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Standortwahl und Verflechtungen eines Global Players",
+                  "empfehlungen": [
+                    "„Welt-Binnenmarkt“, Verlagerung von Arbeitsplätzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "informatische Bildung: Recherche mit Hilfe traditioneller und digitaler Medien"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Rund um das Wetter",
+          "lernziele": [
+            {
+              "text": "Kennen der für Mitteleuropa wetterbestimmenden Einflüsse",
+              "operatoren": [],
+              "empfehlungen": [
+                "Satellitenbilder"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Hauptluftmassen",
+                  "empfehlungen": [
+                    "Herkunftsgebiet, Eigenschaften"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zyklone",
+                  "empfehlungen": [
+                    "Durchzug, Wettererscheinungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden der Kenntnisse zu den Wetterelementen und den wetterbestimmenden Einflüssen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wetterkarte",
+                  "empfehlungen": [
+                    "Auswerten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Wettervorhersage",
+                  "empfehlungen": [
+                    "Wetterbeobachtung, Wettersingularitäten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Rund um die Bodenschätze Sachsens",
+          "lernziele": [
+            {
+              "text": "Kennen der Bodenschätze",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lagerstätten",
+                  "empfehlungen": [
+                    "früher und heute"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedeutung",
+                  "empfehlungen": [
+                    "Zuordnung von Industriezweigen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse zu den Merkmalen und der Entwicklung von Ballungsgebieten auf Chemnitz/Zwickau",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einordnung in das sächsische Industriedreieck"
+              ],
+              "verweise": [
+                "Kl. 5, LB 5",
+                "Kl. 6, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Herausbildung",
+                  "empfehlungen": [
+                    "rohstoffabhängige Raumentwicklung, Standortfaktoren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Strukturwandel",
+                  "empfehlungen": [
+                    "tertiärer Sektor, quartärer Sektor"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Rund um die Bevölkerung Sachsens",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse zum Bevölkerungsdiagramm auf die Bevölkerung Sachsens",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 9, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Zeichnen eines Bevölkerungsdiagramms",
+                  "empfehlungen": [
+                    "Vergleich Deutschland",
+                    "Beschaffung aktueller Daten mit Hilfe traditioneller und digitaler Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Auswerten",
+                  "empfehlungen": [
+                    "Ursachen für die Form des Bevölkerungsdiagramms"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen von aktuellen Entwicklungstendenzen der Bevölkerung in Sachsen",
+              "operatoren": [],
+              "empfehlungen": [
+                "natürlicher Bevölkerungsrückgang, Wanderungsverlust, Arbeitsmarktorientierung, Arbeit mit Hypothesen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 4: Rund um Klimaveränderungen",
+          "lernziele": [
+            {
+              "text": "Beurteilen von Merkmalszusammenhängen auf Erscheinungsformen klimatischer Veränderungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "globale Erwärmung",
+                "verstärkte Häufigkeit von Extremwetterereignissen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "mögliche Ursachen",
+                  "empfehlungen": [
+                    "Auswirkungen menschlichen Handelns"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "globale und regionale Auswirkungen",
+                  "empfehlungen": [
+                    "Differenzierung der Folgen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schlussfolgerungen für eigenes Handeln",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung: Nutzung und Bewertung aktueller Daten mit Hilfe traditioneller und digitaler Medien"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3264 @@
+{
+  "quelldatei": "95.html",
+  "schulart": "Oberschule",
+  "fach": "Biologie",
+  "lehrplanId": "95",
+  "fassung": "2004/2009/2019/",
+  "abschnitte": [
+    {
+      "klassenstufe": "5",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln naturwissenschaftlicher Denk- und Arbeitsweisen zum Erschließen biologischer Phänomene",
+          "beschreibung": [
+            "Die Schüler gewinnen Einblicke in die Vielfalt des Lebendigen. Sie beschreiben und vergleichen Grundbaupläne von Wirbeltieren. An Beispielen beschreiben sie Zusammenhänge zwischen dem Aufbau und der Funktion von Organen sowie die Angepasstheit der Lebewesen an ihre Lebensräume.",
+            "Sie lernen die Erschließungsfelder Vielfalt, Bau und Funktion, Angepasstheit sowie Fortpflanzung für das Beschreiben biologischer Sachverhalte kennen.",
+            "Die Schüler erwerben erste Kenntnisse über biologische Arbeitstechniken und führen einfache Beobachtungen und Bestimmungsübungen durch und erweitern ihre Artenkenntnisse auch unter Nutzung digitaler Medien."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Leisten eines Beitrages zur Entwicklung eines Weltbildes hinsichtlich der Evolution der Lebewesen",
+          "beschreibung": [
+            "Die Schüler beschreiben an Vertretern der Wirbeltiere deren Fortpflanzung und Entwicklung. Beim Vergleichen der Wirbeltiergruppen erwerben sie erste Vorstellungen zu stammesgeschichtlichen Entwicklungen.",
+            "Die Schüler stellen an Beispielen die Bedeutung der beobachteten Verhaltensweisen dar und beschreiben deren Anpassungswert für die Organismen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines Grundverständnisses für den eigenen Körper und die Rolle des Menschen in der Natur",
+          "beschreibung": [
+            "Die Schüler können den Zusammenhang zwischen dem Schutz der Lebensräume und dem Artenschutz mit Hilfen an bekannten Sachverhalten darstellen sowie Maßnahmen des Menschen unter diesem Aspekt bewerten. Sie kennen Grundregeln zur Haltung von Heimtieren."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines verständigen Umgangs mit der Fachsprache",
+          "beschreibung": [
+            "Die Schüler verwenden die eingeführten Fachbegriffe zum angeleiteten Erarbeiten und Beschreiben biologischer Sachverhalte. Sie protokollieren in einfacher Form die Ergebnisse ihrer Beobachtungen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Merkmale des Lebens",
+          "lernziele": [
+            {
+              "text": "Einblick in den Gegenstand der Biologie gewinnen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Aufzeigen des Nutzens biologischer Grundkenntnisse für die eigene Lebensführung",
+                "Gesundheit, Umweltschutz"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen ausgewählter Lebensmerkmale",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gegenüberstellen Lebewesen/unbelebte Objekte",
+                "Stationenlernen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Ernährung und Atmung Stoffwechsel",
+                  "empfehlungen": [
+                    "Stoffwechsel"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Reizbarkeit und Bewegung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Fortpflanzung, Entwicklung und Wachstum",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Fische – Wirbeltiere in ihrem Lebensraum",
+          "lernziele": [
+            {
+              "text": "Einblick in den Artenreichtum der Fische gewinnen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Hinführung EF Vielfalt"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen des Zusammenhangs zwischen Körperbau und Lebensfunktionen im Lebensraum Wasser",
+              "operatoren": [],
+              "empfehlungen": [
+                "Hinführung EF Bau und Funktion, Angepasstheit",
+                "Demonstrationsmethode",
+                "Interesse fördern: Angler, Aquarianer"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Körpergliederung, Körperbedeckung – Fortbewegung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Arbeiten mit der Lupe und zeichnerisches Darstellen",
+                  "empfehlungen": [
+                    "Betrachten von Schuppen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Kiemen – Atmung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Fried- und Raubfische – Ernährung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Fortpflanzung und Entwicklung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "geschlechtliche Fortpflanzung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "äußere Befruchtung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Verhalten",
+                  "empfehlungen": [
+                    "Verhaltensbeobachtungen",
+                    "Paarungs- und Schwarmverhalten, Wanderfische, Fortpflanzungsverhalten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen von Maßnahmen zum Gewässerschutz",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bedeutung NSG und LSG",
+                "Umweltamt, andere Verbände"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Nahrungsketten",
+                  "empfehlungen": [
+                    "Differenzierung: Nahrungsnetze"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Reinhaltung der Gewässer und Artenschutz",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GEO, Kl. 5, LB 6"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen von EF am Beispiel der Fische",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Begriffsverständnis: EF",
+                  "empfehlungen": [
+                    "EF als Lernhilfe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "EF Vielfalt",
+                  "empfehlungen": [
+                    "Vorhandensein von Gemeinsamkeiten und Unterschieden in den Merkmalen Bau, Funktion, Verhalten von Lebewesen sowie deren Lebensräumen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "EF Bau und Funktion",
+                  "empfehlungen": [
+                    "Zusammenhänge zwischen dem Bau von Körperteilen und Organen und deren entsprechenden Aufgaben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Lernkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Lurche und Kriechtiere – Wirbeltiere in ihren Lebensräumen",
+          "lernziele": [
+            {
+              "text": "Kennen von Anpassungserscheinungen bei Lurchen und Kriechtieren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Exkursion: Tierpark, Zoo"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Erscheinungsbild, Körpergliederung – Lebensraum",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bestimmen von Lurchen",
+                  "empfehlungen": [
+                    "erstes Vertrautmachen mit dichotomen Bestimmungsschlüsseln, typische Merkmale Differenzierung: Bestimmen von Kriechtiere"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Körperbedeckung, Körpertemperatur – Lebensraum",
+                  "empfehlungen": [
+                    "wechselwarme Tiere, Feuchtlufttier, Trockenlufttier"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Atmung – Lebensraum",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Befruchtungsarten – Lebensraum",
+                  "empfehlungen": [
+                    "äußere, innere Befruchtung Hinführung EF Fortpflanzung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gestaltwandel Lurche – Lebensräume",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verhalten",
+                  "empfehlungen": [
+                    "Krötenwanderung, Beutefangverhalten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz: Beobachten, Beschreiben und Bestimmen"
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse zum Gewässerschutz auf den Schutz der Lebensräume von Lurchen und Kriechtieren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Planspiele"
+              ],
+              "verweise": [
+                "GEO, Kl. 5, LB 6"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen des EF Angepasstheit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Merkmale von Lebewesen, die das Leben in einem bestimmten Lebensraum ermöglichen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Lernkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Vögel – Wirbeltiere in ihren Lebensräumen",
+          "lernziele": [
+            {
+              "text": "Anwenden der Kenntnisse über Wirbeltiere auf Vögel",
+              "operatoren": [],
+              "empfehlungen": [
+                "Exkursion: Tierpark, Zoo",
+                "Stationenlernen",
+                "Interessen fördern: Heimtierhalter"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Körperform, Körperbedeckung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Erkennen einiger Vogelarten am Erscheinungsbild",
+                      "empfehlungen": [
+                        "acht heimische Arten",
+                        "Nutzung digitaler Medien",
+                        "Beobachtungen im Schulgelände/Schulumfeld"
+                      ],
+                      "verweise": [
+                        "GS, SU, Kl. 1/2, LB 3"
+                      ],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Betrachten von Federn mit der Lupe und zeichnerisches Darstellen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Körpertemperatur",
+                  "empfehlungen": [
+                    "gleichwarme Tiere"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Anpassungserscheinungen Körperbau – Fliegen Schnabelform – Nahrung",
+                  "empfehlungen": [
+                    "einfache Flugmodelle",
+                    "Körperform, Körperbedeckung, Skelett"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Atmung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Fortpflanzung und Entwicklung",
+                  "empfehlungen": [
+                    "innere Befruchtung, Bau Hühnerei"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "typische Verhaltensweisen",
+                  "empfehlungen": [
+                    "Verhaltensbeobachtungen",
+                    "Revier- und Balzverhalten, Nestbau- und Brutpflegeverhalten, Prägung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedeutung und Schutz der Vögel",
+                  "empfehlungen": [
+                    "Glieder in Nahrungsnetzen, Heimtiere, Nutztiere"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen des EF Fortpflanzung",
+              "operatoren": [],
+              "empfehlungen": [
+                "geschlechtliche und ungeschlechtliche Erzeugung von Nachkommen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Lernkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Säugetiere – Wirbeltiere in ihren Lebensräumen",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse über den Zusammenhang zwischen Lebewesen und ihren Lebensräumen auf Säugetiere",
+              "operatoren": [],
+              "empfehlungen": [
+                "Artenkenntnis, artgerechte Haltung der Haustiere",
+                "Interesse fördern: Heimtierhalter"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Körperbedeckung, Körpertemperatur – Lebensraum",
+                  "empfehlungen": [
+                    "gleichwarme Tiere"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Betrachten von Fellproben mit der Lupe",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Skelett – Lebensraum",
+                  "empfehlungen": [
+                    "Gliedmaßenskelett"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gebiss – Nahrung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lungen – Landleben",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Fortpflanzung der Säugetiere innere Befruchtung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in Verhaltensweisen der Säugetiere vorurteilsfreies Beobachten eines Säugetieres",
+              "operatoren": [],
+              "empfehlungen": [
+                "Hinführung EF Information",
+                "Exkursion: Bauernhof, Tierpark, Zoo",
+                "Revierverhalten, Rangordnungsverhalten, Aggressionsverhalten, Imponieren"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Sich zum Erhalt von Lebensräumen und dem Schutz bedrohter Säugetierarten positionieren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bedeutung zoologischer Gärten"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Gestalten eines Vergleiches von Wirbeltiergruppen als Systematisierung",
+              "operatoren": [],
+              "empfehlungen": [
+                "kriterienbezogenes Vergleichen",
+                "Gruppenarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Lernkompetenz: EF als Lernhilfe nutzen"
+              ]
+            },
+            {
+              "text": "Begriffsverständnis Wirbeltiere, gleichwarme und wechselwarme Tiere",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in den Evolutionsgedanken",
+              "operatoren": [],
+              "empfehlungen": [
+                "zunehmende Unabhängigkeit vom Wasser"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wirbeltiere",
+                  "empfehlungen": [
+                    "Fossilien, Übergangsformen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Mensch",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden verhaltensbiologischer Kenntnisse",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "artgerechte Haltung von Tieren",
+                  "empfehlungen": [
+                    "Formen des Zusammenlebens, Haustiere, Tiertransporte"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "menschliche Verhaltensweisen",
+                  "empfehlungen": [
+                    "Kindchenschema, Werbung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung",
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Vom Probieren zum Experimentieren",
+          "lernziele": [
+            {
+              "text": "Kennen von Möglichkeiten zur Untersuchung biologischer Phänomene",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vogelflug, Spuren und Fährten, Wärmeregulation Federn/Fell",
+                "Nutzung von Bestimmungsliteratur und von digitalen Medien"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "problemhafte Aufgabenstellung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vermutungen aufstellen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "praktisches Arbeiten",
+                  "empfehlungen": [
+                    "Beobachten, Untersuchen, Experimentieren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vergleich Ergebnis mit Vermutungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Heim- und Nutztiere",
+          "lernziele": [
+            {
+              "text": "Kennen von Heim- und Nutztieren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Exkursion: Bauernhof, Zoo, Tierpark, Tierheim"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Betrachten und Beobachten von Tieren",
+                  "empfehlungen": [
+                    "Erscheinungsbild, Verhalten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Haltung und Nutzung von Tieren durch den Menschen",
+                  "empfehlungen": [
+                    "artgerechte Tierhaltung, Tierschutzgesetz"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ergebnispräsentation",
+                  "empfehlungen": [
+                    "Steckbriefe, Fotos, Portfolio, Poster"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Verhaltensweisen",
+          "lernziele": [
+            {
+              "text": "Einblicke gewinnen in angeborene und erworbene Verhaltensweisen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Beispiel Mensch"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Prägung und Nachahmung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lernverhalten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bewusstsein für individuelle Stärken und Schwächen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "6",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln naturwissenschaftlicher Denk- und Arbeitsweisen zum Erschließen biologischer Phänomene",
+          "beschreibung": [
+            "Die Schüler kennen Zellen als Grundbausteine der Lebewesen und vergleichen Zelltypen. Sie wenden ihre Kenntnisse über Bau- und Funktionszusammenhänge auf wirbellose Tiere und Einzeller an.",
+            "Sie nutzen mit Hilfe, die Erschließungsfelder zum Erfassen biologischer Sachverhalte.",
+            "Die Schüler nutzen die erworbenen Arbeitstechniken und mikroskopieren Dauerpräparate. Unter Anleitung stellen sie einfache Frischpräparate her und fertigen nach vorgegebenen Kriterien mikroskopische Zeichnungen an."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Leisten eines Beitrages zur Entwicklung eines Weltbildes hinsichtlich der Evolution der Lebewesen",
+          "beschreibung": [
+            "Die Schüler beschreiben die Zelle als Lebenseinheit. Sie kennen die ungeschlechtliche Fortpflanzung als eine weitere Form der Fortpflanzung. Am Beispiel von Insekten beschreiben sie Entwicklungsformen von Lebewesen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines Grundverständnisses für den eigenen Körper und die Rolle des Menschen in der Natur",
+          "beschreibung": [
+            "Die Schüler beschreiben an bekannten Sachverhalten Auswirkungen von Verhaltensweisen des Menschen auf Pflanzen und Wirbellose. Sie wissen um die Verantwortung des Menschen für den Erhalt der Natur. Die Schüler kennen Möglichkeiten, um sich vor Krankheitserregern zu schützen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines verständigen Umgangs mit der Fachsprache",
+          "beschreibung": [
+            "Die Schüler stellen in verschiedenen Formen Ergebnisse ihrer Arbeit dar. Sie wählen mit Hilfen die dafür passenden Gestaltungsmittel aus. Sie können die Grundbaupläne von Lebewesen beschreiben."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Samenpflanzen",
+          "lernziele": [
+            {
+              "text": "Einblick in den Artenreichtum und die Schönheit der Pflanzenwelt gewinnen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Naturobjekt – Artenkenntnis – Wahrnehmungsaktivität",
+                "Exkursion: Schulgarten, Botanischer Garten, Lehrpfade",
+                "Interessen anbahnen: Pflanzen- und Beetpatenschaften"
+              ],
+              "verweise": [
+                "GS, SU, Kl. 3, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen von Bau und Funktion der Samenpflanzen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Wurzel – Wasseraufnahme, Verankerung",
+                  "empfehlungen": [
+                    "DE: Wasseraufnahme",
+                    "Differenzierung: SE"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sprossachse – Wassertransport, Stabilität",
+                  "empfehlungen": [
+                    "DE: Wassertransport",
+                    "Differenzierung: SE"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Laubblatt – Wasserabgabe, Fotosynthese",
+                  "empfehlungen": [
+                    "DE: Wasserabgabe",
+                    "Differenzierung: SE"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Wortgleichung der Fotosynthese",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Bedingungen für Fotosynthese",
+                      "empfehlungen": [
+                        "Licht, Blattgrün"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Blüte – Fortpflanzung und Entwicklung",
+                  "empfehlungen": [
+                    "Differenzierung: Fruchtformen, Verbreitung von Früchten und Samen, Hinweis auf Pflanzenfamilien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Betrachten mit der Lupe und zeichnerisches Darstellen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Bestäubung, Bestäubungsformen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Samen- und Fruchtbildung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "experimentelles Nachweisen von Stärke und Fett",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der Nutzung und Bedeutung verschiedener Vertreter der Samenpflanzen",
+              "operatoren": [],
+              "empfehlungen": [
+                "eigener Beitrag zur Erhaltung der Pflanzenwelt; Pflegemaßnahmen für Zimmerpflanzen",
+                "Kultur- und Wildpflanzen, nachwachsende Rohstoffe"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Pflanzenfamilien",
+          "lernziele": [
+            {
+              "text": "Kennen zweier Pflanzenfamilien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Artenkenntnis, Modelle"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vertreter",
+                  "empfehlungen": [
+                    "Naturobjekte",
+                    "Exkursion im Schulgelände oder Schulumfeld"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "typische Merkmale",
+                  "empfehlungen": [
+                    "Blütenbau, Fruchtformen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "typische Merkmale",
+                  "empfehlungen": [
+                    "Blütenbau, Fruchtformen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zerlegung einer Blüte und Betrachten mit der Lupe, zeichnerisches Darstellen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Arbeit mit dichotomen Bestimmungsschlüsseln",
+                  "empfehlungen": [
+                    "Arbeit mit Lupe und Präparierbesteck",
+                    "Kieferngewächse",
+                    "Herbarisieren"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz: Umgang mit Nachschlagewerken"
+                  ]
+                },
+                {
+                  "text": "Bedeutung als Kultur- und Wildpflanzen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Sporenpflanzen und Pilze",
+          "lernziele": [
+            {
+              "text": "Kennen von Moosen und Farnen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Naturobjekte"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "äußerer Bau",
+                  "empfehlungen": [
+                    "Arbeit mit der Lupe und zeichnerisches Darstellen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Fortpflanzung durch Sporen",
+                  "empfehlungen": [
+                    "Nutzung EF Fortpflanzung: ungeschlechtliche Fortpflanzung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedeutung der Moose",
+                  "empfehlungen": [
+                    "DE: Wasserspeicherung Moos"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Pilzen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Naturobjekte"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "äußerer Bau der Hutpilze",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Fortpflanzung durch Sporen",
+                  "empfehlungen": [
+                    "Nutzung EF Fortpflanzung: ungeschlechtliche Fortpflanzung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedeutung der Pilze",
+                  "empfehlungen": [
+                    "Differenzierung: Regeln für das Sammeln von Pilzen, Bedeutung von Pilzberatungsstellen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden der Kenntnisse zu Samenpflanzen und Sporenpflanzen im Vergleich",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bau – Fortpflanzung – Bedeutung"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Mikroskopie, Zellen und einzellige Lebewesen",
+          "lernziele": [
+            {
+              "text": "Kennen des Aufbaus eines Lichtmikroskops und mikroskopischer Arbeitstechniken",
+              "operatoren": [],
+              "empfehlungen": [
+                "sorgfältiger Umgang mit Geräten, Sicherheitsrichtlinien beachten Interesse fördern durch Mikroskopieren"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Teile des Mikroskops und deren Funktionen",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "PH, Kl. 6, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Mikroskopieren von Dauer- und Frischpräparaten",
+                  "empfehlungen": [
+                    "Beschreiben des mikroskopischen Bildes"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Präparieren mikroskopischer Objekte",
+                  "empfehlungen": [
+                    "Stufenmethode: Anforderungsniveau schrittweise steigern"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Anfertigen von Frischpräparaten",
+                      "empfehlungen": [
+                        "Quetsch-, Kratz-, Abzugspräparat"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Anfertigen mikroskopischer Zeichnungen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Zelle als Lebenseinheit",
+              "operatoren": [],
+              "empfehlungen": [
+                "mikroskopisches Bild – Bau einfacher Zellmodelle",
+                "Vergleich: Original – mediale Darstellung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Zellbestandteile pflanzlicher und tierischer Zellen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "autotrophe und heterotrophe Ernährung",
+                  "empfehlungen": [
+                    "anorganische und organische Stoffe",
+                    "Fotosynthese"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zellteilung und Wachstum",
+                  "empfehlungen": [
+                    "Differenzierung: Lebenszyklus einer Zelle",
+                    "Nutzung EF Fortpflanzung ungeschlechtlicher Fortpflanzung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen je eines Vertreters tierischer und pflanzlicher Einzeller",
+              "operatoren": [],
+              "empfehlungen": [
+                "Amöbe, Pantoffeltierchen, Chlorella",
+                "Ansetzen eines Heuaufgusses"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Organismengruppe Bakterien",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lebensraum und Lebensbedingungen",
+                  "empfehlungen": [
+                    "günstige Umweltbedingungen, Sporenbildung, Haltbarmachung von Lebensmitteln"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Formen und Größen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bau der Bakterienzelle",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Lernkompetenz: Arbeit mit den EF"
+              ]
+            },
+            {
+              "text": "Kennen der Bedeutung einzelliger Lebewesen für Mensch und Natur",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gesundheitsbewusstsein, Vermeiden von Ansteckung"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Herstellung von Nahrungsmitteln",
+                  "empfehlungen": [
+                    "Milchsäurebakterien, Hefepilze"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Nahrungsbeziehungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Krankheitserreger",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Wirbellose Tiere in ihren Lebensräumen",
+          "lernziele": [
+            {
+              "text": "Einblick in den Artenreichtum wirbelloser Tiere gewinnen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Naturobjekte, Präparate, Bilder, Filme",
+                "Nutzung digitaler Medien"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen des Regenwurms als Vertreter der Ringelwürmer",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Körperbau – Fortbewegung – Lebensraum",
+                  "empfehlungen": [
+                    "Feuchtlufttier",
+                    "Beobachten und zeichnerisches Darstellen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ernährung – ökologische Bedeutung",
+                  "empfehlungen": [
+                    "Bodenverbesserer"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Fortpflanzung",
+                  "empfehlungen": [
+                    "Zwitter"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Vielfalt der Insekten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erkundungsmethode Arbeit mit der Lupe und Bestimmungsübungen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bedeutung der Insekten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Körpergliederung",
+                  "empfehlungen": [
+                    "Differenzierung: Beinformen, Mundwerkzeuge"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "unvollständige und vollständige Verwandlung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bienenstaat",
+                  "empfehlungen": [
+                    "Hinführung EF Information",
+                    "Interessen anbahnen: Exkursion zum Imker",
+                    "Differenzierung: Ameisenstaat"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Lernkompetenz: Arbeit mit EF",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Sich zum Schutz und zur Bekämpfung von Insekten positionieren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Nahrungsbeziehungen, Schadwirkung, Bestäubung",
+                "Brainstorming"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Kennen des Zusammenhangs zwischen Körperbau und parasitärer Lebensweise",
+              "operatoren": [],
+              "empfehlungen": [
+                "Nutzung EF Angepasstheit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Außen- und Innenparasiten",
+                  "empfehlungen": [
+                    "Bandwurm, Madenwurm, Zecke, Laus"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gesundheitsgefährdung durch Parasiten",
+                  "empfehlungen": [
+                    "Prophylaxe, Bekämpfung, Verantwortungsbewusstsein"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Bedeutung der Nutzpflanzen",
+          "lernziele": [
+            {
+              "text": "Kennen von Nutzpflanzen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Exkursion: Schulgarten, Bauerngarten, Botanischer Garten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Betrachten und Untersuchen von Pflanzen",
+                  "empfehlungen": [
+                    "Erscheinungsbilder, Gerüche, Arbeit mit der Lupe, Blütendiagramme"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Nutzung durch den Menschen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ergebnispräsentation",
+                  "empfehlungen": [
+                    "Steckbriefe, Fotos"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Mikroorganismen",
+          "lernziele": [
+            {
+              "text": "Kennen der Mannigfaltigkeit bei ausgewählten einzelligen Organismen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erkennen der Organismen am Erscheinungsbild"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Ansetzen eines Heuaufgusses",
+                  "empfehlungen": [
+                    "Sicherheitsrichtlinien beachten: Heuaufguss, Aquarien- und Tümpelwasser"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Mikroskopieren verschiedener Wasserproben/Waldböden",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zeichnerisches Darstellen einzelliger Lebewesen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Beobachten und Untersuchen wirbelloser Tiere",
+          "lernziele": [
+            {
+              "text": "Anwenden der Arbeitstechniken Beobachten und Untersuchen auf eine weitere Gruppe der wirbellosen Tiere",
+              "operatoren": [],
+              "empfehlungen": [
+                "Naturobjekte, Filme, Bilder, Modelle"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Formenvielfalt und Schönheit",
+                  "empfehlungen": [
+                    "Weichtiere, Spinnentiere, Krebstiere"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "typische Verhaltensweisen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "7",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln naturwissenschaftlicher Denk- und Arbeitsweisen zum Erschließen biologischer Phänomene",
+          "beschreibung": [
+            "Die Schüler übertragen ihre Kenntnisse zu den Erschließungsfeldern auf den Menschen.",
+            "Beim Übertragen von Erschließungsfeldern auf weitere Lerninhalte festigen und erweitern die Schüler ihr Verständnis für biologische Phänomene.",
+            "Die Schüler wenden Arbeitstechniken wie das Experimentieren/Protokollieren zunehmend selbstständiger auf biologische Sachverhalte an."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Leisten eines Beitrages zur Entwicklung eines Weltbildes hinsichtlich der Evolution der Lebewesen",
+          "beschreibung": [
+            "Die Schüler lernen, dass biologische Systeme dynamisch sind. Sie erkennen, dass der Mensch sich als biologisches und gesellschaftliches Wesen entwickelt."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines Grundverständnisses für den eigenen Körper und die Rolle des Menschen in der Natur",
+          "beschreibung": [
+            "Die Schüler beschreiben den Bau und die Funktionen von Organen und Organsystemen des eigenen Körpers. Unter dem Gesichtspunkt der eigenen Gesundheit bewerten sie verschiedene Verhaltensweisen und Umweltbedingungen. Sie lernen das Verhalten als Ergebnis von Erlerntem und Angeborenem kennen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines verständigen Umgangs mit der Fachsprache",
+          "beschreibung": [
+            "Die Schüler veranschaulichen Daten und Informationen mit sprachlichen und bildlichen Gestaltungsmitteln."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Bau und Funktionen des menschlichen Körpers",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse über den Körperbau von Säugetieren auf den Menschen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Begriffsverständnis: Gewebe, Organ, Organsystem, Organismus",
+                  "empfehlungen": [
+                    "Komplexitätsebenen des Lebendigen",
+                    "Mensch als vielzelliges Lebewesen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden der Kenntnisse über die Fortpflanzung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Fortpflanzung Säugetiere"
+              ],
+              "verweise": [
+                "GS, SU, Kl. 4, LB 2",
+                "GS, SU, Kl. 1/2, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Bau und Funktion der Geschlechtsorgane",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bedeutung von Sexualität und Fortpflanzung",
+                  "empfehlungen": [
+                    "Vergleich Mensch – Tier",
+                    "Problematik des sexuellen Missbrauchs, Prävention",
+                    "Sexuelle Vielfalt und geschlechtliche Vielfalt"
+                  ],
+                  "verweise": [
+                    "ETH, Kl. 9, LB 1",
+                    "RE/e, Kl. 9, LB 4"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Menstruationszyklus",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "Kl. 5, LB 5"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schwangerschaft und Geburt",
+                  "empfehlungen": [
+                    "Verhaltensweisen während der Schwangerschaft"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gesunderhaltung und Hygiene der Geschlechtsorgane",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung: individuelle Wert- und Normvorstellungen"
+              ]
+            },
+            {
+              "text": "Kennen von Möglichkeiten der Empfängnisverhütung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gesundheitsamt, Beratungsstellen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen von sexuell übertragbare Krankheiten - Hepatitis, AIDS",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bundeszentrale für gesundheitliche Aufklärung, Aidshilfe",
+                "Differenzierung: Syphilis, Tripper"
+              ],
+              "verweise": [
+                "GE, Kl. 7, LB 5"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen der Phasen der Individualentwicklung",
+              "operatoren": [],
+              "empfehlungen": [
+                "tierische und menschliche Verhaltensweisen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Verhalten als Ergebnis von Angeborenem und Erworbenem",
+                  "empfehlungen": [
+                    "Zusammenhang Verhalten – Umweltbedingungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Nachahmung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lernverhalten",
+                  "empfehlungen": [
+                    "lebenslanges Lernen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Nährstoffgruppen, weitere Bestandteile der Nahrung und deren Bedeutung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenarbeit mit anderen naturwissenschaftlichen Fächern beim Protokollieren"
+              ],
+              "verweise": [
+                "PH, Kl. 6, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "bewusste Ernährung",
+                  "empfehlungen": [
+                    "Ernährung mit Genuss",
+                    "Nahrungsmengen, Energiebedarf",
+                    "Fett- und Magersucht, Bulimie",
+                    "Bilden persönlicher Standpunkte, Medieneinflüsse",
+                    "Einbeziehen digitaler und traditioneller Medien",
+                    "Rolle und Einfluss von sozialen Netzwerken und Video-Kanälen"
+                  ],
+                  "verweise": [
+                    "WTH, Kl. 8, LB 3",
+                    "WTH, Kl. 8, LBW 3"
+                  ],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung: individuelle Wert- und Normvorstellungen",
+                    "Medienbildung"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen des Verdauungssystems und von Verdauungsvorgängen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bau und Funktion der Verdauungsorgane",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verdauungsvorgänge und Resorption",
+                  "empfehlungen": [
+                    "Zusammenhang Bau und Funktion am Beispiel Dünndarm",
+                    "Differenzierung: Mikroskopieren Dünndarmzotten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Begriffsverständnis Enzyme",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "SE: Löslichkeit Stärke – Traubenzucker",
+                  "empfehlungen": [
+                    "Experimentierregeln, Musterprotokoll"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse über Bau und Funktion auf das Atmungssystem",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bau und Funktion der Atmungsorgan",
+                  "empfehlungen": [
+                    "Zusammenhang Bau und Funktion am Beispiel der Lunge"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gasaustausch in den Lungenbläschen",
+                  "empfehlungen": [
+                    "Prinzip der Oberflächenvergrößerung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "SE: Nachweis der Abgabe von Kohlenstoffdioxid und Wasser",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schädlichkeit des Rauchens",
+                  "empfehlungen": [
+                    "DE: Nachweis von Bestandteilen des Zigarettenrauchs",
+                    "Mediengestaltung, Werbung bewerten",
+                    "Einbeziehen digitaler und traditioneller Medien",
+                    "Rolle und Einfluss von sozialen Netzwerken und Video-Kanälen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen des Kreislaufsystems",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bau und Funktionen von Herz und Blutgefäßen",
+                  "empfehlungen": [
+                    "Zusammenhang zwischen Bau und Funktion herstellen",
+                    "doppelt geschlossener Kreislauf",
+                    "Mikroskopieren Arterie/Vene",
+                    "Pulsmessung"
+                  ],
+                  "verweise": [
+                    "SPO, Kl. 5/6, Fitness"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gefährdung – Gesunderhaltung – Erste Hilfe",
+                  "empfehlungen": [
+                    "Gefahren durch Suchtmittel Herzinfarkt, Schock, Arterienverletzung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Zusammensetzung und Funktionen des Blutes",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bestandteile und ihre Funktionen",
+                  "empfehlungen": [
+                    "Mikroskopieren eines Blutausstriches"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Blutgruppen, Blutübertragungen, Blutspende",
+                  "empfehlungen": [
+                    "Differenzierung: Rhesusfaktor",
+                    "Differenzierung: Würdigen der Leistungen Landsteiners",
+                    "individuelle Wert- und Normvorstellungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                },
+                {
+                  "text": "Infektion, Immunität, Immunisierung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Verlauf einer Infektionskrankheit",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Vermeidung von Infektionskrankheiten",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Schutz- und Heilimpfung",
+                      "empfehlungen": [
+                        "Differenzierung: Impfkalender, Gesundheitsamt"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Gesunderhaltung des Atmungssystems",
+          "lernziele": [
+            {
+              "text": "Kennen von Maßnahmen zur Gesunderhaltung der Atemwege",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Zusammenhang zwischen Lebensweise und Leistungsfähigkeit",
+                  "empfehlungen": [
+                    "Atemübungen, Atemfrequenz",
+                    "Sportliche Bewegung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schutzmaßnahmen vor Luftschadstoffen",
+                  "empfehlungen": [
+                    "persönliche und gesellschaftliche Dimension",
+                    "Ursachen und Folgen von Luftverschmutzung",
+                    "Erstellen einer Präsentation",
+                    "Arbeit mit digitalen und traditionellen Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Gesunderhaltung von Herz und Kreislaufsystem",
+          "lernziele": [
+            {
+              "text": "Kennen von Möglichkeiten zur Vermeidung von Herz-Kreislauf-Erkrankungen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Risikofaktoren",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Messen des Pulses",
+                  "empfehlungen": [
+                    "mit und ohne Belastung",
+                    "Zusammenarbeit mit SPO"
+                  ],
+                  "verweise": [
+                    "SPO, Kl. 5/6, LB Fitness"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vorbeugemaßnahmen",
+                  "empfehlungen": [
+                    "Ausdauerübungen, gesunde Ernährung, Stressbewältigung, Umgang mit Genussmitteln"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Stärkung des Immunsystems",
+          "lernziele": [
+            {
+              "text": "Kennen von Möglichkeiten der Vorbeugung vor Infektionskrankheiten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Zusammenhang zwischen Lebensweise und Gesundheit",
+                  "empfehlungen": [
+                    "Hygienemaßnahmen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Möglichkeiten der Stärkung der Körperabwehr",
+                  "empfehlungen": [
+                    "Impfkalender"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "8",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln naturwissenschaftlicher Denk- und Arbeitsweisen zum Erschließen biologischer Phänomene",
+          "beschreibung": [
+            "Die Schüler beschreiben und erklären Bau- und Funktionszusammenhänge am Auge und am Nervensystem des Menschen. Am Beispiel der Sinnesorgane und des Nervensystems lernen die Schüler das Erschließungsfeld Information kennen. Sie übertragen ihre Kenntnisse über die Erschließungsfelder auf komplexe Sachverhalte."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Leisten eines Beitrages zur Entwicklung eines Weltbildes hinsichtlich der Evolution der Lebewesen",
+          "beschreibung": [
+            "Die Schüler lernen, dass biologische Systeme dynamisch sind. Sie erkennen, dass der Mensch sich als biologisches und gesellschaftliches Wesen entwickelt.",
+            "Die Schüler stellen an Beispielen die Bedeutung von Verhaltensweisen dar und beschreiben deren Auswirkungen auf den menschlichen Körper."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines Grundverständnisses für den eigenen Körper und die Rolle des Menschen in der Natur",
+          "beschreibung": [
+            "Die Schüler erkennen, dass sie ihr Verhalten steuern können und die Verantwortung für ihr Verhalten tragen. Sie beurteilen verschiedene Verhaltensweisen hinsichtlich ihrer Auswirkungen auf sich selbst und ihr Umfeld. Ihnen ist bekannt, dass Drogenmissbrauch zu Suchtverhalten und zu einer Zerstörung des Körpers und der Persönlichkeit führen kann."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines verständigen Umgangs mit der Fachsprache",
+          "beschreibung": [
+            "Die Schüler erarbeiten sich selbstständig Informationen aus Texten, Diagrammen und Schemata. Sie vergleichen Organmodelle mit der Wirklichkeit und können Vorzüge und Grenzen von Modellen darstellen. Sie sind zunehmend eigenständiger in der Lage, in verschiedenen Sozialformen zu arbeiten und Ergebnisse fachsprachlich korrekt darzustellen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Bau und Funktionen des menschlichen Körpers",
+          "lernziele": [
+            {
+              "text": "Kennen des Grundaufbaus und der Funktion des Stütz- und Bewegungssystems",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Skelett",
+                  "empfehlungen": [
+                    "Gliederung des Skeletts"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Knochen",
+                      "empfehlungen": [
+                        "Arten, Bau und Zusammensetzung",
+                        "DE: Knochen ausglühen/Säureeinwirkung"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Gelenke",
+                      "empfehlungen": [
+                        "Arten, allgemeiner Bau, Funktionsmodell"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Muskulatur",
+                  "empfehlungen": [
+                    "Mikroskopieren von Muskelzellen"
+                  ],
+                  "verweise": [
+                    "SPO, Kl. 7 bis 10, LB Fitness"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Zellatmung als energieliefernden Vorgang",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wortgleichung, Bedingungen, Zellbestandteil"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beurteilen der Auswirkungen verschiedener Verhaltensweisen auf das Stütz- und Bewegungssystem",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gesundheitsbewusstsein, Einschätzung der eigenen Lebensweise"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Notwendigkeit körperlicher Betätigung",
+                  "empfehlungen": [
+                    "Körperhaltung, Übergewicht, Koordinationsfähigkeit, inneres Wohlbefinden"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Risiken bei Über- und Fehlbelastung",
+                  "empfehlungen": [
+                    "Leistungssport, einseitige Belastungen, Computerarbeitsplätze"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Maßnahmen zur Ersten Hilfe",
+                  "empfehlungen": [
+                    "Verstauchung, Prellung, Brüche, Zerrungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Haut als vielseitiges Organ",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bau und Funktion der äußeren Haut",
+                  "empfehlungen": [
+                    "Zusammenhang zwischen Bau und Funktion herstellen",
+                    "Multifunktionsorgan"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "SE: Wasserabgabe",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick in die Bedeutung der Ausscheidung gewinnen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Ausscheidungsorgane – ausgeschiedene Stoffe",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gesunderhaltung der Ausscheidungsorgane",
+                  "empfehlungen": [
+                    "Kleidung, Ernährung, Körperpflege"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse über Stoffwechselprozesse auf das Zusammenwirken von Organen und Organsystemen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Systematisierung"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Lernkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen von Organen und Organsystemen der Informationsaufnahme und -verarbeitung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Hinführung EF Information"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Sinneszellen, Sinnesorgane, Sinne",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Sinnesorgane – Reize",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Bau des Auges",
+                      "empfehlungen": [
+                        "Differenzierung: Ohr",
+                        "Hörschäden"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Funktionsweise des Auges",
+                      "empfehlungen": [],
+                      "verweise": [
+                        "PH, Kl. 6, LB 1"
+                      ],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "SE: Anpassungen des Auges",
+                      "empfehlungen": [
+                        "Akkommodation, Adaptation"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Sehfehler",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Zentralnervensystem",
+                  "empfehlungen": [
+                    "Differenzierung: begrenzte Fassbarkeit der Mikro- und Makrowelt",
+                    "Differenzierung: vegetatives Nervensystem"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Überblick zu Bau und Funktionen von Gehirn und Rückenmark",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Bau und Funktion von Nervenzellen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Hormonsystem",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Überblick Hormondrüsen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Regulationswirkung eines Hormons",
+                      "empfehlungen": [
+                        "Wirkungsweise von Geschlechtshormonen, Wachstumshormonen, Blutzuckerhormonen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen des Zusammenwirkens von Sinnesorganen und Nervensystem",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Reflexbogen",
+                  "empfehlungen": [
+                    "Differenzierung: Regelkreis"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "DE: Reflexe",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen von Verhaltensweisen zum Schutz und zur Erhaltung der Gesundheit",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gruppenarbeit/Partnerarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Sinnesorgane",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "PH, Kl. 9, LB 5"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Nervensystem – Drogenmissbrauch, Suchtverhalten",
+                  "empfehlungen": [
+                    "Jugendschutzgesetz",
+                    "Gesundheitsamt, Drogenberatungsstelle"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Hormonsystem – Ernährungsweise",
+                  "empfehlungen": [
+                    "Diabetes",
+                    "Verbraucherorganisationen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit: Vertreten eigener Standpunkte",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Einblick in die Auswirkungen von Stress gewinnen",
+              "operatoren": [],
+              "empfehlungen": [
+                "positive und negative Auswirkungen, Stressbewältigung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen des EF Information",
+              "operatoren": [],
+              "empfehlungen": [
+                "Fähigkeit der Lebewesen Signale zu senden und auf Signale zu reagieren"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Lernkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Gesunderhaltung der Haut",
+          "lernziele": [
+            {
+              "text": "Kennen von Möglichkeiten der Hautpflege",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Zusammenhang zwischen Lebensweise und Hautbeschaffenheit",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Möglichkeiten der Hautpflege",
+                  "empfehlungen": [
+                    "Herstellen von einfachen Hautpflegemitteln"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Gesunderhaltung von Skelett und Muskulatur",
+          "lernziele": [
+            {
+              "text": "Kennen von Maßnahmen zur Steigerung der körperlichen Leistungsfähigkeit",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Zusammenhang von Ernährung, Bewegung und körperlicher Fitness",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "SPO, Kl. 7 bis 10, LB Fitness"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Durchführen einfacher Übungen zur Stärkung der Muskulatur",
+                  "empfehlungen": [
+                    "Übungen zum Ausgleich sitzender Tätigkeiten, Gestaltung von Computerarbeitsplätzen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bewusstsein für individuelle Stärken und Schwächen"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Bewältigen von Stress",
+          "lernziele": [
+            {
+              "text": "Kennen von Techniken zum Stressabbau",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vorstellen verschiedener Techniken",
+                  "empfehlungen": [
+                    "Entspannungsübungen, Zeitplanung, Vorbereiten von Prüfungssituationen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Üben von Techniken",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "SPO, Kl. 7 bis 10, LB Fitness"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bewusstsein für individuelle Stärken und Schwächen"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "9",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln naturwissenschaftlicher Denk- und Arbeitsweisen zum Erschließen biologischer Phänomene",
+          "beschreibung": [
+            "Die Schüler beschreiben und begründen Wechselwirkungen zwischen den Lebewesen sowie den Lebewesen und ihren Lebensräumen am Beispiel des Waldes. Davon ausgehend erklären sie die Angepasstheit von Lebewesen an ihre Lebensräume.",
+            "Sie nutzen die Erschließungsfelder zum Erfassen biologischer Sachverhalte. Am Beispiel von Wechselwirkungen in der Lebensgemeinschaft Wald erarbeiten sich die Schüler ein weiteres Erschließungsfeld.",
+            "Die Schüler kennen zelluläre Grundlagen der Vererbung und können den Bau der DNA beschreiben. Sie erklären die Bedeutung von Vorgängen wie Mutationen, Modifikationen und Zellteilungen für die Veränderung des Erbgutes.",
+            "Mit den molekularbiologischen Inhalten erschließen sich die Schüler eine weitere Ebene des Lebendigen.",
+            "Sie übertragen ihre Kenntnisse über die Erschließungsfelder auf genetische Inhalte.",
+            "Sie nutzen zunehmend sicherer experimentelle Arbeitstechniken zum Erkenntnisgewinn und sie erwerben erste eigene Erfahrungen im Umgang mit digitalen Werkzeugen beim Experimentieren und Protokollieren."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Leisten eines Beitrages zur Entwicklung eines Weltbildes hinsichtlich der Evolution der Lebewesen",
+          "beschreibung": [
+            "Die Schüler erklären die Ursachen für die Vielfalt der Lebewesen und erkennen, dass Lebewesen und deren Lebensräume einem ständigen Wandel unterliegen.",
+            "Die Schüler beschreiben an bekannten Sachverhalten Auswirkungen des Menschen auf die Lebensgemeinschaft Wald. Sie wissen um die Verantwortung des Menschen für den Erhalt der Wälder."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines Grundverständnisses für den eigenen Körper und die Rolle des Menschen in der Natur",
+          "beschreibung": [
+            "Unter Anleitung analysieren die Schüler Eingriffe des Menschen in Ökosysteme und beurteilen diese unter dem Aspekt des Naturschutzes und der Nachhaltigkeit.",
+            "Die Schüler erarbeiten sich eigene Standpunkte zu Fragen der Humangenetik. Dabei nutzen sie neben ihrem biologischen Fachwissen auch Wissen aus anderen Fächern. Sie beschreiben und beurteilen bioethische Sachverhalte aus verschiedenen Perspektiven."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines verständigen Umgangs mit der Fachsprache",
+          "beschreibung": [
+            "Auf der Grundlage ihres biologischen Fachwissens diskutieren die Schüler in verschiedenen Sozialformen über bioethische Themen. Sie nutzen die Fachsprache zum Darlegen ihrer Argumente und wählen sach- und situationsgerechte Formen für die Präsentation."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Grundlagen der Ökologie",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Vielfalt der Lebensräume",
+              "operatoren": [],
+              "empfehlungen": [
+                "Vielgestaltigkeit von Lebensräumen und der darin vorkommenden Lebewesen",
+                "Exkursion, Botanischer Garten"
+              ],
+              "verweise": [
+                "GEO, Kl. 5, LB 1",
+                "DE, Kl. 7, LB 4",
+                "DE, Kl. 7, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen des Ökosystems Wald",
+              "operatoren": [],
+              "empfehlungen": [
+                "Artenkenntnis: einheimische Arten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Schichten – Lebewesen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Differenzierung: Bestimmung Kieferngewächse"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen von Wechselwirkungen zwischen abiotischen und biotischen Umweltfaktoren im Ökosystem Wald",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "GE, Kl. 7, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Wirkungen des abiotischen Umweltfaktors Licht auf Pflanzen und Tiere",
+                  "empfehlungen": [
+                    "Aufbau Laubblatt, Lichtblatt/Schattenblatt; tagaktive/nachtaktive Tiere",
+                    "Differenzierung: weitere Umweltfaktoren"
+                  ],
+                  "verweise": [
+                    "PH, Kl. 6, LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "jahreszeitliche Veränderungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Toleranzbereich",
+                  "empfehlungen": [
+                    "Zeigerarten",
+                    "Auswerten von Diagrammen und Wertetabellen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Konkurrenz",
+                  "empfehlungen": [
+                    "Nahrungs-, Raum- und Fortpflanzungskonkurrenz",
+                    "Wechselwirkung zwischen Lebewesen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Anwenden der Kenntnisse über Umweltfaktoren und deren Wechselwirkung auf das Ökosystem Wald",
+              "operatoren": [],
+              "empfehlungen": [
+                "Exkursion"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Begriffsverständnis: Art, Population, Ökosystem",
+                  "empfehlungen": [
+                    "Arbeit Linne‘s zur Systematisierung der Lebewesen – binäre Nomenklatur"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Stoffkreislauf – Energiefluss",
+                  "empfehlungen": [
+                    "Fotosynthese"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Nahrungsnetze, Nahrungspyramiden",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Produzent, Konsument, Reduzent",
+                      "empfehlungen": [
+                        "Differenzierung: Erzeuger, Verbraucher, Zersetzer organischer Stoffe"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Wechselwirkung – Umweltfaktoren – Lebewesen",
+                  "empfehlungen": [
+                    "biologisches Gleichgewicht"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Experimentelles Ermitteln zweier abiotischer Umweltfaktoren und Protokollieren",
+                  "empfehlungen": [
+                    "Luftfeuchtigkeit, Staubmenge auf Laubblättern Kalkgehalt, pH-Wert, Licht, Temperatur, auch unter Nutzung digitaler Werkzeuge zur Messwerterfassung",
+                    "Messergebnisse visualisieren, auch digital"
+                  ],
+                  "verweise": [
+                    "CH, Kl. 9, LB 1"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Sich zu Eingriffen des Menschen und deren Auswirkungen auf das Ökosysteme Wald positionieren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Pro- und Kontra-Diskussion",
+                "Differenzierung: Bioreservate"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Kennen des EF Wechselwirkungen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Grundlagen der Genetik",
+          "lernziele": [
+            {
+              "text": "Kennen allgemeiner zellulärer Grundlagen der Vererbung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Prinzip der Vererbung und Merkmalsausbildung Informationsaustauschebene zwischen Zellbestandteilen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bau und Funktion von Chromosomen und DNA",
+                  "empfehlungen": [
+                    "Differenzierung: Mikroskopieren von Riesenchromosomen, Anfertigen DNA-Modell"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Begriffsverständnis: Chromosomensatz, Chromosom, DNA",
+                  "empfehlungen": [
+                    "Differenzierung: Überblick Chromosomen und DNA"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "informatische Bildung: Rolle von Informationsspeicherung und Datensicherung in der Genetik"
+              ]
+            },
+            {
+              "text": "Einblick in Zellteilungsvorgänge Mitose und Meiose gewinnen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Bedeutung",
+                  "empfehlungen": [
+                    "Bildung von Körperzellen oder Keimzellen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Chromosomensatz vor und nach der Teilung",
+                  "empfehlungen": [
+                    "Differenzierung: einfacher und doppelter Chromosomensatz"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von EF auf die Ausprägung des Erscheinungsbildes von Organismen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Mutagene – Mutationen",
+                  "empfehlungen": [
+                    "Differenzierung: Mutationsarten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umweltfaktoren – Modifikationen",
+                  "empfehlungen": [
+                    "Differenzierung: Abhängigkeit der Fotosyntheseleistung",
+                    "Differenzierung: Mikroskopie und Zeichnung von Blattquerschnitten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vielfalt als Folge von Mutationen und Modifikationen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich zu Anwendungen genetischer Kenntnisse positionieren",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Züchtung",
+                  "empfehlungen": [
+                    "Züchtungsformen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Humangenetik",
+                  "empfehlungen": [
+                    "Projekt in Zusammenarbeit mit ETH und RE"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Erscheinungsbilder von zwei genetisch bedingten Krankheiten",
+                      "empfehlungen": [
+                        "Mucoviscidose, Trisomie, Bluterkrankheit, Albinismus"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Vergleich genetisch bedingter Krankheiten mit Infektionskrankheiten",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung: Weltanschauungen und Wertesysteme",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Lernen am Computer",
+          "lernziele": [
+            {
+              "text": "Anwenden von Software bei der Bearbeitung genetischer Themen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Grenzen von digitalen Medien aufzeigen",
+                "Arbeit mit Grafik-, Simulations-, Lernprogrammen nutzen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Biologie in den Medien",
+          "lernziele": [
+            {
+              "text": "Beurteilen von Darstellungen biologischer Themen in den Medien",
+              "operatoren": [],
+              "empfehlungen": [
+                "biotechnologische Verfahren, Forschungsergebnisse, Arbeit von Umweltschutzorganisationen",
+                "Einbeziehen digitaler und traditioneller Medien",
+                "kritisches Bewerten von Medienbeiträgen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Pflanzen und Tiere eines Ökosystems",
+          "lernziele": [
+            {
+              "text": "Kennen des Aufbaus eines weiteren Ökosystems",
+              "operatoren": [],
+              "empfehlungen": [
+                "Exkursion",
+                "Gruppenarbeit/Partnerarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Charakteristische Pflanzen und Tiere",
+                  "empfehlungen": [
+                    "Bestimmung von Zeigerarten",
+                    "Messen von Umweltfaktoren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "einfache Nahrungsnetze im Ökosystem",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "10",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln naturwissenschaftlicher Denk- und Arbeitsweisen zum Erschließen biologischer Phänomene",
+          "beschreibung": [
+            "Die Schüler erklären die Weitergabe genetischer Merkmale und kennen die Bedeutung der sexuellen Fortpflanzung. Durch vergleichendes Betrachten verschiedener Lebewesen erkennen sie stammesgeschichtliche Verwandtschaften. Am Beispiel von Eingriffen des Menschen in die Umwelt beschreiben und erklären die Schüler Vernetztheit.",
+            "Die Schüler nutzen selbstständig Erschließungsfelder zur Bearbeitung biologischer Sachverhalte. Sie erkennen in den Erschließungsfeldern eine Lernhilfe zum Verstehen neuer Lerninhalte.",
+            "Die Schüler wenden selbstständig die erlernten Arbeitstechniken an und beherrschen den Umgang mit digitalen Werkzeugen beim Experimentieren und Protokollieren zunehmend sicher."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Leisten eines Beitrages zur Entwicklung eines Weltbildes hinsichtlich der Evolution der Lebewesen",
+          "beschreibung": [
+            "Die Schüler beschreiben an ausgewählten Beispielen die stammesgeschichtliche Entwicklung von Lebewesen.",
+            "Die Schüler kennen genetische und ökologische Grundlagen der Vielfalt von Lebewesen.. Die Schüler stellen Abhängigkeiten zwischen Lebewesen sowie Lebewesen und ihren Lebensräumen dar und übertragen dieses Wissen auf die Evolution des Menschen. Sie erklären diese mit dem Zusammenwirken der Evolutionsfaktoren.",
+            "Die Schüler erklären die Ursachen für die Vielfalt der Lebewesen und erkennen, dass Lebewesen und deren Lebensräume einem ständigen Wandel unterliegen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines Grundverständnisses für den eigenen Körper und die Rolle des Menschen in der Natur",
+          "beschreibung": [
+            "Die Schüler beschreiben und erklären Unterschiede im Bau und Verhalten von Menschen als Folgen der biologischen und kulturellen Evolution. Die Schüler bewerten an Beispielen Chancen und Risiken von biologischen Forschungen sowie der immer weiter zunehmenden Eingriffe des Menschen in die Umwelt."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines verständigen Umgangs mit der Fachsprache",
+          "beschreibung": [
+            "Die Schüler werten Informationen aus verschiedenen Quellen aus und bearbeiten diese mit Hilfe verschiedener Techniken und Methoden. Sie können sich sachgerecht an Diskussionen über biologisch relevante Themen beteiligen und ihre eigenen Standpunkte darlegen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Grundlagen der Genetik",
+          "lernziele": [
+            {
+              "text": "Kennen von Gesetzmäßigkeiten der Vererbung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Leben und Wirken von Mendel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "1. und 2. Mendelsche Regel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "dominant-rezessiver Erbgang",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "intermediärer Erbgang",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Bedeutung der 3. Mendelschen Regel",
+                  "empfehlungen": [
+                    "Entstehen vieler Varianten durch geschlechtliche Fortpflanzung als Voraussetzung für Auslese"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "informatische Bildung: Mechanismen der Informationsweitergabe"
+              ]
+            },
+            {
+              "text": "Kennen von Beispielen der Vererbung beim Menschen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vererbung des Geschlechts",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vererbung der Blutgruppen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Sich zu Anwendungen genetischer Kenntnisse positionieren",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "ein gentechnisches Verfahren",
+                  "empfehlungen": [
+                    "DNA-Analysen, Klonierung, Präimplantationsdiagnostik"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Anwenden geeigneter EF auf grundlegende Kenntnisse der Genetik",
+              "operatoren": [],
+              "empfehlungen": [
+                "Neukombinationen",
+                "Differenzierung: Klone, Biodiversität"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Grundlagen der Evolution",
+          "lernziele": [
+            {
+              "text": "Einblick in Vorstellungen zur Evolution der Organismen gewinnen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Beobachten, Hypothesen bilden, Theorie"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Leistungen Charles Darwins",
+                  "empfehlungen": [
+                    "Biographie, Hinweis A. R. Wallace"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vergleich der Erkenntnisse Darwins mit Vorstellungen eines anderen Wissenschaftlers",
+                  "empfehlungen": [
+                    "Lamarck"
+                  ],
+                  "verweise": [
+                    "RE/k, Kl. 8, LB 2",
+                    "RE/k, Kl. 9, LB 2",
+                    "RE/k, Kl. 10, LB 1"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung: Weltanschauungen und Wertesysteme"
+              ]
+            },
+            {
+              "text": "Kennen von Belegen zur Evolution der Organismen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Interesse anbahnen: Mineralogie, Fossilien sammeln"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Fossilien",
+                  "empfehlungen": [
+                    "drei Formen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "eine Übergangsform",
+                  "empfehlungen": [
+                    "Urvogel, fossiler Quastenflosser"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden von Kenntnissen über die Wirbeltiere auf Erscheinungen der Evolution",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Zusammenwirken der Evolutionsfaktoren",
+                  "empfehlungen": [
+                    "Leittextmethode"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "vergleichendes Betrachten von Wirbeltieren verschiedener Lebensräume",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Spezialisierung – Homologe Organe",
+                      "empfehlungen": [
+                        "Übereinstimmungen in Bau und Funktionen von Organen als Hinweis auf stammesgeschichtliche Verwandtschaft"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Rückbildung – Rudimentäre Organe",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Höherentwicklung",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Übergang Wasser – Land",
+                  "empfehlungen": [
+                    "Atmungsorgane, Befruchtungsarten, Körperbedeckung, Körpertemperatur"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen von Etappen der Evolution des Menschen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vergleich Mensch und Menschenaffe",
+                  "empfehlungen": [
+                    "Körperbau, Lebensweise"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Überblick über Entwicklungsetappen",
+                  "empfehlungen": [
+                    "Entwicklungslinien, Stammbäume, territoriale Ausbreitung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "überwiegende genetische Gemeinsamkeiten aller Menschen – Artzugehörigkeit",
+                      "empfehlungen": [
+                        "Antirassismus als Gebot des Humanismus"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Angepasstheit an klimatische Verhältnisse",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "kulturelle Evolution – Sprache, Kulturen",
+                  "empfehlungen": [
+                    "Verhalten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz: Umgang mit Mitmenschen",
+                "Bildung für nachhaltige Entwicklung",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Biologische Probleme der Globalisierung",
+          "lernziele": [
+            {
+              "text": "Beurteilen der Folgen menschlicher Eingriffe in Ökosysteme",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wechselwirkung zwischen Biosphäre und den anderen Sphären der Erde",
+                "Stoffkreislauf und Energiefluss",
+                "Kohlenstoffkreislauf",
+                "Umweltschutz, Verhalten",
+                "regionale Gegebenheiten beachten Umweltamt, Museum. Experten befragen"
+              ],
+              "verweise": [
+                "GEO, Kl. 10, LB 2",
+                "INF, Kl. 10, LB 2",
+                "VK Gesundheit und Soziales, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Folgen des Klimawandels",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Nutzung von EF",
+                  "empfehlungen": [
+                    "Nutzung von Lernsoftware und Datenbanken"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Beurteilen menschlicher Verhaltensweisen hinsichtlich der Ausbreitung von Krankheiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Massentourismus, hygienische Bedingungen, Seuchen, Bedeutung WHO"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Einblick in Berufsbilder mit dem Grundlagenschwerpunkt Biologie gewinnen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen biologischer Arbeitstechniken",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Anfertigen von mikroskopischen Frischpräparaten",
+                  "empfehlungen": [
+                    "Färbepräparat Zwiebelhäutchen und Kartoffel, Abzugspräparat der Epidermis"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Mikroskopieren und zeichnerisches Darstellen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Experimentieren und Protokollieren, auch unter Nutzung digitaler Werkzeuge zur Messwerterfassung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bestimmen von Samenpflanzen",
+                  "empfehlungen": [
+                    "Dichotome Bestimmungsschlüssel"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Arbeit mit Diagrammen und Wertetabellen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Arbeit mit EF",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Nachbilden von Fossilien",
+          "lernziele": [
+            {
+              "text": "Anwenden der Kenntnisse über Fossilien auf das Herstellen von Fossilienmodellen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Abdruck, Versteinerung, Einschluss",
+                "Auswahl geeigneter Materialien",
+                "Schrittfolge, Ergebnispräsentation",
+                "Exkursion: Museum"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Lernen am Computer I",
+          "lernziele": [
+            {
+              "text": "Anwenden von Software bei der Bearbeitung genetischer Themen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Grenzen von Medien aufzeigen",
+                "Arbeit mit Grafik-, Simulations-, Lernprogrammen nutzen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Lernen am Computer II",
+          "lernziele": [
+            {
+              "text": "Anwenden von Software bei der Bearbeitung evolutionsbiologischer Themen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Grenzen von Medien aufzeigen",
+                "Arbeit mit Grafik-, Simulations-, Lernprogrammen nutzen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

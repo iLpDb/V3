@@ -1,0 +1,4884 @@
+{
+  "quelldatei": "67.html",
+  "schulart": "Oberschule",
+  "fach": "Mathematik",
+  "lehrplanId": "67",
+  "fassung": "2004/2009/2019",
+  "abschnitte": [
+    {
+      "klassenstufe": "5",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln von Problemlösefähigkeiten",
+          "beschreibung": [
+            "Die Schüler analysieren Aufgabenstellungen, indem sie zu Sachverhalten gegebene und gesuchte Größen finden, Skizzen anfertigen und Lösungen abschätzen. Sie erfahren den Nutzen von Variablen. Zu bereits gelösten Sachaufgaben können die Schüler analoge Aufgaben erstellen.",
+            "Die Problemlösestrategien systematisches Probieren und Zurückführen auf Bekanntes setzen die Schüler zum Beispiel beim inhaltlichen Lösen einfacher Gleichungen und Ungleichungen sowie bei der Bestimmung von Flächeninhalten und Volumen zusammengesetzter geometrischer Objekte ein.",
+            "Sie gehen sicher mit Mess- und Zeichengeräten um. Die Schüler nutzen den Taschenrechner sachgerecht als Hilfsmittel für systematisches Probieren, beim entdeckenden Lernen und zum Bearbeiten von Sachaufgaben."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines kritischen Vernunftgebrauchs",
+          "beschreibung": [
+            "Die Schüler überprüfen ihre Rechnungen mit Hilfe eines Überschlags oder der Umkehroperation, nehmen diese Überprüfung bei Anwendungsaufgaben am Sachverhalt vor und vergleichen die Ergebnisse gegebenenfalls mit anschaulichen Erfahrungswerten aus ihrem Lebensumfeld.",
+            "Die Schüler begreifen, dass Fehler als Lernanlass dienen können."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+          "beschreibung": [
+            "Die Schüler lesen und verstehen einfach strukturierte Sachtexte, die sie auch mit eigenen Worten wiedergeben können.",
+            "Sie nutzen zunehmend Fachbegriffe beim Beschreiben von Lösungsschritten, Eigenschaften geometrischer Grundformen sowie von Konstruktionsschritten.",
+            "Die Schüler transferieren Begriffe der Umgangssprache wie „vermehren um“, „vermehren auf“ und „vervielfachen“ in die Fachsprache und umgekehrt. Sie unterscheiden mathematische Begriffe wie Produkt, Strecke, Körper und Figur von ihrem umgangssprachlichen Gebrauch.",
+            "Sie verwenden verschiedene Schreibweisen und Ausdrucksformen beim Arbeiten mit Brüchen und Größen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln des Anschauungsvermögens",
+          "beschreibung": [
+            "Die Schüler erweitern ihr Zahlvorstellungsvermögen auf Brüche durch vielfältige Veranschaulichungen, insbesondere am Zahlenstrahl.",
+            "Sie erweitern Größenvorstellungen für Länge, Masse und Zeit und erwerben Größenvorstellungen für Flächeninhalt und Volumen durch Vergleiche mit Bezugsobjekten aus ihrem Lebensumfeld.",
+            "Ausgehend vom Umgang mit Realkörpern entwickeln die Schüler ihre Raumanschauung weiter."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erwerben grundlegender Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+          "beschreibung": [
+            "Die Schüler erwerben ein inhaltliches Verständnis für gemeine Brüche und Dezimalzahlen.",
+            "Sie entwickeln ihre in der Grundschule erworbenen Rechenfertigkeiten im Bereich der natürlichen Zahlen weiter und übertragen diese auf das Rechnen mit Dezimalzahlen.",
+            "Beim Untersuchen geometrischer Objekte verwenden die Schüler Objekt- und Relationsbegriffe aus der ebenen und räumlichen Geometrie und entwickeln ihre feinmotorischen Fähigkeiten weiter."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Natürliche Zahlen",
+          "lernziele": [
+            {
+              "text": "Beherrschen des Veranschaulichens, Schätzens, Rundens, Vergleichens und Ordnens natürlicher Zahlen, auch großer Zahlen, am Zahlenstrahl",
+              "operatoren": [],
+              "empfehlungen": [
+                "Null als kleinste natürliche Zahl",
+                "Stellenwerttafel",
+                "Zusammenarbeit mit GE, ETH, RE/e, RE/k"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Potenzschreibweise insbesondere die Schreibweise mit abgetrennten Zehnerpotenzen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Taschenrechneranzeige"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen der Grundrechenarten für natürliche Zahlen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "GS, Kl. 4, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "mündliches, halbschriftliches, schriftliches Addieren, Subtrahieren, Multiplizieren",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Überschlag",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verwenden von Rechenstrategien, Rechenvorteilen und Rechengesetzen einschließlich Vorrangregeln",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "schriftliche Division durch einstelligen Divisor",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Formulieren von Aufgaben auch unter Nutzung von traditionellen und digitalen Medien",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung: Medien als Quelle für Informationen"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen der",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Quadratzahl",
+                  "empfehlungen": [
+                    "bis 202 im Kopf"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Quadratwurzel als Umkehrung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Grundrechenarten auf das inhaltliche Lösen einfacher Gleichungen und Ungleichungen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "GS, Kl. 4, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "systematisches Probieren, Benutzen der Umkehroperationen",
+                  "empfehlungen": [
+                    "540 + y = 684 780 – x = y",
+                    "10x = 1000",
+                    "y + 10 < 25 x ⋅ y = 42"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Formulieren von Textgleichungen",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "DE, Kl. 5, LB 1"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen der Teilbarkeit",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "GS, Kl. 3, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Vielfache und Teiler",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GS, Kl. 4, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Teilbarkeitsregeln für 3, 4 und 6",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Primzahlen",
+                  "empfehlungen": [
+                    "Sieb des Eratosthenes"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Gemeine Brüche, Dezimalzahlen und Größen",
+          "lernziele": [
+            {
+              "text": "Beherrschen der Grundlagen im Bereich der gemeinen Brüche und Dezimalzahlen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Der Schwerpunkt in Kl. 5 liegt auf dem inhaltlichen Verständnis des Bruch-Begriffs."
+              ],
+              "verweise": [
+                "GS, Kl. 4, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Erkennen und Darstellen",
+                  "empfehlungen": [
+                    "Erfahrungswelt der Schüler einbeziehen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Darstellung an geometrischen Figuren und Körpern",
+                      "empfehlungen": [
+                        "schrittweises Vorgehen, beispielsweise:"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "echte und unechte Brüche",
+                      "empfehlungen": [
+                        "zeichnerisch, durch Auslegen"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Darstellung am Zahlenstrahl",
+                      "empfehlungen": [
+                        "Bedeutung von 23"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Erweiterung der Stellenwerttafel",
+                      "empfehlungen": [
+                        "23 von 24 Schülern 23 von 27 km"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "wechselseitiges Umwandeln von Zehnerbrüchen und endlichen Dezimalzahlen",
+                  "empfehlungen": [
+                    "auch Arbeit mit Größen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vergleichen und Ordnen",
+                  "empfehlungen": [
+                    "Entwickeln eines inhaltlichen Verständnisses beim Vergleichen ungleichnamiger Brüche",
+                    "25<34; 25< ein Halbes, 34 > ein Halbes"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Abschätzen von gemeinen Brüchen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Runden von Dezimalzahlen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen des Rechnens mit natürlichen Zahlen auf endliche Dezimalzahlen",
+              "operatoren": [],
+              "empfehlungen": [
+                "gedacht ist nicht an das Rechnen mit gemeinen Brüchen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Addieren und Subtrahieren",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vervielfachen mit einstelligen natürlichen Zahlen und Zehnerpotenzen",
+                  "empfehlungen": [
+                    "2,4 ⋅ 6; 24,5 ⋅ 1000"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Teilen durch einstellige natürliche Zahlen und Zehnerpotenzen",
+                  "empfehlungen": [
+                    "2,4 : 6; 24,5 : 1000",
+                    "Notendurchschnitt"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Prozentschreibweise für die Anteile 0,01; 0,1; 0,2; 0,25; 0,5; 0,75 und 1",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen des Rechnens mit Dezimalzahlen auf das Lösen von Sachaufgaben in Verbindung mit den Größen Währung, Länge, Masse und Zeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "sinnvolle Genauigkeit bei der Angabe von Ergebnissen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Überschlag",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Größenangaben mit verschiedenen Schreibweisen",
+                  "empfehlungen": [
+                    "4 € 3 ct = 4,03 €",
+                    "1 m 20 cm = 1,2 m",
+                    "0,5 h 15 min = 0,75 h"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umrechnen von Einheiten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Arbeiten mit den Vorsätzen Dezi, Zenti, Milli",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Geometrische Grundformen",
+          "lernziele": [
+            {
+              "text": "Kennen der Begriffe Koordinate und Koordinatensystem",
+              "operatoren": [],
+              "empfehlungen": [
+                "Beschränken auf ersten Quadranten des Koordinatensystems"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen des Erzeugens und Beschreibens geometrischer Grundformen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Falten"
+              ],
+              "verweise": [
+                "GS, Kl. 4, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "parallel zueinander",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "senkrecht auf",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "schneiden einander",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Messen und Zeichnen von Winkeln, Winkelarten",
+                  "empfehlungen": [
+                    "unliniertes Papier, Geodreieck und Winkelmesser",
+                    "Winkelbezeichnung mit griechischen Buchstaben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden der Eigenschaften des Würfels auf das",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "GS, Kl. 4, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Skizzieren von Würfeln",
+                  "empfehlungen": [
+                    "auf Gitterraster und auf unliniertem Papier"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zeichnen von Körpernetzen",
+                  "empfehlungen": [
+                    "Beschreiben des Verlaufs von Körperkanten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zeichnen des Schrägbildes mit Verkürzungsverhältnis q = 0,5 und Verzerrungswinkel α = 45°",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Herstellen eines Körpermodells",
+                  "empfehlungen": [
+                    "Vollmodell, Kantenmodell"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden des Berechnens von Umfang und Flächeninhalt auf Figuren, die in Rechtecke zerlegt werden können",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bestimmen von Messwerten beispielsweise mit dynamischer Geometriesoftware, auch mit Lineal, Bandmaß usw."
+              ],
+              "verweise": [
+                "GS, Kl. 4, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Zerlegen, Ergänzen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umfang als Summe von Seitenlängen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Flächeninhaltsformel für das Rechteck",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Flächeninhaltseinheiten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Anwenden des Berechnens von Flächeninhalten und Volumen für Würfel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "GS, Kl. 4, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Zerlegen, Ergänzen",
+                  "empfehlungen": [
+                    "Differenzierungshinweis: Körper, die aus Würfeln zusammengesetzt sind"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Oberfläche als zusammengesetzte Fläche",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Volumenformel für den Würfel",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "PH, Kl. 6, LB 2"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Volumeneinheiten",
+                  "empfehlungen": [
+                    "Diskussion über Verpackungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Symmetrie und deckungsgleiche Figuren",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in Spiegelungen und Verschiebungen in Natur, Kunst und Technik",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "PH, Kl. 6, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Symmetrieachse",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verschiebungsrichtung und Verschiebungsweite",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse auf das Zeichnen und Analysieren symmetrischer sowie zueinander deckungsgleicher Figuren",
+              "operatoren": [],
+              "empfehlungen": [
+                "auch im ersten Quadranten des Koordinatensystems"
+              ],
+              "verweise": [
+                "GS, Kl. 4, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Geradenspiegelung, Verschiebung",
+                  "empfehlungen": [
+                    "Zeichnen von Kreisen und Rechtecken beim Zeichnen von Ornamenten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Original, Bild",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Wie die Menschen Zählen und Rechnen lernten",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Zählen und in die Schreibweise von Zahlen verschiedener Epochen und Kulturkreise",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bedeutung von Zahlen für den Menschen",
+                "babylonische, ägyptische, römische Zahlzeichen",
+                "Erkennen der kulturellen Vielfalt in der Einen Welt",
+                "Zusammenarbeit mit GE",
+                "„Glücks- und Schicksalszahlen“",
+                "Kerbholz"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Kennen der Umwandlung von Zahlzeichen eines Zahlsystems ins Zehnersystem und umgekehrt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erfinden von eigenen Zahlzeichen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Darstellung von natürlichen Zahlen und der Ausführung von Addition und Subtraktion mit Hilfe des Abakus oder nach dem Verfahren mit Rechenpfennigen und des Rechnens auf den Linien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Beschränken auf ein Verfahren und auf einfache Aufgaben, die das Prinzip verdeutlichen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Gestaltung einer Präsentation",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung: Medien gestalten"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Meine neue Klasse",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Erfassen und Darstellen von Daten",
+              "operatoren": [],
+              "empfehlungen": [
+                "projektorientiertes Unterrichten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Befragung",
+                  "empfehlungen": [
+                    "Bestimmung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Urliste, Tabelle, Säulendiagramm",
+                  "empfehlungen": [
+                    "der Klassenstärke der eigenen Klasse, der anderen 5. Klassen, der anderen Klassen der Schule"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "absolute Häufigkeit",
+                  "empfehlungen": [
+                    "der Körpergröße jedes Schülers der Klasse"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "arithmetisches Mittel",
+                  "empfehlungen": [
+                    "der Hobbys jedes Schülers der Klasse"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lesen von Statistiken",
+                  "empfehlungen": [
+                    "der Gesamtschülerzahl und der durchschnittlichen Schülerzahl je Klasse in der Schule, in der Klassenstufe 5, jetzt und früher"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung: Recherchen unter Nutzung von Quellen wie Jahrbücher, Internet"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in kombinatorische Zählstrategien zum Lösen einfacher kombinatorischer Aufgaben",
+              "operatoren": [],
+              "empfehlungen": [
+                "themenbezogene Aufgabenstellung:",
+                "Auf wie viele verschiedene Arten können sich vier Schüler der Klasse für ein Foto nebeneinander aufstellen?"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Probieren",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "systematisches Auflisten und Abzählen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Gestaltung einer Präsentation",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung: Medien gestalten"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Planen einer Klassenfahrt",
+          "lernziele": [
+            {
+              "text": "Kennen des Vergleichens verschiedener Angebote bezüglich Preis und Leistung",
+              "operatoren": [],
+              "empfehlungen": [
+                "projektorientiertes Unterrichten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen des",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lesens von Zeitplänen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erstellens von Fahrtrouten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Berechnens von Fahrtkosten",
+                  "empfehlungen": [
+                    "Diskussion zu ökologischen Aspekten bei der Auswahl des Verkehrsmittels"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen der verschiedenen Möglichkeiten zur Bezahlung der Fahrt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einzahlungsbelege, Raten- und Barzahlung"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in das Planen von Unternehmungen und deren Kosten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "informatische Bildung: Recherche im Internet und anderen Quellen"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Gestaltung einer Präsentation",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung: Medien gestalten"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "6",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln von Problemlösefähigkeiten",
+          "beschreibung": [
+            "Beim Lösen von Sachaufgaben nutzen die Schüler mit Texten, Gleichungen, Tabellen, Skizzen, Zeichnungen und Diagrammen verschiedene Darstellungsformen. Sie wenden das Kalkül des Dreisatzes an. Zum Lösen geometrischer Probleme verwenden sie die Methode des Zerlegens."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines kritischen Vernunftgebrauchs",
+          "beschreibung": [
+            "Die Schüler nutzen Rechengesetze zum vorteilhaften Lösen von Aufgaben, setzen den Taschenrechner sachgerecht ein und beurteilen ihre Ergebnisse kritisch. Bei Sachaufgaben geben sie ihre Ergebnisse mit sinnvoller Genauigkeit an.",
+            "Die Schüler untersuchen Fragen der Lösbarkeit und Lösungsvielfalt bei Konstruktionsaufgaben und formulieren diesbezüglich Aussagen. Sie erfahren die Notwendigkeit des Beweisens von Vermutungen. Die Schüler nutzen Fehler zunehmend als Lernanlass."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+          "beschreibung": [
+            "Die Schüler verstehen strukturierte Sachtexte, geben diese mit eigenen Worten wieder und entnehmen daraus relevante Informationen. Sie erweitern ihren Fachwortschatz und nutzen ihn zunehmend beim Beschreiben von Lösungsschritten, Eigenschaften von Figuren und Körpern sowie von Konstruktionsschritten. Die Schüler wenden Formulierungen wie „je – desto“ und „wenn – dann“ sachgemäß an."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln des Anschauungsvermögens",
+          "beschreibung": [
+            "Die Schüler erweitern ihr Zahlvorstellungsvermögen, wobei sie unterschiedliche Veranschaulichungen für gebrochene Zahlen verwenden.",
+            "Zuordnungen zwischen realen und mathematischen Körpern, Netzen und Schrägbildern herstellen",
+            "die Lagebeziehung von Begrenzungsflächen, Kanten, Eckpunkten und deren Sichtbarkeit aus verschiedenen Blickrichtungen erfassen",
+            "Ausgehend vom Umgang mit Realkörpern entwickeln die Schüler ihr Raumvorstellungsvermögen weiter, indem sie für ausgewählte Körper"
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erwerben grundlegender Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+          "beschreibung": [
+            "Beim Umgang mit Größen und gebrochenen Zahlen entwickeln die Schüler Fertigkeiten im Kopfrechnen und im schriftlichen Rechnen sowie im Gebrauch des Taschenrechners.",
+            "Die Schüler untersuchen verschiedene inner- und außermathematische Zuordnungen und lernen Vorgänge mit Zufallscharakter kennen.",
+            "Bei Konstruktionen und Begründungen wenden sie die Kongruenzsätze für Dreiecke und weitere geometrische Sätze an."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Gebrochene Zahlen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Notwendigkeit einer Zahlenbereichserweiterung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 5, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Mengenbegriff",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Teilmenge",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen des",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Veranschaulichens am Zahlenstrahl",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erweiterns und Kürzens",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umwandelns gemeiner Brüche in Dezimalzahlen und umgekehrt",
+                  "empfehlungen": [
+                    "endliche Dezimalzahlen, periodische Dezimalzahlen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vergleichens und Ordnens",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen der Grundrechenarten für gebrochene Zahlen",
+              "operatoren": [],
+              "empfehlungen": [
+                "im Kopf: 23+20; 30,4-12,2; 34+0,5"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Addieren und Subtrahieren",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Multiplizieren und Dividieren",
+                  "empfehlungen": [
+                    "56×28; 0,6×0,12; 45÷12"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verwendung von Rechenstrategien, Rechenvorteilen und Rechengesetzen einschließlich der Vorrangregeln",
+                  "empfehlungen": [
+                    "0,42; 233"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen des Rechnens mit gebrochenen Zahlen auf das Lösen von Sachaufgaben und das inhaltliche Lösen von Gleichungen und Ungleichungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Ausblick auf negative Zahlen in Sachproblemen, Temperatur"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Überschlagen, Abschätzen und Runden",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "arithmetisches Mittel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Verhältnisgleichungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Formulieren von Aufgaben auch unter Nutzung von traditionellen und digitalen Medien",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung: Medien als Quelle für Informationen"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Zuordnungen in der Umwelt",
+          "lernziele": [
+            {
+              "text": "Kennen von Zuordnungen aus der Erfahrungswelt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenarbeit mit PH"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "eindeutige, eineindeutige und mehrdeutige Zuordnungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "direkt proportionale, indirekt proportionale und nicht proportionale Zuordnungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Darstellung in Wortform, Tabellenform, im Koordinatensystem, mit Pfeildarstellung und Gleichung",
+                  "empfehlungen": [
+                    "Millimeterpapier, erster Quadrant",
+                    "Zusammenarbeit mit DE: Arbeiten mit kontinuierlichen und nichtkontinuierlichen Texten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen des Dreisatzes für direkte und indirekte Proportionalitäten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "PH, Kl. 6, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden der Kenntnisse über direkte und indirekte Proportionalitäten beim Lösen von Sachaufgaben",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Geometrie in der Ebene",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das Aufstellen von Vermutungen und das präformale Beweisen beim Untersuchen von Winkelbeziehungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "auch unter Verwendung von dynamischer Geometriesoftware"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen von",
+              "operatoren": [],
+              "empfehlungen": [
+                "Winkelbezeichnung mittels dreier Punkte"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Nebenwinkelsatz und Scheitelwinkelsatz",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Stufenwinkelsatz und Wechselwinkelsatz an geschnittenen Parallelen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Innenwinkelsatz für Dreiecke",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einteilung der Dreiecke nach Seiten und Winkeln",
+                  "empfehlungen": [
+                    "Systematisieren"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Kongruenzsätze, der Seiten-WinkelRelation, der Dreiecksungleichung und ihrer Bedeutung für die Existenz und Eindeutigkeit von Lösungen bei Dreieckskonstruktionsaufgaben",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen der Flächeninhaltsberechnung durch Zerlegen bzw. durch Ergänzen einer Figur in berechenbare Flächen auf",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 5, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Dreiecke",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Grundseite und zugehörige Höhe",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Flächeninhaltsformel",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "Parallelogramme",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Drachenvierecke",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Trapeze",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Beherrschen der Umfangsberechnung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in Schritte des Problemlösens",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Suche nach relevanten Informationen und Zusammenhängen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung: Nutzung von traditionellen und digitalen Medien"
+                  ]
+                },
+                {
+                  "text": "Anfertigen von Skizzen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Einführen von Variablen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zerlegen in Teilprobleme",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Lernkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Geometrische Körper",
+          "lernziele": [
+            {
+              "text": "Anwenden der Kenntnisse über geometrische Grundformen sowie über Lagebeziehungen auf das Beschreiben von realen Objekten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenarbeit mit DE: Merkmale beschreibender Texte",
+                "Kopfgeometrie"
+              ],
+              "verweise": [
+                "Kl. 5, LB 3",
+                "GS, Kl. 3, LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Kennen von Verfahren des Darstellens von Quadern, aus Quadern zusammengesetzter Körper und gerader Prismen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Herstellen von Körpern"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Grundriss und verschiedene Seitenansichten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schrägbild",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Körpernetz",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Übertragen des Berechnens von Flächeninhalten und Volumen auf aus Quadern zusammengesetzte Körper",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Ausfüllen, Zerlegen, Ergänzen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Oberfläche als zusammengesetzte Fläche",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Gewinnen von Größenvorstellungen anhand von Realobjekten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Mathematik im Alltag",
+          "lernziele": [
+            {
+              "text": "Anwenden der Problemlösestrategien auf vielfältige Sachverhalte",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "systematisches Probieren",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zurückführen auf Bekanntes",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Durchführung von Zufallsversuchen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Betrachtung auch als Zuordnung"
+              ],
+              "verweise": [
+                "LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Ergebnis eines Zufallsversuches",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "absolute und relative Häufigkeit",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse von Zuordnungen und geometrischen Objekten auf vielfältige Zusammenhänge",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "„wenn-dann“-Formulierung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "„je-desto“-Formulierung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen des Anfertigens einer Präsentation zu geometrischen Figuren und Körpern in der Umwelt",
+              "operatoren": [],
+              "empfehlungen": [
+                "Projektmethode, Gruppenarbeit",
+                "selbstständiges Planen, Durchführen und Auswerten",
+                "Modellbau, Ausstellung, Wandzeitung, Präsentation auch unter Nutzung digitaler Medien",
+                "Ingenieurkunst, Baukunst, Design, Raumgestaltung, Verpackung – auch unter Berücksichtigung verschiedener Epochen und Kulturkreise"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung: Medien gestalten",
+                "Methodenkompetenz",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Dynamisieren geometrischer Objekte",
+          "lernziele": [
+            {
+              "text": "Kennen des Erzeugens",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "geometrischer Objekte mit dynamischer Geometriesoftware",
+                  "empfehlungen": [
+                    "Entwickeln von Grundfertigkeiten beim Umgang mit der Software",
+                    "Unterscheiden zwischen abhängigen und unabhängigen Objekten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "von Mustern und Ornamenten",
+                  "empfehlungen": [
+                    "Einfärben von Flächen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "informatische Bildung"
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in das Dynamisieren geometrischer Objekte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Untersuchen von Veränderungen in Abhängigkeit der Lage von Punkten",
+                "beispielgebundener Nachweis des Innenwinkelsatzes, der Seiten-Winkel-Relation",
+                "besondere Linien im Dreieck"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Mathematische Spiele",
+          "lernziele": [
+            {
+              "text": "Kennen verschiedener Spiele, welche die Ausbildung der Problemlösefähigkeit, des Raumanschauungsvermögens oder des stochastischen Denkens unterstützen",
+              "operatoren": [],
+              "empfehlungen": [
+                "ebene und räumliche Puzzlespiele: Legespiele, Schiebepuzzle, Soma-Würfel, Tangram",
+                "Strategiespiele: Turm von Hanoi, Master Mind, Kartenspiele, Brettspiele",
+                "Zufallsspiele: Würfelspiele, Roulette"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Gestalten eines Spieles",
+              "operatoren": [],
+              "empfehlungen": [
+                "Gruppen- oder Partnerarbeit"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Erfassen und Auswerten von Daten",
+          "lernziele": [
+            {
+              "text": "Kennen der Möglichkeiten zur Gewinnung von Daten durch",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Messen, Zählen",
+                  "empfehlungen": [
+                    "Erfassung und Auswertung von Daten aus dem unmittelbaren Lebensumfeld der Schüler wie Daten zu Mitschülern, Klimadaten und Infrastruktur des Heimatortes"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Befragen",
+                  "empfehlungen": [
+                    "Einbeziehen elementarer Regeln des Datenschutzes"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Nutzung von traditionellen und digitalen Medien",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung: traditionelle und digitale Medien auswählen und nutzen"
+              ]
+            },
+            {
+              "text": "Anwenden der Kenntnisse über Berechnung und Bedeutung des arithmetischen Mittels auf die Auswertung von Daten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden der Kenntnisse über Diagramme auf das Darstellen von Daten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Klimadiagramm"
+              ],
+              "verweise": [
+                "GEO, Kl. 6, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Bestimmung und Bedeutung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "des Modalwertes",
+                  "empfehlungen": [
+                    "Lieblingsfarbe, Lieblingsmusikgruppe"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "von Maximum und Minimum",
+                  "empfehlungen": [
+                    "größter/kleinster Schüler",
+                    "ältester/jüngster Schüler",
+                    "Höchst- und Tiefsttemperaturen u. a"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Sozialkompetenz: Vertraulichkeit im Umgang mit Daten"
+              ]
+            },
+            {
+              "text": "Kennen der Gestaltung einer Präsentation",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zahlen und Fakten über Klasse, Schule, Heimatort"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "7",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln von Problemlösefähigkeiten",
+          "beschreibung": [
+            "Die Schüler vollziehen weitgehend selbstständig grundlegende Schritte beim Lösen von Sachproblemen und reflektieren zunehmend den Lösungsprozess:",
+            "Problemstellung und Problemerfassung",
+            "Suche und Einsatz mathematischer Mittel",
+            "Interpretation des Ergebnisses mit Bezug auf den Sachverhalt und Kontrolle",
+            "Sie verwenden Formeln bei Berechnungen zu geometrischen Objekten.",
+            "Die Schüler gewinnen Einblick in den Umgang mit den Hilfsmitteln Formelsammlung und Software."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines kritischen Vernunftgebrauchs",
+          "beschreibung": [
+            "Die Schüler werten die Angemessenheit des Einsatzes von Rechenhilfsmitteln.",
+            "Auf der Grundlage von Berechnungen betrachten sie Verpackungen unter ökonomischen und ökologischen Aspekten. Die Schüler erkennen die Zweckmäßigkeit von Formeln und kontrollieren die Einheit des Ergebnisses."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwicklung des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+          "beschreibung": [
+            "Die Schüler können aus altersgerechten Aufgabentexten, Schaubildern, Diagrammen und Zeichnungen zunehmend relevante Informationen entnehmen, in Kurzform darstellen und in Beziehung setzen.",
+            "Sie stellen Lösungswege in nachvollziehbarer Form dar und erläutern diese unter Verwendung von Fachbegriffen. In der Prozentrechnung nutzen sie hierfür auch Tabellen und grafische Darstellungen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln des Anschauungsvermögens",
+          "beschreibung": [
+            "Die Schüler erweitern ihr Zahlvorstellungsvermögen auf rationale Zahlen und erkennen Symmetrieeigenschaften bezüglich der Null auf der Zahlengeraden.",
+            "Ausgehend von Handlungen festigen und erweitern die Schüler ihre Vorstellungen über ebene Figuren und Körper. Sie können aus dem Schrägbild auf Körper und ihre verschiedenen Ansichten schließen und umgekehrt.",
+            "Zur Veranschaulichung von Anteilen nutzen die Schüler auch das Kreisdiagramm."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erwerben von Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+          "beschreibung": [
+            "Die Schüler entwickeln Fertigkeiten im Kopfrechnen und im schriftlichen Rechnen mit ganzen Zahlen sowie im Gebrauch des Taschenrechners im Bereich der rationalen Zahlen und wenden den Dreisatz auf Aufgaben der Prozentrechnung an.",
+            "Sie konstruieren ausgewählte Vierecke, stellen gerade Prismen dar und berechnen Flächeninhalte, Volumen und Massen."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Zusammengesetzte Flächen und Körper",
+          "lernziele": [
+            {
+              "text": "Anwenden der Kenntnisse über bekannte ebene Figuren und Körper sowie natürliche und gebrochene Zahlen auf das",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wiederholung, Systematisierung und Vernetzung von Lerninhalten der Klassenstufen 5 und 6 unter handlungsorientierten Aspekten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Zeichnen von Netzen, verschiedenen Seitenansichten und Schrägbildern",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Herstellen von Modellen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Berechnen von Flächeninhalten und Volumen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Anteile und Prozente",
+          "lernziele": [
+            {
+              "text": "Anwenden von gemeinen Brüchen, Dezimalzahlen und Prozenten zur Angabe von Anteilen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 6, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen des",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenarbeit mit DE: Arbeiten mit nichtkontinuierlichen Texten"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Vergleichens von Anteilen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "grafischen Darstellens von Anteilen auch im Kreisdiagramm",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ermittelns von Anteilen aus grafischen Darstellungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Begriffe Prozent, Prozentwert, Prozentsatz und Grundwert",
+              "operatoren": [],
+              "empfehlungen": [
+                "das Ganze, Teile vom Ganzen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen der bequemen Prozentsätze auf das inhaltliche Lösen von Grundaufgaben der Prozentrechnung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden des Dreisatzes beim Lösen von Aufgaben mit vielfältigen Bezügen zur Umwelt",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 6, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in die Anwendung der Tabellenkalkulation",
+              "operatoren": [],
+              "empfehlungen": [
+                "Grundaufgaben der Prozentrechnung"
+              ],
+              "verweise": [
+                "INF, Kl. 7, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "informatische Bildung"
+              ]
+            },
+            {
+              "text": "Beherrschen des Durchführens und Auswertens von Zufallsversuchen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 6, LB 5"
+              ],
+              "unterziele": [
+                {
+                  "text": "Urliste, Strichliste, absolute und relative Häufigkeit",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "gleichwahrscheinliche Ergebnisse",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "nicht gleichwahrscheinliche Ergebnisse, bei denen ein Stabilwerden von relativen Häufigkeiten erkennbar ist",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Abschätzen der Chancen einzelner Versuchsausgänge",
+                  "empfehlungen": [
+                    "Zusammenhang zwischen Wahrscheinlichkeit und relativer Häufigkeit"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Rationale Zahlen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Notwendigkeit einer Zahlenbereichserweiterung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenarbeit mit GEO, GE, PH",
+                "Temperatur, Meerestiefe, Zeitgerade, Kontostand, Spielstand"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            },
+            {
+              "text": "Beherrschen des",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 5, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Veranschaulichens auf der Zahlengeraden",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Vergleichens und Ordnens",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen des Addierens, Subtrahierens, Vervielfachens mit einer natürlichen Zahl sowie des Teilens durch eine natürliche Zahl",
+              "operatoren": [],
+              "empfehlungen": [
+                "Differenzierungshinweis: Multiplizieren, Dividieren und Potenzieren rationaler Zahlen"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "für ganze Zahlen",
+                  "empfehlungen": [
+                    "im Kopf : -200-50; 7·-3; -36 : 4"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "mit dem Taschenrechner für rationale Zahlen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden der Kenntnisse auf das",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Berechnen von Termwerten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "inhaltliche Lösen einfacher Gleichungen und Zahlenrätsel",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Eintragen und Ablesen von Punktkoordinaten im Koordinatensystem",
+                  "empfehlungen": [
+                    "Verwenden von vier Quadranten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Problemlösestrategie Gleichung aufstellen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Vielecke und Prismen",
+          "lernziele": [
+            {
+              "text": "Übertragen geometrischer Begriffe auf das Beschreiben von Realobjekten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenarbeit mit DE: Arbeiten mit kontinuierlichen Texten",
+                "Fachwerk, Dachform, Fenster, Treppengeländer, Tragwerkskonstruktion, Damm"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Beherrschen des Konstruierens von Dreiecken, Parallelogrammen und Drachenvierecken",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen der Flächeninhalts- und Umfangsberechnung von Dreiecken und Vierecken mit Hilfe von Formeln",
+              "operatoren": [],
+              "empfehlungen": [
+                "anschauliches Gewinnen der Formeln"
+              ],
+              "verweise": [
+                "Kl. 6, LB 3"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen des Berechnens von Flächeninhalten für Vielecke mit Hilfe des Zerlegens",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erkennen inhaltsgleicher Figuren",
+                "Tangram"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden der Kenntnisse über Prismen auf das",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 6, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Zeichnen von Körpernetzen, Schrägbildern und verschiedenen Seitenansichten",
+                  "empfehlungen": [
+                    "Originalverpackung, Materialbedarf, Kosten, Materialeinsparung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Berechnen von Grund-, Mantel- und Oberflächeninhalten, Volumen und Massen",
+                  "empfehlungen": [
+                    "Abhängigkeitsuntersuchungen, auch durch Einsatz digitaler Medien",
+                    "Differenzierungshinweis: aus Prismen zusammengesetzte Körper"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beurteilen der Angemessenheit des Materialverbrauchs bei Verpackungen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "WTH, Kl. 7, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            },
+            {
+              "text": "Übertragen der Kenntnisse über Vielecke und Prismen auf das Herstellen von Prismenmodellen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Bandornamente und Parkettierungen",
+          "lernziele": [
+            {
+              "text": "Kennen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wandschmuck, Stuck, Fliese, Stickerei"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "von Bandornamenten und Parkettierungen als Gestaltungsmittel",
+                  "empfehlungen": [
+                    "historische, kunstgeschichtliche und ethnische Betrachtungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "der Parkettierung als lückenlose Auslegung einer Ebene mit unterschiedlichen bzw. zueinander deckungsgleichen Figuren",
+                  "empfehlungen": [
+                    "Überlegungen zu Figuren, die keine Parkettierung ergeben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "des Anfertigens eines Bandornamentes nach historischem Vorbild oder einer Parkettierung mit bildhaften Motiven",
+                  "empfehlungen": [
+                    "Arbeiten mit Schablonen",
+                    "Parkettierungen nach M. C. Escher"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "ästhetisches Empfinden"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Optische Täuschungen",
+          "lernziele": [
+            {
+              "text": "Kennen der Mittel zum Schaffen räumlicher Illusionen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenarbeit mit KU"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Einblick gewinnen in Darstellungen scheinbar realer Objekte als optische Täuschungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "M. C. Escher: „Der Wasserfall“, „Die unendliche Treppe“; William Hogarth: „Falsche Perspektiven“"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Gestaltung einer optischen Täuschung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Unterhaltungsmathematik",
+          "lernziele": [
+            {
+              "text": "Anwenden mathematischer Kenntnisse auf Probleme der Unterhaltungsmathematik",
+              "operatoren": [],
+              "empfehlungen": [
+                "Scherzaufgaben, Lege- und Merkspiele, Nim-Spiele, Knobelaufgaben, Drahtvexiere, Detektivgeschichten, mathematische Zaubertricks"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Gestalten eines Wettbewerbs mit selbst erstellten Spielen, Geschichten bzw. Aufgaben",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "8",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln von Problemlösefähigkeiten",
+          "beschreibung": [
+            "Die Schüler wenden Formeln an und erkennen notwendige Hilfsgrößen. Sie benutzen Hilfsmittel wie Taschenrechner, Formelsammlung und Software sachgerecht und erkennen deren Stellenwert für das Problemlösen.",
+            "Sie verwenden die Problemlösestrategie des Zerlegens für weitere geometrische Objekte."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines kritischen Vernunftgebrauchs",
+          "beschreibung": [
+            "Die Schüler lernen auf der Grundlage von Berechnungen Alternativen abzuwägen und zwischen ihnen zu entscheiden.",
+            "Sie beurteilen unterschiedliche Lösungswege, wählen bewusst traditionelle und digitale Medien zur Informationsgewinnung und werten kritisch Informationen und Ergebnisse."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+          "beschreibung": [
+            "Die Schüler erfassen komplexere Aufgabentexte und übertragen den lösungsnotwendigen Inhalt in die mathematische Sprache und deren Symbolik.",
+            "Sie präsentieren zunehmend selbstständig Lösungspläne. Die Schüler grenzen den mathematischen Begriff Zins von seinem umgangssprachlichen Gebrauch ab."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln des Anschauungsvermögens",
+          "beschreibung": [
+            "Die Schüler erfassen Strukturen von Termen, Gleichungen und Formeln.",
+            "Sie wenden Schrägbildskizzen und maßstäbliche Zeichnungen für die Darstellung von Figuren und Körpern insbesondere bei praktischen Sachverhalten an."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erwerben von Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+          "beschreibung": [
+            "Die Schüler wenden den Dreisatz auf Aufgaben der Zinsrechnung an und stellen Formeln um.",
+            "Sie stellen Kreise und gerade Kreis- und Hohlzylinder dar und führen Berechnungen durch."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Wirtschaftliches Rechnen",
+          "lernziele": [
+            {
+              "text": "Übertragen der Prozentrechnung auf die Zinsrechnung und auf wirtschaftliche Probleme",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 7, LB 2",
+                "WTH, Kl. 8, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Kapital, Zinssatz, Jahreszins",
+                  "empfehlungen": [
+                    "Differenzierungshinweis: Zinseszins"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Preiserhöhung, Preissenkung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Skonto, Rabatt",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Mehrwertsteuer",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden des Erstellens und Deutens von Diagrammen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Säulen-, Linien-, Kreisdiagramm sowie Schaubilder"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beurteilen von Sparformen, Kredit- und Ratenzahlungsplänen, auch unter Nutzung von Software",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung: traditionelle und digitale Medien als Quelle für Informationen und als Hilfsmittel für Kalkulationen",
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Formeln und Gleichungen",
+          "lernziele": [
+            {
+              "text": "Kennen des Umgangs mit Formeln",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 7, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Erkennen der Struktur",
+                  "empfehlungen": [
+                    "Zusammenarbeit mit PH, WTH"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umstellen",
+                  "empfehlungen": [
+                    "Differenzierungshinweis: Termumformungen, kalkülmäßiges Lösen von Gleichungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Berechnen von Werten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen des Umgangs mit der Formelsammlung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Lernkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen der Problemlösestrategie Gleichungen aufstellen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Vom Vieleck zum Kreis",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Gestaltung regelmäßiger Kreisornamente",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rosette, Faltschnitte, Mandala"
+              ],
+              "verweise": [
+                "Kl. 5, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            },
+            {
+              "text": "Kennen von Eigenschaften regelmäßiger Vielecke",
+              "operatoren": [],
+              "empfehlungen": [
+                "Größe der Innenwinkel, Innenwinkelsumme"
+              ],
+              "verweise": [
+                "Kl. 5, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Achsen- und Drehsymmetrien",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umkreis",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen des Konstruierens regelmäßiger Vielecke",
+              "operatoren": [],
+              "empfehlungen": [
+                "ausgewählte n-Ecke mit n = 3; 4; 5; 6; 8; 10"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen der Flächeninhalts- und Umfangsberechnung am Kreis",
+              "operatoren": [],
+              "empfehlungen": [
+                "anschauliches Gewinnen der Formeln",
+                "Differenzierungshinweis: Berechnen von Radius oder Durchmesser"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Kreiszahl π",
+                  "empfehlungen": [
+                    "historische Betrachtungen zur Kreiszahl π"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Aufgaben mit vielfältigen Bezügen zum Lebensumfeld",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Flächeninhaltsberechnung am Kreisring",
+                  "empfehlungen": [
+                    "Zerlegungsprinzip"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Lagebeziehungen von Kreis und Gerade",
+              "operatoren": [],
+              "empfehlungen": [
+                "Differenzierungshinweis: Satz des Thales"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Sehne",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sekante und Tangente",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Kreiszylinder und Hohlzylinder",
+          "lernziele": [
+            {
+              "text": "Übertragen des Zeichnens von Netzen und verschiedenen Ansichten sowie des Skizzierens von Schrägbildern auf Kreiszylinder",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen der Begriffe Grund-, Mantel- und Oberfläche vom Prisma auf den Kreiszylinder",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 7, LB 4"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden des Berechnens von Grund-, Mantelund Oberflächeninhalten von Kreiszylindern sowie der Volumen- und Masseberechnung von Kreis- und Hohlzylindern auf vielfältige Sachverhalte unter Nutzung traditioneller und digitaler Medien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Volumenformel anschaulich gewinnen",
+                "Differenzierungshinweis: Berechnen von Radius, Durchmesser oder Höhe"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Mathematik im Alltag",
+          "lernziele": [
+            {
+              "text": "Übertragen des Rechnens mit rationalen Zahlen, der Prozent- und Zinsrechnung sowie der Berechnung von Flächeninhalten und Volumen, auch unter Verwendung der Tabellenkalkulation auf das",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenarbeit mit WTH",
+                "Projektmethode, Gruppenarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Führen eines Haushaltsbuches",
+                  "empfehlungen": [
+                    "mögliche Einnahmen und Ausgaben"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lesen und Prüfen von Rechnungen",
+                  "empfehlungen": [
+                    "Handwerker- und Telefonrechnung unter Einbeziehung von Skonto, Rabatt, Gutschrift, Mehrwertsteuer"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Berechnen von Wohnkosten",
+                  "empfehlungen": [
+                    "Miete, Grundsteuer, Wasser- und Energieabrechnung mit Abschlägen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Berechnen von Baukosten",
+                  "empfehlungen": [
+                    "umbauter Raum, Materialbedarf, Fassungsvermögen von Behälter",
+                    "Auseinandersetzung mit ökologischen und ökonomischen Aspekten von Wohn- und Baukosten"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "Vergleichen von Angeboten",
+                  "empfehlungen": [
+                    "Spar- und Kaufangebote, Tarife, Ratenzahlungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Berechnen unterschiedlicher Verzinsungsmöglichkeiten",
+                  "empfehlungen": [
+                    "Tageszinsen, einfache Aufgaben zum Zinseszins"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "informatische Bildung"
+              ]
+            },
+            {
+              "text": "Beherrschen des maßstäblichen Darstellens ebener Figuren und Körper",
+              "operatoren": [],
+              "empfehlungen": [
+                "Grundrisse von Wohnungen und Grundstücken, Verpackungen, Bezug zur Baukunst und Natur",
+                "Differenzierungshinweis: Ähnlichkeit"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Das Fahrrad",
+          "lernziele": [
+            {
+              "text": "Beurteilen ausgewählter Kenndaten von Fahrrädern",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "WTH, Kl. 8, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität",
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Kennen des Berechnens von Wegstrecken und Geschwindigkeiten unter Verwendung von Übersetzungsverhältnissen, Radumfang, Trittfrequenz",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenarbeit mit PH",
+                "Einheit Zoll"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Achtung Schuldenfalle",
+          "lernziele": [
+            {
+              "text": "Anwenden der Kenntnisse über Zinsrechnung auf Probleme zu Kredit und Tilgung",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kreditvergabe, Schuldverschreibungen, Rückzahlungsmöglichkeiten",
+                "auch unter Nutzung digitaler Medien"
+              ],
+              "verweise": [
+                "LB 1"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Beurteilen von",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Gründen für Kredite",
+                  "empfehlungen": [
+                    "seriöse und unseriöse Kreditangebote"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "verschiedenen Kreditangeboten und Tilgungsplänen",
+                  "empfehlungen": [
+                    "Lesen und Auswerten bestehender Tilgungspläne"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Modellbau",
+          "lernziele": [
+            {
+              "text": "Anwenden der Kenntnisse über maßstäbliches Vergrößern und Verkleinern auf die Darstellung und den Bau vielfältiger geometrischer Modelle",
+              "operatoren": [],
+              "empfehlungen": [
+                "Modelle für Unterrichtszwecke, Modellbauzeichnungen, Stadtmodell, Modellbahn"
+              ],
+              "verweise": [
+                "Kl. 6, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "9",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln von Problemlösefähigkeiten",
+          "beschreibung": [
+            "Bei der Lösung von komplexeren Aufgabenstellungen wählen die Schüler entsprechende Verfahrensweisen aus, planen und realisieren Lösungswege, wobei sie auch auf heuristische Strategien zurückgreifen. Sie entwickeln Verständnis für inner- und außermathematische Sachverhalte aus ihrer unmittelbaren Erfahrungswelt und der Allgemeinkultur.",
+            "Die Schüler nutzen die ihnen zur Verfügung stehenden Hilfsmittel wie Zeichengeräte, Taschenrechner, Formelsammlungen, Nachschlagewerke, Software und Internet sachgerecht und kompetent."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines kritischen Vernunftgebrauchs",
+          "beschreibung": [
+            "Die Schüler nutzen weitere mathematische Mittel um Alternativen abzuwägen und zwischen ihnen zu entscheiden. Sie sind in der Lage ihre Arbeitsprozesse zu reflektieren.",
+            "Die Schüler führen Kalkulationen unter Berücksichtigung von Rahmenbedingungen durch und beurteilen deren Ergebnisse."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+          "beschreibung": [
+            "Die Schüler analysieren komplexere Aufgabenstellungen selbstständig und reflektieren deren Inhalt.",
+            "Sie diskutieren unterschiedliche Lösungsansätze und argumentieren auch unter Verwendung von Fachbegriffen. Die Schüler stellen mathematische Überlegungen zusammenhängend dar."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln des Anschauungsvermögens",
+          "beschreibung": [
+            "Die Schüler stellen funktionale Betrachtungen an und schließen aus grafischen Darstellungen auf reale Sachverhalte.",
+            "Bei der Darstellung und Berechnung von Pyramiden und Kreiskegeln entwickeln sie ihr Raumvorstellungsvermögen weiter."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erwerben grundlegender Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+          "beschreibung": [
+            "Die Schüler nutzen im rechtwinkligen Dreieck den Satz des Pythagoras sowie den Sinus als Streckenverhältnis. Sie erwerben Fähigkeiten im Umgang mit ausgewählten Funktionen.",
+            "Die Schüler stellen Kreiskegel und Pyramiden dar, führen Berechnungen durch und übertragen diese Fähigkeiten auf zusammengesetzte Körper."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Rechtwinklige Dreiecke",
+          "lernziele": [
+            {
+              "text": "Beherrschen des Berechnens von Seitenlängen und Innenwinkelgrößen rechtwinkliger Dreiecke",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Satz des Pythagoras",
+                  "empfehlungen": [
+                    "anschauliches Gewinnen des Satzes"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sinus eines Winkels im rechtwinkligen Dreieck",
+                  "empfehlungen": [
+                    "Differenzierungshinweis: Kosinus und Tangens im rechtwinkligen Dreieck"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Umkehrung des Satzes des Pythagoras",
+              "operatoren": [],
+              "empfehlungen": [
+                "Knotenschnur zum Überprüfen rechter Winkel"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen des Berechnens von Seitenlängen und Innenwinkelgrößen auf das Lösen vielfältiger Sachaufgaben",
+              "operatoren": [],
+              "empfehlungen": [
+                "gleichschenkliges Dreieck, Vieleck",
+                "Dachstuhl, Fachwerk, Spannseil"
+              ],
+              "verweise": [
+                "DE, Kl. 9, LB 1"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Körperdarstellung und Körperberechnung",
+          "lernziele": [
+            {
+              "text": "Übertragen von Verfahren des Darstellens von Körpern auf Pyramide und Kreiskegel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 7, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Schrägbildskizze für Pyramide und Kreiskegel",
+                  "empfehlungen": [
+                    "Differenzierungshinweis: Darstellungen im senkrechten Zweitafelbild und mit weiteren Verzerrungswinkeln und -verhältnissen im Schrägbild"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Netz, Schrägbild und verschiedene Seitenansichten für gerade Pyramiden mit rechteckiger Grundfläche",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen des Berechnens",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "der Seitenhöhe, des Grund-, Mantel- und Oberflächeninhalts und des Volumens von Pyramiden mit quadratischer Grundfläche",
+                  "empfehlungen": [
+                    "anschauliches Gewinnen der Formeln",
+                    "Umstellen der Formeln"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "des Volumens von Kreiskegeln",
+                  "empfehlungen": [
+                    "Differenzierungshinweis: Berechnung der Länge der Seitenkante und Berechnungen an Pyramiden mit rechteckiger Grundfläche",
+                    "Differenzierungshinweis: Berechnungen an Kugeln"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "der Masse unter Einbeziehung der Dichte",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "PH, Kl. 6, LB 2"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden der Berechnungen und der Darstellungen auf zusammengesetzte Körper",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bauwerke, Werkstücke"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Funktionale Zusammenhänge",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse über Zuordnungen auf Funktionen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 6, LB 2",
+                "Kl. 7, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Funktion als eindeutige Zuordnung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "lineare Funktion als Funktion mit der Gleichung y = m·x+n",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Darstellungsformen linearer Funktionen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "zeichnerisches Ermitteln der Schnittpunktkoordinaten zweier Graphen",
+                  "empfehlungen": [
+                    "Vergleich von Tarifen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "die rechnerische Ermittlung der Schnittpunktkoordinaten zweier Graphen linearer Funktionen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "die Darstellung der Funktionen mit den Gleichungen y = x2; y = a·x2 und y = 1x",
+                  "empfehlungen": [
+                    "Differenzierungshinweis: quadratische Gleichungen, quadratische Funktionen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Mathematik im Alltag",
+          "lernziele": [
+            {
+              "text": "Übertragen der Schritte des Problemlösens auf vielfältige Sachverhalte",
+              "operatoren": [],
+              "empfehlungen": [
+                "auch unter Nutzung digitaler Medien"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Kalkulationen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "ebene und räumliche Geometrie",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Darstellungen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Materialbedarf",
+                      "empfehlungen": [
+                        "Betrachtungen zu verschiedenen Baumaterialien, Verpackungsmaterialien unter Aspekten der Nachhaltigkeit"
+                      ],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "funktionale Zusammenhänge",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "Darstellen und Auswerten von Daten unter Nutzung von traditionellen und digitalen Medien",
+                  "empfehlungen": [
+                    "Differenzierungshinweis: Zufällige Ereignisse"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Statistische Erhebungen",
+          "lernziele": [
+            {
+              "text": "Anwenden der Kenntnisse über Kenngrößen von Häufigkeitsverteilungen und über ihre Aussagekraft auf Beispiele aus der Umwelt, auch unter Verwendung der Tabellenkalkulation",
+              "operatoren": [],
+              "empfehlungen": [
+                "statistische Auswertung eines Sportfestes"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "arithmetisches Mittel, Zentralwert, Modalwert",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Spannweite",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung: Medien als Instrument der Verfremdung und Manipulation"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Optimierung",
+          "lernziele": [
+            {
+              "text": "Anwenden mathematischer Kenntnisse auf Optimierungsprobleme",
+              "operatoren": [],
+              "empfehlungen": [
+                "vielfältige Aufgaben aus dem Alltag zu geometrischen und wirtschaftlichen Problemen:",
+                "Materialverbrauch, Kostenminimierung, Gewinnerwartung, innermathematische Sachverhalte"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Technisches Zeichnen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in unterschiedliche Arten technischer Zeichnungen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenarbeit mit WTH",
+                "Bauzeichnung und technische Zeichnung in der Industrie"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen der Darstellung realer Gegenstände in mehreren Ansichten",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "7",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln von Problemlösefähigkeiten",
+          "beschreibung": [
+            "Die Schüler vollziehen selbstständig grundlegende Schritte beim Lösen von Sachproblemen und reflektieren zunehmend den Lösungsprozess:",
+            "Problemstellung und Problemerfassung",
+            "Suche und Einsatz mathematischer Mittel",
+            "Interpretation der Ergebnisse mit Bezug auf den Sachverhalt und Kontrolle",
+            "Sie lernen als weitere Problemlösestrategie das Aufstellen einer Gleichung und deren kalkülmäßiges Lösen kennen.",
+            "Sie erkennen den Nutzen der Formelsammlung und von Software für die Problembearbeitung."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines kritischen Vernunftgebrauchs",
+          "beschreibung": [
+            "Die Schüler beurteilen die Angemessenheit unterschiedlicher Lösungswege und werten den Einsatz von Rechenhilfsmitteln.",
+            "Auf der Grundlage von Berechnungen betrachten sie Verpackungen unter ökonomischen und ökologischen Gesichtspunkten.",
+            "Sie sehen Schaubilder und Diagramme kritisch und wissen, dass diese bei verschiedenen Darstellungen zum gleichen Sachverhalt unterschiedliche Interpretationen hervorrufen können.",
+            "Die Schüler erkennen die Zweckmäßigkeit von Formeln und kontrollieren die Einheit des Ergebnisses."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+          "beschreibung": [
+            "Die Schüler können aus altersgerechten Texten, Schaubildern, Diagrammen, Tabellen und Zeichnungen relevante Informationen entnehmen, in Kurzform darstellen und in Beziehung setzen.",
+            "Sie stellen Lösungswege in nachvollziehbarer Form dar und erläutern diese unter Verwendung der Fachbegriffe.",
+            "Die Schüler verwenden die fachgebundene Sprache bei der Beschreibung von Realobjekten."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln des Anschauungsvermögens",
+          "beschreibung": [
+            "Die Schüler erweitern ihr Zahlvorstellungsvermögen auf rationale Zahlen und erkennen Symmetrieeigenschaften bezüglich der Null auf der Zahlengeraden.",
+            "Zur Veranschaulichung von Anteilen und Daten aus statistischen Erhebungen nutzen sie auch das Kreisdiagramm.",
+            "Die Schüler festigen und erweitern ihre Vorstellungen über geometrische Objekte. Sie können aus dem Schrägbild sowie dem senkrechten Zweitafelbild auf den Körper und seine verschiedenen Seitenansichten schließen und umgekehrt."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erwerben grundlegender Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+          "beschreibung": [
+            "Beim Umgang mit rationalen Zahlen und mit Größen entwickeln die Schüler Fertigkeiten im Kopfrechnen und im schriftlichen Rechnen sowie im Gebrauch des Taschenrechners. Sie lösen Aufgaben der Prozentund Zinsrechnung.",
+            "Sie konstruieren ausgewählte Vierecke, stellen gerade Prismen dar und berechnen Flächeninhalte, Volumen und Massen.",
+            "In Auswertung statistischer Erhebungen und von Zufallsversuchen bestimmen die Schüler absolute und relative Häufigkeiten und schätzen Wahrscheinlichkeiten."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Prozent- und Zinsrechnung",
+          "lernziele": [
+            {
+              "text": "Übertragen des Dreisatzes auf Grundaufgaben der Prozentrechnung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 6, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen der",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "bequemen Prozentsätze",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Darstellung im Kreisdiagramm",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Begriffe Prozent, Prozentwert, Prozentsatz und Grundwert",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden der Prozentrechnung auf Aufgaben mit vielfältigen Bezügen zu Umwelt und Wirtschaft, auch unter Nutzung der Tabellenkalkulation",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "INF, Kl. 7, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Preiserhöhung, Preissenkung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Zinssatz, Zinsen, Kapital",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Tageszins, Zinseszins",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in das Bewerten verschiedener Lösungswege und des Einsatzes von Rechenhilfsmitteln",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Elemente der Stochastik",
+          "lernziele": [
+            {
+              "text": "Beherrschen des Durchführens und Auswertens von Zufallsversuchen",
+              "operatoren": [],
+              "empfehlungen": [
+                "nicht nur Laplace-Versuche"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Ergebnis, Ergebnismenge, Ereignis",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Urliste, Strichliste, absolute und relative Häufigkeit",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in die Stabilisierung relativer Häufigkeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Simulation mit Taschenrechner und anderen digitalen Medien"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen des Begriffs Wahrscheinlichkeit",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beurteilen von Darstellungen zu statistischen Erhebungen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Medienbildung: Medien als Zeichensystem mit ihrem Mangel Wirklichkeit exakt abzubilden"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Rationale Zahlen und Gleichungen",
+          "lernziele": [
+            {
+              "text": "Übertragen des Veranschaulichens sowie des Vergleichens und Ordnens von gebrochenen Zahlen auf rationale Zahlen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenarbeit mit GEO, GE, PH"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen des Systematisierens von Zahlbereichen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Teilmengenbeziehungen, Venn-Diagramm"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden der Kenntnisse auf das Eintragen und Ablesen von Punktkoordinaten im Koordinatensystem",
+              "operatoren": [],
+              "empfehlungen": [
+                "Verwenden der vier Quadranten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen des",
+              "operatoren": [],
+              "empfehlungen": [
+                "anschauliches Gewinnen der Regeln"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Addierens und Subtrahierens",
+                  "empfehlungen": [
+                    "im Kopf: -1,3+3,5; -15,4-12,8"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Multiplizierens, Dividierens und Potenzierens",
+                  "empfehlungen": [
+                    "5,2·(-3); -3,6:(-3); (-1)5"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Rechengesetze einschließlich der Vorrangregeln auf rationale Zahlen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rechenstrategien, Rechenvorteile"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden des kalkülmäßigen Lösens von Verhältnisgleichungen und von Gleichungen der Form a·x+b = c·x+d auf das Umstellen von Formeln und das Lösen von Sachaufgaben",
+              "operatoren": [],
+              "empfehlungen": [
+                "weiterhin auch inhaltliches Lösen",
+                "Zusammenarbeit mit PH, WTH, DE"
+              ],
+              "verweise": [
+                "Kl. 6, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Variable, Variablengrundbereich, Term, Aussage, Lösung, Lösungsmenge",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Termwertberechnungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Aufstellen von Gleichungen",
+                  "empfehlungen": [
+                    "geometrische Sachverhalte, Zahlenrätsel"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Vielecke und Prismen",
+          "lernziele": [
+            {
+              "text": "Beherrschen des Beschreibens von Realobjekten mit Hilfe geometrischer Begriffe",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenarbeit mit DE: Arbeiten mit kontinuierlichen Texten",
+                "Fachwerk, Dachform, Fenster, Treppengeländer, Tragwerkskonstruktion, Damm"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            },
+            {
+              "text": "Beherrschen der Konstruktion sowie der Flächeninhalts- und Umfangsberechnung von Parallelogramm, Drachenviereck, Trapez",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 6, LB 1"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen der Flächeninhalts- und Umfangsberechnung von Vielecken",
+              "operatoren": [],
+              "empfehlungen": [
+                "Erkennen inhaltsgleicher Figuren",
+                "Tangram"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden der Kenntnisse über Prismen auf das",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 6, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Zeichnen von Körpernetzen, Schrägbildern, senkrechten Zweitafelbildern und verschiedenen Seitenansichten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Berechnen von Oberflächeninhalten und Volumen",
+                  "empfehlungen": [
+                    "Abhängigkeitsuntersuchungen, auch mit digitalen Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Berechnen von Massen unter Einbeziehung der Dichte",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "PH, Kl. 6, LB 2"
+                  ],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden der Kenntnisse auf das Berechnen und Darstellen zusammengesetzter Körper",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beurteilen des angemessenen Materialverbrauchs bei Verpackungen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "WTH, Kl. 7, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Technisches Zeichnen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in das",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenarbeit mit WTH"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Lesen technischer Zeichnungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Anfertigen einfacher Schnittdarstellungen",
+                  "empfehlungen": [
+                    "parallele Schnitte zu Begrenzungsflächen, Schraffuren entsprechend des Werkstoffes"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "der Bemaßung für Werkstücke",
+                  "empfehlungen": [
+                    "Maßpfeil, Verwendung von Einheiten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "der maßstäblichen Darstellung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Unterhaltungsmathematik und Rechenverfahren",
+          "lernziele": [
+            {
+              "text": "Gestalten eines Wettbewerbes mit Aufgaben, die andere Methoden des Rechnens und Probleme der Unterhaltungsmathematik einbeziehen",
+              "operatoren": [],
+              "empfehlungen": [
+                "unterschiedliche Verfahren und Hilfsmittel des Rechnens",
+                "Scherzaufgaben, Lege- und Merkspiele, Nim-Spiele, Knobelaufgaben, Detektivgeschichten, mathematische Zaubertricks"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Sozialkompetenz",
+                "Lernkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Parkettierungen",
+          "lernziele": [
+            {
+              "text": "Kennen der Parkettierung als lückenlose Auslegung der Ebene mit unterschiedlichen bzw. untereinander deckungsgleichen Figuren",
+              "operatoren": [],
+              "empfehlungen": [
+                "Überlegungen zu Figuren, die keine Parkettierung ergeben"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Gestalten einer Parkettierung mit bildhaften Motiven",
+              "operatoren": [],
+              "empfehlungen": [
+                "Parkettierungen nach M. C. Escher",
+                "Arbeiten mit Schablonen",
+                "für interessierte Schüler: „Kaleidozyklen“ mit Motiven von M. C. Escher"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "8",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln von Problemlösefähigkeiten",
+          "beschreibung": [
+            "Die Schüler erfahren beim Lösen von Sachproblemen mit Hilfe von Gleichungen, Gleichungssystemen und Funktionen sowie bei der Simulation von Zufallsversuchen grundlegende Schritte des Modellierens:",
+            "Modell bilden",
+            "Operieren im mathematischen Modell",
+            "Interpretieren der mathematischen Lösung mit Bezug auf den Sachverhalt",
+            "Sie nutzen die Problemlösestrategien Skizzieren und Zeichnen sowie tabellarisches Darstellen beim Aufstellen von Formeln und Gleichungen zu Sachproblemen. Die Schüler wenden Formeln an und erkennen notwendige Hilfsgrößen. Sie benutzen Hilfsmittel wie Taschenrechner, Formelsammlung und Software sachgerecht und erkennen deren Stellenwert für das Problemlösen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines kritischen Vernunftgebrauchs",
+          "beschreibung": [
+            "Die Schüler bewerten verschiedene Darstellungen von Körpern.",
+            "Sie nutzen mit linearen Funktionen und Gleichungssystemen weitere mathematische Mittel um Alternativen abzuwägen und zwischen ihnen zu entscheiden.",
+            "Am Beispiel des Thalessatzes gewinnen die Schüler Einsichten in logische Strukturen und in die Beweisführung."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+          "beschreibung": [
+            "Die Schüler verwenden Fachbegriffe wie Funktion, Ähnlichkeit, Ergebnis und Ereignis in Abgrenzung zur Umgangssprache für die Beschreibung von Realobjekten und Sachproblemen aus dem Alltag.",
+            "Sie nutzen die „wenn-dann“-Form zur Formulierung von Sätzen und Schlussfolgerungen.",
+            "Die Schüler präsentieren zunehmend selbstständig Lösungspläne und stellen Lösungswege in nachvollziehbarer Form dar."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln des Anschauungsvermögens",
+          "beschreibung": [
+            "Die Schüler veranschaulichen lineare Wachstumsprozesse und Lösungsmengen linearer Gleichungssysteme im Koordinatensystem sowie mehrstufige Zufallsversuche mit Hilfe von Baumdiagrammen oder Tabellen.",
+            "Sie erfassen Strukturen von Termen, Gleichungen und Formeln.",
+            "Die Schüler verwenden Schrägbildskizzen und maßstäbliche Zeichnungen für die Darstellung von Figuren und Körpern, insbesondere bei praktischen Sachverhalten."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erwerben grundlegender Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+          "beschreibung": [
+            "Die Schüler können mit linearen Gleichungen, Gleichungssystemen und Funktionen umgehen und sie zum Lösen von Sachproblemen nutzen. Sie stellen Kreis, Kreisring, Kreiszylinder und Hohlzylinder dar und führen Berechnungen zu diesen Objekten aus. Die Schüler verwenden das Baumdiagramm und die Pfadregeln um Zufallsversuche zu untersuchen und auszuwerten."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Lineare Gleichungen",
+          "lernziele": [
+            {
+              "text": "Beherrschen des Rechnens mit rationalen Zahlen beim Arbeiten mit Termen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 7, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Termwertberechnung",
+                  "empfehlungen": [
+                    "Einsetzen in Formeln"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Termumformungen",
+                  "empfehlungen": [
+                    "Berechnung auch mit Tabellenkalkulation"
+                  ],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Addition und Subtraktion von Summen",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Multiplikation eines Faktors mit einer Summe",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Ausklammern eines Faktors",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Anwenden der Termumformungen beim Problemlösen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "kalkülmäßiges Lösen linearer Gleichungen",
+                  "empfehlungen": [
+                    "3·x-45=-12·30; 3·x-45=1,5·(2·x+16); 24=2·(a+b)"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Umstellen von Formeln",
+                  "empfehlungen": [
+                    "inner- und außermathematische Sachverhalte"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Lineare Funktionen und Gleichungssysteme",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse über Zuordnungen auf Funktionen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Darstellen unterschiedlicher funktionaler Zusammenhänge, auch unter Verwendung digitaler Medien",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "Kl. 6, LB 2",
+                    "LB 3"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Funktion als eindeutige Zuordnung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "informatische Bildung"
+              ]
+            },
+            {
+              "text": "Kennen der Begriffe Argument, Funktionswert, Definitionsbereich und Wertebereich",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen",
+              "operatoren": [],
+              "empfehlungen": [
+                "y = m·x und y = m·x+n"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "des grafischen Darstellens linearer Funktionen unter Beachtung der Parameter m und n",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "des zeichnerischen und rechnerischen Ermittelns von Nullstellen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden des zeichnerischen und rechnerischen Lösens linearer Gleichungssysteme auf verschiedene Sachverhalte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Tarif- und Preisvergleiche",
+                "Gleichungssysteme mit genau einer, mit keiner Lösung sowie mit unendlich vielen Lösungen"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Kreis und Kreiszylinder",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Gestaltung regelmäßiger Kreisornamente",
+              "operatoren": [],
+              "empfehlungen": [
+                "Rosette, Faltschnitt, Mandala"
+              ],
+              "verweise": [
+                "Kl. 5, LB 3"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            },
+            {
+              "text": "Kennen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "der Lagebeziehungen von Kreis und Gerade",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": [
+                    {
+                      "text": "Sehne",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    },
+                    {
+                      "text": "Sekante, Tangente",
+                      "empfehlungen": [],
+                      "verweise": [],
+                      "unterziele": []
+                    }
+                  ]
+                },
+                {
+                  "text": "eines Beweises zum Satz des Thales",
+                  "empfehlungen": [
+                    "„wenn-dann”-Form des Satzes"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Methodenkompetenz"
+                  ]
+                }
+              ]
+            },
+            {
+              "text": "Anwenden der Flächeninhalts- und Umfangsberechnung am Kreis auf vielfältige Sachverhalte",
+              "operatoren": [],
+              "empfehlungen": [
+                "anschauliches Gewinnen der Formeln"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Kreiszahl π als nichtrationale Zahl",
+                  "empfehlungen": [
+                    "historische Betrachtungen zur Kreiszahl π"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Flächeninhaltsberechnung am Kreisring",
+                  "empfehlungen": [
+                    "Ausblick auf Zahlbereich der reellen Zahlen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen von Verfahren des Darstellens von Körpern auf Kreis- und Hohlzylinder",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Netz und verschiedene Ansichten des Kreiszylinders",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schrägbildskizze des Kreis- und Hohlzylinders",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Übertragen der Begriffe Grund-, Mantel- und Oberfläche vom Prisma auf den Kreiszylinder",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 7, LB 4"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden des Berechnens von Grund-, Mantel- und Oberflächeninhalten von Kreiszylindern sowie der Volumen- und Masseberechnung von Kreis- und Hohlzylindern auf vielfältige Sachverhalte",
+              "operatoren": [],
+              "empfehlungen": [
+                "anschauliches Gewinnen der Volumenformel",
+                "auch Berechnen von Radius, Durchmesser und Höhe"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Ähnlichkeit",
+          "lernziele": [
+            {
+              "text": "Anwenden",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 6, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "des zentrischen Streckens zum maßstäblichen Vergrößern und Verkleinern",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "des Hauptähnlichkeitssatzes auf innermathematische Sachverhalte und zum Begründen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "der Beziehungen für Längen, Flächen und Volumen bei zueinander ähnlichen Figuren",
+                  "empfehlungen": [
+                    "a' = k·a; A' = k2·A; V' = k3·V",
+                    "Formulierungen in der „wenn-dann”-Form"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Kongruenz als Spezialfall der Ähnlichkeit",
+              "operatoren": [],
+              "empfehlungen": [
+                "weitere Ähnlichkeitssätze"
+              ],
+              "verweise": [
+                "Kl. 5, LB 4"
+              ],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 5,
+          "titel": "Zufällige Ereignisse",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Simulation von Zufallsversuchen, auch mit Taschenrechner und anderen digitalen Medien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Monte-Carlo-Methode"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen abhängiger und unabhängiger Ereignisse",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Übertragen des kombinatorischen Zählens auf das Ermitteln von Wahrscheinlichkeiten",
+              "operatoren": [],
+              "empfehlungen": [
+                "Schreibweise n!"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen des Ermittelns von Wahrscheinlichkeiten für Ergebnisse und Ereignisse bei mehrstufigen Zufallsversuchen mit Hilfe des Baumdiagramms und der Pfadregeln",
+              "operatoren": [],
+              "empfehlungen": [
+                "Galtonbrett"
+              ],
+              "verweise": [
+                "Kl. 7, LB 2"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 6,
+          "titel": "Mathematik im Alltag",
+          "lernziele": [
+            {
+              "text": "Übertragen des Rechnens mit rationalen Zahlen, der Prozent- und Zinsrechnung, funktionaler Zusammenhänge sowie der Berechnung von Flächeninhalten und Volumen, auch unter Verwendung digitaler Medien auf das",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenarbeit mit WTH",
+                "Projektmethode, Gruppenarbeit"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Berechnen von Lebenshaltungskosten",
+                  "empfehlungen": [
+                    "Miete, Grundsteuer, Betriebskosten, Wasser- und Energieabrechnung mit Abschlägen, Versicherungen, Lesen und Prüfen von Rechnungen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Berechnen von Baukosten",
+                  "empfehlungen": [
+                    "umbauter Raum, Materialbedarf, Fassungsvermögen von Behältern",
+                    "Auseinandersetzung mit ökologischen und ökonomischen Aspekten von Wohn- und Baukosten"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                },
+                {
+                  "text": "Vergleichen von Angeboten",
+                  "empfehlungen": [
+                    "Sparanlagen, Preise, Tarife, Ratenzahlungen, Mieten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Das Fahrrad",
+          "lernziele": [
+            {
+              "text": "Beurteilen der Kenndaten von Fahrrädern",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "WTH, Kl. 8, LB 2"
+              ],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen des Berechnens von Wegstrecken und Geschwindigkeiten unter Verwendung von Übersetzungsverhältnissen, Radumfang und Trittfrequenz",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zusammenarbeit mit PH",
+                "Einheit Zoll"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            },
+            {
+              "text": "Gestalten einer Präsentation",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Kommunikationsfähigkeit"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Modellbau",
+          "lernziele": [
+            {
+              "text": "Anwenden der Kenntnisse über maßstäbliches Vergrößern und Verkleinern auf die Darstellung und den Bau vielfältiger Modelle",
+              "operatoren": [],
+              "empfehlungen": [
+                "Modelle für Unterrichtszwecke, Modellbauzeichnungen, Stadtmodell, Modellbahn"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Polyeder",
+          "lernziele": [
+            {
+              "text": "Gestalten einer Präsentation zu Polyedern, auch unter Nutzung digitaler Medien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Darstellung und Eigenschaften regulärer und halbregulärer Polyeder",
+                "geschichtliche Betrachtungen zu Platon",
+                "Zusammenarbeit mit BIO, CH und GEO",
+                "Bienenwabe, Makromoleküle, Kristalle, Edelsteine"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "informatische Bildung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "9",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln von Problemlösefähigkeiten",
+          "beschreibung": [
+            "Bei der Lösung von komplexeren Aufgabenstellungen wählen die Schüler entsprechende Verfahrensweisen aus, planen und realisieren Lösungswege, wobei sie auch auf heuristische Strategien zurückgreifen. Sie lernen das Prinzip der Fallunterscheidung kennen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines kritischen Vernunftgebrauchs",
+          "beschreibung": [
+            "Die Schüler entwickeln Fähigkeiten im Beurteilen von statistischen Veröffentlichungen und deren Darstellungsformen unter Nutzung von statistischen Kenngrößen, der Lage und der Streuung. Sie setzen sich kritisch mit dem Inhalt und den Strategien zum Erfassen von Daten auseinander."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+          "beschreibung": [
+            "Die Schüler stellen Abhängigkeiten in verbaler, tabellarischer, symbolischer und grafischer Form dar. Sie lernen die Bedeutung der Begriffe Minimum und Maximum kennen.",
+            "Bei der Präsentation eines Projektes tragen die Schüler ihre Vorgehensweise und Ergebnisse zusammenhängend vor."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln des Anschauungsvermögens",
+          "beschreibung": [
+            "Die Schüler sind in der Lage zu komplexeren Aufgabenstellungen mögliche Veranschaulichungsformen auszuwählen und anzuwenden.",
+            "Sie übertragen ihre Kenntnisse zum Darstellen von Körpern auf Pyramiden, Kreiskegel und zusammengesetzte Körper.",
+            "Die Schüler erzeugen und analysieren Schaubilder und grafische Darstellungen, deuten deren Aussagekraft und lesen aus ihnen Merkmale wie Minimum, Maximum und Spannweite ab."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erwerben grundlegender Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+          "beschreibung": [
+            "Die Schüler untersuchen quadratische Funktionen, lösen quadratische Gleichungen, erweitern ihre Kenntnisse über geometrische Objekte, kennen statistische Kenngrößen und interpretieren Statistiken und Erhebungen.",
+            "Sie nutzen im rechtwinkligen Dreieck trigonometrische Beziehungen und den Satz des Pythagoras bei der Bearbeitung vielfältiger sachbezogener Probleme."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Rechtwinklige Dreiecke",
+          "lernziele": [
+            {
+              "text": "Beherrschen des Berechnens von Seitenlängen, Höhen und Innenwinkelgrößen rechtwinkliger Dreiecke",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Satz des Pythagoras",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sinus, Kosinus und Tangens eines Winkels im rechtwinkligen Dreieck",
+                  "empfehlungen": [
+                    "auch unter Nutzung dynamischer Geometriesoftware"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen der Umkehrung des Satzes des Pythagoras",
+              "operatoren": [],
+              "empfehlungen": [
+                "Knotenschnur zum Überprüfen rechter Winkel"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden des Berechnens von Seitenlängen und Innenwinkelgrößen auf das Lösen vielfältiger Sachaufgaben",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zerlegen in Teilprobleme",
+                "Dachstuhl, Fachwerk, Spannseil"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Pyramide, Kreiskegel, Kugel",
+          "lernziele": [
+            {
+              "text": "Übertragen von Verfahren des Darstellens von Körpern auf Pyramiden und Kreiskegel",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 7, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Schrägbildskizze für Pyramide und Kreiskegel",
+                  "empfehlungen": [
+                    "Beschränkung auf gerade Körper mit regelmäßiger oder rechteckiger Grundfläche"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Netz, Schrägbild und senkrechtes Zweitafelbild für gerade Pyramiden",
+                  "empfehlungen": [
+                    "Differenzierungshinweis: Darstellungen mit weiteren Verzerrungswinkeln und -verhältnissen im Schrägbild"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Beherrschen des Berechnens",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "der Kantenlänge, Körperhöhe und Seitenhöhe einer Pyramide",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "der Mantellinie eines Kreiskegels",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "des Mantel- und Oberflächeninhalts, des Volumens und der Masse von Pyramiden und Kreiskegeln",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "des Oberflächeninhalts und Volumens der Kugel",
+                  "empfehlungen": [
+                    "Kubikwurzel"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden des Berechnens und des Darstellens auf zusammengesetzte Körper",
+              "operatoren": [],
+              "empfehlungen": [
+                "Bauwerk, Werkstück, Behälter, Materialbedarf",
+                "sparsamer Umgang mit Materialien, Ressourcenbewusstsein"
+              ],
+              "verweise": [
+                "Kl. 7, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz",
+                "Bildung für nachhaltige Entwicklung"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Quadratische Funktionen und quadratische Gleichungen",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse über Funktionen auf quadratische Funktionen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 8, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "Definitionsbereich und Wertebereich",
+                  "empfehlungen": [
+                    "auch unter Verwendung von geometrischen und physikalischen Zusammenhängen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Funktionsgleichung, Wertetabelle und Graph",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Ablesen von Nullstellen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Einblick gewinnen in das Monotonieverhalten quadratischer Funktionen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Beherrschen der zeichnerischen und rechnerischen Bestimmung des Scheitelpunktes",
+              "operatoren": [],
+              "empfehlungen": [
+                "auch unter Nutzung digitaler Medien"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "y = (x+d)2+e",
+                  "empfehlungen": [
+                    "Produkt von Summen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "y = x2+p·x+q",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "y = a·x2+c",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Scheitelpunkt als Extrempunkt, Minimum, Maximum",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden des Lösens quadratischer Gleichungen auf das Berechnen von",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Nullstellen",
+                  "empfehlungen": [
+                    "eine Lösungsformel sollte mitgeteilt werden"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Schnittpunktkoordinaten",
+                  "empfehlungen": [
+                    "Eindeutigkeit des Quadratwurzelziehens"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Lösungen zu inner- und außermathematischen Problemen",
+                  "empfehlungen": [
+                    "auch inhaltliches Lösen",
+                    "(x+3)·(x-2) = 0; x2-169 = 0"
+                  ],
+                  "verweise": [
+                    "PH, Kl. 9, LB 4"
+                  ],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Kennen des Prinzips der Fallunterscheidung",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Beschreibende Statistik",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu Darstellungen und Inhalten von Datenerhebungen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Medien als Informationsquellen",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "GK, Kl. 9, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Medien als Einflussfaktor auf Meinungen",
+                  "empfehlungen": [
+                    "Prognose, Wahl, Infrastruktur, Trend, Wirtschaftlichkeit von Unternehmen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Medien als Instrument bewusster Verfremdung von Wirklichkeit",
+                  "empfehlungen": [
+                    "Art und Weise der Datenerfassung"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Medienbildung",
+                "Werteorientierung"
+              ]
+            },
+            {
+              "text": "Anwenden der Kenntnisse über Häufigkeitsverteilungen und über ihre Aussagekraft auf Beispiele aus der Umwelt, auch unter Verwendung der Tabellenkalkulation",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 5, LB 2"
+              ],
+              "unterziele": [
+                {
+                  "text": "arithmetisches Mittel, Zentralwert, Modalwert",
+                  "empfehlungen": [
+                    "auch Beispiele, bei denen mindestens zwei der Mittelwerte wesentlich voneinander abweichen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Maximum, Minimum",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Spannweite",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Gestalten eines Projekts zu einer statistischen Erhebung aus dem Lebensumfeld",
+              "operatoren": [],
+              "empfehlungen": [
+                "Kaufverhalten unter Aspekten der Nachhaltigkeit: regionale und saisonale Produkte",
+                "Freizeitverhalten unter Aspekten der Nachhaltigkeit: Wahl des Verkehrsmittels im Alltag und für Urlaubsreisen"
+              ],
+              "verweise": [
+                "WTH, Kl. 9, LB 3",
+                "WTH, Kl. 9, LB 4"
+              ],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Bildung für nachhaltige Entwicklung",
+                "Mehrperspektivität"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Goldener Schnitt",
+          "lernziele": [
+            {
+              "text": "Kennen des Goldenen Schnittes als Streckenverhältnis",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 8, LB 4"
+              ],
+              "unterziele": [
+                {
+                  "text": "Berechnen des Teilungsverhältnisses",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "KU, Kl. 9, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Entdecken des Vorkommens des Goldenen Schnittes in Architektur, Kunst und Natur",
+                  "empfehlungen": [
+                    "Altes Rathaus in Leipzig, Parthenontempel in Athen, Dom in Florenz",
+                    "Raffael: Sixtinische Madonna, da Vinci: Mona Lisa, Dürer: Selbstbildnis von 1500",
+                    "Sonnenblume, Proportionen an Lebewesen",
+                    "Recherchen im Heimatort, in Museen, Bibliotheken oder im Internet"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Medienbildung: traditionelle und digitale Medien als Quelle für Informationen"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            },
+            {
+              "text": "Kennen einer Konstruktion zum Goldenen Schnitt",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Wahre Größe und Gestalt",
+          "lernziele": [
+            {
+              "text": "Anwenden geometrischer Kenntnisse auf das zeichnerische Bestimmen der wahren Länge von Kanten und Diagonalen sowie der wahren Gestalt von Seiten- und Schnittflächen bei Körpern",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wiederholung Zweitafelbild",
+                "auch Berechnen von wahren Längen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Sportfest",
+          "lernziele": [
+            {
+              "text": "Kennen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Punktsystem"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "unterschiedlicher Wettkampfsysteme",
+                  "empfehlungen": [
+                    "„Jeder gegen Jeden“",
+                    "„K.-o.-System“",
+                    "Differenzierung: Varianten der Wettkampfsysteme, Kombinieren der Wettkampfsysteme",
+                    "Diskussion zur Benotung von Sportfesten bzw. Sporttagen"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Werteorientierung"
+                  ]
+                },
+                {
+                  "text": "einer Wettkampfauswertung",
+                  "empfehlungen": [
+                    "leichtathletischer Mehrkampf und dessen Auswertung nach Punkttabellen bzw. mittels Berechnungsformeln"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Anwenden der Tabellenkalkulation bei der Auswertung eines Sportfestes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Einbeziehen von grafischen Darstellungen"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "klassenstufe": "10",
+      "bildungsgang": null,
+      "einleitung": [],
+      "kompetenzen": [
+        {
+          "kompetenzbereich": "Entwickeln von Problemlösefähigkeiten",
+          "beschreibung": [
+            "Bei der Lösung von Problemen wählen die Schüler geeignete grafische und rechnerische Verfahren begründet aus. Sie planen auch unter Nutzung heuristischer Strategien Lösungswege und realisieren diese.",
+            "Die Schüler nutzen selbstständig und kompetent die ihnen zur Verfügung stehenden Hilfsmittel bei der Problemerkennung, Problemlösung und Präsentation der Ergebnisse."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln eines kritischen Vernunftgebrauchs",
+          "beschreibung": [
+            "Die Schüler sind in der Lage ihren Bearbeitungsprozess kritisch zu reflektieren.",
+            "Sie wenden beim Lösen von komplexeren Anwendungsaufgaben die Erfahrungen aus ihrem Lebensumfeld zum Verknüpfen von mathematischen Inhalten an und prüfen mathematische Modelle auf deren Eignung.",
+            "Die Schüler erkennen an Beispielen die Zweckmäßigkeit des Systematisierens und mathematischen Schlussfolgerns."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+          "beschreibung": [
+            "Die Schüler sind sicher in der Anwendung mathematischer Begriffe und können mit deren Hilfe Sachverhalte und Lösungswege präzise beschreiben.",
+            "Sie entwickeln in der Auseinandersetzung mit komplexeren mathematischen Aufgabenstellungen ihr Argumentationsvermögen."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Entwickeln des Anschauungsvermögens",
+          "beschreibung": [
+            "Die Schüler bedienen sich verschiedener Darstellungsformen von Funktionen, um Eigenschaften auch in Abhängigkeit von Parametern zu verdeutlichen, Vorgänge zu untersuchen und funktionale Betrachtungen durchzuführen.",
+            "Sie sind in der Lage zu komplexeren Aufgabenstellungen geeignete Formen der Veranschaulichung sicher auszuwählen und anzuwenden."
+          ],
+          "unterbereiche": []
+        },
+        {
+          "kompetenzbereich": "Erwerben grundlegender Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+          "beschreibung": [
+            "Die Schüler erweitern ihre Kenntnisse über funktionale Zusammenhänge und Wachstumsprozesse und verwenden diese zur Lösung von Problemen.",
+            "Sie nutzen für trigonometrische Berechnungen als weitere Mittel den Sinus- und den Kosinussatz.",
+            "Die Schüler beschreiben stochastische Vorgänge mit Hilfe von Zufallsgrößen und deren Erwartungswert."
+          ],
+          "unterbereiche": []
+        }
+      ],
+      "lernbereiche": [
+        {
+          "nummer": 1,
+          "titel": "Dreiecke und Vielecke",
+          "lernziele": [
+            {
+              "text": "Kennen des Systematisierens der Dreiecke und Vierecke",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Anwenden trigonometrischer Beziehungen auf vielfältige Sachverhalte",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 9, LB 1"
+              ],
+              "unterziele": [
+                {
+                  "text": "Berechnen von Längen, Winkelgrößen und Flächeninhalten in beliebigen Dreiecken und Vielecken",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Sinussatz, Kosinussatz",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Mehrperspektivität"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": 2,
+          "titel": "Funktionale Zusammenhänge",
+          "lernziele": [
+            {
+              "text": "Übertragen der Kenntnisse über Funktionen auf Sachbezüge, speziell auch auf Wachstumsprozesse",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [
+                "Kl. 9, LB 3"
+              ],
+              "unterziele": [
+                {
+                  "text": "Potenzfunktionen mit der Gleichung y = a·xn für n = -2; -1; 1; 2; 3",
+                  "empfehlungen": [
+                    "Zusammenarbeit mit PH",
+                    "Differenzierungshinweis: Betrachtung globaler Entwicklungsmodelle"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Exponentialfunktionen mit der Gleichung y = c·ax",
+                  "empfehlungen": [
+                    "Bedeutung mathematischer Modellierung für nachhaltige Entwicklung",
+                    "Einsatz digitaler Medien"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "Lernkompetenz"
+              ]
+            },
+            {
+              "text": "Beherrschen des Umgangs mit der Sinusfunktion in Verbindung mit Sachbezügen unter Verwendung des Grad- und Bogenmaßes",
+              "operatoren": [],
+              "empfehlungen": [
+                "Wechselstrom, Schwingungen und Wellen",
+                "Drehwinkel"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "y = a·sin(b·x)",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bestimmen der Eigenschaften in Abhängigkeit von den Parametern a und b",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Periodizität",
+                  "empfehlungen": [
+                    "periodische Vorgänge"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            },
+            {
+              "text": "Kennen des Systematisierens von Funktionen",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 3,
+          "titel": "Zufallsgrößen",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Verwendung von Zufallsgrößen",
+              "operatoren": [],
+              "empfehlungen": [
+                "anschauliches Verwenden von Zufallsgrößen, die eine endliche Anzahl von Werten annehmen können",
+                "auf eine Begriffsdefinition soll verzichtet werden"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen des Erwartungswertes einer Zufallsgröße als Kenngröße zur Beurteilung von Sachsituationen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Unterschied zwischen Gewinnchance und Gewinnerwartung bei Spielen",
+                "Risikoabschätzung bezüglich Ausfall von technischen Geräten"
+              ],
+              "verweise": [],
+              "unterziele": []
+            },
+            {
+              "text": "Kennen der Simulation von Zufallsversuchen, auch unter Nutzung digitaler Medien",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zufallszahlen, Zufallsgeräte"
+              ],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": 4,
+          "titel": "Mathematik im Alltag",
+          "lernziele": [
+            {
+              "text": "Sich positionieren zu Problemen aus Umwelt und Wirtschaft",
+              "operatoren": [],
+              "empfehlungen": [
+                "vernetzte Wirkungen des technischen, gesellschaftlichen und ökologischen Wandels",
+                "Auswirkungen für den eigenen Haushalt und den individuellen Konsum",
+                "Abgaben der Arbeitnehmer und Arbeitgeber",
+                "Sparen, Kredit, Schuldenfalle"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Werteorientierung",
+                "Bildung für nachhaltige Entwicklung",
+                "Kommunikationsfähigkeit: Diskussion"
+              ]
+            },
+            {
+              "text": "Anwenden der Schritte des Problemlösens auf vielfältige Sachverhalte",
+              "operatoren": [],
+              "empfehlungen": [
+                "Zerlegungsprinzip",
+                "Basiswissen auch ohne den Gebrauch von Hilfsmitteln"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Darstellen und Berechnen von Körpern einschließlich Pyramiden- und Kegelstumpf",
+                  "empfehlungen": [
+                    "Masseberechnungen",
+                    "Werkstücke, Herstellungskosten, Gewinn"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Herleiten von Formeln",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Bestimmen von Wahrscheinlichkeiten und Erwartungswerten",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "funktionale Zusammenhänge",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ],
+              "verweiseKompetenz": [
+                "Methodenkompetenz"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 1: Dynamisieren geometrischer Objekte",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "zentralperspektivische Darstellungen",
+                  "empfehlungen": [],
+                  "verweise": [
+                    "Kl. 8, LB 4",
+                    "KU, Kl. 9, LB 1"
+                  ],
+                  "unterziele": []
+                },
+                {
+                  "text": "Erzeugung von Ortskurven",
+                  "empfehlungen": [
+                    "Untersuchungen zu den Schnittpunkten der Dreieckstransversalen"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Modularisierung geometrischer Konstruktionen durch Verwendung von Makros",
+                  "empfehlungen": [
+                    "Unterprogramme"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "informatische Bildung"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "ästhetisches Empfinden"
+              ]
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 2: Optimierung",
+          "lernziele": [
+            {
+              "text": "Anwenden mathematischer Kenntnisse auf Optimierungsprobleme",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Funktionen",
+                  "empfehlungen": [
+                    "Betrachtung des Optimalwerts unter gesellschaftlichen, ökologischen und ökonomischen Gesichtspunkten"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "lineare Ungleichungen",
+                  "empfehlungen": [
+                    "vielfältige Aufgaben aus dem Alltag zu geometrischen und wirtschaftlichen Problemen",
+                    "Materialverbrauch, Verpackungsprobleme, Kostenminimierung, Gewinnerwartung"
+                  ],
+                  "verweise": [],
+                  "unterziele": [],
+                  "verweiseKompetenz": [
+                    "Bildung für nachhaltige Entwicklung"
+                  ]
+                }
+              ],
+              "verweiseKompetenz": [
+                "informatische Bildung"
+              ]
+            },
+            {
+              "text": "Gestalten einer Präsentation",
+              "operatoren": [],
+              "empfehlungen": [],
+              "verweise": [],
+              "unterziele": []
+            }
+          ]
+        },
+        {
+          "nummer": null,
+          "titel": "Wahlbereich 3: Vermessungsprobleme",
+          "lernziele": [
+            {
+              "text": "Einblick gewinnen in die Nutzung von Hilfsmitteln zum Vermessen",
+              "operatoren": [],
+              "empfehlungen": [
+                "Försterdreieck, Messkeil, Messrad, Nivelliergerät, Lasertechnik"
+              ],
+              "verweise": [],
+              "unterziele": [],
+              "verweiseKompetenz": [
+                "Mehrperspektivität",
+                "Methodenkompetenz"
+              ]
+            },
+            {
+              "text": "Anwenden mathematischer Kenntnisse zur Vermessung unter Verwendung geeigneter Hilfsmittel",
+              "operatoren": [],
+              "empfehlungen": [
+                "Übungen in der Umgebung der Schule",
+                "Höhenbestimmung, Landesvermessung, Strahlensätze"
+              ],
+              "verweise": [],
+              "unterziele": [
+                {
+                  "text": "Eigenschaften ähnlicher Figuren",
+                  "empfehlungen": [
+                    "Herstellen eines Hilfsmittels"
+                  ],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "maßstäbliche Zeichnung",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "Satz des Pythagoras",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                },
+                {
+                  "text": "trigonometrische Beziehungen",
+                  "empfehlungen": [],
+                  "verweise": [],
+                  "unterziele": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
