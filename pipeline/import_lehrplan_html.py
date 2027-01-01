@@ -246,6 +246,11 @@ def extrahiere_kompetenzen(absatz: Knoten, warnungen: list[str]) -> list[dict]:
                 aktuell["einleitung"] = inhalt
             elif aktuell["einleitung"] is None and not aktuell["punkte"]:
                 aktuell["einleitung"] = inhalt
+            elif not aktuell["kompetenzbereich"]:
+                # Fliesstext ohne Zwischenueberschrift: jeder Absatz ist ein
+                # eigener Eintrag (wird unten zu je einer Kompetenzkachel).
+                aktuell = neu()
+                aktuell["einleitung"] = inhalt
             else:
                 aktuell["weitereTexte"].append(inhalt)
         elif kind.tag in {"ul", "ol"}:
@@ -259,7 +264,12 @@ def extrahiere_kompetenzen(absatz: Knoten, warnungen: list[str]) -> list[dict]:
             warnungen.append("Kompetenzabschnitt enthält eine Tabelle; Inhalt nicht übernommen.")
             continue
 
-    return [e for e in ergebnisse if e["kompetenzbereich"] or e["punkte"]]
+    gehaltvoll = [e for e in ergebnisse if e["kompetenzbereich"] or e["punkte"]]
+    if gehaltvoll:
+        return gehaltvoll
+    # Kompetenzbeschreibungen ohne Zwischenueberschriften (z. B. Kunst, Musik,
+    # Werken): die Absaetze selbst sind die Kompetenzen.
+    return [e for e in ergebnisse if e["einleitung"]]
 
 
 def extrahiere_verweise(zelle: Knoten) -> list[dict]:
