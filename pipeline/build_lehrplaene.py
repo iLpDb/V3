@@ -336,7 +336,8 @@ def main():
         _lernbereiche[fach["fachId"]] = modell["lernbereiche"]
         _stufen[fach["fachId"]] = stufen_info
         zusammenfassung.append((fach["fachId"], len(modell["stufen"]), len(modell["kompetenzen"]),
-                                kz["ziele"], len(ids), kz["pflicht"], kz["wahl"]))
+                                kz["ziele"], len(ids), kz["pflicht"], kz["wahl"],
+                                len([k for k in modell["kompetenzen"] if k.get("fliesstext")])))
 
     (DATA / "index.js").write_text(
         "/* Generiert durch pipeline/build_lehrplaene.py - nicht manuell bearbeiten. */\n"
@@ -344,9 +345,9 @@ def main():
         encoding="utf-8",
     )
 
-    for fid, st, kp, lz, n, pf, wa in zusammenfassung:
-        print("%-45s %d Stufen, %3d Kompetenzen, %3d Lernziele, %4d IDs, "
-              "Lernbereiche %d / Wahl %d" % (fid, st, kp, lz, n, pf, wa))
+    for fid, st, kp, lz, n, pf, wa, ft in zusammenfassung:
+        print("%-45s %d Stufen, %3d Kompetenzen (%d Fliesstext), %3d Lernziele, %4d IDs, "
+              "Lernbereiche %d / Wahl %d" % (fid, st, kp, ft, lz, n, pf, wa))
     # Stufen im Detail: auf welche Schreibweise der Quelle sie zurueckgehen und
     # wie viel Inhalt darauf entfaellt (dient der Pruefung der Quellen).
     print("\nStufen je Fach (Quelle -> id, Kompetenzen/Lernbereiche/Lernziele):")
