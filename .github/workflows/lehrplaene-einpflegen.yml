@@ -1,0 +1,44 @@
+name: Lehrpläne einpflegen
+
+# Gehört nach .github/workflows/lehrplaene-einpflegen.yml
+
+on:
+  workflow_dispatch:
+    inputs:
+      nur:
+        description: "Nur diese Fach-IDs, mit Leerzeichen getrennt (leer = alle)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  einpflegen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Einpflegen
+        env:
+          NUR: ${{ inputs.nur }}
+        run: python3 pipeline/pflege_ein.py --schreiben ${NUR:+--nur $NUR}
+
+      - name: JavaScript prüfen
+        run: for datei in data/*.js; do node --check "$datei"; done
+
+      - name: In neuen Branch speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data index.html pipeline/build_lehrplaene.py
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+            exit 0
+          fi
+          git switch -c "einpflegen-${{ github.run_id }}"
+          git commit -m "Neue Lehrpläne eingepflegt"
+          git push -u origin HEAD
